@@ -3,6 +3,10 @@ import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import { brotliCompressSync, gzipSync } from 'node:zlib';
 import pg from 'pg';
+import { createRealtime, rawSql } from '@neon/realtime/server';
+
+const catalogQuery = `SELECT id, parent_id, title, level, source_line, lines
+  FROM timeline.catalog_entry ORDER BY position`;
 
 const mediaTypes = { avif: 'image/avif', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg' };
 const routes = new Map();
@@ -14,7 +18,10 @@ const mediaByEntry = JSON.parse(await readFile(new URL('./public/media.json', im
 function setCatalog(entries) {
   const catalog = entries.map(entry => Object.hasOwn(mediaByEntry, entry.id)
     ? { ...entry, media: mediaByEntry[entry.id] } : entry);
-  setRoute('/events.json', Buffer.from(JSON.stringify(catalog)), 'application/json; charset=utf-8');
+  const bytes = Buffer.from(JSON.stringify(catalog));
+  if (!routes.get('/events.json')?.variants.get(null).bytes.equals(bytes)) {
+    setRoute('/events.json', bytes, 'application/json; charset=utf-8');
+  }
 }
 
 async function addRoute(path, file, type, compress = true) {
@@ -47,6 +54,44 @@ async function refreshCatalog() {
     console.warn('Catálogo Postgres indisponível. Cópia local em uso.');
   } finally {
     await pool.end();
+  }
+}
+
+async function watchCatalog() {
+  let realtime;
+  let stopped = false;
+  const retry = () => {
+    if (stopped) return;
+    stopped = true;
+    realtime?.close();
+    process.removeListener('SIGTERM', close);
+    console.warn('Assinatura Realtime indisponível. Nova tentativa em 30 segundos.');
+    setTimeout(watchCatalog, 30_000).unref();
+  };
+  const close = () => {
+    stopped = true;
+    realtime?.close();
+    server.close();
+  };
+  try {
+    const db = decodeURIComponent(new URL(process.env.DATABASE_URL).pathname.slice(1));
+    realtime = createRealtime({ url: process.env.NEON_REALTIME_URL, secret: process.env.NEON_REALTIME_SECRET, db });
+    process.once('SIGTERM', close);
+    const subscription = await realtime.subscribe(rawSql(catalogQuery, []));
+    subscription.onStateChange(state => { if (state.status === 'error') retry(); });
+    const apply = ({ data, status }) => {
+      if (status !== 'live' || !data?.length || !data.every(row => Array.isArray(row.lines))) return;
+      setCatalog(data.map(row => ({
+        id: row.id, parent: row.parent_id, title: row.title, level: row.level,
+        sourceLine: row.source_line, lines: row.lines,
+      })));
+      console.info('Catálogo Realtime:', data.length, 'seções');
+    };
+    subscription.onChange(apply);
+    apply(subscription.getSnapshot());
+    if (subscription.getState().status === 'error') retry();
+  } catch {
+    retry();
   }
 }
 
@@ -111,4 +156,5 @@ server.listen(Number(process.env.PORT ?? 3000), '0.0.0.0');
 if (process.env.DATABASE_URL) {
   void refreshCatalog();
   setInterval(refreshCatalog, 300_000).unref();
+  if (process.env.NEON_REALTIME_URL && process.env.NEON_REALTIME_SECRET) void watchCatalog();
 }

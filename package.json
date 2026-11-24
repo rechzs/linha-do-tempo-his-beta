@@ -1,0 +1,17 @@
+{
+  "name": "history-timeline",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node --check server.mjs && node --check public/timeline.js && node --check public/sw.js && node -e \"const data = require('./public/events.json'); if (!Array.isArray(data) || !data.length) process.exit(1); console.log(data.length, 'seções prontas para servir')\"",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.6",
+    "@neon/env": "^2.1.9",
+    "pg": "^8.23.1"
+  }
+}

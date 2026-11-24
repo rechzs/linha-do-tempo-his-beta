@@ -1,0 +1,200 @@
+const timeline = document.querySelector('#timeline');
+const query = document.querySelector('#query');
+const period = document.querySelector('#period');
+const status = document.querySelector('#status');
+const rail = document.querySelector('#rail');
+const journey = document.querySelector('#journey');
+const position = document.querySelector('#position');
+const previous = document.querySelector('#previous');
+const next = document.querySelector('#next');
+const exploration = document.querySelector('#exploration');
+const explored = new Set();
+const normalize = value => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+const make = (tag, value) => {
+  const node = document.createElement(tag);
+  if (value) node.textContent = value;
+  return node;
+};
+const marks = [
+  [/\bnascimento\b/i, '★', 'Nascimento'],
+  [/\b(morte|falecimento)\b/i, '†', 'Morte'],
+  [/\b(guerra|batalha)\b/i, '⚔︎', 'Guerra'],
+  [/\b(tratado|paz|acordo)\b/i, '§', 'Tratado ou acordo'],
+  [/\b(revolu[cç][aã]o|revolta|rebeli[aã]o)\b/i, '◇', 'Revolução ou revolta'],
+];
+
+function dateOf(title) {
+  const label = title.split(' - ', 1)[0];
+  if (label === title) return null;
+  const text = normalize(label);
+  const century = /^seculos? ([ivxlcdm]+)\b/.exec(text);
+  if (century) {
+    const values = { i: 1, v: 5, x: 10, l: 50, c: 100, d: 500, m: 1000 };
+    const digits = [...century[1]].map(symbol => values[symbol]);
+    const ordinal = digits.reduce((total, value, index) => total + (value < digits[index + 1] ? -value : value), 0);
+    return { label, year: /a\.c\./.test(text) ? -ordinal * 100 : (ordinal - 1) * 100 + 1 };
+  }
+  const number = /^(?:c\.\s*)?(\d+(?:[.,]\d+)*)\s*(milhoes|mil)?/.exec(text);
+  if (!number) return null;
+  const magnitude = number[2] ? Number(number[1].replace(',', '.')) * (number[2] === 'mil' ? 1000 : 1000000) : Number(number[1].replaceAll('.', ''));
+  return { label, year: /a\.c\./.test(text.split(/[-–—]/)[0]) || (!/d\.c\./.test(text) && /a\.c\./.test(text)) ? -magnitude : magnitude };
+}
+
+function drawBody(entry) {
+  const article = make('article');
+  for (const line of entry.lines) {
+    if (!line.trim() || /^---+$/.test(line)) continue;
+    article.append(make('p', line.replace(/\*\*([^*]+)\*\*/g, '$1')));
+  }
+  for (const media of entry.media ?? []) {
+    if (!/^\/media\/[a-z0-9_-]+\.(avif|webp|png|jpe?g)$/.test(media.path)) continue;
+    const figure = make('figure');
+    const image = make('img');
+    image.src = media.path;
+    image.alt = media.alt;
+    image.loading = 'lazy';
+    image.width = media.width;
+    image.height = media.height;
+    figure.append(image);
+    if (media.caption) figure.append(make('figcaption', media.caption));
+    article.append(figure);
+  }
+  const link = make('a', 'Link direto');
+  link.href = '#' + entry.id;
+  const reference = make('p', 'Markdown original · linha ' + entry.sourceLine + ' · ');
+  reference.className = 'meta';
+  reference.append(link);
+  article.append(reference);
+  return article;
+}
+
+async function initialize() {
+  const response = await fetch('/events.json');
+  if (!response.ok) throw new Error('Falha ao carregar eventos.');
+  const entries = await response.json();
+  const roots = [];
+  const byId = new Map();
+  for (const entry of entries) {
+    const parent = byId.get(entry.parent);
+    entry.root = parent?.root ?? entry.id;
+    entry.children = [];
+    entry.date = dateOf(entry.title);
+    entry.matchText = normalize(entry.title + ' ' + entry.lines.join(' '));
+    byId.set(entry.id, entry);
+    if (parent) parent.children.push(entry);
+    else {
+      roots.push(entry);
+      const option = make('option', entry.title);
+      option.value = entry.id;
+      period.append(option);
+    }
+  }
+  const dated = entries.filter(entry => entry.date).sort((a, b) => a.date.year - b.date.year || a.sourceLine - b.sourceLine);
+  let steps = [];
+  let active = -1;
+  const go = offset => {
+    const target = steps[active < 0 ? 0 : active + offset];
+    if (target) location.hash = target.id;
+  };
+  previous.addEventListener('click', () => go(-1));
+  next.addEventListener('click', () => go(1));
+
+  function drawRail(visible, id) {
+    steps = dated.filter(entry => visible.has(entry.id));
+    active = steps.findIndex(entry => entry.id === id);
+    if (active >= 0) explored.add(id);
+    journey.hidden = !steps.length;
+    previous.disabled = active <= 0;
+    next.disabled = active === steps.length - 1;
+    position.textContent = active < 0 ? steps.length + ' marcos datados' : (active + 1) + ' de ' + steps.length;
+    const visited = steps.filter(entry => explored.has(entry.id)).length;
+    exploration.textContent = visited === steps.length ? 'Percurso concluído · ' + visited + ' marcos explorados' : visited + ' de ' + steps.length + ' marcos explorados';
+    rail.replaceChildren(...steps.map(entry => {
+      const item = make('li');
+      const link = make('a');
+      link.href = '#' + entry.id;
+      const icon = marks.find(([pattern]) => pattern.test(entry.title))?.[1] ?? '●';
+      link.append(make('small', icon + '  ' + entry.date.label), make('span', entry.title.slice(entry.date.label.length + 3)));
+      if (explored.has(entry.id)) link.append(make('small', 'Explorado'));
+      if (entry.id === id) link.setAttribute('aria-current', 'step');
+      item.append(link);
+      return item;
+    }));
+    const selected = rail.querySelector('[aria-current]');
+    if (selected) rail.scrollLeft += selected.getBoundingClientRect().left - rail.getBoundingClientRect().left - (rail.clientWidth - selected.clientWidth) / 2;
+  }
+
+  function entryView(entry, visible, expanded) {
+    const node = make('details');
+    node.id = entry.id;
+    const match = marks.find(([pattern]) => pattern.test(entry.title));
+    const summary = make('summary', (match ? match[1] + ' ' : '') + entry.title);
+    if (match) summary.setAttribute('aria-label', match[2] + ' · ' + entry.title);
+    node.append(summary);
+    const branch = make('div');
+    node.append(branch);
+    const mount = () => {
+      if (!node.open || branch.hasChildNodes()) return;
+      branch.append(drawBody(entry));
+      for (const child of entry.children.filter(item => visible.has(item.id))) {
+        branch.append(entryView(child, visible, expanded));
+      }
+    };
+    node.addEventListener('toggle', mount);
+    node.open = expanded.has(entry.id);
+    mount();
+    return node;
+  }
+
+  function render() {
+    const words = normalize(query.value.trim()).split(/\s+/).filter(Boolean);
+    const id = location.hash.slice(1);
+    const visible = new Set();
+    const expanded = new Set();
+    let count = 0;
+    for (const entry of entries) {
+      if (period.value && period.value !== entry.root) continue;
+      if (!words.every(word => entry.matchText.includes(word))) continue;
+      count++;
+      visible.add(entry.id);
+      for (let parent = byId.get(entry.parent); parent; parent = byId.get(parent.parent)) {
+        visible.add(parent.id);
+        if (words.length) expanded.add(parent.id);
+      }
+    }
+    for (let linked = byId.get(id); linked; linked = byId.get(linked.parent)) {
+      visible.add(linked.id);
+      expanded.add(linked.id);
+    }
+    timeline.replaceChildren(...roots.filter(entry => visible.has(entry.id)).map(entry => entryView(entry, visible, expanded)));
+    drawRail(visible, id);
+    status.textContent = count ? count.toLocaleString('pt-BR') + (count === 1 ? ' seção' : ' seções') : 'Nenhum resultado para esses filtros.';
+  }
+  const params = new URL(location.href).searchParams;
+  query.value = params.get('q') ?? '';
+  period.value = params.get('periodo') ?? '';
+  if (!period.value) period.selectedIndex = 0;
+  const filter = () => {
+    const url = new URL(location.href);
+    for (const [key, value] of [['q', query.value], ['periodo', period.value]]) {
+      if (value) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
+    }
+    url.hash = '';
+    history.replaceState(null, '', url);
+    render();
+  };
+  const reveal = () => {
+    render();
+    document.getElementById(location.hash.slice(1))?.scrollIntoView({ block: 'center' });
+  };
+  query.addEventListener('input', filter);
+  period.addEventListener('change', filter);
+  window.addEventListener('hashchange', reveal);
+  reveal();
+}
+
+initialize().catch(() => {
+  status.textContent = 'Não foi possível carregar a cronologia. Recarregue a página para tentar novamente.';
+});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});

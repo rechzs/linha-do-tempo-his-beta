@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore a cronologia de História das Frentes 1 e 2.">
+<title>História em linha</title>
+<link rel="stylesheet" href="/timeline.css">
+<script type="module" src="/timeline.js"></script>
+<main>
+  <header><p class="eyebrow">História · Frentes 1 e 2</p><h1>História em linha</h1></header>
+  <section class="controls" aria-label="Filtrar cronologia">
+    <label>Pesquisar<input id="query" type="search" placeholder="Evento, conceito ou data"></label>
+    <label>Período ou referência<select id="period"><option value="">Todos</option></select></label>
+  </section>
+  <p id="status" role="status">Carregando cronologia…</p>
+  <section id="journey" hidden aria-label="Eixo cronológico">
+    <div class="journey-controls">
+      <button id="previous" type="button">Anterior</button>
+      <output id="position" aria-live="polite"></output>
+      <button id="next" type="button">Próximo</button>
+    </div>
+    <ol id="rail"></ol>
+    <p class="meta" id="exploration" aria-live="polite"></p>
+  </section>
+  <section id="timeline" aria-label="Linha do tempo"></section>
+  <noscript>Ative o JavaScript para explorar a cronologia.</noscript>
+</main>
+</html>

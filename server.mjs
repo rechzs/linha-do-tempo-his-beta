@@ -1,0 +1,104 @@
+import { createServer } from 'node:http';
+import { createHash } from 'node:crypto';
+import { readFile, readdir } from 'node:fs/promises';
+import { brotliCompressSync, gzipSync } from 'node:zlib';
+import pg from 'pg';
+
+const mediaTypes = { avif: 'image/avif', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg' };
+const routes = new Map();
+
+async function addRoute(path, file, type, compress = true) {
+  const body = await readFile(new URL(file, import.meta.url));
+  setRoute(path, body, type, compress);
+}
+
+function setRoute(path, body, type, compress = true) {
+  const representations = [[null, body]];
+  if (compress) representations.push(['br', brotliCompressSync(body)], ['gzip', gzipSync(body)]);
+  routes.set(path, {
+    type,
+    variants: new Map(representations.map(([encoding, bytes]) => [
+      encoding, { bytes, etag: '"' + createHash('sha256').update(bytes).digest('base64url') + '"' },
+    ])),
+  });
+}
+
+async function refreshCatalog() {
+  const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 1, connectionTimeoutMillis: 5000, query_timeout: 5000 });
+  try {
+    const { rows } = await pool.query(`
+      SELECT id, parent_id AS parent, title, level, source_line AS "sourceLine", lines
+      FROM timeline.catalog_entry ORDER BY position
+    `);
+    if (!rows.length) throw new Error('Catálogo vazio');
+    setRoute('/events.json', Buffer.from(JSON.stringify(rows)), 'application/json; charset=utf-8');
+    console.info('Catálogo Postgres:', rows.length, 'seções');
+  } catch {
+    console.warn('Catálogo Postgres indisponível. Cópia local em uso.');
+  } finally {
+    await pool.end();
+  }
+}
+
+await Promise.all([
+  addRoute('/', './public/index.html', 'text/html; charset=utf-8'),
+  addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
+  addRoute('/timeline.js', './public/timeline.js', 'text/javascript; charset=utf-8'),
+  addRoute('/sw.js', './public/sw.js', 'text/javascript; charset=utf-8'),
+  addRoute('/events.json', './public/events.json', 'application/json; charset=utf-8'),
+]);
+
+const media = await readdir(new URL('./public/media/', import.meta.url)).catch(error => {
+  if (error.code === 'ENOENT') return [];
+  throw error;
+});
+for (const name of media) {
+  const match = /^[a-z0-9_-]+\.(avif|webp|png|jpg|jpeg)$/.exec(name);
+  if (match) await addRoute('/media/' + name, './public/media/' + name, mediaTypes[match[1]], false);
+}
+
+const server = createServer((request, response) => {
+  response.setHeader('Content-Security-Policy', "default-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'");
+  response.setHeader('X-Content-Type-Options', 'nosniff');
+  response.setHeader('Referrer-Policy', 'no-referrer');
+  response.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+  const finish = (status, body) => {
+    response.writeHead(status, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
+    response.end(request.method === 'HEAD' ? undefined : body);
+  };
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
+    response.setHeader('Allow', 'GET, HEAD');
+    return finish(405, 'Método indisponível');
+  }
+  const path = request.url.split('?', 1)[0];
+  if (path === '/healthz') return finish(200, 'ok');
+  const route = routes.get(path);
+  if (!route) return finish(404, 'Página indisponível');
+
+  const rates = new Map(String(request.headers['accept-encoding'] ?? '').split(',').map(item => {
+    const [name, ...parameters] = item.trim().toLowerCase().split(';');
+    const quality = parameters.find(parameter => parameter.trim().startsWith('q='));
+    return [name, quality ? Number(quality.trim().slice(2)) : 1];
+  }));
+  const encoding = ['br', 'gzip'].filter(name => route.variants.has(name) && (rates.get(name) ?? rates.get('*') ?? 0) > 0)
+    .sort((a, b) => (rates.get(b) ?? rates.get('*')) - (rates.get(a) ?? rates.get('*')))[0] ?? null;
+  const { bytes, etag } = route.variants.get(encoding);
+  response.setHeader('Vary', 'Accept-Encoding');
+  response.setHeader('ETag', etag);
+  response.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
+  if (encoding) response.setHeader('Content-Encoding', encoding);
+  if (String(request.headers['if-none-match'] ?? '').split(/,\s*/).some(tag => tag === '*' || tag.replace(/^W\//, '') === etag)) {
+    response.writeHead(304);
+    return response.end();
+  }
+  response.writeHead(200, { 'Content-Type': route.type, 'Content-Length': bytes.length });
+  response.end(request.method === 'HEAD' ? undefined : bytes);
+});
+
+server.requestTimeout = 10_000;
+server.headersTimeout = 5_000;
+server.listen(Number(process.env.PORT ?? 3000), '0.0.0.0');
+if (process.env.DATABASE_URL) {
+  void refreshCatalog();
+  setInterval(refreshCatalog, 300_000).unref();
+}

@@ -133,6 +133,14 @@ async function initialize() {
     ['invasão soviética do Afeganistão (1979)', '1979', 'Invasão soviética do Afeganistão'],
     ['Crises do petróleo de 1973 e 1979', '1973', 'Primeira crise do petróleo'],
     ['Crises do petróleo de 1973 e 1979', '1979', 'Segunda crise do petróleo'],
+    ['tomou Constantinopla em 1453', '1453', 'Tomada de Constantinopla pelos otomanos'],
+    ['Colombo chegou às Antilhas em 1492', '1492', 'Chegada de Colombo às Antilhas'],
+    ['primeira circum-navegação (1519-1522)', '1519-1522', 'Primeira circum-navegação'],
+    ['**Revolta da Vacina** (Rio, 1904)', '1904', 'Revolta da Vacina'],
+    ['Estados Unidos entraram em 1917', '1917', 'Entrada dos Estados Unidos na Primeira Guerra Mundial'],
+    ['Brasil declarou guerra à Alemanha em 1917', '1917', 'Entrada do Brasil na Primeira Guerra Mundial'],
+    ['Vargas foi deposto em 1945', '1945', 'Deposição de Getúlio Vargas no fim do Estado Novo'],
+    ['**PCB:** legalizado em 1945', '1945', 'Legalização do Partido Comunista Brasileiro'],
   ];
   const inline = [];
   for (const entry of entries) {

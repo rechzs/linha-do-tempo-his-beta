@@ -6,7 +6,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "build": "node --check server.mjs && node --check public/timeline.js && node --check public/sw.js && node -e \"const data = require('./public/events.json'); if (!Array.isArray(data) || !data.length) process.exit(1); console.log(data.length, 'seções prontas para servir')\"",
+    "build": "node --check server.mjs && node --check public/timeline.js && node --check public/sw.js && node db/check-catalog.mjs",
     "start": "node server.mjs"
   },
   "dependencies": {

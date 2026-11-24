@@ -1,6 +1,7 @@
 const timeline = document.querySelector('#timeline');
 const query = document.querySelector('#query');
 const period = document.querySelector('#period');
+const kind = document.querySelector('#kind');
 const status = document.querySelector('#status');
 const rail = document.querySelector('#rail');
 const journey = document.querySelector('#journey');
@@ -22,6 +23,12 @@ const marks = [
   [/\b(tratado|paz|acordo)\b/i, '§', 'Tratado ou acordo'],
   [/\b(revolu[cç][aã]o|revolta|rebeli[aã]o)\b/i, '◇', 'Revolução ou revolta'],
 ];
+const categories = ['nascimento', 'morte', 'guerra', 'tratado', 'revolucao'];
+for (const [index, [, icon, label]] of marks.entries()) {
+  const option = make('option', icon + ' ' + label);
+  option.value = categories[index];
+  kind.append(option);
+}
 
 function dateOf(title) {
   const label = title.split(' - ', 1)[0];
@@ -176,6 +183,7 @@ async function initialize() {
     entry.root = parent?.root ?? entry.id;
     entry.children = [];
     entry.date = dateOf(entry.title);
+    entry.kind = categories[marks.findIndex(([pattern]) => pattern.test(entry.title))];
     entry.matchText = normalize(entry.title + ' ' + entry.lines.join(' '));
     byId.set(entry.id, entry);
     if (parent) parent.children.push(entry);
@@ -244,7 +252,7 @@ async function initialize() {
   next.addEventListener('click', () => go(1));
 
   function drawRail(visible, id) {
-    steps = dated.filter(entry => visible.has(entry.id));
+    steps = dated.filter(entry => visible.has(entry.id) && (!kind.value || entry.kind === kind.value || entry.id === id));
     active = steps.findIndex(entry => entry.id === id);
     selectedMilestone.replaceChildren();
     if (active >= 0) {
@@ -309,6 +317,7 @@ async function initialize() {
     let count = 0;
     for (const entry of entries) {
       if (period.value && period.value !== entry.root) continue;
+      if (kind.value && (!entry.date || entry.kind !== kind.value)) continue;
       if (!words.every(word => entry.matchText.includes(word))) continue;
       if (!entry.inline) count++;
       visible.add(entry.id);
@@ -323,16 +332,19 @@ async function initialize() {
     }
     timeline.replaceChildren(...roots.filter(entry => visible.has(entry.id)).map(entry => entryView(entry, visible, expanded)));
     drawRail(visible, id);
-    status.textContent = count ? count.toLocaleString('pt-BR') + (count === 1 ? ' seção' : ' seções')
+    status.textContent = kind.value && visible.size ? 'Confira os marcos do tipo selecionado no eixo.'
+      : count ? count.toLocaleString('pt-BR') + (count === 1 ? ' seção' : ' seções')
       : visible.size ? 'Marcos encontrados no texto das seções.' : 'Nenhum resultado para esses filtros.';
   }
   const params = new URL(location.href).searchParams;
   query.value = params.get('q') ?? '';
   period.value = params.get('periodo') ?? '';
+  kind.value = params.get('tipo') ?? '';
   if (!period.value) period.selectedIndex = 0;
+  if (!kind.value) kind.selectedIndex = 0;
   const filter = () => {
     const url = new URL(location.href);
-    for (const [key, value] of [['q', query.value], ['periodo', period.value]]) {
+    for (const [key, value] of [['q', query.value], ['periodo', period.value], ['tipo', kind.value]]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -346,6 +358,7 @@ async function initialize() {
   };
   query.addEventListener('input', filter);
   period.addEventListener('change', filter);
+  kind.addEventListener('change', filter);
   window.addEventListener('hashchange', reveal);
   reveal();
 }

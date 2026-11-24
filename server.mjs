@@ -153,21 +153,25 @@ const server = createServer((request, response) => {
 server.requestTimeout = 10_000;
 server.headersTimeout = 5_000;
 server.listen(Number(process.env.PORT ?? 3000), '0.0.0.0');
-async function verifyPublishedCatalog() {
+async function verifyPublishedCatalog(attempt = 1) {
   try {
     const endpoint = new URL(process.env.CATALOG_CHECK_URL);
     if (endpoint.protocol !== 'https:' || !endpoint.hostname.endsWith('.aws.neon.tech')) throw new Error('Endpoint inválido.');
     const response = await fetch(endpoint, {
       headers: { 'x-secret': process.env.CATALOG_CHECK_SECRET },
       redirect: 'error',
-      signal: AbortSignal.timeout(8000),
+      signal: AbortSignal.timeout(15_000),
     });
-    if (!response.ok) throw new Error('Validação recusada.');
+    if (!response.ok) {
+      console.warn('Verificação Neon Function: HTTP', response.status);
+      throw new Error('Validação recusada.');
+    }
     const { healthy, sections } = await response.json();
     if (healthy !== true || !Number.isSafeInteger(sections) || sections < 1) throw new Error('Catálogo inválido.');
     console.info('Verificação Neon Function:', sections, 'seções íntegras');
-  } catch {
-    console.warn('Verificação Neon Function indisponível.');
+  } catch (error) {
+    console.warn('Verificação Neon Function indisponível:', error.name);
+    if (attempt < 3) setTimeout(() => verifyPublishedCatalog(attempt + 1), 5000 * attempt).unref();
   }
 }
 if (process.env.CATALOG_CHECK_URL && process.env.CATALOG_CHECK_SECRET) void verifyPublishedCatalog();

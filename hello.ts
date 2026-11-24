@@ -1,18 +1,17 @@
 import { createHash, timingSafeEqual } from 'node:crypto';
 import pg from 'pg';
 
-const secret = process.env.CATALOG_CHECK_SECRET;
-if (!secret) throw new Error('CATALOG_CHECK_SECRET é obrigatório.');
 const digest = (value: string) => createHash('sha256').update(value).digest();
-const expected = digest(secret);
 const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 2, connectionTimeoutMillis: 5000, query_timeout: 5000 });
 pool.on('error', () => console.error('Conexão ociosa do catálogo interrompida.'));
 
 export default {
   async fetch(request: Request): Promise<Response> {
     const supplied = request.headers.get('x-secret');
+    const secret = process.env.CATALOG_CHECK_SECRET;
     const headers = { 'cache-control': 'no-store' };
-    if (!supplied || !timingSafeEqual(expected, digest(supplied))) {
+    if (!secret || !supplied || !timingSafeEqual(digest(secret), digest(supplied))) {
+      if (supplied) console.warn(secret ? 'Catalog check: credential mismatch' : 'Catalog check: credential missing from runtime');
       return new Response(null, { status: 401, headers });
     }
     if (request.method !== 'GET' || new URL(request.url).pathname !== '/') {

@@ -72,6 +72,24 @@ async function initialize() {
   const response = await fetch('/events.json');
   if (!response.ok) throw new Error('Falha ao carregar eventos.');
   const entries = await response.json();
+  const inline = [];
+  for (const entry of entries) {
+    for (const [index, line] of entry.lines.entries()) {
+      if (!/^\s*[-*] /.test(line)) continue;
+      const pattern = /\*\*([^*]+?)\s*\((\d{3,4}(?:[-–]\d{3,4})?)\):?\*\*|\*\*([^*]+?)\*\*\s*\((\d{3,4}(?:[-–]\d{3,4})?)\)/g;
+      for (const [ordinal, match] of [...line.matchAll(pattern)].entries()) {
+        inline.push({
+          id: entry.id + '-marco-' + (index + 1) + '-' + (ordinal + 1),
+          parent: entry.id,
+          title: (match[2] ?? match[4]) + ' - ' + (match[1] ?? match[3]).trim(),
+          sourceLine: entry.sourceLine + index + 1,
+          lines: [line],
+          inline: true,
+        });
+      }
+    }
+  }
+  entries.push(...inline);
   const roots = [];
   const byId = new Map();
   for (const entry of entries) {
@@ -155,7 +173,7 @@ async function initialize() {
     for (const entry of entries) {
       if (period.value && period.value !== entry.root) continue;
       if (!words.every(word => entry.matchText.includes(word))) continue;
-      count++;
+      if (!entry.inline) count++;
       visible.add(entry.id);
       for (let parent = byId.get(entry.parent); parent; parent = byId.get(parent.parent)) {
         visible.add(parent.id);
@@ -168,7 +186,8 @@ async function initialize() {
     }
     timeline.replaceChildren(...roots.filter(entry => visible.has(entry.id)).map(entry => entryView(entry, visible, expanded)));
     drawRail(visible, id);
-    status.textContent = count ? count.toLocaleString('pt-BR') + (count === 1 ? ' seção' : ' seções') : 'Nenhum resultado para esses filtros.';
+    status.textContent = count ? count.toLocaleString('pt-BR') + (count === 1 ? ' seção' : ' seções')
+      : visible.size ? 'Marcos encontrados no texto das seções.' : 'Nenhum resultado para esses filtros.';
   }
   const params = new URL(location.href).searchParams;
   query.value = params.get('q') ?? '';

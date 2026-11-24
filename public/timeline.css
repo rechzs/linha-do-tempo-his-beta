@@ -13,3 +13,6 @@ h1,h2,p{margin:0}h1{font-size:clamp(2.85rem,9vw,7rem);line-height:.98;letter-spa
 #rail a{display:block;text-decoration:none;min-height:5.5rem;padding:.2rem .55rem .65rem;border:1px solid var(--rule);background:var(--card);line-height:1.25}
 #rail a[aria-current]{background:var(--ink);color:var(--card)}
 #rail small{display:block;margin-bottom:.4rem;font:600 .8rem system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.source-table{overflow-x:auto;margin:1rem 0}
+.source-table table{width:100%;border-collapse:collapse}
+.source-table th,.source-table td{text-align:left;vertical-align:top;padding:.5rem;border-bottom:1px solid var(--rule);min-width:8rem}

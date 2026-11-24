@@ -42,9 +42,55 @@ function dateOf(title) {
 
 function drawBody(entry) {
   const article = make('article');
-  for (const line of entry.lines) {
-    if (!line.trim() || /^---+$/.test(line)) continue;
-    article.append(make('p', line.replace(/\*\*([^*]+)\*\*/g, '$1')));
+  const appendText = (node, value) => {
+    for (const part of value.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g)) {
+      if (part.startsWith('**') && part.endsWith('**')) node.append(make('strong', part.slice(2, -2)));
+      else if (part.startsWith('*') && part.endsWith('*') && part.length > 2) node.append(make('em', part.slice(1, -1)));
+      else node.append(part);
+    }
+    return node;
+  };
+  let list;
+  let table;
+  for (const source of entry.lines) {
+    const line = source.trim();
+    const bullet = /^([-*]|\d+\.)\s+(.+)$/.exec(line);
+    if (bullet) {
+      table = null;
+      const tag = /\d/.test(bullet[1]) ? 'ol' : 'ul';
+      if (list?.localName !== tag) {
+        list = make(tag);
+        article.append(list);
+      }
+      list.append(appendText(make('li'), bullet[2]));
+      continue;
+    }
+    list = null;
+    if (line.startsWith('|') && line.endsWith('|')) {
+      const cells = line.slice(1, -1).split('|').map(cell => cell.trim());
+      if (cells.every(cell => /^:?-{3,}:?$/.test(cell))) continue;
+      const header = !table;
+      if (header) {
+        const scroller = make('div');
+        scroller.className = 'source-table';
+        scroller.tabIndex = 0;
+        scroller.setAttribute('role', 'region');
+        scroller.setAttribute('aria-label', 'Tabela do material de História');
+        table = make('table');
+        scroller.append(table);
+        article.append(scroller);
+      }
+      const row = header ? table.createTHead().insertRow() : (table.tBodies[0] ?? table.createTBody()).insertRow();
+      for (const cell of cells) {
+        const element = appendText(make(header ? 'th' : 'td'), cell);
+        if (header) element.scope = 'col';
+        row.append(element);
+      }
+      continue;
+    }
+    table = null;
+    if (!line || /^---+$/.test(line)) continue;
+    article.append(appendText(make('p'), line));
   }
   for (const media of entry.media ?? []) {
     if (!/^\/media\/[a-z0-9_-]+\.(avif|webp|png|jpe?g)$/.test(media.path)) continue;

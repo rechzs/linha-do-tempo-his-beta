@@ -154,6 +154,46 @@ async function initialize() {
     }
   }
   const dated = entries.filter(entry => entry.date).sort((a, b) => a.date.year - b.date.year || a.sourceLine - b.sourceLine);
+  const challenge = document.querySelector('#challenge');
+  const options = document.querySelector('#challenge-options');
+  const feedback = document.querySelector('#challenge-feedback');
+  const newRound = document.querySelector('#challenge-next');
+  const answered = new Set();
+  function deal() {
+    const pool = new Set(steps.map(entry => entry.date.year)).size > 1 ? steps : dated;
+    const first = pool[Math.floor(Math.random() * pool.length)];
+    if (!first) return;
+    const different = pool.filter(candidate => candidate.date.year !== first.date.year);
+    const second = different[Math.floor(Math.random() * different.length)];
+    if (!second) return;
+    const pair = Math.random() < .5 ? [first, second] : [second, first];
+    const label = entry => entry.title.slice(entry.date.label.length + 3);
+    feedback.textContent = '';
+    newRound.hidden = true;
+    options.replaceChildren(...pair.map(entry => {
+      const answer = make('button', label(entry));
+      answer.type = 'button';
+      answer.addEventListener('click', () => {
+        const earlier = first.date.year < second.date.year ? first : second;
+        const key = pair.map(item => item.id).sort().join('|');
+        if (entry === earlier) answered.add(key);
+        feedback.textContent = (entry === earlier ? 'Correto. ' : 'O primeiro foi ' + label(earlier) + '. ') +
+          pair.map(item => label(item) + ' · ' + item.date.label).join(' / ') +
+          '. Acertos em pares distintos: ' + answered.size + '.';
+        for (const button of options.children) button.disabled = true;
+        newRound.hidden = false;
+        newRound.focus();
+      });
+      return answer;
+    }));
+  }
+  challenge.addEventListener('toggle', () => {
+    if (challenge.open && !options.childElementCount) deal();
+  });
+  newRound.addEventListener('click', () => {
+    deal();
+    options.firstElementChild?.focus();
+  });
   let steps = [];
   let active = -1;
   const go = offset => {

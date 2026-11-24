@@ -16,3 +16,8 @@ h1,h2,p{margin:0}h1{font-size:clamp(2.85rem,9vw,7rem);line-height:.98;letter-spa
 .source-table{overflow-x:auto;margin:1rem 0}
 .source-table table{width:100%;border-collapse:collapse}
 .source-table th,.source-table td{text-align:left;vertical-align:top;padding:.5rem;border-bottom:1px solid var(--rule);min-width:8rem}
+#challenge{margin-top:1rem}
+#challenge-options{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0}
+#challenge button{min-height:44px;padding:.5rem .8rem;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:inherit}
+#challenge button:enabled{cursor:pointer}
+#challenge button:disabled{opacity:.65}

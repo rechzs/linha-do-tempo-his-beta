@@ -6,6 +6,16 @@ import pg from 'pg';
 
 const mediaTypes = { avif: 'image/avif', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg' };
 const routes = new Map();
+const mediaByEntry = JSON.parse(await readFile(new URL('./public/media.json', import.meta.url), 'utf8').catch(error => {
+  if (error.code === 'ENOENT') return '{}';
+  throw error;
+}));
+
+function setCatalog(entries) {
+  const catalog = entries.map(entry => Object.hasOwn(mediaByEntry, entry.id)
+    ? { ...entry, media: mediaByEntry[entry.id] } : entry);
+  setRoute('/events.json', Buffer.from(JSON.stringify(catalog)), 'application/json; charset=utf-8');
+}
 
 async function addRoute(path, file, type, compress = true) {
   const body = await readFile(new URL(file, import.meta.url));
@@ -31,7 +41,7 @@ async function refreshCatalog() {
       FROM timeline.catalog_entry ORDER BY position
     `);
     if (!rows.length) throw new Error('Catálogo vazio');
-    setRoute('/events.json', Buffer.from(JSON.stringify(rows)), 'application/json; charset=utf-8');
+    setCatalog(rows);
     console.info('Catálogo Postgres:', rows.length, 'seções');
   } catch {
     console.warn('Catálogo Postgres indisponível. Cópia local em uso.');
@@ -45,7 +55,7 @@ await Promise.all([
   addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
   addRoute('/timeline.js', './public/timeline.js', 'text/javascript; charset=utf-8'),
   addRoute('/sw.js', './public/sw.js', 'text/javascript; charset=utf-8'),
-  addRoute('/events.json', './public/events.json', 'application/json; charset=utf-8'),
+  readFile(new URL('./public/events.json', import.meta.url), 'utf8').then(data => setCatalog(JSON.parse(data))),
 ]);
 
 const media = await readdir(new URL('./public/media/', import.meta.url)).catch(error => {

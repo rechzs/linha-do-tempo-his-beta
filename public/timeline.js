@@ -155,6 +155,7 @@ async function initialize() {
           id: entry.id + '-referencia-' + (index + 1) + '-' + (ordinal + 1),
           parent: entry.id, title: date + ' - ' + title,
           sourceLine: entry.sourceLine + index + 1, lines: [line], inline: true,
+          media: entry.media?.filter(item => item.milestone === title),
         });
       }
     }

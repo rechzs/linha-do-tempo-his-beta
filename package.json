@@ -16,5 +16,8 @@
     "@neon/realtime": "^0.2.1",
     "pg": "^8.23.1",
     "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "railway": "^3.17.0"
   }
 }

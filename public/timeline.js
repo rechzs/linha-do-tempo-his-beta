@@ -220,9 +220,16 @@ async function initialize() {
   });
   let steps = [];
   let active = -1;
+  const selectedMilestone = document.querySelector('#selected-milestone');
+  function selectMilestone(id) {
+    const url = new URL(location.href);
+    url.hash = id;
+    if (url.href !== location.href) history.pushState(null, '', url);
+    render();
+  }
   const go = offset => {
     const target = steps[active < 0 ? 0 : active + offset];
-    if (target) location.hash = target.id;
+    if (target) selectMilestone(target.id);
   };
   previous.addEventListener('click', () => go(-1));
   next.addEventListener('click', () => go(1));
@@ -230,6 +237,11 @@ async function initialize() {
   function drawRail(visible, id) {
     steps = dated.filter(entry => visible.has(entry.id));
     active = steps.findIndex(entry => entry.id === id);
+    selectedMilestone.replaceChildren();
+    if (active >= 0) {
+      const entry = steps[active];
+      selectedMilestone.append(make('h2', entry.title), drawBody(entry));
+    }
     if (active >= 0) explored.add(id);
     journey.hidden = !steps.length;
     previous.disabled = active <= 0;
@@ -241,6 +253,12 @@ async function initialize() {
       const item = make('li');
       const link = make('a');
       link.href = '#' + entry.id;
+      link.addEventListener('click', event => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        selectMilestone(entry.id);
+        rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
+      });
       const icon = marks.find(([pattern]) => pattern.test(entry.title))?.[1] ?? '●';
       link.append(make('small', icon + '  ' + entry.date.label), make('span', entry.title.slice(entry.date.label.length + 3)));
       if (explored.has(entry.id)) link.append(make('small', 'Explorado'));

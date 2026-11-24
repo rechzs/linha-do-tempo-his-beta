@@ -7,7 +7,13 @@ export default defineConfig({
   },
   auth: false,
   functions: {
-    hello: { name: "Hello World", source: "./hello.ts" },
+    hello: {
+      name: "History Timeline Catalog Check",
+      source: "./hello.ts",
+      env: {
+        CATALOG_CHECK_SECRET: { value: process.env.CATALOG_CHECK_SECRET, required: true },
+      },
+    },
   },
   buckets: {
     // "private" is the default; use "public_read" for anonymous reads

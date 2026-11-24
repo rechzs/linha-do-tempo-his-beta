@@ -118,6 +118,22 @@ async function initialize() {
   const response = await fetch('/events.json');
   if (!response.ok) throw new Error('Falha ao carregar eventos.');
   const entries = await response.json();
+  const reviewed = [
+    ['1820: revoluções liberais', '1820', 'Revoluções liberais na Espanha, em Portugal e em Nápoles'],
+    ['independência grega iniciou-se em 1821', '1821', 'Início da luta pela independência grega'],
+    ['1830: Revolução de Julho', '1830', 'Revolução de Julho na França'],
+    ['18 do Forte (1922)', '1922', 'Revolta dos 18 do Forte'],
+    ['Revolta Paulista (1924)', '1924', 'Revolta Paulista'],
+    ['**Muro de Berlim** foi erguido em 1961', '1961', 'Construção do Muro de Berlim'],
+    ['Sputnik soviético (1957)', '1957', 'Lançamento do Sputnik'],
+    ['voo de Yuri Gagarin (1961)', '1961', 'Voo espacial de Yuri Gagarin'],
+    ['chegada norte-americana à Lua (1969)', '1969', 'Chegada norte-americana à Lua'],
+    ['Revoltas na Hungria (1956)', '1956', 'Revolta na Hungria'],
+    ['Primavera de Praga (1968)', '1968', 'Primavera de Praga'],
+    ['invasão soviética do Afeganistão (1979)', '1979', 'Invasão soviética do Afeganistão'],
+    ['Crises do petróleo de 1973 e 1979', '1973', 'Primeira crise do petróleo'],
+    ['Crises do petróleo de 1973 e 1979', '1979', 'Segunda crise do petróleo'],
+  ];
   const inline = [];
   for (const entry of entries) {
     for (const [index, line] of entry.lines.entries()) {
@@ -131,6 +147,14 @@ async function initialize() {
           sourceLine: entry.sourceLine + index + 1,
           lines: [line],
           inline: true,
+        });
+      }
+      for (const [ordinal, [needle, date, title]] of reviewed.entries()) {
+        if (!line.includes(needle)) continue;
+        inline.push({
+          id: entry.id + '-referencia-' + (index + 1) + '-' + (ordinal + 1),
+          parent: entry.id, title: date + ' - ' + title,
+          sourceLine: entry.sourceLine + index + 1, lines: [line], inline: true,
         });
       }
     }

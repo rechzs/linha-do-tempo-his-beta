@@ -69,3 +69,9 @@ for (const [id, curated] of Object.entries(illustrations)) {
 const covered = Object.keys(illustrations).length;
 console.log(covered + ' de ' + visibleEvents.length + ' eventos com ilustração referenciada');
 if (process.env.REQUIRE_FULL_ILLUSTRATION_COVERAGE === '1') assert.equal(covered, visibleEvents.length);
+const explanations = JSON.parse(await readFile(new URL('../public/explanations.json', import.meta.url), 'utf8'));
+for (const [id, paragraphs] of Object.entries(explanations)) {
+  assert(visibleIds.has(id), 'Revisão associada a um evento ausente: ' + id);
+  assert(Array.isArray(paragraphs) && paragraphs.length && paragraphs.every(line => typeof line === 'string' && line.trim()), 'Texto de revisão inválido: ' + id);
+}
+console.log(Object.keys(explanations).length + ' de ' + visibleEvents.length + ' eventos com texto revisado');

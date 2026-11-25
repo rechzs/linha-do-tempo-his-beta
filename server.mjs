@@ -104,6 +104,7 @@ await Promise.all([
   addRoute('/', './public/index.html', 'text/html; charset=utf-8'),
   addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
   addRoute('/catalog-events.js', './public/catalog-events.js', 'text/javascript; charset=utf-8'),
+  addRoute('/explanations.json', './public/explanations.json', 'application/json; charset=utf-8'),
   addRoute('/illustrations.json', './public/illustrations.json', 'application/json; charset=utf-8'),
   addRoute('/timeline.js', './public/timeline.js', 'text/javascript; charset=utf-8'),
   addRoute('/campaign.js', './public/campaign.js', 'text/javascript; charset=utf-8'),

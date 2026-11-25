@@ -109,14 +109,16 @@ function drawBody(entry) {
 }
 
 async function initialize() {
-  const [response, illustrations] = await Promise.all([
+  const [response, illustrations, explanations] = await Promise.all([
     fetch('/events.json'),
     fetch('/illustrations.json').then(result => result.ok ? result.json() : {}).catch(() => ({})),
+    fetch('/explanations.json').then(result => result.ok ? result.json() : {}).catch(() => ({})),
   ]);
   if (!response.ok) throw new Error('Falha ao carregar eventos.');
   const entries = await response.json();
   const dated = timelineEvents(entries);
   for (const entry of dated) {
+    entry.lines = explanations[entry.id] ?? entry.lines;
     entry.markIndex = marks.findIndex(([pattern]) => pattern.test(entry.title));
     entry.media = illustrations[entry.id] ?? entry.media?.filter(media => !media.milestone || entry.inline);
   }

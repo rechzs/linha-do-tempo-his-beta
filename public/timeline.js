@@ -264,7 +264,7 @@ async function initialize() {
     }
   }
   entries.push(...inline);
-  const births = [
+  const supplements = [
     {
       id: 'nascimento-getulio-vargas', parent: '12-1951-1954-segundo-governo-vargas',
       title: '1882 - Nascimento de Getúlio Vargas',
@@ -277,9 +277,18 @@ async function initialize() {
       lines: ['Neil Armstrong nasceu em Wapakoneta, Ohio, em 5 de agosto de 1930. Ele comandou a missão Apollo 11.'],
       source: { label: 'NASA · material de imprensa da Apollo 11', url: 'https://www.nasa.gov/wp-content/uploads/static/history/afj/ap11fj/pdf/a11-press-kit2.pdf' },
     },
+    {
+      id: 'marcha-sufragio-washington-1913', parent: '9-1930-1934-governo-provisorio',
+      title: '1913 - Marcha pelo sufrágio feminino em Washington',
+      lines: ['Em 1913, uma marcha pelo direito de voto das mulheres percorreu a Avenida Pensilvânia, em Washington, D.C. O registro permite comparar a mobilização sufragista nos Estados Unidos com a trajetória brasileira, abordada na seção sobre o Código Eleitoral de 1932.'],
+      source: { label: 'Library of Congress · LCCN 2013648100', url: 'https://www.loc.gov/item/2013648100/' },
+    },
   ];
-  for (const birth of births) {
-    if (entries.some(entry => entry.id === birth.parent)) entries.push({ ...birth, inline: true });
+  for (const supplement of supplements) {
+    const parent = entries.find(entry => entry.id === supplement.parent);
+    if (!parent) continue;
+    const title = supplement.title.split(' - ')[1];
+    entries.push({ ...supplement, inline: true, media: parent.media?.filter(item => item.milestone === title) });
   }
   const roots = [];
   const byId = new Map();

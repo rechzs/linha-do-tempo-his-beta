@@ -32,8 +32,11 @@ async function addRoute(path, file, type, compress = true) {
 function setRoute(path, body, type, compress = true) {
   const representations = [[null, body]];
   if (compress) representations.push(['br', brotliCompressSync(body)], ['gzip', gzipSync(body)]);
+  const fingerprint = /^\/media\/([a-f0-9]{64})\.[a-z]+$/.exec(path)?.[1];
+  const immutable = fingerprint && createHash('sha256').update(body).digest('hex') === fingerprint;
   routes.set(path, {
     type,
+    cacheControl: immutable ? 'public, max-age=31536000, immutable' : 'public, max-age=0, must-revalidate',
     variants: new Map(representations.map(([encoding, bytes]) => [
       encoding, { bytes, etag: '"' + createHash('sha256').update(bytes).digest('base64url') + '"' },
     ])),
@@ -140,7 +143,7 @@ const server = createServer((request, response) => {
   const { bytes, etag } = route.variants.get(encoding);
   response.setHeader('Vary', 'Accept-Encoding');
   response.setHeader('ETag', etag);
-  response.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
+  response.setHeader('Cache-Control', route.cacheControl);
   if (encoding) response.setHeader('Content-Encoding', encoding);
   if (String(request.headers['if-none-match'] ?? '').split(/,\s*/).some(tag => tag === '*' || tag.replace(/^W\//, '') === etag)) {
     response.writeHead(304);

@@ -507,7 +507,9 @@ async function initialize() {
     if (selectedEntry) {
       const stamp = make('p', selectedEntry.date.label);
       stamp.className = 'event-stamp';
-      selectedMilestone.append(stamp, make('h2', selectedEntry.title.slice(selectedEntry.date.label.length + 3)), drawBody(selectedEntry));
+      const title = make('h2', selectedEntry.title.slice(selectedEntry.date.label.length + 3));
+      title.tabIndex = -1;
+      selectedMilestone.append(stamp, title, drawBody(selectedEntry));
       explored.add(selectedEntry.id);
     }
     journey.hidden = !steps.length;
@@ -525,7 +527,12 @@ async function initialize() {
         if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         selectMilestone(entry.id);
-        rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
+        if (matchMedia('(max-width: 44rem)').matches) {
+          selectedMilestone.querySelector('h2')?.focus({ preventScroll: true });
+          selectedMilestone.scrollIntoView({ block: 'start' });
+        } else {
+          rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
+        }
       });
       const icon = marks[entry.markIndex]?.[1] ?? '●';
       link.append(make('small', icon + '  ' + entry.date.label), make('span', entry.title.slice(entry.date.label.length + 3)));

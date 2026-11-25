@@ -363,6 +363,19 @@ async function initialize() {
     const target = steps[active < 0 ? 0 : active + offset];
     if (target) selectMilestone(target.id);
   };
+  const jumpYear = document.querySelector('#jump-year');
+  const jumpResult = document.querySelector('#jump-result');
+  jumpYear.addEventListener('input', () => { jumpResult.textContent = ''; });
+  document.querySelector('#year-jump').addEventListener('submit', event => {
+    event.preventDefault();
+    const year = Number(jumpYear.value);
+    if (!Number.isSafeInteger(year) || year === 0 || !steps.length) return;
+    const match = steps.reduce((closest, candidate) =>
+      Math.abs(candidate.date.year - year) < Math.abs(closest.date.year - year) ? candidate : closest
+    );
+    selectMilestone(match.id);
+    jumpResult.textContent = (match.date.year === year ? 'Marco selecionado' : 'Marco visível mais próximo') + ' · ' + match.title;
+  });
   previous.addEventListener('click', () => go(-1));
   next.addEventListener('click', () => go(1));
   rail.addEventListener('keydown', event => {
@@ -437,6 +450,7 @@ async function initialize() {
   }
 
   function render() {
+    jumpResult.textContent = '';
     const words = normalize(query.value.trim()).split(/\s+/).filter(Boolean);
     const id = location.hash.slice(1);
     const visible = new Set();

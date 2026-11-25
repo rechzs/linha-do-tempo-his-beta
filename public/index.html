@@ -20,6 +20,13 @@
       <output id="position" aria-live="polite"></output>
       <button id="next" type="button">Próximo</button>
     </div>
+    <form id="year-jump" class="journey-controls">
+      <label for="jump-year">Ir para o ano</label>
+      <input id="jump-year" type="text" required pattern="-?[1-9][0-9]*" maxlength="8" placeholder="Ex. 1648 ou -44" aria-describedby="year-hint">
+      <button type="submit">Ir</button>
+    </form>
+    <p id="year-hint" class="meta">Use um número negativo para anos a.C.</p>
+    <p id="jump-result" class="meta" role="status"></p>
     <ol id="rail"></ol>
     <p class="meta" id="exploration" aria-live="polite"></p>
     <div id="selected-milestone" aria-label="Marco selecionado"></div>

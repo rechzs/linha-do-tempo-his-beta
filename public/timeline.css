@@ -24,3 +24,5 @@ h1,h2,p{margin:0}h1{font-size:clamp(2.85rem,9vw,7rem);line-height:.98;letter-spa
 #selected-milestone:not(:empty){margin-top:1rem;padding:.9rem 1rem;background:var(--card);border-left:2px solid var(--ink)}
 #selected-milestone h2{margin:0 0 .5rem}
 @media(min-width:55rem){.controls{grid-template-columns:1.2fr 1fr 1fr}}
+
+#year-jump{justify-content:flex-start;flex-wrap:wrap}#jump-year{width:min(11rem,100%);margin-top:0}#year-hint,#jump-result{margin:.4rem 0}#jump-result:empty{display:none}

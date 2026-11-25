@@ -150,6 +150,14 @@ async function initialize() {
     ['Brasil declarou guerra à Alemanha em 1917', '1917', 'Entrada do Brasil na Primeira Guerra Mundial'],
     ['Vargas foi deposto em 1945', '1945', 'Deposição de Getúlio Vargas no fim do Estado Novo'],
     ['**PCB:** legalizado em 1945', '1945', 'Legalização do Partido Comunista Brasileiro'],
+    ['A morte de D. Sebastião em Alcácer-Quibir (1578)', '1578', 'Morte de D. Sebastião em Alcácer-Quibir'],
+    ['Zumbi morreu em 1695', '1695', 'Morte de Zumbi dos Palmares'],
+    ['Carlos I, executado em 1649', '1649', 'Morte de Carlos I após a Guerra Civil Inglesa'],
+    ['Luís XVI foi executado em 1793', '1793', 'Morte de Luís XVI durante a Revolução Francesa'],
+    ['Tiradentes foi executado em 1792', '1792', 'Morte de Tiradentes'],
+    ['morte de Lenin (1924)', '1924', 'Morte de Lenin'],
+    ['Vargas suicidou-se em 24 de agosto de 1954', '1954', 'Morte de Getúlio Vargas'],
+    ['Tancredo Neves foi eleito indiretamente em 1985, mas morreu antes da posse', '1985', 'Morte de Tancredo Neves antes da posse'],
   ];
   const inline = [];
   for (const entry of entries) {

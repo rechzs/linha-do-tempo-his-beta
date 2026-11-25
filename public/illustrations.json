@@ -124,5 +124,57 @@
       "sourceUrl": "https://www.loc.gov/item/2013648100/",
       "credit": "George V. Buck / Library of Congress"
     }
+  ],
+  "2-c-3-500-a-c-em-diante-mesopotamia": [
+    {
+      "path": "/media/d8b5530e6f90713e04563cf306eda0f0499a5d8ae6d3adaece1b1445cc6c5ac3.jpg",
+      "alt": "Estela com inscrições do Código de Hamurábi, exposta no Louvre.",
+      "width": 800,
+      "height": 2189,
+      "caption": "Estela do Código de Hamurábi, da Babilônia. Museu do Louvre, AO 10237.",
+      "credit": "Ramessos",
+      "license": "Domínio público",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CodexHammurapi.jpg"
+    }
+  ],
+  "1-c-4-000-1-000-a-c-metalurgia-e-primeiras-civilizacoes": [
+    {
+      "path": "/media/643797c0bdec60c5f0dfb645882981c4a7081cc308b7f26d60005aa3ea6f2e9a.jpg",
+      "alt": "Fragmento de machado de bronze do segundo milênio a.C.",
+      "width": 800,
+      "height": 1457,
+      "caption": "Machado de bronze do segundo milênio a.C., exemplo de ferramenta metálica. Acervo Portable Antiquities Scheme, FindID 291563.",
+      "credit": "PAS, Mark Lodwick, 2010-04-08 11:39:38",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Early_-_Middle_Bronze_Age_axe_(FindID_291563).jpg"
+    }
+  ],
+  "2-c-2-000-500-a-c-nubia-kush-e-outros-mundos-africanos": [
+    {
+      "path": "/media/463b8ba421d45a2b99d54fa8799cc80b07c471a853c3ec1dfa8a0a858bfc9a37.jpg",
+      "alt": "Pinturas na câmara funerária do rei cuxita Tanutamani.",
+      "width": 800,
+      "height": 600,
+      "caption": "Câmara funerária de Tanutamani, rei de Kush, na necrópole de El-Kurru, no atual Sudão. Século VII a.C.",
+      "credit": "Hans Birger Nilsen",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burial_Chamber_of_the_tomb_of_Tanutamani_(2)_(33809906071).jpg"
+    }
+  ],
+  "1-c-2-5-milhoes-10-000-a-c-paleolitico": [
+    {
+      "path": "/media/8cb48c444ca5fae8db29e94f17b78513e6c07aadc0bde0f646f9e563646431a3.jpg",
+      "alt": "Conjunto de ferramentas líticas da tradição olduvaiense.",
+      "width": 800,
+      "height": 533,
+      "caption": "Ferramentas da tradição olduvaiense, exemplo de tecnologia de pedra lascada do Paleolítico inferior.",
+      "credit": "Suyash Dwivedi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldowan_toolkit.jpg"
+    }
   ]
 }

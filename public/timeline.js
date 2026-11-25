@@ -165,8 +165,32 @@ async function initialize() {
     ['Tancredo Neves foi eleito indiretamente em 1985, mas morreu antes da posse', '1985', 'Morte de Tancredo Neves antes da posse'],
   ];
   const inline = [];
+  const movements = new Map([
+    ['Confederação dos Tamoios', 'Confederação dos Tamoios'],
+    ['Cabanagem', 'Revolta da Cabanagem'],
+    ['Malês', 'Revolta dos Malês'],
+    ['Farroupilha', 'Revolução Farroupilha'],
+    ['Sabinada', 'Revolta da Sabinada'],
+    ['Balaiada', 'Revolta da Balaiada'],
+    ['Praieira', 'Revolução Praieira'],
+    ['Canudos', 'Guerra de Canudos'],
+    ['Contestado', 'Guerra do Contestado'],
+    ['Constitucionalista', 'Revolução Constitucionalista'],
+  ]);
   for (const entry of entries) {
     for (const [index, line] of entry.lines.entries()) {
+      if (entry.id.startsWith('15-revoltas-guerras-') && line.startsWith('|')) {
+        const [, name, datePlace, cause, outcome] = line.split('|').map(cell => cell.trim());
+        const date = /^\d{4}(?:-\d{4})?/.exec(datePlace)?.[0];
+        const title = movements.get(name);
+        if (date && title) {
+          inline.push({
+            id: entry.id + '-quadro-' + (index + 1), parent: entry.id,
+            title: date + ' - ' + title, sourceLine: entry.sourceLine + index + 1, inline: true,
+            lines: ['**Data e local:** ' + datePlace, '**Base e motivo:** ' + cause, '**Projeto ou resultado:** ' + outcome],
+          });
+        }
+      }
       if (!/^\s*[-*] /.test(line)) continue;
       const pattern = /\*\*([^*]+?)\s*\((\d{3,4}(?:[-–]\d{3,4})?)\):?\*\*|\*\*([^*]+?)\*\*\s*\((\d{3,4}(?:[-–]\d{3,4})?)\)/g;
       for (const [ordinal, match] of [...line.matchAll(pattern)].entries()) {

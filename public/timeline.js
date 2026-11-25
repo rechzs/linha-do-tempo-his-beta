@@ -381,23 +381,29 @@ async function initialize() {
       : count ? count.toLocaleString('pt-BR') + (count === 1 ? ' seção' : ' seções')
       : visible.size ? 'Marcos encontrados no texto das seções.' : 'Nenhum resultado para esses filtros.';
   }
-  const params = new URL(location.href).searchParams;
-  query.value = params.get('q') ?? '';
-  period.value = params.get('periodo') ?? '';
-  kind.value = params.get('tipo') ?? '';
-  if (!period.value) period.selectedIndex = 0;
-  if (!kind.value) kind.selectedIndex = 0;
-  const filter = () => {
+  const restoreFilters = () => {
+    const params = new URL(location.href).searchParams;
+    query.value = params.get('q') ?? '';
+    period.value = params.get('periodo') ?? '';
+    kind.value = params.get('tipo') ?? '';
+    if (!period.value) period.selectedIndex = 0;
+    if (!kind.value) kind.selectedIndex = 0;
+  };
+  const filter = event => {
     const url = new URL(location.href);
     for (const [key, value] of [['q', query.value], ['periodo', period.value], ['tipo', kind.value]]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
     url.hash = '';
-    history.replaceState(null, '', url);
+    if (url.href !== location.href) {
+      if (event.type === 'change') history.pushState(null, '', url);
+      else history.replaceState(null, '', url);
+    }
     render();
   };
   const reveal = () => {
+    restoreFilters();
     render();
     document.getElementById(location.hash.slice(1))?.scrollIntoView({ block: 'center' });
   };
@@ -405,6 +411,7 @@ async function initialize() {
   period.addEventListener('change', filter);
   kind.addEventListener('change', filter);
   window.addEventListener('hashchange', reveal);
+  window.addEventListener('popstate', reveal);
   reveal();
 }
 

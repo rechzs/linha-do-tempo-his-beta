@@ -75,3 +75,32 @@ img{filter:sepia(.22)}
 #selected-milestone{scroll-margin-top:.75rem}
 
 .masthead{justify-content:flex-end}
+
+.settings{position:fixed;z-index:7;top:max(.55rem,env(safe-area-inset-top));right:max(.65rem,env(safe-area-inset-right));margin:0;border:0;padding:0}
+.settings summary{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #895935;border-radius:50%;background:linear-gradient(#ffe7b1,#d8ac72);box-shadow:0 2px 5px #3a211b55;color:#583316;font:1.35rem system-ui,sans-serif;list-style:none}
+.settings summary::-webkit-details-marker{display:none}
+.settings-panel{position:absolute;right:0;top:calc(100% + .45rem);width:10rem;padding:.4rem;border:1px solid #895935;border-radius:.45rem;background:#ffebc4;box-shadow:0 5px 15px #3a211b55}
+.settings-panel #sound{display:flex;align-items:center;gap:.45rem;width:100%;box-shadow:none;background:transparent;border:0}
+.microphone{font-family:system-ui,sans-serif;font-size:1.15rem}
+.switch-track{position:relative;margin-left:auto;width:2.25rem;height:1.3rem;border:1px solid #7b553a;border-radius:1rem;background:#a78769}
+.switch-track::before{content:"";position:absolute;left:.14rem;top:.12rem;width:.9rem;height:.9rem;border-radius:50%;background:#fff3d1;box-shadow:0 1px 2px #3a211b88;transition:transform .16s}
+#sound[aria-checked=true] .switch-track{background:#754d24}
+#sound[aria-checked=true] .switch-track::before{transform:translateX(.92rem)}
+main{padding-top:3.55rem}
+#selected-milestone:not(:empty){
+  border-color:#ad794a;
+  border-radius:.75rem .38rem .6rem .48rem / .5rem .72rem .4rem .65rem;
+  padding-block:clamp(1.65rem,4vw,3rem);
+  background:
+    repeating-linear-gradient(115deg,#6c42230b 0 1px,transparent 1px 5px),
+    radial-gradient(ellipse at 45% 40%,#fff2d0 38%,#eaca91 100%);
+  box-shadow:0 10px 21px #57301e55,inset 8px 0 24px #8f573629,inset -6px 0 20px #8f57362a;
+}
+#selected-milestone:not(:empty)::before,#selected-milestone:not(:empty)::after{
+  content:"";position:absolute;pointer-events:none;left:-.3rem;right:-.3rem;height:.72rem;border-radius:40% 27% 33% 31% / 62% 58% 55% 49%;
+  background:linear-gradient(#af7848,#f2d299 40%,#dbac71 66%,#a36c3d);
+  box-shadow:0 2px 5px #5c301952;
+}
+#selected-milestone:not(:empty)::before{top:-.23rem}
+#selected-milestone:not(:empty)::after{bottom:-.23rem}
+#selected-milestone figcaption{padding:.35rem .2rem 0;font-size:.85rem;color:#644126}

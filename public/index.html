@@ -9,7 +9,16 @@
 <audio id="game-audio" preload="none" hidden></audio>
 <div id="game-stage" aria-hidden="true"></div>
 <main>
-  <header class="masthead"><button id="sound" type="button" aria-pressed="false">Som</button></header>
+  <details class="settings">
+    <summary aria-label="Configurações"><span aria-hidden="true">⚙</span></summary>
+    <div class="settings-panel">
+      <button id="sound" type="button" role="switch" aria-checked="false">
+        <span class="microphone" aria-hidden="true">🎙︎</span>
+        <span>Som</span>
+        <span class="switch-track" aria-hidden="true"></span>
+      </button>
+    </div>
+  </details>
   <p id="status" role="status" hidden></p>
   <section id="journey" hidden aria-label="Eixo cronológico">
     <div class="chapter-spread">

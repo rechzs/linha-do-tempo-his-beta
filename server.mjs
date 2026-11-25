@@ -103,6 +103,8 @@ await Promise.all([
   ...audioFiles.map(name => addRoute('/audio/' + name + '.m4a', './public/audio/' + name + '.m4a', 'audio/mp4', false)),
   addRoute('/', './public/index.html', 'text/html; charset=utf-8'),
   addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
+  addRoute('/catalog-events.js', './public/catalog-events.js', 'text/javascript; charset=utf-8'),
+  addRoute('/illustrations.json', './public/illustrations.json', 'application/json; charset=utf-8'),
   addRoute('/timeline.js', './public/timeline.js', 'text/javascript; charset=utf-8'),
   addRoute('/campaign.js', './public/campaign.js', 'text/javascript; charset=utf-8'),
   addRoute('/phaser.js', './node_modules/phaser/dist/phaser.min.js', 'text/javascript; charset=utf-8'),

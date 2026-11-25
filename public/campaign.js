@@ -5,6 +5,16 @@ const tracks = {
 
 export function startGame() {
   const toggle = document.querySelector('#sound');
+  const settings = toggle.closest('details');
+  settings.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !settings.open) return;
+    event.preventDefault();
+    settings.open = false;
+    settings.querySelector('summary').focus();
+  });
+  document.addEventListener('pointerdown', event => {
+    if (settings.open && !settings.contains(event.target)) settings.open = false;
+  });
   const audio = document.querySelector('#game-audio');
   audio.volume = .45;
   let muted = true;
@@ -21,8 +31,7 @@ export function startGame() {
 
   toggle.addEventListener('click', () => {
     muted = !muted;
-    toggle.setAttribute('aria-pressed', String(!muted));
-    toggle.textContent = muted ? 'Som' : 'Som ligado';
+    toggle.setAttribute('aria-checked', String(!muted));
     if (muted) audio.pause();
     else play('turn');
   });

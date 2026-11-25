@@ -178,6 +178,22 @@ async function initialize() {
     ['A Quarta Cruzada saqueou Constantinopla em 1204', '1204', 'Saque de Constantinopla pela Quarta Cruzada'],
     ['**Peste Negra** (a partir de 1347)', '1347 em diante', 'Peste Negra na Europa'],
     ['Em 1492, os Reis Católicos conquistaram Granada', '1492', 'Conquista de Granada'],
+    ['Pernambuco e áreas vizinhas ficaram sob domínio neerlandês de 1630 a 1654', '1630-1654', 'Domínio neerlandês em Pernambuco'],
+    ['A **Restauração** de 1640 levou a dinastia de Bragança', '1640', 'Restauração da independência portuguesa sob os Bragança'],
+    ['Luís XIV revogou-o em 1685', '1685', 'Revogação do Édito de Nantes'],
+    ['Palmares foi destruído em 1694', '1694', 'Destruição de Palmares'],
+    ['Expulsou jesuítas em 1759', '1759', 'Expulsão dos jesuítas sob Pombal'],
+    ['A capital colonial foi transferida de Salvador para o Rio de Janeiro em 1763', '1763', 'Transferência da capital colonial para o Rio de Janeiro'],
+    ['Constituição de 1787 instituiu federação', '1787', 'Constituição dos Estados Unidos'],
+    ['**Queda da Bastilha** (14 de julho de 1789)', '1789', 'Queda da Bastilha'],
+    ['Constituição de 1791 criou monarquia constitucional', '1791', 'Constituição francesa de 1791'],
+    ['Em 1792, a República foi proclamada', '1792', 'Proclamação da Primeira República Francesa'],
+    ['Jean-Jacques Dessalines proclamou independência do Haiti em 1804', '1804', 'Proclamação da independência do Haiti'],
+    ['A França reconheceu a independência em 1825 mediante indenização ruinosa', '1825', 'Reconhecimento francês da independência haitiana'],
+    ['Hidalgo lançou o Grito de Dolores (1810)', '1810', 'Grito de Dolores'],
+    ['foi dissolvida na **Noite da Agonia**', '1823', 'Noite da Agonia'],
+    ['Portugal reconheceu a independência em 1825', '1825', 'Reconhecimento português da independência do Brasil'],
+    ['Em 15 de novembro de 1889, militares liderados por Deodoro', '1889', 'Proclamação da República no Brasil'],
   ];
   const inline = [];
   const movements = new Map([

@@ -176,5 +176,96 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldowan_toolkit.jpg"
     }
+  ],
+  "3-c-753-509-a-c-roma-monarquica-referencia-2-32": [
+    {
+      "path": "/media/ad41af7f7f268a9fbbb0032bd06af14e09c0bcfe10f6d029ff62eefe69bef8a7.jpg",
+      "alt": "Escultura da loba capitolina com Rômulo e Remo.",
+      "width": 800,
+      "height": 600,
+      "caption": "Loba Capitolina, com as figuras de Rômulo e Remo acrescentadas posteriormente. Representação do mito da fundação de Roma.",
+      "credit": "Artista desconhecido",
+      "license": "Domínio público",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitoline_she-wolf_Musei_Capitolini_MC1181.jpg"
+    }
+  ],
+  "3-c-753-509-a-c-roma-monarquica": [
+    {
+      "path": "/media/0b21839fe52dcc0ab7bd600790151249d0af704778f344504f583f3bd63ea872.jpg",
+      "alt": "Inscrição arcaica associada ao Lapis Niger.",
+      "width": 800,
+      "height": 1067,
+      "caption": "Inscrição latina arcaica do complexo do Lapis Niger, no Fórum Romano. Vestígio da Roma arcaica.",
+      "credit": "unknown author, picture by Ursus",
+      "license": "Domínio público",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lapis_niger_stele.JPG"
+    }
+  ],
+  "3-c-800-338-a-c-polis-gregas-referencia-8-31": [
+    {
+      "path": "/media/905cf445a7dd102f21c30ff66e4dff8d1bf08b88e4bf2a4d526af6767afc8f57.png",
+      "alt": "Mapa das alianças no início da Guerra do Peloponeso.",
+      "width": 800,
+      "height": 1240,
+      "caption": "Mapa moderno das alianças de Atenas e Esparta em 431 a.C., no início da Guerra do Peloponeso.",
+      "credit": "U.S. Army Cartographer, as amended by uploader to correct spelling mistake",
+      "license": "Domínio público",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peloponnesian_war_alliances_431_BC.png"
+    }
+  ],
+  "2-c-1-800-a-c-seculo-i-d-c-hebreus-e-judaismo": [
+    {
+      "path": "/media/036a25e903fd4b1524e745fe2d47ca8f4e23162c8ed89a1d48d64ae877670c99.jpg",
+      "alt": "Relevo assírio que representa o cerco à cidade de Láquis.",
+      "width": 800,
+      "height": 554,
+      "caption": "Relevo assírio sobre a tomada de Láquis, cidade do reino de Judá, na campanha de Senaqueribe em 701 a.C.",
+      "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lachish_Relief,_British_Museum_2.jpg"
+    }
+  ],
+  "2-c-1-500-300-a-c-fenicios": [
+    {
+      "path": "/media/29ae1f18a92ebd0a0a42ee3e8fdede27f40d44f7ca251c278a8283ea013b34b6.jpg",
+      "alt": "Sarcófago do rei Tabnit de Sídon.",
+      "width": 800,
+      "height": 1100,
+      "caption": "Sarcófago de Tabnit, rei de Sídon, com inscrição fenícia. Museu Arqueológico de Istambul.",
+      "credit": "oncenawhile",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tabnit_sarcophagus.jpg"
+    }
+  ],
+  "3-509-27-a-c-republica-romana": [
+    {
+      "path": "/media/ad0970c279d81f68709f95dc48da9a4140b00ee825ed01760c1be2a108990ce6.jpg",
+      "alt": "Faces de um denário da República Romana.",
+      "width": 800,
+      "height": 595,
+      "caption": "Denário republicano romano, exemplo de moeda do período. Portable Antiquities Scheme, FindID 483015.",
+      "credit": "The Portable Antiquities Scheme/ The Trustees of the British Museum",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roman_Coin_,_Republican_denarius_issued_by_P.Crepusius_(FindID_483015).jpg"
+    }
+  ],
+  "3-c-800-338-a-c-polis-gregas": [
+    {
+      "path": "/media/909f7bdb2285d19debe3a659394098a63b55b1ca18a8fa2fc82f5f229374af4c.jpg",
+      "alt": "Tribuna de pedra na Pnyx, em Atenas.",
+      "width": 800,
+      "height": 474,
+      "caption": "Pnyx, lugar de reunião da assembleia de cidadãos de Atenas.",
+      "credit": "GeorgeKokkos",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bema,_Pnyx.jpg"
+    }
   ]
 }

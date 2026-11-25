@@ -102,6 +102,8 @@ await Promise.all([
   addRoute('/', './public/index.html', 'text/html; charset=utf-8'),
   addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
   addRoute('/timeline.js', './public/timeline.js', 'text/javascript; charset=utf-8'),
+  addRoute('/campaign.js', './public/campaign.js', 'text/javascript; charset=utf-8'),
+  addRoute('/phaser.js', './node_modules/phaser/dist/phaser.min.js', 'text/javascript; charset=utf-8'),
   addRoute('/sw.js', './public/sw.js', 'text/javascript; charset=utf-8'),
   readFile(new URL('./public/events.json', import.meta.url), 'utf8').then(data => setCatalog(JSON.parse(data))),
 ]);
@@ -117,7 +119,7 @@ for (const name of media) {
 
 const server = createServer((request, response) => {
   response.setHeader('Content-Security-Policy', [
-    "default-src 'none'", "script-src 'self'", "style-src 'self'", "img-src 'self'",
+    "default-src 'none'", "script-src 'self'", "style-src 'self'", "img-src 'self' data:",
     "connect-src 'self'", "worker-src 'self'", "base-uri 'none'", "frame-ancestors 'none'", "form-action 'none'",
   ].join('; '));
   response.setHeader('Cross-Origin-Resource-Policy', 'same-origin');

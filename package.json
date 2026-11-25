@@ -6,7 +6,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "build": "node --check server.mjs && node --check public/timeline.js && node --check public/sw.js && node db/check-catalog.mjs",
+    "build": "node --check server.mjs && node --check public/timeline.js && node --check public/campaign.js && node --check public/sw.js && node db/check-catalog.mjs",
     "start": "node server.mjs"
   },
   "dependencies": {
@@ -15,6 +15,7 @@
     "@neon/env": "^2.1.9",
     "@neon/realtime": "^0.2.1",
     "pg": "^8.23.1",
+    "phaser": "^3.90.0",
     "ws": "^8.23.0"
   },
   "devDependencies": {

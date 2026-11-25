@@ -1,6 +1,6 @@
-const cacheName = 'historia-v3';
+const cacheName = 'historia-v4';
 const mediaCacheName = 'historia-media-v1';
-const paths = ['/', '/timeline.js', '/timeline.css', '/events.json'];
+const paths = ['/', '/timeline.js', '/campaign.js', '/phaser.js', '/timeline.css', '/events.json'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(paths)));
 });

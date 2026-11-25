@@ -19,9 +19,9 @@ const make = (tag, value) => {
 const marks = [
   [/\bnascimento\b/i, '★', 'Nascimento'],
   [/\b(morte|falecimento)\b/i, '†', 'Morte'],
-  [/\b(guerra|batalha)\b/i, '⚔︎', 'Guerra'],
-  [/\b(tratado|paz|acordo)\b/i, '§', 'Tratado ou acordo'],
-  [/\b(revolu[cç][aã]o|revolta|rebeli[aã]o)\b/i, '◇', 'Revolução ou revolta'],
+  [/\b(guerras?|batalhas?)\b/i, '⚔︎', 'Guerra'],
+  [/\b(tratados?|acordos?|pactos?|paz de)\b/i, '§', 'Tratado ou acordo'],
+  [/\b(revolu[cç](?:[aã]o|[oõ]es)|revoltas?|rebeli(?:[aã]o|[oõ]es))\b/i, '◇', 'Revolução ou revolta'],
 ];
 const categories = ['nascimento', 'morte', 'guerra', 'tratado', 'revolucao'];
 for (const [index, [, icon, label]] of marks.entries()) {
@@ -185,7 +185,8 @@ async function initialize() {
     entry.root = parent?.root ?? entry.id;
     entry.children = [];
     entry.date = dateOf(entry.title);
-    entry.kind = categories[marks.findIndex(([pattern]) => pattern.test(entry.title))];
+    entry.markIndex = entry.date ? marks.findIndex(([pattern]) => pattern.test(entry.title)) : -1;
+    entry.kind = categories[entry.markIndex];
     entry.matchText = normalize(entry.title + ' ' + entry.lines.join(' '));
     byId.set(entry.id, entry);
     if (parent) parent.children.push(entry);
@@ -278,7 +279,7 @@ async function initialize() {
         selectMilestone(entry.id);
         rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
       });
-      const icon = marks.find(([pattern]) => pattern.test(entry.title))?.[1] ?? '●';
+      const icon = marks[entry.markIndex]?.[1] ?? '●';
       link.append(make('small', icon + '  ' + entry.date.label), make('span', entry.title.slice(entry.date.label.length + 3)));
       if (explored.has(entry.id)) link.append(make('small', 'Explorado'));
       if (entry.id === id) link.setAttribute('aria-current', 'step');
@@ -292,7 +293,7 @@ async function initialize() {
   function entryView(entry, visible, expanded) {
     const node = make('details');
     node.id = entry.id;
-    const match = marks.find(([pattern]) => pattern.test(entry.title));
+    const match = marks[entry.markIndex];
     const summary = make('summary', (match ? match[1] + ' ' : '') + entry.title);
     if (match) summary.setAttribute('aria-label', match[2] + ' · ' + entry.title);
     node.append(summary);

@@ -40,14 +40,32 @@ function dateOf(title) {
   const century = /^seculos? ([ivxlcdm]+)\b/.exec(text);
   if (century) {
     const values = { i: 1, v: 5, x: 10, l: 50, c: 100, d: 500, m: 1000 };
-    const digits = [...century[1]].map(symbol => values[symbol]);
-    const ordinal = digits.reduce((total, value, index) => total + (value < digits[index + 1] ? -value : value), 0);
-    return { label, year: /a\.c\./.test(text) ? -ordinal * 100 : (ordinal - 1) * 100 + 1 };
+    const ordinal = numeral => {
+      const digits = [...numeral].map(symbol => values[symbol]);
+      return digits.reduce((total, value, index) => total + (value < digits[index + 1] ? -value : value), 0);
+    };
+    const first = ordinal(century[1]);
+    const last = ordinal(/^seculos? [ivxlcdm]+\s*[-–—]\s*([ivxlcdm]+)\b/.exec(text)?.[1] ?? century[1]);
+    const ancient = /a\.c\./.test(text);
+    const year = ancient ? -first * 100 : (first - 1) * 100 + 1;
+    const endYear = ancient ? -(last - 1) * 100 - 1 : last * 100;
+    return { label, year, endYear: Math.max(year, endYear) };
   }
-  const number = /^(?:c\.\s*)?(\d+(?:[.,]\d+)*)\s*(milhoes|mil)?/.exec(text);
-  if (!number) return null;
-  const magnitude = number[2] ? Number(number[1].replace(',', '.')) * (number[2] === 'mil' ? 1000 : 1000000) : Number(number[1].replaceAll('.', ''));
-  return { label, year: /a\.c\./.test(text.split(/[-–—]/)[0]) || (!/d\.c\./.test(text) && /a\.c\./.test(text)) ? -magnitude : magnitude };
+  const parts = text.split(/[-–—]/, 2);
+  const read = (part, sharedEra) => {
+    const number = /^(?:c\.\s*)?(\d+(?:[.,]\d+)*)\s*(milhoes|mil)?/.exec(part?.trim() ?? '');
+    if (!number) return null;
+    const magnitude = number[2]
+      ? Number(number[1].replace(',', '.')) * (number[2] === 'mil' ? 1000 : 1000000)
+      : Number(number[1].replaceAll('.', ''));
+    const ancient = /a\.c\./.test(part) || (!/d\.c\./.test(part) && sharedEra);
+    return ancient ? -magnitude : magnitude;
+  };
+  const ancient = /a\.c\./.test(text) && !/d\.c\./.test(text);
+  const year = read(parts[0], ancient);
+  if (year === null || !Number.isFinite(year)) return null;
+  const end = read(parts[1], ancient);
+  return { label, year, endYear: Number.isFinite(end) && end >= year ? end : year };
 }
 
 function drawBody(entry) {
@@ -370,11 +388,17 @@ async function initialize() {
     event.preventDefault();
     const year = Number(jumpYear.value);
     if (!Number.isSafeInteger(year) || year === 0 || !steps.length) return;
-    const match = steps.reduce((closest, candidate) =>
-      Math.abs(candidate.date.year - year) < Math.abs(closest.date.year - year) ? candidate : closest
-    );
+    const distance = date => Math.max(date.year - year, year - date.endYear, 0);
+    const span = date => date.endYear - date.year;
+    const match = steps.reduce((closest, candidate) => {
+      const delta = distance(candidate.date) - distance(closest.date);
+      if (delta === 0 && distance(candidate.date) === 0) {
+        return span(candidate.date) < span(closest.date) ? candidate : closest;
+      }
+      return delta < 0 ? candidate : closest;
+    });
     selectMilestone(match.id);
-    jumpResult.textContent = (match.date.year === year ? 'Marco selecionado' : 'Marco visível mais próximo') + ' · ' + match.title;
+    jumpResult.textContent = (distance(match.date) === 0 ? 'Marco selecionado' : 'Marco visível mais próximo') + ' · ' + match.title;
   });
   previous.addEventListener('click', () => go(-1));
   next.addEventListener('click', () => go(1));

@@ -283,6 +283,17 @@ async function initialize() {
   };
   previous.addEventListener('click', () => go(-1));
   next.addEventListener('click', () => go(1));
+  rail.addEventListener('keydown', event => {
+    const index = Number(event.target.closest('a[data-step]')?.dataset.step);
+    if (!Number.isInteger(index) || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    const target = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: steps.length - 1 }[event.key];
+    if (!Number.isInteger(target)) return;
+    event.preventDefault();
+    const entry = steps[Math.max(0, Math.min(steps.length - 1, target))];
+    if (!entry) return;
+    selectMilestone(entry.id);
+    rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
+  });
 
   function drawRail(visible, id) {
     steps = dated.filter(entry => visible.has(entry.id) && (!kind.value || entry.kind === kind.value || entry.id === id));
@@ -299,10 +310,11 @@ async function initialize() {
     position.textContent = active < 0 ? steps.length + ' marcos datados' : (active + 1) + ' de ' + steps.length;
     const visited = steps.filter(entry => explored.has(entry.id)).length;
     exploration.textContent = visited === steps.length ? 'Percurso concluído · ' + visited + ' marcos explorados' : visited + ' de ' + steps.length + ' marcos explorados';
-    rail.replaceChildren(...steps.map(entry => {
+    rail.replaceChildren(...steps.map((entry, index) => {
       const item = make('li');
       const link = make('a');
       link.href = '#' + entry.id;
+      link.dataset.step = index;
       link.addEventListener('click', event => {
         if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();

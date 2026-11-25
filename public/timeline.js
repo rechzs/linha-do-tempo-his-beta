@@ -390,7 +390,7 @@ async function initialize() {
           const current = chapters.querySelector('[aria-current] small');
           if (current) current.textContent += ' · Selo obtido';
         }
-        game.signal(correct ? 'victory' : 'miss');
+        game.signal(earnedSeal ? 'seal' : correct ? 'victory' : 'miss');
         const score = pairs.filter(item => chapterWins.has(item.key)).length;
         feedback.textContent = (correct ? 'Correto. ' : 'O primeiro foi ' + label(first) + '. ') +
           label(first) + ' · ' + first.date.label + ' / ' + label(second) + ' · ' + second.date.label +
@@ -403,7 +403,10 @@ async function initialize() {
     }));
   }
   challenge.addEventListener('toggle', () => {
-    if (challenge.open && !options.childElementCount) deal();
+    if (challenge.open) {
+      if (!options.childElementCount) deal();
+      game.signal('start');
+    }
   });
   newRound.addEventListener('click', () => {
     deal();
@@ -413,8 +416,8 @@ async function initialize() {
   let available = [];
   let active = -1;
   const selectedMilestone = document.querySelector('#selected-milestone');
-  function selectMilestone(id) {
-    game.signal('turn');
+  function selectMilestone(id, sound = 'turn') {
+    game.signal(sound);
     const url = new URL(location.href);
     url.hash = id;
     if (url.href !== location.href) history.pushState(null, '', url);
@@ -493,7 +496,7 @@ async function initialize() {
       link.addEventListener('click', event => {
         if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
-        selectMilestone(events[0].id);
+        selectMilestone(events[0].id, 'chapter');
         chapters.querySelector('[aria-current]')?.focus({ preventScroll: true });
         window.scrollTo(0, 0);
       });

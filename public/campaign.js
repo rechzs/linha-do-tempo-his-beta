@@ -1,44 +1,30 @@
-const notes = { turn: [220, 277], victory: [392, 494, 587], miss: [220, 165] };
+const tracks = {
+  turn: 'button1', chapter: 'button2', start: 'start',
+  victory: 'sf6', miss: 'error', seal: 'missioncomplete',
+};
 
 export function startGame() {
   const toggle = document.querySelector('#sound');
-  let audio;
+  const audio = document.querySelector('#game-audio');
+  audio.volume = .45;
   let muted = true;
   let scene;
   let engine;
 
   function play(action) {
-    if (muted || audio?.state !== 'running') return;
-    for (const [index, frequency] of notes[action].entries()) {
-      const tone = audio.createOscillator();
-      const gain = audio.createGain();
-      const start = audio.currentTime + index * .065;
-      tone.type = 'triangle';
-      tone.frequency.value = frequency;
-      gain.gain.setValueAtTime(.002, start);
-      gain.gain.exponentialRampToValueAtTime(.07, start + .018);
-      gain.gain.exponentialRampToValueAtTime(.002, start + .15);
-      tone.connect(gain).connect(audio.destination);
-      tone.start(start);
-      tone.stop(start + .16);
-    }
+    if (muted) return;
+    const path = '/audio/' + tracks[action] + '.m4a';
+    if (audio.getAttribute('src') !== path) audio.src = path;
+    else audio.currentTime = 0;
+    audio.play().catch(() => {});
   }
 
-  toggle.addEventListener('click', async () => {
+  toggle.addEventListener('click', () => {
     muted = !muted;
     toggle.setAttribute('aria-pressed', String(!muted));
     toggle.textContent = muted ? 'Som' : 'Som ligado';
-    if (muted) return;
-    try {
-      const Audio = window.AudioContext ?? window.webkitAudioContext;
-      audio ??= new Audio();
-      await audio.resume();
-      play('turn');
-    } catch {
-      muted = true;
-      toggle.setAttribute('aria-pressed', 'false');
-      toggle.textContent = 'Som indisponível';
-    }
+    if (muted) audio.pause();
+    else play('turn');
   });
 
   function animate(action) {
@@ -63,7 +49,7 @@ export function startGame() {
     engine.then(() => {
       if (!scene) return;
       const colors = [0xffd88d, 0xe6b55d, 0xffffff];
-      for (let index = 0; index < (action === 'victory' ? 24 : 7); index++) {
+      for (let index = 0; index < (action === 'seal' ? 38 : action === 'victory' ? 24 : 7); index++) {
         const spark = scene.add.circle(130, 92, 2 + (index % 3), colors[index % colors.length]);
         const angle = Math.random() * Math.PI * 2;
         const distance = 20 + Math.random() * 72;

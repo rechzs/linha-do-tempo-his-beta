@@ -1,8 +1,9 @@
-const cacheName = 'historia-v4';
+const cacheName = 'historia-v5';
 const mediaCacheName = 'historia-media-v1';
+const audioPaths = ['button1', 'button2', 'error', 'missioncomplete', 'sf6', 'start'].map(name => '/audio/' + name + '.m4a');
 const paths = ['/', '/timeline.js', '/campaign.js', '/phaser.js', '/timeline.css', '/events.json'];
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(paths)));
+  event.waitUntil(caches.open(cacheName).then(cache => cache.addAll([...paths, ...audioPaths])));
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
@@ -31,6 +32,26 @@ self.addEventListener('fetch', event => {
       }
       return response;
     })());
+    return;
+  }
+  if (audioPaths.includes(url.pathname)) {
+    event.respondWith(fetch(event.request).catch(async () => {
+      const saved = await (await caches.open(cacheName)).match(url.pathname);
+      if (!saved) return Response.error();
+      const range = /^bytes=(\d+)-(\d*)$/.exec(event.request.headers.get('Range') ?? '');
+      if (!range) return saved;
+      const file = await saved.blob();
+      const start = Number(range[1]);
+      const end = range[2] ? Math.min(Number(range[2]), file.size - 1) : file.size - 1;
+      if (start > end) return new Response(null, { status: 416, headers: { 'Content-Range': 'bytes */' + file.size } });
+      return new Response(file.slice(start, end + 1), {
+        status: 206,
+        headers: {
+          'Content-Type': file.type, 'Content-Length': String(end - start + 1),
+          'Content-Range': 'bytes ' + start + '-' + end + '/' + file.size,
+        },
+      });
+    }));
     return;
   }
   if (!paths.includes(url.pathname)) return;

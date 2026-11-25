@@ -98,7 +98,9 @@ async function watchCatalog() {
   }
 }
 
+const audioFiles = ['button1', 'button2', 'error', 'missioncomplete', 'sf6', 'start'];
 await Promise.all([
+  ...audioFiles.map(name => addRoute('/audio/' + name + '.m4a', './public/audio/' + name + '.m4a', 'audio/mp4', false)),
   addRoute('/', './public/index.html', 'text/html; charset=utf-8'),
   addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
   addRoute('/timeline.js', './public/timeline.js', 'text/javascript; charset=utf-8'),
@@ -120,7 +122,7 @@ for (const name of media) {
 const server = createServer((request, response) => {
   response.setHeader('Content-Security-Policy', [
     "default-src 'none'", "script-src 'self'", "style-src 'self'", "img-src 'self' data:",
-    "connect-src 'self'", "worker-src 'self'", "base-uri 'none'", "frame-ancestors 'none'", "form-action 'none'",
+    "connect-src 'self'", "media-src 'self'", "worker-src 'self'", "base-uri 'none'", "frame-ancestors 'none'", "form-action 'none'",
   ].join('; '));
   response.setHeader('Cross-Origin-Resource-Policy', 'same-origin');
   if (request.socket.encrypted || request.headers['x-forwarded-proto'] === 'https') {
@@ -157,6 +159,23 @@ const server = createServer((request, response) => {
   if (String(request.headers['if-none-match'] ?? '').split(/,\s*/).some(tag => tag === '*' || tag.replace(/^W\//, '') === etag)) {
     response.writeHead(304);
     return response.end();
+  }
+  if (route.type === 'audio/mp4') {
+    response.setHeader('Accept-Ranges', 'bytes');
+    const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.range ?? '');
+    if (request.method === 'GET' && range && (!request.headers['if-range'] || request.headers['if-range'] === etag)) {
+      const start = Number(range[1]);
+      const end = range[2] ? Math.min(Number(range[2]), bytes.length - 1) : bytes.length - 1;
+      if (start > end) {
+        response.writeHead(416, { 'Content-Range': 'bytes */' + bytes.length });
+        return response.end();
+      }
+      response.writeHead(206, {
+        'Content-Type': route.type, 'Content-Length': end - start + 1,
+        'Content-Range': 'bytes ' + start + '-' + end + '/' + bytes.length,
+      });
+      return response.end(bytes.subarray(start, end + 1));
+    }
   }
   response.writeHead(200, { 'Content-Type': route.type, 'Content-Length': bytes.length });
   response.end(request.method === 'HEAD' ? undefined : bytes);

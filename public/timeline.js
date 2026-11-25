@@ -163,6 +163,20 @@ async function initialize() {
     ['morte de Lenin (1924)', '1924', 'Morte de Lenin'],
     ['Vargas suicidou-se em 24 de agosto de 1954', '1954', 'Morte de Getúlio Vargas'],
     ['Tancredo Neves foi eleito indiretamente em 1985, mas morreu antes da posse', '1985', 'Morte de Tancredo Neves antes da posse'],
+    ['**Guerra do Peloponeso** (431-404 a.C.)', '431-404 a.C.', 'Guerra do Peloponeso'],
+    ['fundação de Roma em 753 a.C.', 'c. 753 a.C.', 'Fundação tradicional de Roma'],
+    ['Cartago (264-146 a.C.)', '264-146 a.C.', 'Guerras Púnicas'],
+    ['**Édito de Milão** (313, Constantino)', '313', 'Édito de Milão'],
+    ['**Édito de Tessalônica** (380, Teodósio)', '380', 'Édito de Tessalônica'],
+    ['Em 395, o império foi dividido administrativamente', '395', 'Divisão administrativa do Império Romano'],
+    ['Em 476, Odoacro depôs', '476', 'Deposição do último imperador romano do Ocidente'],
+    ['Batalha de Poitiers/Tours (732)', '732', 'Batalha de Poitiers'],
+    ['Carlos Magno foi coroado imperador em 800', '800', 'Coroação imperial de Carlos Magno'],
+    ['Tratado de Verdun (843)', '843', 'Tratado de Verdun'],
+    ['Concordata de Worms (1122)', '1122', 'Concordata de Worms'],
+    ['A Quarta Cruzada saqueou Constantinopla em 1204', '1204', 'Saque de Constantinopla pela Quarta Cruzada'],
+    ['**Peste Negra** (a partir de 1347)', '1347 em diante', 'Peste Negra na Europa'],
+    ['Em 1492, os Reis Católicos conquistaram Granada', '1492', 'Conquista de Granada'],
   ];
   const inline = [];
   const movements = new Map([

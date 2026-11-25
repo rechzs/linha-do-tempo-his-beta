@@ -267,5 +267,81 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bema,_Pnyx.jpg"
     }
+  ],
+  "4-seculos-v-ix-reinos-germanicos-e-formacao-do-feudalismo": [
+    {
+      "path": "/media/a96d203f14306f44c2bb064a4ae55a8e7e31d7e3accfe75ef63214ac8b4265b3.jpg",
+      "alt": "Iluminura da coroação imperial de Carlos Magno.",
+      "width": 800,
+      "height": 738,
+      "caption": "Coroação de Carlos Magno em 800, representada em uma iluminura posterior das Grandes Crônicas da França.",
+      "credit": "Jean Fouquet, Tours",
+      "license": "Domínio público",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sacre_de_Charlemagne.jpg"
+    }
+  ],
+  "3-509-27-a-c-republica-romana-referencia-4-33": [
+    {
+      "path": "/media/e234b6df72630db5aaf6681f8346455d0e5744d58aa9fe82b7822b428ec08c3a.png",
+      "alt": "Mapa das campanhas da Segunda Guerra Púnica.",
+      "width": 800,
+      "height": 504,
+      "caption": "Mapa moderno das campanhas da Segunda Guerra Púnica (218–201 a.C.), uma das três guerras entre Roma e Cartago.",
+      "credit": "YassineMrabet , traduction made by Pinpin This W3C-unspecified vector image was created with Inkscape .",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Second_Punic_War_full-en.svg"
+    }
+  ],
+  "3-27-a-c-476-d-c-imperio-romano-do-ocidente-referencia-7-36": [
+    {
+      "path": "/media/33c03d46e57e9df9ed2478dfc004b3fd6eed3c0d9d15c4b0b1a63768df244330.png",
+      "alt": "Mapa do Império Romano dividido em duas administrações em 395.",
+      "width": 800,
+      "height": 551,
+      "caption": "Mapa moderno das partes ocidental e oriental do Império Romano administradas por Honório e Arcádio em 395.",
+      "credit": "Mandrak",
+      "license": "Domínio público",
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Partition_of_the_Roman_Empire_in_395_AD.png"
+    }
+  ],
+  "3-27-a-c-476-d-c-imperio-romano-do-ocidente-referencia-5-34": [
+    {
+      "path": "/media/c02e31d3f81d8a6c3be6b90ab2bc54b18321a11084dcb5ac02c6f9210dee96bf.jpg",
+      "alt": "Placa moderna que recorda o Édito de Milão.",
+      "width": 800,
+      "height": 533,
+      "caption": "Placa comemorativa do acordo de 313, na igreja de San Giorgio al Palazzo, em Milão. Homenagem moderna.",
+      "credit": "Paolobon140",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lapide_Editto_di_Milano_(anno_313_d.C)_affissa_in_San_Giorgio_al_Palazzo,_Milano.jpg"
+    }
+  ],
+  "3-27-a-c-476-d-c-imperio-romano-do-ocidente": [
+    {
+      "path": "/media/4776777d0112e57b1764bf84b81ea8eae35e8795c20b68a58d9b06efb01eb3b0.jpg",
+      "alt": "Estátua de Augusto de Prima Porta.",
+      "width": 800,
+      "height": 1200,
+      "caption": "Augusto de Prima Porta, retrato imperial de Augusto. Museus Vaticanos.",
+      "credit": "Rabax63",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Augustus_Primaporta.jpg"
+    }
+  ],
+  "3-27-a-c-476-d-c-imperio-romano-do-ocidente-referencia-5-35": [
+    {
+      "path": "/media/8748b89aa1562f2b238aa16d02781b1d568e9bc8f5fc95387267f42cb35531a3.png",
+      "width": 960,
+      "height": 540,
+      "alt": "As palavras iniciais em latim do Édito de Tessalônica, seguidas da referência ao Código Teodosiano.",
+      "caption": "Composição tipográfica moderna com as palavras iniciais do Édito de Tessalônica (380), preservado em Codex Theodosianus XVI, 1, 2.",
+      "credit": "Composição da Linha do Tempo; texto latino do Código Teodosiano",
+      "sourceUrl": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Thessalonique.htm"
+    }
   ]
 }

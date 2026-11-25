@@ -31,6 +31,8 @@ for (const [index, [, icon, label]] of marks.entries()) {
 }
 
 function dateOf(title) {
+  // Numbered chapter headings remain in the study index, not on the timeline.
+  if (/^\d+\.\s/.test(title)) return null;
   const label = title.split(' - ', 1)[0];
   if (label === title) return null;
   const text = normalize(label);

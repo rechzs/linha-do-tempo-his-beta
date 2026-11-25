@@ -73,3 +73,5 @@ img{filter:sepia(.22)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 #selected-milestone{scroll-margin-top:.75rem}
+
+.masthead{justify-content:flex-end}

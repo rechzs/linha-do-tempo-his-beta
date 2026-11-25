@@ -9,27 +9,9 @@
 <audio id="game-audio" preload="none" hidden></audio>
 <div id="game-stage" aria-hidden="true"></div>
 <main>
-  <header class="masthead"><div><p class="eyebrow">História · Frentes 1 e 2</p><h1>História em linha</h1></div><button id="sound" type="button" aria-pressed="false">Som</button></header>
-  <details class="filters"><summary>Pesquisar no acervo</summary>
-  <section class="controls" aria-label="Filtrar cronologia">
-    <label>Pesquisar<input id="query" type="search" placeholder="Evento, conceito ou data"></label>
-    <label>Período ou referência<select id="period"><option value="">Todos</option></select></label>
-    <label>Tipo de marco<select id="kind"><option value="">Todos</option></select></label>
-  </section></details>
-  <p id="status" role="status">Carregando cronologia…</p>
+  <header class="masthead"><button id="sound" type="button" aria-pressed="false">Som</button></header>
+  <p id="status" role="status" hidden></p>
   <section id="journey" hidden aria-label="Eixo cronológico">
-    <div class="journey-controls">
-      <button id="previous" type="button">Anterior</button>
-      <output id="position" aria-live="polite"></output>
-      <button id="next" type="button">Próximo</button>
-    </div>
-    <form id="year-jump" class="journey-controls">
-      <label for="jump-year">Ir para o ano</label>
-      <input id="jump-year" type="text" required pattern="-?[1-9][0-9]*" maxlength="8" placeholder="Ex. 1648 ou -44" aria-describedby="year-hint">
-      <button type="submit">Ir</button>
-    </form>
-    <p id="year-hint" class="meta">Use um número negativo para anos a.C.</p>
-    <p id="jump-result" class="meta" role="status"></p>
     <div class="chapter-spread">
       <aside class="chapter-index" aria-label="Eventos do capítulo">
         <h2 id="chapter-caption">Eventos do capítulo</h2>
@@ -39,10 +21,9 @@
       <div id="selected-milestone" aria-label="Marco selecionado"></div>
     </div>
     <nav class="chapter-dock" aria-label="Capítulos cronológicos">
-      <p class="dock-title">Percurso cronológico</p>
       <ol id="chapters"></ol>
     </nav>
-    <details id="challenge">
+    <details id="challenge" hidden>
       <summary>Desafio cronológico</summary>
       <p id="challenge-question">Qual destes marcos começou primeiro?</p>
       <div id="challenge-options" role="group" aria-labelledby="challenge-question"></div>
@@ -50,7 +31,6 @@
       <button id="challenge-next" type="button" hidden>Nova rodada</button>
     </details>
   </section>
-  <details class="archive"><summary>Consultar o caderno de fontes</summary><section id="timeline" aria-label="Caderno de fontes"></section></details>
   <noscript>Ative o JavaScript para explorar a cronologia.</noscript>
 </main>
 </html>

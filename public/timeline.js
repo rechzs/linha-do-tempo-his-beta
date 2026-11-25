@@ -1,18 +1,11 @@
 import { startGame } from './campaign.js';
 
-const timeline = document.querySelector('#timeline');
-const query = document.querySelector('#query');
-const period = document.querySelector('#period');
-const kind = document.querySelector('#kind');
 const status = document.querySelector('#status');
 const rail = document.querySelector('#rail');
 const chapters = document.querySelector('#chapters');
 const caption = document.querySelector('#chapter-caption');
 const game = startGame();
 const journey = document.querySelector('#journey');
-const position = document.querySelector('#position');
-const previous = document.querySelector('#previous');
-const next = document.querySelector('#next');
 const exploration = document.querySelector('#exploration');
 const explored = new Set();
 const normalize = value => value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
@@ -29,13 +22,6 @@ const marks = [
   [/\b(revolu[cç](?:[aã]o|[oõ]es)|revoltas?|rebeli(?:[aã]o|[oõ]es))\b/i, '◇', 'Revolução ou revolta'],
   [/(?:^|\s)(?:leis?\b|constitui[cç](?:[aã]o|[oõ]es)\b|[ée]ditos?\b|ato adicional\b|ai-5\b|magna carta\b|bill of rights\b|habeas corpus act\b|homestead act\b|clt\b)/i, '¶', 'Lei ou norma'],
 ];
-const categories = ['nascimento', 'morte', 'guerra', 'tratado', 'revolucao', 'lei'];
-for (const [index, [, icon, label]] of marks.entries()) {
-  const option = make('option', icon + ' ' + label);
-  option.value = categories[index];
-  kind.append(option);
-}
-
 function dateOf(title) {
   // Numbered chapter headings remain in the study index, not on the timeline.
   if (/^\d+\.\s/.test(title)) return null;
@@ -138,17 +124,14 @@ function drawBody(entry) {
     if (media.caption) figure.append(make('figcaption', media.caption));
     article.append(figure);
   }
-  const link = make('a', 'Link direto');
-  link.href = '#' + entry.id;
-  const reference = make('p', entry.source ? 'Fonte complementar · ' : 'Markdown original · linha ' + entry.sourceLine + ' · ');
-  reference.className = 'meta';
   if (entry.source) {
     const citation = make('a', entry.source.label);
     citation.href = entry.source.url;
-    reference.append(citation, ' · ');
+    const reference = make('p', 'Fonte complementar · ');
+    reference.className = 'meta';
+    reference.append(citation);
+    article.append(reference);
   }
-  reference.append(link);
-  article.append(reference);
   return article;
 }
 
@@ -313,24 +296,9 @@ async function initialize() {
     const title = supplement.title.split(' - ')[1];
     entries.push({ ...supplement, inline: true, media: parent.media?.filter(item => item.milestone === title) });
   }
-  const roots = [];
-  const byId = new Map();
   for (const entry of entries) {
-    const parent = byId.get(entry.parent);
-    entry.root = parent?.root ?? entry.id;
-    entry.children = [];
     entry.date = dateOf(entry.title);
     entry.markIndex = entry.date ? marks.findIndex(([pattern]) => pattern.test(entry.title)) : -1;
-    entry.kind = categories[entry.markIndex];
-    entry.matchText = normalize(entry.title + ' ' + entry.lines.join(' '));
-    byId.set(entry.id, entry);
-    if (parent) parent.children.push(entry);
-    else {
-      roots.push(entry);
-      const option = make('option', entry.title);
-      option.value = entry.id;
-      period.append(option);
-    }
   }
   const dated = entries.filter(entry => entry.date).sort((a, b) => a.date.year - b.date.year || a.sourceLine - b.sourceLine);
   const chapterSize = 8;
@@ -413,7 +381,6 @@ async function initialize() {
     options.firstElementChild?.focus();
   });
   let steps = [];
-  let available = [];
   let active = -1;
   const selectedMilestone = document.querySelector('#selected-milestone');
   function selectMilestone(id, sound = 'turn') {
@@ -423,31 +390,6 @@ async function initialize() {
     if (url.href !== location.href) history.pushState(null, '', url);
     render();
   }
-  const go = offset => {
-    const target = steps[active < 0 ? 0 : active + offset];
-    if (target) selectMilestone(target.id);
-  };
-  const jumpYear = document.querySelector('#jump-year');
-  const jumpResult = document.querySelector('#jump-result');
-  jumpYear.addEventListener('input', () => { jumpResult.textContent = ''; });
-  document.querySelector('#year-jump').addEventListener('submit', event => {
-    event.preventDefault();
-    const year = Number(jumpYear.value);
-    if (!Number.isSafeInteger(year) || year === 0 || !available.length) return;
-    const distance = date => Math.max(date.year - year, year - date.endYear, 0);
-    const span = date => date.endYear - date.year;
-    const match = available.reduce((closest, candidate) => {
-      const delta = distance(candidate.date) - distance(closest.date);
-      if (delta === 0 && distance(candidate.date) === 0) {
-        return span(candidate.date) < span(closest.date) ? candidate : closest;
-      }
-      return delta < 0 ? candidate : closest;
-    });
-    selectMilestone(match.id);
-    jumpResult.textContent = (distance(match.date) === 0 ? 'Marco selecionado' : 'Marco visível mais próximo') + ' · ' + match.title;
-  });
-  previous.addEventListener('click', () => go(-1));
-  next.addEventListener('click', () => go(1));
   chapters.addEventListener('keydown', event => {
     const links = [...chapters.querySelectorAll('a')];
     const index = links.indexOf(event.target);
@@ -469,13 +411,10 @@ async function initialize() {
     rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
   });
 
-  function drawRail(visible, id) {
-    available = dated.filter(entry => visible.has(entry.id) && (!kind.value || entry.kind === kind.value || entry.id === id));
-    const allowed = new Set(available);
-    const candidates = campaign.map(chapter => chapter.events.filter(entry => allowed.has(entry)));
-    const requested = candidates.findIndex(events => events.some(entry => entry.id === id));
-    chapterIndex = requested < 0 ? candidates.findIndex(events => events.length) : requested;
-    steps = candidates[chapterIndex] ?? [];
+  function drawRail(id) {
+    const requested = campaign.findIndex(chapter => chapter.events.some(entry => entry.id === id));
+    chapterIndex = Math.max(0, requested);
+    steps = campaign[chapterIndex]?.events ?? [];
     active = Math.max(0, steps.findIndex(entry => entry.id === id));
     const scope = steps.map(entry => entry.id).join('|');
     if (scope !== roundScope) {
@@ -486,12 +425,11 @@ async function initialize() {
       if (challenge.open) deal();
     }
     caption.textContent = 'Capítulo ' + (chapterIndex + 1);
-    chapters.replaceChildren(...candidates.flatMap((events, index) => {
-      if (!events.length) return [];
+    chapters.replaceChildren(...campaign.map(({ events, label }, index) => {
       const item = make('li');
       const link = make('a');
       link.href = '#' + events[0].id;
-      link.append(make('small', 'Capítulo ' + (index + 1) + (mastered.has(index) ? ' · Selo obtido' : '')), make('span', campaign[index].label));
+      link.append(make('small', 'Capítulo ' + (index + 1) + (mastered.has(index) ? ' · Selo obtido' : '')), make('span', label));
       if (index === chapterIndex) link.setAttribute('aria-current', 'step');
       link.addEventListener('click', event => {
         if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -501,7 +439,7 @@ async function initialize() {
         window.scrollTo(0, 0);
       });
       item.append(link);
-      return [item];
+      return item;
     }));
     const currentChapter = chapters.querySelector('[aria-current]');
     if (currentChapter) chapters.scrollLeft += currentChapter.getBoundingClientRect().left - chapters.getBoundingClientRect().left - (chapters.clientWidth - currentChapter.clientWidth) / 2;
@@ -516,9 +454,6 @@ async function initialize() {
       explored.add(selectedEntry.id);
     }
     journey.hidden = !steps.length;
-    previous.disabled = active <= 0;
-    next.disabled = active === steps.length - 1;
-    position.textContent = active < 0 ? steps.length + ' marcos datados' : (active + 1) + ' de ' + steps.length;
     const visited = steps.filter(entry => explored.has(entry.id)).length;
     exploration.textContent = visited === steps.length ? 'Percurso concluído · ' + visited + ' marcos explorados' : visited + ' de ' + steps.length + ' marcos explorados';
     rail.replaceChildren(...steps.map((entry, index) => {
@@ -547,92 +482,16 @@ async function initialize() {
 
   }
 
-  function entryView(entry, visible, expanded) {
-    const node = make('details');
-    node.id = entry.id;
-    const match = marks[entry.markIndex];
-    const summary = make('summary', (match ? match[1] + ' ' : '') + entry.title);
-    if (match) summary.setAttribute('aria-label', match[2] + ' · ' + entry.title);
-    node.append(summary);
-    const branch = make('div');
-    node.append(branch);
-    const mount = () => {
-      if (!node.open || branch.hasChildNodes()) return;
-      branch.append(drawBody(entry));
-      for (const child of entry.children.filter(item => visible.has(item.id))) {
-        branch.append(entryView(child, visible, expanded));
-      }
-    };
-    node.addEventListener('toggle', mount);
-    node.open = expanded.has(entry.id);
-    mount();
-    return node;
-  }
-
   function render() {
-    jumpResult.textContent = '';
-    const words = normalize(query.value.trim()).split(/\s+/).filter(Boolean);
-    const id = location.hash.slice(1);
-    const visible = new Set();
-    const expanded = new Set();
-    let count = 0;
-    for (const entry of entries) {
-      if (period.value && period.value !== entry.root) continue;
-      if (kind.value && (!entry.date || entry.kind !== kind.value)) continue;
-      if (!words.every(word => entry.matchText.includes(word))) continue;
-      if (!entry.inline) count++;
-      visible.add(entry.id);
-      for (let parent = byId.get(entry.parent); parent; parent = byId.get(parent.parent)) {
-        visible.add(parent.id);
-        if (words.length) expanded.add(parent.id);
-      }
-    }
-    for (let linked = byId.get(id); linked; linked = byId.get(linked.parent)) {
-      visible.add(linked.id);
-      expanded.add(linked.id);
-    }
-    timeline.replaceChildren(...roots.filter(entry => visible.has(entry.id)).map(entry => entryView(entry, visible, expanded)));
-    drawRail(visible, id);
-    status.textContent = kind.value && visible.size ? 'Confira os marcos do tipo selecionado no eixo.'
-      : count ? count.toLocaleString('pt-BR') + (count === 1 ? ' seção' : ' seções')
-      : visible.size ? 'Marcos encontrados no texto das seções.' : 'Nenhum resultado para esses filtros.';
+    drawRail(location.hash.slice(1));
   }
-  const restoreFilters = () => {
-    const params = new URL(location.href).searchParams;
-    query.value = params.get('q') ?? '';
-    period.value = params.get('periodo') ?? '';
-    kind.value = params.get('tipo') ?? '';
-    if (!period.value) period.selectedIndex = 0;
-    if (!kind.value) kind.selectedIndex = 0;
-  };
-  const filter = event => {
-    const url = new URL(location.href);
-    for (const [key, value] of [['q', query.value], ['periodo', period.value], ['tipo', kind.value]]) {
-      if (value) url.searchParams.set(key, value);
-      else url.searchParams.delete(key);
-    }
-    url.hash = '';
-    if (url.href !== location.href) {
-      if (event.type === 'change') history.pushState(null, '', url);
-      else history.replaceState(null, '', url);
-    }
-    render();
-  };
-  const reveal = () => {
-    restoreFilters();
-    render();
-    const linked = byId.get(location.hash.slice(1));
-    if (linked && !linked.date) timeline.closest('details').open = true;
-  };
-  query.addEventListener('input', filter);
-  period.addEventListener('change', filter);
-  kind.addEventListener('change', filter);
-  window.addEventListener('hashchange', reveal);
-  window.addEventListener('popstate', reveal);
-  reveal();
+  window.addEventListener('hashchange', render);
+  window.addEventListener('popstate', render);
+  render();
 }
 
 initialize().catch(() => {
+  status.hidden = false;
   status.textContent = 'Não foi possível carregar a cronologia. Recarregue a página para tentar novamente.';
 });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});

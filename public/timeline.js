@@ -22,8 +22,9 @@ const marks = [
   [/\b(guerras?|batalhas?)\b/i, '⚔︎', 'Guerra'],
   [/\b(tratados?|acordos?|pactos?|paz de)\b/i, '§', 'Tratado ou acordo'],
   [/\b(revolu[cç](?:[aã]o|[oõ]es)|revoltas?|rebeli(?:[aã]o|[oõ]es))\b/i, '◇', 'Revolução ou revolta'],
+  [/(?:^|\s)(?:leis?\b|constitui[cç](?:[aã]o|[oõ]es)\b|[ée]ditos?\b|ato adicional\b|ai-5\b|magna carta\b|bill of rights\b|habeas corpus act\b|homestead act\b|clt\b)/i, '¶', 'Lei ou norma'],
 ];
-const categories = ['nascimento', 'morte', 'guerra', 'tratado', 'revolucao'];
+const categories = ['nascimento', 'morte', 'guerra', 'tratado', 'revolucao', 'lei'];
 for (const [index, [, icon, label]] of marks.entries()) {
   const option = make('option', icon + ' ' + label);
   option.value = categories[index];

@@ -116,8 +116,13 @@ function drawBody(entry) {
   }
   const link = make('a', 'Link direto');
   link.href = '#' + entry.id;
-  const reference = make('p', 'Markdown original · linha ' + entry.sourceLine + ' · ');
+  const reference = make('p', entry.source ? 'Fonte complementar · ' : 'Markdown original · linha ' + entry.sourceLine + ' · ');
   reference.className = 'meta';
+  if (entry.source) {
+    const citation = make('a', entry.source.label);
+    citation.href = entry.source.url;
+    reference.append(citation, ' · ');
+  }
   reference.append(link);
   article.append(reference);
   return article;
@@ -186,6 +191,23 @@ async function initialize() {
     }
   }
   entries.push(...inline);
+  const births = [
+    {
+      id: 'nascimento-getulio-vargas', parent: '12-1951-1954-segundo-governo-vargas',
+      title: '1882 - Nascimento de Getúlio Vargas',
+      lines: ['Getúlio Vargas nasceu em São Borja, no Rio Grande do Sul, em 19 de abril de 1882.'],
+      source: { label: 'FGV CPDOC', url: 'https://cpdoc.fgv.br/biografias/getulio-vargas' },
+    },
+    {
+      id: 'nascimento-neil-armstrong', parent: '11-1945-1991-guerra-fria',
+      title: '1930 - Nascimento de Neil Armstrong',
+      lines: ['Neil Armstrong nasceu em Wapakoneta, Ohio, em 5 de agosto de 1930. Ele comandou a missão Apollo 11.'],
+      source: { label: 'NASA · material de imprensa da Apollo 11', url: 'https://www.nasa.gov/wp-content/uploads/static/history/afj/ap11fj/pdf/a11-press-kit2.pdf' },
+    },
+  ];
+  for (const birth of births) {
+    if (entries.some(entry => entry.id === birth.parent)) entries.push({ ...birth, inline: true });
+  }
   const roots = [];
   const byId = new Map();
   for (const entry of entries) {

@@ -168,7 +168,7 @@ async function initialize() {
         performanceLabel.textContent = `${webgl ? 'WebGL' : 'Canvas'} · ${quality} · ${fps.toFixed(1)} FPS médios · P95 ${p95.toFixed(1)} ms`;
       }
       : undefined;
-    renderer = mountWorld(window.Phaser, map, id => {
+    renderer = mountWorld(window.Phaser, map, region, id => {
       if (catalog.has(id)) location.hash = id;
     }, { reportFrames, canvas: diagnostic && params.get('renderizador') === 'canvas' });
     renderMap();

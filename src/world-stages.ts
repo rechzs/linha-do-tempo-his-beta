@@ -55,12 +55,44 @@ export function resolveWorldStage(id: string) {
   return stages.find(stage => stage.id === id);
 }
 
-export const region = {
+export interface WorldLandscape {
+  readonly width: number;
+  readonly height: number;
+  readonly background: number;
+  readonly plains: { readonly color: number; readonly border: readonly Point[] };
+  readonly hills: readonly { readonly x: number; readonly y: number; readonly size: number }[];
+  readonly groves: readonly Point[];
+  readonly rivers: readonly (readonly Point[])[];
+}
+
+const riverCourse = [[310, 0], [393, 142], [487, 185], [587, 351], [735, 540]] as const;
+const landscape: WorldLandscape = {
+  width: 960, height: 540, background: 0x445037,
+  plains: { color: 0x8d744a, border: [[560, 0], [960, 0], [960, 540], [120, 540], [420, 321]] },
+  hills: [
+    { x: 96, y: 88, size: 61 }, { x: 181, y: 68, size: 68 },
+    { x: 258, y: 86, size: 50 }, { x: 810, y: 91, size: 77 },
+    { x: 883, y: 115, size: 60 }, { x: 920, y: 74, size: 46 },
+  ],
+  groves: [[94, 171], [201, 118], [112, 301], [367, 284], [441, 399], [808, 278]],
+  rivers: [riverCourse, riverCourse.map(([x, y]) => [x + 122, y])],
+};
+
+export interface WorldRegion {
+  readonly id: string;
+  readonly fragment: string;
+  readonly entryEventId: string;
+  readonly points: readonly WorldStage[];
+  readonly landscape: WorldLandscape;
+}
+
+export const region: WorldRegion = {
   id: 'crescente-fertil',
   fragment: 'regiao/crescente-fertil',
   entryEventId: stages[0]?.id ?? '',
   points: stages,
-} as const;
+  landscape,
+};
 
 export function eventForWorldFragment(fragment: string) {
   return !fragment || fragment === region.fragment ? region.entryEventId : fragment;

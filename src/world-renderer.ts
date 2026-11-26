@@ -1,12 +1,8 @@
 import type PhaserTypes from 'phaser';
 
-import { resolveWorldStage, stages } from './world-stages.js';
+import type { WorldLandscape, WorldRegion } from './world-stages.js';
 
 const transitionDuration = 280;
-const width = 960;
-const height = 540;
-const riverOffsets = [0, 122];
-const river = [[310, 0], [393, 142], [487, 185], [587, 351], [735, height]] as const;
 const profiles: Readonly<Record<string, number>> & { low: number; medium: number; high: number; ultra: number } = { low: 0, medium: 3, high: 7, ultra: 12 };
 
 export function currentDensity(quality: string, webgl: boolean, reducedMotion: boolean) {
@@ -31,19 +27,17 @@ export function showsLandscapeDetail(zoom: number) {
   return zoom >= 1.6;
 }
 
-function drawLandscape(graphics: PhaserTypes.GameObjects.Graphics, detail: PhaserTypes.GameObjects.Graphics) {
-  const hills = [
-    { x: 96, y: 88, size: 61 }, { x: 181, y: 68, size: 68 },
-    { x: 258, y: 86, size: 50 }, { x: 810, y: 91, size: 77 },
-    { x: 883, y: 115, size: 60 }, { x: 920, y: 74, size: 46 },
-  ];
+function drawLandscape(
+  graphics: PhaserTypes.GameObjects.Graphics,
+  detail: PhaserTypes.GameObjects.Graphics,
+  { hills, groves }: WorldLandscape,
+) {
   for (const { x, y, size } of hills) {
     graphics.fillStyle(0x202b24, 0.36).fillEllipse(x + 12, y + 12, size * 1.9, size * 0.48);
     graphics.fillStyle(0x535944).fillTriangle(x - size, y, x + size, y, x + 2, y - size * 0.8);
     graphics.fillStyle(0x70745a).fillTriangle(x - size, y, x - 20, y - 8, x + 2, y - size * 0.8);
   }
 
-  const groves = [[94, 171], [201, 118], [112, 301], [367, 284], [441, 399], [808, 278]] as const;
   for (const [centerX, centerY] of groves) {
     graphics.fillStyle(0x3e5034, 0.7).fillEllipse(centerX, centerY, 78, 54);
     for (let index = 0; index < 22; index++) {
@@ -62,16 +56,19 @@ function drawLandscape(graphics: PhaserTypes.GameObjects.Graphics, detail: Phase
 export function mountWorld(
   Phaser: typeof PhaserTypes,
   parent: HTMLElement,
+  mapRegion: WorldRegion,
   onSelect: (id: string) => void,
   options: {
     canvas?: boolean;
     reportFrames?: (measurement: { fps: number; p95: number; webgl: boolean; quality: string }) => void;
   } = {},
 ) {
+  const { points: stages, landscape } = mapRegion;
+  const { width, height, background, plains, rivers } = landscape;
   const { reportFrames } = options;
   const samples: number[] = [];
   let previousFrame: number | undefined;
-  let selected: ReturnType<typeof resolveWorldStage>;
+  let selected: (typeof stages)[number] | undefined;
   let showInterventions = true;
   let selectionRing: PhaserTypes.GameObjects.Graphics | undefined;
   let transitionElapsed = transitionDuration;
@@ -143,20 +140,17 @@ export function mountWorld(
     parent,
     input: { activePointers: 2 },
     callbacks: { postBoot: () => queueMicrotask(syncVisibility) },
-    backgroundColor: '#445037',
+    backgroundColor: background,
     scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
     scene: {
       create(this: PhaserTypes.Scene) {
         const terrain = this.add.graphics();
-        terrain.fillStyle(0x445037).fillRect(0, 0, width, height);
-        terrain.fillStyle(0x8d744a).fillPoints([
-          { x: 560, y: 0 }, { x: width, y: 0 }, { x: width, y: height },
-          { x: 120, y: height }, { x: 420, y: 321 },
-        ], true);
+        terrain.fillStyle(background).fillRect(0, 0, width, height);
+        terrain.fillStyle(plains.color).fillPoints(plains.border.map(([x, y]) => ({ x, y })), true);
         landscapeDetail = this.add.graphics().setVisible(false);
-        drawLandscape(terrain, landscapeDetail);
-        for (const offset of riverOffsets) {
-          const points = river.map(([x, y]) => ({ x: x + offset, y }));
+        drawLandscape(terrain, landscapeDetail, landscape);
+        for (const river of rivers) {
+          const points = river.map(([x, y]) => ({ x, y }));
           terrain.lineStyle(24, 0x333f31).strokePoints(points);
           terrain.lineStyle(18, 0x294841).strokePoints(points);
           terrain.lineStyle(2, 0x52766b, 0.7).strokePoints(points);
@@ -168,7 +162,7 @@ export function mountWorld(
         terrain.destroy();
 
         webgl = this.game.renderer.type === Phaser.WEBGL;
-        currents = riverOffsets.flatMap(() => Array.from({ length: profiles.ultra }, () =>
+        currents = rivers.flatMap(() => Array.from({ length: profiles.ultra }, () =>
           this.add.ellipse(-20, -20, 9, 2, 0xa2c9b8, 0.54)));
         applyQuality();
 
@@ -271,7 +265,7 @@ export function mountWorld(
         }
         if (!density) return;
         elapsed = (elapsed + delta) % 10_000;
-        for (const [riverIndex, offset] of riverOffsets.entries()) {
+        for (const [riverIndex, river] of rivers.entries()) {
           for (let index = 0; index < density; index++) {
             const progress = ((elapsed / 10_000 + index / density + riverIndex * 0.13) % 1) * (river.length - 1);
             const segment = Math.floor(progress);
@@ -282,7 +276,7 @@ export function mountWorld(
             const [nextX, nextY] = end;
             const fraction = progress - segment;
             currents[riverIndex * profiles.ultra + index]
-              ?.setPosition(x + offset + (nextX - x) * fraction, y + (nextY - y) * fraction)
+              ?.setPosition(x + (nextX - x) * fraction, y + (nextY - y) * fraction)
               .setRotation(Math.atan2(nextY - y, nextX - x));
           }
         }
@@ -311,7 +305,7 @@ export function mountWorld(
 
   return {
     select(id: string) {
-      selected = resolveWorldStage(id);
+      selected = stages.find(stage => stage.id === id);
       render();
       return selected?.description;
     },

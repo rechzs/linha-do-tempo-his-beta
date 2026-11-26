@@ -23,6 +23,10 @@ export function summarizeFrames(samples: readonly number[]) {
   return { fps: 1_000 / mean, p95: sorted[Math.ceil(sorted.length * 0.95) - 1] ?? mean };
 }
 
+export function reduceCurrentDensity(density: number) {
+  return density > profiles.medium ? profiles.medium : profiles.low;
+}
+
 function drawLandscape(graphics: PhaserTypes.GameObjects.Graphics) {
   const hills = [
     { x: 96, y: 88, size: 61 }, { x: 181, y: 68, size: 68 },
@@ -67,10 +71,13 @@ export function mountWorld(
   let webgl = false;
   let currents: PhaserTypes.GameObjects.Ellipse[] = [];
   let density = 0;
+  let autoDensity: number | undefined;
+  let slowWindows = 0;
   let elapsed = 0;
 
   function applyQuality() {
-    density = currentDensity(quality, webgl, reducedMotion.matches);
+    const maximum = currentDensity(quality, webgl, reducedMotion.matches);
+    density = quality === 'auto' ? Math.min(autoDensity ?? maximum, maximum) : maximum;
     for (const [index, current] of currents.entries()) {
       current.setVisible(index % profiles.ultra < density);
     }
@@ -202,14 +209,24 @@ export function mountWorld(
         render(false);
       },
       update(time: number, delta: number) {
-        if (reportFrames) {
+        if (reportFrames || (quality === 'auto' && density > 0)) {
           const interval = previousFrame === undefined ? 0 : time - previousFrame;
           previousFrame = document.hidden ? undefined : time;
           if (!document.hidden && interval > 0) {
             samples.push(interval);
             if (samples.length === 120) {
               const result = summarizeFrames(samples);
-              if (result) reportFrames({ ...result, webgl, quality });
+              if (result) {
+                reportFrames?.({ ...result, webgl, quality });
+                if (quality === 'auto' && density > 0) {
+                  slowWindows = result.fps < 45 && result.p95 > 25 ? slowWindows + 1 : 0;
+                  if (slowWindows >= 2) {
+                    autoDensity = reduceCurrentDensity(density);
+                    slowWindows = 0;
+                    applyQuality();
+                  }
+                }
+              }
               samples.length = 0;
             }
           }
@@ -243,7 +260,13 @@ export function mountWorld(
     applyQuality();
     if (reducedMotion.matches) render(false);
   }
+  function resetMeasurements() {
+    samples.length = 0;
+    previousFrame = undefined;
+    slowWindows = 0;
+  }
   reducedMotion.addEventListener('change', onMotionChange);
+  document.addEventListener('visibilitychange', resetMeasurements);
 
   return {
     select(id: string) {
@@ -260,12 +283,13 @@ export function mountWorld(
     },
     setQuality(value: string) {
       quality = value;
-      samples.length = 0;
-      previousFrame = undefined;
+      autoDensity = undefined;
+      resetMeasurements();
       applyQuality();
     },
     destroy() {
       reducedMotion.removeEventListener('change', onMotionChange);
+      document.removeEventListener('visibilitychange', resetMeasurements);
       game.destroy(true);
     },
   };

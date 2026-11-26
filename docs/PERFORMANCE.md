@@ -19,3 +19,5 @@ O service worker agora busca Phaser quando o mapa ou a animação clássica pede
 - Conferir o fallback Canvas e o comportamento com movimento reduzido.
 
 Em /world?diagnostico=1, o mapa exibe o renderizador, o perfil selecionado, FPS médio e P95 do intervalo entre quadros. Cada leitura usa uma janela de 120 intervalos e é reiniciada ao trocar a qualidade. Os números são locais e não são enviados a um servidor. O diagnóstico mede cadência observada do loop Phaser no navegador e serve para comparar a mesma sequência de ações no mesmo dispositivo. A coleta comparativa em desktop e celular continua pendente.
+
+O perfil Automático reduz a densidade das correntes após duas janelas seguidas com média abaixo de 45 FPS e P95 acima de 25 ms. Pode reduzir de alta para média e de média para estática. A configuração manual não participa da adaptação. Trocar de perfil reinicia a adaptação, e ocultar a aba descarta a janela parcial. Os limiares ainda precisam de validação em dispositivos reais.

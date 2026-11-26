@@ -16,3 +16,10 @@ test('frame diagnostics derive FPS and the 95th percentile from frame intervals'
   assert.deepEqual(summarizeFrames(samples), { fps: 1000 / 23, p95: 20 });
   assert.equal(samples[0], 80);
 });
+
+test('automatic density can step down through medium to static water', async () => {
+  const { reduceCurrentDensity } = await import('../dist/world-renderer.js');
+  assert.equal(reduceCurrentDensity(7), 3);
+  assert.equal(reduceCurrentDensity(3), 0);
+  assert.equal(reduceCurrentDensity(0), 0);
+});

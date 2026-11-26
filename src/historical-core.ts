@@ -45,5 +45,23 @@ export function createHistoricalCatalog<Event extends HistoricalEvent>(events: r
     };
   }
 
-  return { chapters, resolve, has: (id: string) => positions.has(id) };
+  function nearestTo(year: number) {
+    if (!Number.isSafeInteger(year) || year === 0) return undefined;
+    let closest: Event | undefined;
+    let bestDistance = Infinity;
+    let bestSpan = Infinity;
+    for (const event of events) {
+      const { year: start, endYear: end } = event.date;
+      const distance = Math.max(start - year, year - end, 0);
+      const span = end - start;
+      if (distance < bestDistance || (distance === bestDistance && span < bestSpan)) {
+        closest = event;
+        bestDistance = distance;
+        bestSpan = span;
+      }
+    }
+    return closest;
+  }
+
+  return { chapters, resolve, nearestTo, has: (id: string) => positions.has(id) };
 }

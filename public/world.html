@@ -29,8 +29,14 @@
     <select id="event"></select>
     <button id="earlier" type="button">Anterior</button>
     <button id="later" type="button">Próximo</button>
+    <form id="year-jump">
+      <label for="year">Ano</label>
+      <input id="year" name="year" type="number" step="1" required aria-describedby="year-hint">
+      <button type="submit">Ir para o ano</button>
+      <small id="year-hint">Use valores negativos para anos a.C.</small>
+    </form>
     <article aria-labelledby="entry-title">
-      <h2 id="entry-title"></h2>
+      <h2 id="entry-title" tabindex="-1"></h2>
       <div id="editorial"></div>
     </article>
     <nav id="chapters" aria-label="Capítulos cronológicos"></nav>

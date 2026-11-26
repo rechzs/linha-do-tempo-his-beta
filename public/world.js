@@ -23,6 +23,9 @@ async function initialize() {
     picker.append(option);
   }
 
+  const yearForm = document.querySelector('#year-jump');
+  const yearInput = document.querySelector('#year');
+  yearInput.addEventListener('input', () => yearInput.setCustomValidity(''));
   let selection;
   let renderer;
   const mapStatus = document.querySelector('#map-status');
@@ -41,6 +44,9 @@ async function initialize() {
       if (index === selection.chapterIndex) link.setAttribute('aria-current', 'step');
       else link.removeAttribute('aria-current');
     }
+    const currentChapter = chapterLinks[selection.chapterIndex];
+    chapters.scrollLeft += currentChapter.getBoundingClientRect().left - chapters.getBoundingClientRect().left
+      - (chapters.clientWidth - currentChapter.clientWidth) / 2;
     earlier.disabled = !selection.earlier;
     later.disabled = !selection.later;
     document.querySelector('#classic').href = '/#' + encodeURIComponent(entry.id);
@@ -50,9 +56,25 @@ async function initialize() {
   picker.addEventListener('change', () => { location.hash = picker.value; });
   earlier.addEventListener('click', () => { if (selection.earlier) location.hash = selection.earlier.id; });
   later.addEventListener('click', () => { if (selection.later) location.hash = selection.later.id; });
+  yearForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const nearest = catalog.nearestTo(yearInput.valueAsNumber);
+    if (!nearest) {
+      yearInput.setCustomValidity('Informe um ano inteiro diferente de zero.');
+      yearInput.reportValidity();
+      return;
+    }
+    const hash = '#' + encodeURIComponent(nearest.id);
+    const title = document.querySelector('#entry-title');
+    if (location.hash === hash) title.focus();
+    else {
+      window.addEventListener('hashchange', () => title.focus(), { once: true });
+      location.hash = hash;
+    }
+  });
   window.addEventListener('hashchange', render);
-  render();
   document.querySelector('#experience').hidden = false;
+  render();
   status.hidden = true;
 
   try {
@@ -89,5 +111,6 @@ async function initialize() {
 }
 
 initialize().catch(() => {
+  document.querySelector('#experience').hidden = true;
   status.textContent = 'Não foi possível carregar os eventos.';
 });

@@ -18,3 +18,9 @@ test('the catalog preserves all chapter boundaries and neighboring event IDs', (
   }
   assert.equal(catalog.resolve('ausente').event, events[0]);
 });
+
+test('the nearest event handles BCE, exact hits and invalid years', () => {
+  assert.match(catalog.nearestTo(-753).title, /Fundação tradicional de Roma/);
+  assert.equal(catalog.nearestTo(313).date.label, '313');
+  for (const invalid of [0, 1.5, NaN]) assert.equal(catalog.nearestTo(invalid), undefined);
+});

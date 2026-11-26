@@ -20,3 +20,6 @@ main { padding-bottom: calc(5rem + env(safe-area-inset-bottom)); }
 }
 #chapters a { flex: none; padding: .65rem; }
 #chapters [aria-current] { background: #f1be6b; color: #251b0d; }
+#year-jump { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block: .75rem; }
+#year-jump input { box-sizing: border-box; width: 8rem; min-height: 44px; font: inherit; }
+#year-jump button { margin: 0; }

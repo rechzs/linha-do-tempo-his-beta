@@ -84,6 +84,9 @@ export function mountWorld(
   let waterAnimated = true;
   let userReducesMotion = false;
   let webgl = false;
+  let channels: PhaserTypes.Curves.Spline[] = [];
+  let currentPosition: PhaserTypes.Math.Vector2;
+  let currentDirection: PhaserTypes.Math.Vector2;
   let currents: PhaserTypes.GameObjects.Ellipse[] = [];
   let currentCount = 0;
   let density = 0;
@@ -174,8 +177,11 @@ export function mountWorld(
           terrain.fillStyle(plains.color).fillPoints(plains.border.map(([x, y]) => ({ x, y })), true);
           landscapeDetail = this.add.graphics().setVisible(false);
           drawLandscape(terrain, landscapeDetail, landscape);
-          for (const { course } of rivers) {
-            const points = course.map(([x, y]) => ({ x, y }));
+          channels = rivers.map(({ course }) => new Phaser.Curves.Spline(course.map(([x, y]) => [x, y])));
+          currentPosition = new Phaser.Math.Vector2();
+          currentDirection = new Phaser.Math.Vector2();
+          for (const channel of channels) {
+            const points = channel.getPoints(64);
             terrain.lineStyle(24, 0x333f31).strokePoints(points);
             terrain.lineStyle(18, 0x294841).strokePoints(points);
             terrain.lineStyle(2, 0x52766b, 0.7).strokePoints(points);
@@ -315,19 +321,14 @@ export function mountWorld(
         elapsed = (elapsed + delta) % 20_000;
         if (fogVisible) mist?.setX(Math.sin(elapsed / 20_000 * Math.PI * 2) * 18);
         if (!currentCount) return;
-        for (const [riverIndex, { course: river }] of rivers.entries()) {
+        for (const [riverIndex, channel] of channels.entries()) {
           for (let index = 0; index < currentCount; index++) {
-            const progress = ((elapsed / 10_000 + index / currentCount + riverIndex * 0.13) % 1) * (river.length - 1);
-            const segment = Math.floor(progress);
-            const start = river[segment];
-            const end = river[segment + 1];
-            if (!start || !end) continue;
-            const [x, y] = start;
-            const [nextX, nextY] = end;
-            const fraction = progress - segment;
+            const progress = (elapsed / 10_000 + index / currentCount + riverIndex * 0.13) % 1;
+            channel.getPointAt(progress, currentPosition);
+            channel.getTangentAt(progress, currentDirection);
             currents[riverIndex * profiles.ultra + index]
-              ?.setPosition(x + (nextX - x) * fraction, y + (nextY - y) * fraction)
-              .setRotation(Math.atan2(nextY - y, nextX - x));
+              ?.setPosition(currentPosition.x, currentPosition.y)
+              .setRotation(currentDirection.angle());
           }
         }
       },

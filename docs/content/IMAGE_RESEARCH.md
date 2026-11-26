@@ -25,3 +25,10 @@ Oito cartões receberam imagens, com sete novas reproduções e o reaproveitamen
 ## Lote iconográfico do capítulo 11
 
 Sete novas reproduções foram conferidas visualmente e associadas aos oito cartões. Os dois cartões sobre Vestfália compartilham o documento de Osnabrück. A legenda do mandado de execução explica a diferença na contagem do ano. A pintura de Amador Bueno está identificada como uma interpretação de 1931. O acervo atual da gravura de D. João IV publicada em 1730 e do retrato de Fairfax segue em aberto.
+
+## Lote iconográfico do capítulo 12
+
+Cinco novas reproduções foram conferidas visualmente. O cartão do Bill of Rights reaproveita a reprodução documental do capítulo 11. Rugendas é identificado como imagem do século XIX, útil para a técnica de lavagem.
+
+- **Habeas Corpus Act de 1679** — A transcrição oficial confirma o teor da lei. A busca ainda precisa identificar uma reprodução do exemplar de época e seus direitos. [Legislation.gov.uk](https://www.legislation.gov.uk/aep/Cha2/31/2)
+- **Revolta de Beckman** — O projeto da UFF identifica o decreto de expulsão dos jesuítas. A ficha e a fonte textual foram localizadas. A proveniência e os direitos de uma reprodução incorporável ainda precisam ser conferidos. [Ficha da UFF](https://www.historia.uff.br/impressoesrebeldes/documento/decreto-de-expulsao-dos-jesuitas-do-maranhao/)

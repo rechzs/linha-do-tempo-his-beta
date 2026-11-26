@@ -19,3 +19,5 @@
 - Capítulo 11 recebeu ilustrações nos oito cartões, com sete arquivos novos.
 
 - Capítulo 12 recebeu oito reescritas e registro de fontes.
+
+- Capítulo 12 recebeu ilustrações em seis cartões e candidatos documentados para os dois restantes.

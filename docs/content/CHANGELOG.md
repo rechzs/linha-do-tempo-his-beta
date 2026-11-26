@@ -1,0 +1,5 @@
+# Histórico editorial
+
+- `37d3eeb` registrou oito reescritas do capítulo 7.
+- `915b33f` associou ilustrações aos oito cartões do capítulo 7.
+- O inventário passou a listar cada cartão e cada seção sem cartão, a presença de reescrita, as imagens catalogadas e seus campos faltantes. A documentação de revisão foi iniciada em `docs/content`.

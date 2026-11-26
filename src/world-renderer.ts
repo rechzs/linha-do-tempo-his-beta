@@ -163,6 +163,12 @@ export function mountWorld(
     scene: {
       create(this: PhaserTypes.Scene) {
         try {
+          const labels: PhaserTypes.GameObjects.Text[] = [];
+          const resizeLabels = () => {
+            const fraction = this.scale.displaySize.width / width;
+            const scale = Phaser.Math.Clamp(0.62 / Math.max(fraction, 0.01), 1, 1.65);
+            for (const label of labels) label.setScale(scale);
+          };
           const terrain = this.add.graphics();
           terrain.fillStyle(background).fillRect(0, 0, width, height);
           terrain.fillStyle(plains.color).fillPoints(plains.border.map(([x, y]) => ({ x, y })), true);
@@ -180,11 +186,11 @@ export function mountWorld(
           this.add.image(0, 0, terrainTexture).setOrigin(0).setDepth(-1);
           terrain.destroy();
           for (const { name, labelAt: [x, y] } of rivers) {
-            this.add.text(x, y, name, {
+            labels.push(this.add.text(x, y, name, {
               fontFamily: 'Georgia', fontSize: '17px', fontStyle: 'italic',
               color: '#dceee2', backgroundColor: '#27423e',
               padding: { x: 4, y: 2 },
-            }).setOrigin(0.5);
+            }).setOrigin(0.5));
           }
 
           webgl = this.game.renderer.type === Phaser.WEBGL;
@@ -228,9 +234,10 @@ export function mountWorld(
                   onSelect(stage.id);
                 }
               });
-            this.add.text(stage.x + 21, stage.y - 12, stage.label, {
+            const label = this.add.text(stage.x + 21, stage.y, stage.label, {
               fontFamily: 'Georgia', fontSize: '20px', color: '#fff0ce', backgroundColor: '#25281e',
-            });
+            }).setOrigin(0, 0.5);
+            labels.push(label);
             return [stage, layer] as const;
           });
 
@@ -266,6 +273,10 @@ export function mountWorld(
             mainCamera.scrollX -= (pointer.x - pointer.prevPosition.x) / mainCamera.zoom;
             mainCamera.scrollY -= (pointer.y - pointer.prevPosition.y) / mainCamera.zoom;
           });
+          resizeLabels();
+          this.scale.on('resize', resizeLabels);
+          this.events.once('shutdown', () => this.scale.off('resize', resizeLabels));
+          this.events.once('destroy', () => this.scale.off('resize', resizeLabels));
           render(false);
           signalReady();
         } catch (error) {

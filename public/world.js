@@ -189,6 +189,12 @@ async function initialize() {
         document.head.append(script);
       }),
     ]);
+    const rivers = document.querySelector('#map-rivers');
+    const riverNames = landscape.rivers.map(({ name }) => name);
+    if (riverNames.length) {
+      rivers.textContent = new Intl.ListFormat('pt-BR').format(riverNames);
+      rivers.hidden = false;
+    }
     const performanceLabel = document.querySelector('#map-performance');
     const params = new URLSearchParams(location.search);
     const diagnostic = params.get('diagnostico') === '1';

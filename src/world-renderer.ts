@@ -265,13 +265,27 @@ export function mountWorld(
           const mainCamera = this.cameras.main;
           camera = mainCamera;
           mainCamera.setBounds(0, 0, width, height);
-          this.input.on('wheel', (_pointer: PhaserTypes.Input.Pointer, _objects: unknown[], _x: number, dy: number) => zoom(Math.sign(-dy) * 0.15));
+          let pinchCenterX = 0;
+          let pinchCenterY = 0;
+          function zoomAround(value: number, fromX: number, fromY: number, toX: number, toY: number) {
+            const previousZoom = mainCamera.zoom;
+            setZoom(value);
+            mainCamera.scrollX += (fromX - width / 2) / previousZoom - (toX - width / 2) / mainCamera.zoom;
+            mainCamera.scrollY += (fromY - height / 2) / previousZoom - (toY - height / 2) / mainCamera.zoom;
+          }
+          this.input.on('wheel', (pointer: PhaserTypes.Input.Pointer, _objects: unknown[], _x: number, dy: number) => {
+            if (!dy) return;
+            cameraFlight = undefined;
+            zoomAround(mainCamera.zoom + Math.sign(-dy) * 0.15, pointer.x, pointer.y, pointer.x, pointer.y);
+          });
           this.input.on('pointerdown', (pointer: PhaserTypes.Input.Pointer) => {
             pinchPointers.delete(pointer.id);
             if (!firstTouch.isDown || !secondTouch.isDown) return;
             pinchPointers.add(firstTouch.id);
             pinchPointers.add(secondTouch.id);
             pinchDistance = Phaser.Math.Distance.Between(firstTouch.x, firstTouch.y, secondTouch.x, secondTouch.y);
+            pinchCenterX = (firstTouch.x + secondTouch.x) / 2;
+            pinchCenterY = (firstTouch.y + secondTouch.y) / 2;
             cameraFlight = undefined;
           });
           const endPinch = () => { pinchDistance = 0; };
@@ -282,11 +296,15 @@ export function mountWorld(
             if (pinchPointers.has(pointer.id)) {
               if (!firstTouch.isDown || !secondTouch.isDown) return;
               const distance = Phaser.Math.Distance.Between(firstTouch.x, firstTouch.y, secondTouch.x, secondTouch.y);
+              const centerX = (firstTouch.x + secondTouch.x) / 2;
+              const centerY = (firstTouch.y + secondTouch.y) / 2;
               if (pinchDistance > 0 && distance > 0) {
                 const nextZoom = mainCamera.zoom * distance / pinchDistance;
-                setZoom(nextZoom);
+                zoomAround(nextZoom, pinchCenterX, pinchCenterY, centerX, centerY);
               }
               pinchDistance = distance;
+              pinchCenterX = centerX;
+              pinchCenterY = centerY;
               return;
             }
             cameraFlight = undefined;

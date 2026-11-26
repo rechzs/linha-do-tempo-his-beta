@@ -2354,5 +2354,59 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "7-1861-1865-guerra-civil-dos-estados-unidos": [
+    {
+      "path": "/media/7fc2a39ed6d878a71e1ae84521592b9792057e746389e25b00c9bfebcfa9a6ee.jpg",
+      "width": 960,
+      "height": 1501,
+      "alt": "Primeira página manuscrita em inglês da proclamação presidencial.",
+      "caption": "A primeira página da proclamação de 1863 retoma o anúncio preliminar de 1862 e delimita a medida às áreas em rebelião. A abolição constitucional veio com a 13ª Emenda.",
+      "credit": "Abraham Lincoln",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EmancipationProclamationPage1.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/EmancipationProclamationPage1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "EmancipationProclamationPage1.jpg",
+      "portugueseTitle": "Proclamação de Emancipação",
+      "productionDate": "1863",
+      "depictedDate": "1863",
+      "representation": "Documento manuscrito",
+      "holdingInstitution": "National Archives and Records Administration",
+      "relationship": "A primeira página da proclamação de 1863 retoma o anúncio preliminar de 1862 e delimita a medida às áreas em rebelião. A abolição constitucional veio com a 13ª Emenda.",
+      "commonsPageId": 5567167,
+      "supportingSources": [
+        "https://www.archives.gov/milestone-documents/emancipation-proclamation"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1861-1865-guerra-civil-dos-estados-unidos-marco-7-1": [
+    {
+      "path": "/media/1c920958385c3f20cfe177423ad6724e6ed2dd4eb3da52f418d9bcf558a3e8dd.jpg",
+      "width": 960,
+      "height": 1312,
+      "alt": "Página manuscrita com cabeçalho ornamentado do Congresso dos Estados Unidos.",
+      "caption": "O Homestead Act de 1862 abriu terras federais a requerentes que cumprissem as condições legais. A primeira página registra os critérios de elegibilidade.",
+      "credit": "37º Congresso dos Estados Unidos",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homestead_Act_(1862)_-_first_page.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Homestead_Act_%281862%29_-_first_page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Homestead Act (1862) - first page.jpg",
+      "portugueseTitle": "Primeira página do Homestead Act",
+      "productionDate": "1862",
+      "depictedDate": "1862",
+      "representation": "Documento manuscrito",
+      "holdingInstitution": "National Archives and Records Administration",
+      "relationship": "O Homestead Act de 1862 abriu terras federais a requerentes que cumprissem as condições legais. A primeira página registra os critérios de elegibilidade.",
+      "commonsPageId": 3817507,
+      "supportingSources": [
+        "https://www.archives.gov/milestone-documents/homestead-act"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

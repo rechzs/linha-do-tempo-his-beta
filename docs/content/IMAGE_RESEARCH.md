@@ -80,3 +80,7 @@ A Cabanagem recebeu uma transcrição impressa da proclamação de Francisco Ped
 ## Capítulo 22
 
 Três cartões receberam reproduções conferidas visualmente: o retrato de D. Pedro II, o registro da barricada parisiense de junho de 1848 e a folha de rosto do Manifesto Comunista. O acervo do exemplar reproduzido do Manifesto ainda precisa de confirmação. Lei Interpretativa, Tarifa Alves Branco (dois cartões), Praieira e Lei de Terras permanecem em pesquisa.
+
+## Capítulo 23
+
+Foram conferidas visualmente as primeiras páginas do Homestead Act e da Proclamação de Emancipação. As legendas apontam as condições de acesso às terras federais e o alcance territorial da proclamação. Os seis demais cartões permanecem na fila de pesquisa.

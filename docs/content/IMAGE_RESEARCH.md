@@ -21,3 +21,7 @@ Os cartões que retomam capitanias ou a Paz de Augsburgo usam a mesma reproduç�
 ## Lote iconográfico do capítulo 10
 
 Oito cartões receberam imagens, com sete novas reproduções e o reaproveitamento do retrato de Filipe II no segundo cartão da União Ibérica. A vista de Itamaracá, de Frans Post, e a estampa da ofensiva em Olinda mostram lugares ligados à ocupação. A pintura de Almeida Júnior e o retrato de Nassau são posteriores aos fatos destacados nos cartões. O acervo da reprodução da Defenestração e a atribuição exata da gravura seguem em aberto.
+
+## Lote iconográfico do capítulo 11
+
+Sete novas reproduções foram conferidas visualmente e associadas aos oito cartões. Os dois cartões sobre Vestfália compartilham o documento de Osnabrück. A legenda do mandado de execução explica a diferença na contagem do ano. A pintura de Amador Bueno está identificada como uma interpretação de 1931. O acervo atual da gravura de D. João IV publicada em 1730 e do retrato de Fairfax segue em aberto.

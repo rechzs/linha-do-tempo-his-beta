@@ -15,3 +15,5 @@
 - Oito cartões do capítulo 10 receberam imagens e legendas com referências.
 
 - Capítulo 11 recebeu oito reescritas e vínculos com questões da UPF, UFPR e UEG.
+
+- Capítulo 11 recebeu ilustrações nos oito cartões, com sete arquivos novos.

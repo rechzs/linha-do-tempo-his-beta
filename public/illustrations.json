@@ -743,5 +743,221 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "5-1530-1580-montagem-da-colonizacao-portuguesa-marco-3-1": [
+    {
+      "path": "/media/27ab6672611f2f8f1423d5f862280014349ed1b80117895656648b6ed885b1ac.jpg",
+      "width": 960,
+      "height": 1302,
+      "alt": "Mapa da costa da América portuguesa com nomes das capitanias e linha de demarcação.",
+      "caption": "Mapa atribuído a Luís Teixeira, do século XVI, com capitanias da América portuguesa. A carta registra uma configuração posterior às concessões iniciais da década de 1530.",
+      "credit": "Luís Teixeira",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitanias.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Capitanias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Capitanias.jpg",
+      "portugueseTitle": "Capitanias no mapa de Luís Teixeira",
+      "productionDate": "Século XVI (datação discutida)",
+      "depictedDate": "Século XVI",
+      "representation": "Mapa histórico",
+      "holdingInstitution": null,
+      "relationship": "Mostra como um cartógrafo português representou a divisão administrativa colonial.",
+      "commonsPageId": 1265681,
+      "supportingSources": [
+        "https://www.scielo.br/j/anaismp/a/yqDLJyFkyhhRWGyVTwrVG4J/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1517-reforma-luterana-marco-3-2": [
+    {
+      "path": "/media/dbb97d5e24c816e9a2dd5e0c57728190919056699fdb281f1c738b52d0a72bca.jpg",
+      "width": 960,
+      "height": 1440,
+      "alt": "Folha de rosto em alemão com letras góticas e data de 1555.",
+      "caption": "Folha de rosto da edição impressa em Mainz em 1555 das decisões da Dieta de Augsburgo. O acordo regulamentou a coexistência entre católicos e luteranos no Sacro Império.",
+      "credit": "Franciscus Behem (impressor)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Druck_Augsburger_Reichsfrieden.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Druck_Augsburger_Reichsfrieden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Druck Augsburger Reichsfrieden.jpg",
+      "portugueseTitle": "Impressão das decisões da Dieta de Augsburgo",
+      "productionDate": "1555",
+      "depictedDate": "1555",
+      "representation": "Documento impresso",
+      "holdingInstitution": null,
+      "relationship": "Documenta um acordo confessional abordado no cartão.",
+      "commonsPageId": 533576,
+      "supportingSources": [
+        "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-religious-peace-of-augsburg-september-25-1555.pdf"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-3-1": [
+    {
+      "path": "/media/dbb97d5e24c816e9a2dd5e0c57728190919056699fdb281f1c738b52d0a72bca.jpg",
+      "width": 960,
+      "height": 1440,
+      "alt": "Folha de rosto em alemão com letras góticas e data de 1555.",
+      "caption": "Folha de rosto da edição impressa em Mainz em 1555 das decisões da Dieta de Augsburgo. O acordo regulamentou a coexistência entre católicos e luteranos no Sacro Império.",
+      "credit": "Franciscus Behem (impressor)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Druck_Augsburger_Reichsfrieden.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Druck_Augsburger_Reichsfrieden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Druck Augsburger Reichsfrieden.jpg",
+      "portugueseTitle": "Impressão das decisões da Dieta de Augsburgo",
+      "productionDate": "1555",
+      "depictedDate": "1555",
+      "representation": "Documento impresso",
+      "holdingInstitution": null,
+      "relationship": "Documenta um acordo confessional abordado no cartão.",
+      "commonsPageId": 533576,
+      "supportingSources": [
+        "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-religious-peace-of-augsburg-september-25-1555.pdf"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1545-1563-reforma-catolica-contrarreforma": [
+    {
+      "path": "/media/1b985009487bd2212d1b26d0f6b0707b2912b9124b8a05a79eeb47c65c19f189.jpg",
+      "width": 960,
+      "height": 791,
+      "alt": "Assembleia eclesiástica em semicírculo dentro de uma igreja.",
+      "caption": "A pintura representa uma sessão do Concílio de Trento (1545–1563).",
+      "credit": "Pintor não identificado; fotografia de Laurom",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Concilio_Trento_Museo_Buonconsiglio.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Concilio_Trento_Museo_Buonconsiglio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Concilio Trento Museo Buonconsiglio.jpg",
+      "portugueseTitle": "Concílio de Trento",
+      "productionDate": "Pintura sem data confirmada; fotografia de 2009",
+      "depictedDate": "1545–1563",
+      "representation": "Pintura histórica",
+      "holdingInstitution": "Castello del Buonconsiglio",
+      "relationship": "A pintura representa uma sessão do Concílio de Trento (1545–1563).",
+      "commonsPageId": 8465486,
+      "supportingSources": [
+        "https://www.buonconsiglio.it/il-concilio-di-trento/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1530-1580-montagem-da-colonizacao-portuguesa-marco-4-1": [
+    {
+      "path": "/media/830b2ed0f28f25e57e3c556af270d1db357cbd0606aab76b17474523cf3dd07b.jpg",
+      "width": 960,
+      "height": 728,
+      "alt": "Vista de Salvador e dos navios na baía.",
+      "caption": "Publicada em 1625 na Jornada dos Vassalos da Coroa de Portugal, a gravura mostra Salvador fortificada e portuária, décadas após a instalação do Governo-Geral.",
+      "credit": "Benedictus Mealius Lusitanus",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benedictus_Mealius_Lusitanus_Salvador_Bahia_1625.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Benedictus_Mealius_Lusitanus_Salvador_Bahia_1625.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Benedictus Mealius Lusitanus Salvador Bahia 1625.jpg",
+      "portugueseTitle": "Vista de Salvador em 1625",
+      "productionDate": "1625",
+      "depictedDate": "1625",
+      "representation": "Gravura histórica",
+      "holdingInstitution": null,
+      "relationship": "Publicada em 1625 na Jornada dos Vassalos da Coroa de Portugal, a gravura mostra Salvador fortificada e portuária, décadas após a instalação do Governo-Geral.",
+      "commonsPageId": 6006167,
+      "supportingSources": [
+        "https://historialuso.an.gov.br/glossario/index.php/verbetes-glossario/27-verbetes-inicados-em-r/512-regimento-do-governo-geral"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "15-revoltas-guerras-e-movimentos-do-brasil-quadro-de-diferenciacao-quadro-4": [
+    {
+      "path": "/media/5a03119d22b72657ba9c8fa7c2d6c4086580d49daa49b75f3917380a4c0f4875.jpg",
+      "width": 960,
+      "height": 876,
+      "alt": "Carta da baía de Guanabara com ilhas e povoações.",
+      "caption": "A carta de 1586 ajuda a localizar a área onde a presença francesa e as alianças indígenas se cruzaram nas décadas anteriores.",
+      "credit": "André Thevet",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gouffre_de_la_rivi%C3%A8re_de_Ganabara_ou_Janaire_-_(Andr%C3%A9_Thevet)_-_btv1b8596691j.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Gouffre_de_la_rivi%C3%A8re_de_Ganabara_ou_Janaire_-_%28Andr%C3%A9_Thevet%29_-_btv1b8596691j.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Gouffre de la rivière de Ganabara ou Janaire - (André Thevet) - btv1b8596691j.jpg",
+      "portugueseTitle": "Carta da Guanabara de André Thevet",
+      "productionDate": "1586",
+      "depictedDate": "1586",
+      "representation": "Mapa histórico",
+      "holdingInstitution": "Bibliothèque nationale de France",
+      "relationship": "A carta de 1586 ajuda a localizar a área onde a presença francesa e as alianças indígenas se cruzaram nas décadas anteriores.",
+      "commonsPageId": 120114425,
+      "supportingSources": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b8596691j"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1562-1598-guerras-de-religiao-na-franca": [
+    {
+      "path": "/media/6f4d63ceb1d18ae87500d7bcda867b0755047026cce258a9f98fa87f5efaa44d.jpg",
+      "width": 960,
+      "height": 582,
+      "alt": "Pintura de episódios do massacre nas ruas de Paris.",
+      "caption": "François Dubois reuniu episódios do massacre de 1572 numa única vista de Paris, pintada entre cerca de 1572 e 1584.",
+      "credit": "François Dubois",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Dubois_-_Le_massacre_de_la_Saint-Barth%C3%A9lemy_-_729_-DUBOIS_num4000_nr.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Fran%C3%A7ois_Dubois_-_Le_massacre_de_la_Saint-Barth%C3%A9lemy_-_729_-DUBOIS_num4000_nr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "François Dubois - Le massacre de la Saint-Barthélemy - 729 -DUBOIS num4000 nr.jpg",
+      "portugueseTitle": "Massacre da Noite de São Bartolomeu",
+      "productionDate": "c. 1572–1584",
+      "depictedDate": "1572",
+      "representation": "Pintura histórica",
+      "holdingInstitution": "Musée cantonal des Beaux-Arts de Lausanne",
+      "relationship": "François Dubois reuniu episódios do massacre de 1572 numa única vista de Paris, pintada entre cerca de 1572 e 1584.",
+      "commonsPageId": 187097268,
+      "supportingSources": [
+        "https://www.mcba.ch/collection/le-massacre-de-la-saint-barthelemy-vers-1572-1584/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1578-1640-uniao-iberica-e-expansao-colonial": [
+    {
+      "path": "/media/0e6074aa8190ac0d476ef5aca0808945aa9daa57dd80be0864224f99bc1b5fdc.jpg",
+      "width": 960,
+      "height": 1154,
+      "alt": "Filipe II de traje preto, gola branca e rosário.",
+      "caption": "O retrato de Sofonisba Anguissola antecede a sucessão de 1580, quando Filipe II de Espanha assumiu a Coroa portuguesa como Filipe I.",
+      "credit": "Sofonisba Anguissola",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felipe_II_por_Sofonisba_Anguissola,_1573.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Felipe_II_por_Sofonisba_Anguissola%2C_1573.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Felipe II por Sofonisba Anguissola, 1573.jpg",
+      "portugueseTitle": "Retrato de Filipe II de Espanha",
+      "productionDate": "c. 1573",
+      "depictedDate": "Século XVI",
+      "representation": "Retrato histórico",
+      "holdingInstitution": "Museo del Prado",
+      "relationship": "O retrato de Sofonisba Anguissola antecede a sucessão de 1580, quando Filipe II de Espanha assumiu a Coroa portuguesa como Filipe I.",
+      "commonsPageId": 53877262,
+      "supportingSources": [
+        "https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_10/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

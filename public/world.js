@@ -70,6 +70,10 @@ async function initialize() {
       if (catalog.has(id)) location.hash = id;
     });
     renderMap();
+    const quality = document.querySelector('#quality');
+    quality.disabled = false;
+    renderer.setQuality(quality.value);
+    quality.addEventListener('change', () => renderer.setQuality(quality.value));
     for (const [id, delta] of [['#zoom-out', -0.25], ['#zoom-in', 0.25]]) {
       const button = document.querySelector(id);
       button.disabled = false;

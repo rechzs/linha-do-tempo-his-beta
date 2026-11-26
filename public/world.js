@@ -291,3 +291,5 @@ initialize().catch(() => {
   document.querySelector('#experience').hidden = true;
   status.textContent = 'Não foi possível carregar os eventos.';
 });
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});

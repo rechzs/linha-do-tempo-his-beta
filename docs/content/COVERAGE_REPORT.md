@@ -8,3 +8,5 @@ Para atualizar os números e localizar os itens por ID:
 node db/content-inventory.mjs > /tmp/history-timeline-content-inventory.json
 npm run build
 ```
+
+Após as reescritas e as ilustrações do capítulo 8, o build registrou 40 cartões com reescrita e 43 com ilustração referenciada.

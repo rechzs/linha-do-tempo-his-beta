@@ -4,6 +4,10 @@ Partir das pessoas, lugares, documentos e artefatos centrais do cartão. Pesquis
 
 Abrir a ficha e a imagem. Conferir o assunto visível, a data do objeto, a data do evento e a relação entre ambos. Uma representação posterior pode ser adequada quando identificada na legenda. Registrar na fila resultados ambíguos, candidatos rejeitados e lacunas após pesquisa. Conferir dimensões, formato e digest do arquivo incorporado.
 
-## Candidato para o capítulo 8
+## Lote iconográfico do capítulo 8
 
-Para o cartão da primeira circum-navegação, o mapa-múndi oval de Battista Agnese, c. 1544, folha 14, registra a rota da viagem e é diretamente pertinente ao exercício da Fuvest. A ficha da Library of Congress distingue essa rota da ligação de Espanha ao Peru, que também aparece no mapa. A identificação da linha correta, a revisão dos direitos e a incorporação do arquivo ainda estão pendentes. [Ficha do atlas](https://www.loc.gov/resource/gmdatlases.98687206/?st=gallery) · [Guia da coleção](https://guides.loc.gov/luso-hispanic-world-in-maps/atlases)
+O manifesto reúne oito imagens conferidas visualmente. As folhas impressas de Copérnico, Lutero e Augsburgo documentam publicações do período. Os retratos representam a autoridade régia francesa e um reformador. A legenda de Worms identifica a pintura como uma interpretação de 1877. A datação precisa do mapa das capitanias segue em aberto.
+
+O mapa-múndi oval de Battista Agnese, c. 1544, mostra a circum-navegação e uma rota distinta via Panamá. A legenda aponta os dois trajetos e o registro editorial identifica esse exemplar como uma versão semelhante à da questão da Fuvest. [Ficha do atlas](https://www.loc.gov/item/98687206/) · [Reprodução da folha](https://commons.wikimedia.org/wiki/Special:Redirect/page/69221852)
+
+O acervo do exemplar impresso de Augsburgo usado na reprodução e o acervo do exemplar digitalizado do mapa das capitanias ainda precisam de confirmação. As duas lacunas estão visíveis no inventário.

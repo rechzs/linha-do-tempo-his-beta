@@ -73,3 +73,12 @@ Revisão textual parcial. A pesquisa de imagens e a conferência dos demais exer
 - **Revolução Industrial** — A explicação responde aos conceitos de cercamento, disciplina fabril e conflito trabalhista presentes no L2, frente 2. O ludismo é contextualizado como ação ligada às condições de trabalho, e a Carta do Povo fundamenta as demandas do cartismo. [Cercamentos, Parlamento britânico](https://www.parliament.uk/about/living-heritage/transformingsociety/towncountry/landscape/overview/enclosingland/) · [Carta do Povo](https://www.londonmuseum.org.uk/collections/v/object-480931/the-peoples-charter/)
 
 A conferência textual é parcial. A associação de imagens e o rastreamento questão por questão continuam pendentes.
+
+## Capítulo 15
+
+- **Independência dos EUA, Declaração, Paris e Constituição** — A revisão distingue a ruptura declarada em 1776, o reconhecimento de 1783 e a reorganização constitucional. O Livro 2 cobra direitos naturais e a justificativa revolucionária da Declaração. [Declaração, National Archives](https://www.archives.gov/founding-docs/declaration-transcript) · [Tratado de Paris](https://www.archives.gov/milestone-documents/treaty-of-paris) · [Constituição](https://www.archives.gov/founding-docs/constitution-transcript)
+- **Santo Ildefonso** — A comparação com Madri situa Sacramento, os Sete Povos e Santa Catarina. [Documentos cartográficos e tratados, FUNAG](https://funag.gov.br/biblioteca-nova/pdf/mostraPdf/41/1185/historia_do_brasil_nos_velhos_mapas_-_anexos)
+- **Túpac Amaru II** — L2, frente 1, exercício UECE 2019. A revisão associa as reivindicações à fiscalidade e ao trabalho colonial e inclui a liderança de Micaela Bastidas. [Charles F. Walker, pesquisa sobre a rebelião](https://www.jstor.org/stable/j.ctt6wpmhf)
+- **Revolução Francesa** — A cronologia distingue Assembleia Constituinte, Convenção, Diretório e Consulado. [Cronologia e acervo da Assembleia Nacional francesa](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise)
+
+A validação textual é parcial. A pesquisa iconográfica e o cruzamento exaustivo com as questões continuam pendentes.

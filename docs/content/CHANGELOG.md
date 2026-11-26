@@ -29,3 +29,5 @@
 - Capítulo 14 recebeu oito reescritas e referências sobre fronteiras, reformas e industrialização.
 
 - Capítulo 14 recebeu quatro reproduções associadas a cinco cartões.
+
+- Capítulo 15 recebeu oito reescritas e registro de fontes.

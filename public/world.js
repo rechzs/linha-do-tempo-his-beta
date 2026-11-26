@@ -83,6 +83,40 @@ async function initialize() {
     document.querySelector('#entry-title').textContent = entry.title;
     renderReading();
   }
+  const tour = document.querySelector('#map-tour');
+  const tourHint = document.querySelector('#map-tour-hint');
+  const tourEvents = [...pointLinks.keys()];
+  let timer;
+  function stopTour(label = 'Comparar estágios') {
+    clearTimeout(timer);
+    timer = undefined;
+    tour.textContent = label;
+  }
+
+  function showTourStep(index, first = false) {
+    const hash = '#' + encodeURIComponent(tourEvents[index]);
+    if (location.hash !== hash) {
+      if (first) history.pushState(null, '', hash);
+      else history.replaceState(null, '', hash);
+      render();
+    }
+    timer = setTimeout(() => {
+      if (index + 1 < tourEvents.length) showTourStep(index + 1);
+      else stopTour();
+    }, 5000);
+  }
+
+  tour.addEventListener('click', () => {
+    if (timer !== undefined) {
+      stopTour('Retomar comparação');
+      return;
+    }
+    const resume = tour.textContent === 'Retomar comparação';
+    const current = tourEvents.indexOf(selection.event.id);
+    tour.textContent = 'Pausar comparação';
+    showTourStep(resume && current >= 0 ? current : 0, true);
+  });
+
   picker.addEventListener('change', () => { location.hash = picker.value; });
   earlier.addEventListener('click', () => { if (selection.earlier) location.hash = selection.earlier.id; });
   later.addEventListener('click', () => { if (selection.later) location.hash = selection.later.id; });
@@ -102,7 +136,14 @@ async function initialize() {
       location.hash = hash;
     }
   });
-  window.addEventListener('hashchange', render);
+  window.addEventListener('hashchange', () => {
+    stopTour();
+    render();
+  });
+  window.addEventListener('pagehide', () => stopTour());
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden && timer !== undefined) stopTour('Retomar comparação');
+  });
   document.querySelector('#experience').hidden = false;
   render();
   status.hidden = true;
@@ -123,6 +164,7 @@ async function initialize() {
     });
     renderMap();
     map.tabIndex = 0;
+    tour.hidden = tourHint.hidden = tourEvents.length < 2;
     const panSteps = new Map([
       ['ArrowLeft', [-48, 0]], ['ArrowRight', [48, 0]],
       ['ArrowUp', [0, -48]], ['ArrowDown', [0, 48]],

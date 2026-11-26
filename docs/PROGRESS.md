@@ -43,3 +43,5 @@ Um clique no marcador dentro do canvas selecionou a Revolução Neolítica e exi
 O mapa agora ajusta sua largura à altura disponível, preservando 16:9. Em 1280 × 720 px, a borda inferior do mapa ficou 8 px acima da timeline fixa. Em 390 × 844 px, o mapa permaneceu com 358 px de largura e a página coube na janela sem rolagem horizontal. Build, typecheck e oito testes passaram.
 
 O mapa oferece controles independentes para a camada de intervenções históricas e para a animação da água. Desligar a corrente mantém os rios, os estágios e a qualidade escolhida. A preferência de movimento reduzido do sistema também interrompe a corrente. Os dois controles ainda precisam de conferência visual na revisão atual.
+
+No navegador desktop, o perfil Alta permaneceu selecionado ao desligar a animação da água e trocar do Neolítico para Mesopotâmia. Duas capturas da Mesopotâmia confirmaram que a camada de intervenções mostra ou oculta canais e construções, mantendo os rios e o marcador Ur e Uruk. O console não registrou erros no fluxo.

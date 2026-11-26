@@ -21,3 +21,5 @@
 - Capítulo 12 recebeu oito reescritas e registro de fontes.
 
 - Capítulo 12 recebeu ilustrações em seis cartões e candidatos documentados para os dois restantes.
+
+- Capítulo 13 recebeu oito reescritas e vínculos com exercícios sobre revoltas coloniais.

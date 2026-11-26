@@ -56,3 +56,12 @@ A revisão textual do capítulo é parcial. Restam a pesquisa de imagens, a conf
 - **Mineração** — A revisão separa as formas de arrecadação e registra a mudança de regimes ao longo do século XVIII. [Pesquisa sobre capitação](https://www.scielo.br/j/vh/a/fc3Z97CSkMHwbmp38SSxXBL/) · [Pesquisa sobre a derrama](https://www.scielo.br/j/topoi/a/jStrwgGFM6HjxTzS3jLB4dq/)
 
 Validação textual parcial. A pesquisa iconográfica e o cruzamento com os demais exercícios seguem em aberto.
+
+## Capítulo 13
+
+- **Palmares** — A revisão diferencia a tomada do Macaco e a morte de Zumbi e registra a continuidade da resistência após 1694. [Documenta Palmares, Unicamp](https://palmares.ifch.unicamp.br/mapas)
+- **Methuen** — O texto do acordo sustenta a preferência alfandegária relativa aos vinhos franceses. Conservou-se a mesma formulação nos dois cartões. [Tratado de Methuen](https://pt.wikisource.org/wiki/Tratado_de_Methuen)
+- **Emboabas, Mascates e Vila Rica** — L1, frente 1, questões 12 (UECE 2018), 14 (UEPG 2023) e 15 (UPE 2022). A revisão localiza as revoltas e distingue seus grupos sociais e motivações. A execução de Filipe dos Santos pode ser rastreada à sentença. [Emboabas](https://www.historia.uff.br/impressoesrebeldes/revolta/guerras-dos-emboabas/) · [Mascates](https://www.historia.uff.br/impressoesrebeldes/revolta/revolta-dos-mascates/) · [Sentença de 1720](https://www.historia.uff.br/impressoesrebeldes/documento/sentenca-condenando-a-morte-filipe-dos-santos-1720/)
+- **Utrecht** — A revisão distingue o acordo luso-francês sobre a fronteira norte do luso-espanhol sobre Sacramento. [Acervo da Biblioteca Nacional](https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/27648) · [Tratado de 1715](https://pt.wikisource.org/wiki/Tratado_de_Utrecht_%281715%29)
+
+Revisão textual parcial. A pesquisa de imagens e a conferência dos demais exercícios seguem em aberto.

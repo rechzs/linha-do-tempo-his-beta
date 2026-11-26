@@ -2120,5 +2120,59 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "7-1822-independencia-do-brasil": [
+    {
+      "path": "/media/8307ddb186232d084956c72b4044bfb4b0d237e1fec0c54cdc400db6815dd17e.jpg",
+      "width": 960,
+      "height": 513,
+      "alt": "Pintura com D. Pedro e cavaleiros de espada erguida, observados por um carreiro.",
+      "caption": "Pedro Américo pintou a cena do Ipiranga em 1888, 66 anos após a independência. A composição ajuda a estudar a memória do 7 de Setembro construída no fim do Império.",
+      "credit": "Pedro Américo",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Pedro Américo - Independência ou Morte - Google Art Project.jpg",
+      "portugueseTitle": "Independência ou Morte",
+      "productionDate": "1888",
+      "depictedDate": "7 de setembro de 1822",
+      "representation": "Representação artística posterior",
+      "holdingInstitution": "Museu Paulista da USP",
+      "relationship": "Pedro Américo pintou a cena do Ipiranga em 1888, 66 anos após a independência. A composição ajuda a estudar a memória do 7 de Setembro construída no fim do Império.",
+      "commonsPageId": 74128260,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/page/74128260"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1823-1824-constituinte-e-constituicao": [
+    {
+      "path": "/media/156428d0e86d335f852b9b64fca9ebc6ac1fb7373633035929e96d8d481eddf5.jpg",
+      "width": 632,
+      "height": 960,
+      "alt": "Capa verde com ornamentos dourados e armas imperiais.",
+      "caption": "Capa do exemplar da Constituição de 1824 conservado no Arquivo Nacional. A Carta outorgada organizou os quatro poderes do Império, entre eles o Poder Moderador.",
+      "credit": "Arquivo Nacional do Brasil (reprodução)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Constitui%C3%A7%C3%A3o_de_1824.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Constitui%C3%A7%C3%A3o_de_1824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Constituição de 1824.jpg",
+      "portugueseTitle": "Capa da Constituição do Império do Brasil",
+      "productionDate": "1824 (documento)",
+      "depictedDate": "1824",
+      "representation": "Documento histórico",
+      "holdingInstitution": "Arquivo Nacional, BR_RJANRIO_DK_C24",
+      "relationship": "Capa do exemplar da Constituição de 1824 conservado no Arquivo Nacional. A Carta outorgada organizou os quatro poderes do Império, entre eles o Poder Moderador.",
+      "commonsPageId": 63413042,
+      "supportingSources": [
+        "https://www2.camara.leg.br/legin/fed/consti/1824-1899/constituicao-35041-25-marco-1824-532540-publicacaooriginal-14770-pl.html"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

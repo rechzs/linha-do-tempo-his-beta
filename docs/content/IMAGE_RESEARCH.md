@@ -64,3 +64,7 @@ O arquivo indicado pela Biblioteca Digital da Câmara para Badajoz retornou HTML
 ## Capítulo 18
 
 A Carta de Abertura dos Portos foi conferida visualmente e associada ao cartão de 1808. A legenda identifica o destinatário e a exceção dos produtos sujeitos a monopólio. [Ficha da Biblioteca Nacional](https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/31633)
+
+## Capítulo 19
+
+A pintura de Pedro Américo foi conferida visualmente e associada à Independência do Brasil como obra de memória de 1888. A Constituição recebeu a reprodução CC0 da capa do exemplar custodiado pelo Arquivo Nacional. Os seis demais cartões seguem na fila iconográfica.

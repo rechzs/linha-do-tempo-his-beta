@@ -82,3 +82,11 @@ A conferência textual é parcial. A associação de imagens e o rastreamento qu
 - **Revolução Francesa** — A cronologia distingue Assembleia Constituinte, Convenção, Diretório e Consulado. [Cronologia e acervo da Assembleia Nacional francesa](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise)
 
 A validação textual é parcial. A pesquisa iconográfica e o cruzamento exaustivo com as questões continuam pendentes.
+
+## Capítulo 16
+
+- **Conjurações, Inconfidência e Tiradentes** — A revisão confronta as características que o Livro 2 usa para diferenciar os movimentos e situa a devassa como registro de investigação. A execução de Tiradentes e a construção republicana de sua memória são tratadas separadamente. [Autos de devassa](https://bibliotecadigital.mj.gov.br/handle/1/11363)
+- **Bastilha, Constituição, República e Luís XVI** — Foram distinguidas mobilização popular, monarquia constitucional, abolição da monarquia e execução. O texto de 1791 permite localizar as regras de cidadania ativa e os poderes do rei. [Assembleia Nacional francesa](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise) · [Constituição de 1791](https://www.elysee.fr/la-presidence/la-constitution-du-3-septembre-1791)
+- **Haiti** — A explicação separa independência em 1804 e reconhecimento francês condicionado em 1825. A definição de haitianismo foi cotejada com o Livro 2 e ligada ao uso político do medo nas sociedades escravistas. [Documentação sobre a indenização](https://www.diplomatie.gouv.fr/fr/IMG/pdf/rapport_haiti.pdf)
+
+A conferência textual é parcial. Restam a revisão questão por questão e o lote iconográfico do capítulo.

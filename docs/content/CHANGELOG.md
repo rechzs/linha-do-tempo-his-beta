@@ -33,3 +33,5 @@
 - Capítulo 15 recebeu oito reescritas e registro de fontes.
 
 - Capítulo 15 recebeu cinco reproduções associadas a seis cartões.
+
+- Capítulo 16 recebeu oito reescritas sobre as revoluções Francesa e Haitiana e as conjurações coloniais.

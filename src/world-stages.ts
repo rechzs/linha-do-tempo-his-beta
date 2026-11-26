@@ -127,9 +127,11 @@ export const regions: readonly WorldRegion[] = [region, {
   },
 }];
 
-export function regionForWorldFragment(fragment: string) {
+export function regionForWorldFragment(fragment: string, fallbackRegionId?: string) {
   return regions.find(candidate => candidate.fragment === fragment
-    || candidate.points.some(point => point.id === fragment)) ?? region;
+    || candidate.points.some(point => point.id === fragment))
+    ?? regions.find(candidate => candidate.id === fallbackRegionId)
+    ?? region;
 }
 
 export function eventForWorldFragment(fragment: string, activeRegion = regionForWorldFragment(fragment)) {

@@ -28,12 +28,21 @@ async function initialize() {
   const yearForm = document.querySelector('#year-jump');
   const yearInput = document.querySelector('#year');
   yearInput.addEventListener('input', () => yearInput.setCustomValidity(''));
-  const region = regionForWorldFragment(location.hash.slice(1));
+  const region = regionForWorldFragment(location.hash.slice(1), new URLSearchParams(location.search).get('regiao'));
+
+  function preserveRegion() {
+    const url = new URL(location.href);
+    const inferred = regionForWorldFragment(url.hash.slice(1));
+    if (inferred === region) url.searchParams.delete('regiao');
+    else url.searchParams.set('regiao', region.id);
+    if (url.href !== location.href) history.replaceState(history.state, '', url);
+  }
   document.querySelector('#map-title').textContent = region.title;
   const regionLinks = document.querySelector('#map-regions');
   for (const candidate of regions) {
     const link = make('a', candidate.label);
     const url = new URL(location.href);
+    url.searchParams.delete('regiao');
     url.hash = candidate.fragment;
     link.href = url.href;
     if (candidate === region) link.setAttribute('aria-current', 'location');
@@ -93,6 +102,7 @@ async function initialize() {
     document.querySelector('#classic').href = '/#' + encodeURIComponent(entry.id);
     document.querySelector('#entry-title').textContent = entry.title;
     renderReading();
+    preserveRegion();
   }
   const tour = document.querySelector('#map-tour');
   const tourHint = document.querySelector('#map-tour-hint');
@@ -150,9 +160,9 @@ async function initialize() {
   window.addEventListener('hashchange', () => {
     stopTour();
     const fragment = location.hash.slice(1);
-    const targetRegion = regionForWorldFragment(fragment);
-    if (targetRegion !== region && (targetRegion.fragment === fragment
-      || targetRegion.points.some(point => point.id === fragment))) {
+    const requestedRegion = new URLSearchParams(location.search).get('regiao');
+    const targetRegion = regionForWorldFragment(fragment, requestedRegion ?? region.id);
+    if (targetRegion !== region) {
       location.reload();
       return;
     }

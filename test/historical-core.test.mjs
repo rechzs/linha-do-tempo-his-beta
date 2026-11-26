@@ -53,6 +53,9 @@ test('the Nile map resolves from its region link and the existing Egypt event', 
   assert.equal(nile.id, 'vale-do-nilo');
   assert.equal(eventForWorldFragment(nile.fragment), nile.entryEventId);
   assert.equal(regionForWorldFragment(nile.entryEventId), nile);
+  assert.equal(regionForWorldFragment(events[0].id, nile.id), nile);
+  assert.equal(regionForWorldFragment(nile.entryEventId, 'crescente-fertil'), nile);
+  assert.equal(regionForWorldFragment(events[0].id, 'inexistente').id, 'crescente-fertil');
   assert.equal(resolveWorldStage(nile.entryEventId), nile.points[0]);
   assert.ok(regions.flatMap(region => region.points).every(point => catalog.has(point.id)));
 });

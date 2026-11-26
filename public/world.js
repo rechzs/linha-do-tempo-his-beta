@@ -1,54 +1,55 @@
+import { createHistoricalCatalog } from './historical-core.js';
 import { drawBody, loadHistory, make } from './historical-content.js';
 
 const status = document.querySelector('#status');
 
 async function initialize() {
   const events = await loadHistory();
-  const positions = new Map(events.map((event, index) => [event.id, index]));
+  const catalog = createHistoricalCatalog(events);
   const picker = document.querySelector('#event');
   const earlier = document.querySelector('#earlier');
   const later = document.querySelector('#later');
   const chapters = document.querySelector('#chapters');
-  const chapterLinks = [];
-  for (const [index, event] of events.entries()) {
-    if (index % 8 === 0) {
-      const link = make('a', 'Capítulo ' + (chapterLinks.length + 1));
-      link.href = '#' + encodeURIComponent(event.id);
-      chapters.append(link);
-      chapterLinks.push(link);
-    }
+  const chapterLinks = catalog.chapters.map((chapter, index) => {
+    const link = make('a', chapter.label);
+    link.setAttribute('aria-label', 'Capítulo ' + (index + 1) + ' · ' + chapter.label);
+    link.href = '#' + encodeURIComponent(chapter.id);
+    chapters.append(link);
+    return link;
+  });
+  for (const event of events) {
     const option = make('option', event.title);
     option.value = event.id;
     picker.append(option);
   }
 
-  let position;
+  let selection;
   let renderer;
   const mapStatus = document.querySelector('#map-status');
   function renderMap() {
     if (!renderer) return;
-    mapStatus.textContent = renderer.select(events[position].id)
+    mapStatus.textContent = renderer.select(selection.event.id)
       ?? 'Este evento ainda não tem representação neste mapa.';
   }
   function render() {
-    position = positions.get(location.hash.slice(1)) ?? 0;
-    const entry = events[position];
-    if (!entry) throw new Error('Catálogo vazio.');
+    selection = catalog.resolve(location.hash.slice(1));
+    if (!selection) throw new Error('Catálogo vazio.');
+    const entry = selection.event;
     picker.value = entry.id;
     renderMap();
     for (const [index, link] of chapterLinks.entries()) {
-      if (index === Math.floor(position / 8)) link.setAttribute('aria-current', 'step');
+      if (index === selection.chapterIndex) link.setAttribute('aria-current', 'step');
       else link.removeAttribute('aria-current');
     }
-    earlier.disabled = position === 0;
-    later.disabled = position === events.length - 1;
+    earlier.disabled = !selection.earlier;
+    later.disabled = !selection.later;
     document.querySelector('#classic').href = '/#' + encodeURIComponent(entry.id);
     document.querySelector('#entry-title').textContent = entry.title;
     document.querySelector('#editorial').replaceChildren(drawBody(entry));
   }
   picker.addEventListener('change', () => { location.hash = picker.value; });
-  earlier.addEventListener('click', () => { location.hash = events[position - 1].id; });
-  later.addEventListener('click', () => { location.hash = events[position + 1].id; });
+  earlier.addEventListener('click', () => { if (selection.earlier) location.hash = selection.earlier.id; });
+  later.addEventListener('click', () => { if (selection.later) location.hash = selection.later.id; });
   window.addEventListener('hashchange', render);
   render();
   document.querySelector('#experience').hidden = false;
@@ -66,7 +67,7 @@ async function initialize() {
       }),
     ]);
     renderer = mountWorld(window.Phaser, document.querySelector('#world-map'), id => {
-      if (positions.has(id)) location.hash = id;
+      if (catalog.has(id)) location.hash = id;
     });
     renderMap();
     for (const [id, delta] of [['#zoom-out', -0.25], ['#zoom-in', 0.25]]) {

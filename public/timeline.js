@@ -1,3 +1,4 @@
+import { createHistoricalCatalog } from './historical-core.js';
 import { drawBody, loadHistory, make } from './historical-content.js';
 import { startGame } from './campaign.js';
 
@@ -20,20 +21,8 @@ const marks = [
 async function initialize() {
   const dated = await loadHistory();
   for (const entry of dated) entry.markIndex = marks.findIndex(([pattern]) => pattern.test(entry.title));
-  const chapterSize = 8;
-  const displayYear = year => {
-    const magnitude = Math.abs(year);
-    const label = magnitude >= 1000000 ? (magnitude / 1000000).toLocaleString('pt-BR') + ' mi'
-      : magnitude.toLocaleString('pt-BR');
-    return label + (year < 0 ? ' a.C.' : '');
-  };
-  const campaign = [];
-  for (let start = 0; start < dated.length; start += chapterSize) {
-    const events = dated.slice(start, start + chapterSize);
-    const first = displayYear(events[0].date.year);
-    const last = displayYear(events.at(-1).date.year);
-    campaign.push({ events, label: first === last ? first : first + ' → ' + last });
-  }
+  const catalog = createHistoricalCatalog(dated);
+  const campaign = catalog.chapters;
   const challenge = document.querySelector('#challenge');
   const options = document.querySelector('#challenge-options');
   const feedback = document.querySelector('#challenge-feedback');
@@ -131,10 +120,10 @@ async function initialize() {
   });
 
   function drawRail(id) {
-    const requested = campaign.findIndex(chapter => chapter.events.some(entry => entry.id === id));
-    chapterIndex = Math.max(0, requested);
+    const selected = catalog.resolve(id);
+    chapterIndex = selected?.chapterIndex ?? 0;
     steps = campaign[chapterIndex]?.events ?? [];
-    active = Math.max(0, steps.findIndex(entry => entry.id === id));
+    active = selected?.chapterOffset ?? 0;
     const scope = steps.map(entry => entry.id).join('|');
     if (scope !== roundScope) {
       roundScope = scope;

@@ -107,6 +107,7 @@ await Promise.all([
   addRoute('/world-renderer.js', './public/world-renderer.js', 'text/javascript; charset=utf-8'),
   addRoute('/world.css', './public/world.css', 'text/css; charset=utf-8'),
   addRoute('/world.js', './public/world.js', 'text/javascript; charset=utf-8'),
+  addRoute('/historical-core.js', './dist/historical-core.js', 'text/javascript; charset=utf-8'),
   addRoute('/historical-content.js', './public/historical-content.js', 'text/javascript; charset=utf-8'),
   addRoute('/catalog-events.js', './public/catalog-events.js', 'text/javascript; charset=utf-8'),
   addRoute('/explanations.json', './public/explanations.json', 'application/json; charset=utf-8'),

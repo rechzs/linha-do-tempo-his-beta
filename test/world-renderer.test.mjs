@@ -83,3 +83,15 @@ test('a scene creation failure rejects readiness and allows cleanup exactly once
   assert.equal(motionCleanup.mock.callCount(), 1);
   assert.equal(pageCleanup.mock.callCount(), 1);
 });
+
+test('zoom keeps the same world coordinate under stationary and moving anchors', async () => {
+  const { anchoredScrollDelta } = await import('../dist/world-renderer.js');
+  const center = 480;
+  const scroll = 53;
+  for (const [from, to, before, after] of [[650, 650, 1.5, 2], [210, 240, 2, 3], [410, 530, 3, 3]]) {
+    const worldBefore = scroll + center + (from - center) / before;
+    const newScroll = scroll + anchoredScrollDelta(from, to, center, before, after);
+    const worldAfter = newScroll + center + (to - center) / after;
+    assert.ok(Math.abs(worldBefore - worldAfter) < 1e-9);
+  }
+});

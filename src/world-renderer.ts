@@ -5,6 +5,10 @@ import type { WorldLandscape, WorldRegion } from './world-stages.js';
 const transitionDuration = 280;
 const profiles: Readonly<Record<string, number>> & { low: number; medium: number; high: number; ultra: number } = { low: 0, medium: 3, high: 7, ultra: 12 };
 
+export function anchoredScrollDelta(from: number, to: number, center: number, before: number, after: number) {
+  return (from - center) / before - (to - center) / after;
+}
+
 export function currentDensity(quality: string, webgl: boolean, reducedMotion: boolean) {
   if (reducedMotion) return 0;
   if (quality === 'auto') return webgl ? profiles.high : profiles.medium;
@@ -270,8 +274,8 @@ export function mountWorld(
           function zoomAround(value: number, fromX: number, fromY: number, toX: number, toY: number) {
             const previousZoom = mainCamera.zoom;
             setZoom(value);
-            mainCamera.scrollX += (fromX - width / 2) / previousZoom - (toX - width / 2) / mainCamera.zoom;
-            mainCamera.scrollY += (fromY - height / 2) / previousZoom - (toY - height / 2) / mainCamera.zoom;
+            mainCamera.scrollX += anchoredScrollDelta(fromX, toX, width / 2, previousZoom, mainCamera.zoom);
+            mainCamera.scrollY += anchoredScrollDelta(fromY, toY, height / 2, previousZoom, mainCamera.zoom);
           }
           this.input.on('wheel', (pointer: PhaserTypes.Input.Pointer, _objects: unknown[], _x: number, dy: number) => {
             if (!dy) return;

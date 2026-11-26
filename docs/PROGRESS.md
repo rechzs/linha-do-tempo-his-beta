@@ -45,3 +45,5 @@ O mapa agora ajusta sua largura à altura disponível, preservando 16:9. Em 1280
 O mapa oferece controles independentes para a camada de intervenções históricas e para a animação da água. Desligar a corrente mantém os rios, os estágios e a qualidade escolhida. A preferência de movimento reduzido do sistema também interrompe a corrente. Os dois controles ainda precisam de conferência visual na revisão atual.
 
 No navegador desktop, o perfil Alta permaneceu selecionado ao desligar a animação da água e trocar do Neolítico para Mesopotâmia. Duas capturas da Mesopotâmia confirmaram que a camada de intervenções mostra ou oculta canais e construções, mantendo os rios e o marcador Ur e Uruk. O console não registrou erros no fluxo.
+
+Após recarregar o Mundo Histórico no navegador desktop, o perfil Médio e os controles de água e intervenções desligados foram restaurados. Com a água estática, o mapa aceitou zoom pelo teclado e as capturas antes e depois das setas diferiram com o foco mantido na região do mapa. O console permaneceu sem erros.

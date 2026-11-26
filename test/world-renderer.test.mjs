@@ -38,3 +38,48 @@ test('atmospheric motion requires a high effect budget', async () => {
   assert.equal(showsAtmosphere(currentDensity('ultra', false, false)), false);
   assert.equal(showsAtmosphere(currentDensity('auto', true, true)), false);
 });
+
+test('a scene creation failure rejects readiness and allows cleanup exactly once', async t => {
+  const { mountWorld } = await import('../dist/world-renderer.js');
+  const { region } = await import('../dist/world-stages.js');
+  const { landscape } = await region.loadLandscape();
+  const motion = new EventTarget();
+  const page = new EventTarget();
+  const motionCleanup = t.mock.method(motion, 'removeEventListener');
+  const pageCleanup = t.mock.method(page, 'removeEventListener');
+  Object.defineProperties(globalThis, {
+    matchMedia: { configurable: true, value: () => motion },
+    document: { configurable: true, value: page },
+  });
+  t.after(() => {
+    delete globalThis.matchMedia;
+    delete globalThis.document;
+  });
+
+  const failure = new Error('Graphics unavailable');
+  let destroyCalls = 0;
+  let wakeCalls = 0;
+  class Game {
+    isRunning = true;
+    loop = { wake() { wakeCalls++; } };
+    constructor(config) {
+      queueMicrotask(() => config.scene.create.call({
+        add: { graphics() { throw failure; } },
+      }));
+    }
+    destroy(removeCanvas) {
+      assert.equal(removeCanvas, true);
+      destroyCalls++;
+    }
+  }
+
+  const renderer = mountWorld({ Game, Scale: {} }, {}, region.points, landscape, () => {});
+  await assert.rejects(renderer.ready, error => error === failure);
+  renderer.destroy();
+  renderer.destroy();
+  renderer.resume();
+  assert.equal(destroyCalls, 1);
+  assert.equal(wakeCalls, 1);
+  assert.equal(motionCleanup.mock.callCount(), 1);
+  assert.equal(pageCleanup.mock.callCount(), 1);
+});

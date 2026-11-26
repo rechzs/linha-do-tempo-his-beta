@@ -134,6 +134,12 @@ export function regionForWorldFragment(fragment: string, fallbackRegionId?: stri
     ?? region;
 }
 
+export function regionContextForHistory(fragment: string, activeRegion: WorldRegion) {
+  const regionIsExplicit = !fragment || fragment === activeRegion.fragment
+    || activeRegion.points.some(point => point.id === fragment);
+  return regionIsExplicit ? undefined : activeRegion.id;
+}
+
 export function eventForWorldFragment(fragment: string, activeRegion = regionForWorldFragment(fragment)) {
   return !fragment || fragment === activeRegion.fragment ? activeRegion.entryEventId : fragment;
 }

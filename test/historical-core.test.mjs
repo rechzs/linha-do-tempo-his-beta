@@ -59,3 +59,14 @@ test('the Nile map resolves from its region link and the existing Egypt event', 
   assert.equal(resolveWorldStage(nile.entryEventId), nile.points[0]);
   assert.ok(regions.flatMap(region => region.points).every(point => catalog.has(point.id)));
 });
+
+test('history entries for unmapped events retain either region independently', async () => {
+  const { regions, regionContextForHistory, regionForWorldFragment } = await import('../dist/world-stages.js');
+  const unmapped = events[0].id;
+  for (const region of regions) {
+    const context = regionContextForHistory(unmapped, region);
+    assert.equal(context, region.id);
+    assert.equal(regionForWorldFragment(unmapped, context), region);
+    assert.equal(regionContextForHistory(region.entryEventId, region), undefined);
+  }
+});

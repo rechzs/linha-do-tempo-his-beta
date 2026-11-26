@@ -1,4 +1,4 @@
-import { eventForWorldFragment, regionForWorldFragment, regions } from './world-stages.js';
+import { eventForWorldFragment, regionContextForHistory, regionForWorldFragment, regions } from './world-stages.js';
 import { createHistoricalCatalog } from './historical-core.js';
 import { drawBody, loadHistory, make } from './historical-content.js';
 
@@ -32,9 +32,9 @@ async function initialize() {
 
   function preserveRegion() {
     const url = new URL(location.href);
-    const inferred = regionForWorldFragment(url.hash.slice(1));
-    if (inferred === region) url.searchParams.delete('regiao');
-    else url.searchParams.set('regiao', region.id);
+    const context = regionContextForHistory(url.hash.slice(1), region);
+    if (context) url.searchParams.set('regiao', context);
+    else url.searchParams.delete('regiao');
     if (url.href !== location.href) history.replaceState(history.state, '', url);
   }
   document.querySelector('#map-title').textContent = region.title;

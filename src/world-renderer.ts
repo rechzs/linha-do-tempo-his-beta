@@ -56,14 +56,14 @@ function drawLandscape(
 export function mountWorld(
   Phaser: typeof PhaserTypes,
   parent: HTMLElement,
-  mapRegion: WorldRegion,
+  stages: WorldRegion['points'],
+  landscape: WorldLandscape,
   onSelect: (id: string) => void,
   options: {
     canvas?: boolean;
     reportFrames?: (measurement: { fps: number; p95: number; webgl: boolean; quality: string }) => void;
   } = {},
 ) {
-  const { points: stages, landscape } = mapRegion;
   const { width, height, background, plains, rivers } = landscape;
   const { reportFrames } = options;
   const samples: number[] = [];

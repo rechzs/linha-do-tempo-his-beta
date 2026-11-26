@@ -65,19 +65,6 @@ export interface WorldLandscape {
   readonly rivers: readonly (readonly Point[])[];
 }
 
-const riverCourse = [[310, 0], [393, 142], [487, 185], [587, 351], [735, 540]] as const;
-const landscape: WorldLandscape = {
-  width: 960, height: 540, background: 0x445037,
-  plains: { color: 0x8d744a, border: [[560, 0], [960, 0], [960, 540], [120, 540], [420, 321]] },
-  hills: [
-    { x: 96, y: 88, size: 61 }, { x: 181, y: 68, size: 68 },
-    { x: 258, y: 86, size: 50 }, { x: 810, y: 91, size: 77 },
-    { x: 883, y: 115, size: 60 }, { x: 920, y: 74, size: 46 },
-  ],
-  groves: [[94, 171], [201, 118], [112, 301], [367, 284], [441, 399], [808, 278]],
-  rivers: [riverCourse, riverCourse.map(([x, y]) => [x + 122, y])],
-};
-
 export interface WorldRegion {
   readonly id: string;
   readonly fragment: string;
@@ -85,7 +72,7 @@ export interface WorldRegion {
   readonly title: string;
   readonly entryEventId: string;
   readonly points: readonly WorldStage[];
-  readonly landscape: WorldLandscape;
+  readonly loadLandscape: () => Promise<{ landscape: WorldLandscape }>;
 }
 
 export const region: WorldRegion = {
@@ -95,7 +82,7 @@ export const region: WorldRegion = {
   fragment: 'regiao/crescente-fertil',
   entryEventId: stages[0]?.id ?? '',
   points: stages,
-  landscape,
+  loadLandscape: () => import('./fertile-crescent-landscape.js'),
 };
 
 const egyptStage: WorldStage = {
@@ -117,14 +104,7 @@ export const regions: readonly WorldRegion[] = [region, {
   title: 'Rio Nilo',
   entryEventId: egyptStage.id,
   points: [egyptStage],
-  landscape: {
-    width: 960, height: 540, background: 0xa68658,
-    plains: { color: 0x687b50, border: [[422, 0], [555, 0], [513, 161], [474, 253],
-      [553, 540], [460, 540], [384, 262], [415, 163]] },
-    hills: [{ x: 222, y: 169, size: 68 }, { x: 737, y: 373, size: 78 }],
-    groves: [[452, 103], [452, 228], [505, 437]],
-    rivers: [[[483, 540], [448, 394], [428, 255], [469, 145], [494, 0]]],
-  },
+  loadLandscape: () => import('./nile-landscape.js'),
 }];
 
 export function regionForWorldFragment(fragment: string, fallbackRegionId?: string) {

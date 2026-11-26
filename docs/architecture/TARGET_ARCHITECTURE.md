@@ -9,3 +9,5 @@ A cena Phaser mantém uma base de terreno e água e alterna a visibilidade das c
 O renderizador recebe um WorldRegion com dimensões, pontos e geometria da paisagem. Relevo, bosques e cursos de água do Crescente Fértil estão no registro de estágios. A cena converte essa geometria em textura estática e usa os mesmos cursos para animar as correntes. Uma nova região pode descrever um cenário diferente com o mesmo contrato. A seleção e a troca de múltiplas regiões na interface continuam pendentes.
 
 A segunda região é o Vale do Nilo. Os links de região e os IDs de eventos mapeados determinam o cenário. Ao selecionar um evento sem cenário próprio, a rota mantém a paisagem em uso e inclui o parâmetro regiao quando necessário para restaurá-la ao recarregar. A troca de uma região por outra reinicializa o renderizador.
+
+Cada região registra um carregador de geometria por importação dinâmica. O servidor entrega os módulos de paisagem em rotas próprias. A rota imersiva pede a paisagem ativa junto ao renderizador. O teste abre os dois módulos compilados, verifica os limites dos marcadores e confirma que os cursos d'água são distintos.

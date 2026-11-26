@@ -104,6 +104,8 @@ await Promise.all([
   addRoute('/', './public/index.html', 'text/html; charset=utf-8'),
   addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
   addRoute('/world', './public/world.html', 'text/html; charset=utf-8'),
+  addRoute('/fertile-crescent-landscape.js', './dist/fertile-crescent-landscape.js', 'text/javascript; charset=utf-8'),
+  addRoute('/nile-landscape.js', './dist/nile-landscape.js', 'text/javascript; charset=utf-8'),
   addRoute('/world-stages.js', './dist/world-stages.js', 'text/javascript; charset=utf-8'),
   addRoute('/world-renderer.js', './dist/world-renderer.js', 'text/javascript; charset=utf-8'),
   addRoute('/world.css', './public/world.css', 'text/css; charset=utf-8'),

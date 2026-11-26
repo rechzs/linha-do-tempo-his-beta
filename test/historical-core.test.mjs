@@ -70,3 +70,14 @@ test('history entries for unmapped events retain either region independently', a
     assert.equal(regionContextForHistory(region.entryEventId, region), undefined);
   }
 });
+
+test('region loaders provide their own geometry with bounds for their markers', async () => {
+  const { regions } = await import('../dist/world-stages.js');
+  const landscapes = await Promise.all(regions.map(async region => {
+    const { landscape } = await region.loadLandscape();
+    assert.ok(region.points.every(({ x, y }) => x >= 0 && y >= 0 && x < landscape.width && y < landscape.height));
+    assert.ok(landscape.rivers.every(course => course.length > 1));
+    return landscape;
+  }));
+  assert.notDeepEqual(landscapes[0].rivers, landscapes[1].rivers);
+});

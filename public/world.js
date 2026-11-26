@@ -177,8 +177,9 @@ async function initialize() {
   status.hidden = true;
 
   try {
-    const [{ mountWorld }] = await Promise.all([
+    const [{ mountWorld }, { landscape }] = await Promise.all([
       import('./world-renderer.js'),
+      region.loadLandscape(),
       new Promise((resolve, reject) => {
         const script = make('script');
         script.src = '/phaser.js';
@@ -196,7 +197,7 @@ async function initialize() {
         performanceLabel.textContent = `${webgl ? 'WebGL' : 'Canvas'} · ${quality} · ${fps.toFixed(1)} FPS médios · P95 ${p95.toFixed(1)} ms`;
       }
       : undefined;
-    renderer = mountWorld(window.Phaser, map, region, id => {
+    renderer = mountWorld(window.Phaser, map, region.points, landscape, id => {
       if (catalog.has(id)) location.hash = id;
     }, { reportFrames, canvas: diagnostic && params.get('renderizador') === 'canvas' });
     renderMap();

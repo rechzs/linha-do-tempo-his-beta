@@ -5,3 +5,5 @@
 - O inventário passou a listar cada cartão e cada seção sem cartão, a presença de reescrita, as imagens catalogadas e seus campos faltantes. A documentação de revisão foi iniciada em `docs/content`.
 - Capítulo 8 recebeu oito reescritas, referências por tema e três vínculos explícitos com exercícios do Livro 1.
 - Capítulo 8 recebeu oito imagens históricas com legendas, procedência, licenças e vínculos documentados.
+
+- Capítulo 9 recebeu oito reescritas e um registro de fontes e exercícios.

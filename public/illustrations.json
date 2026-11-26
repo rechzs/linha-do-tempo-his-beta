@@ -2093,5 +2093,32 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "7-1808-1821-governo-joanino-no-brasil-marco-2-1": [
+    {
+      "path": "/media/2b53232ff09d75bd3cd235b98ec3919f539b45174a0318c7e3242647552c93c7.jpg",
+      "width": 960,
+      "height": 507,
+      "alt": "Carta manuscrita em português com assinatura do príncipe regente, carimbos e anotações.",
+      "caption": "Carta régia de 28 de janeiro de 1808, dirigida ao conde da Ponte. D. João autorizou o comércio direto com nações amigas e ressalvou produtos reservados ao monopólio régio.",
+      "credit": "Chancelaria do príncipe regente D. João; reprodução da Biblioteca Nacional",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abertura_dos_portos.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Abertura_dos_portos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Carta de Abertura dos Portos, 1808",
+      "portugueseTitle": "Carta de Abertura dos Portos",
+      "productionDate": "28 de janeiro de 1808",
+      "depictedDate": "1808",
+      "representation": "Documento manuscrito",
+      "holdingInstitution": "Fundação Biblioteca Nacional",
+      "relationship": "Documento que formaliza a medida descrita no cartão.",
+      "commonsPageId": 2765170,
+      "supportingSources": [
+        "https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/31633"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

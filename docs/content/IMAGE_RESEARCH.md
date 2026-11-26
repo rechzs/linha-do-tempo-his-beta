@@ -60,3 +60,7 @@ Quatro novas reproduções foram conferidas visualmente. Para a Constituição f
 A Era Napoleônica recebeu a folha de rosto do Código Civil de 1804. O cartão da proclamação haitiana reaproveita o exemplar de 1804 já associado à Revolução Haitiana.
 
 O arquivo indicado pela Biblioteca Digital da Câmara para Badajoz retornou HTML ao tentar baixar o PDF. A ficha do tratado está localizada e a reprodução continua pendente. A imagem da chegada da corte localizada no Commons remete a uma rede social e requer confirmação da procedência e dos direitos da obra original. Os demais cartões do capítulo ainda aguardam pesquisa iconográfica.
+
+## Capítulo 18
+
+A Carta de Abertura dos Portos foi conferida visualmente e associada ao cartão de 1808. A legenda identifica o destinatário e a exceção dos produtos sujeitos a monopólio. [Ficha da Biblioteca Nacional](https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/31633)

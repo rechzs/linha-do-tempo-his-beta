@@ -17,3 +17,7 @@ O acervo do exemplar impresso de Augsburgo usado na reprodução e o acervo do e
 Cinco novas reproduções foram examinadas e associadas aos cartões de Trento, Governo-Geral, Tamoios, Guerras de Religião e União Ibérica. As legendas explicitam que a gravura de Salvador registra a sede do Governo-Geral em 1625, e que a carta da Guanabara ajuda a localizar o conflito das décadas anteriores. A autoria e a datação da pintura de Trento e o acervo do exemplar digitalizado da gravura de Salvador permanecem em aberto.
 
 Os cartões que retomam capitanias ou a Paz de Augsburgo usam a mesma reprodução já cadastrada para cada assunto. O arquivo é compartilhado entre os cartões.
+
+## Lote iconográfico do capítulo 10
+
+Oito cartões receberam imagens, com sete novas reproduções e o reaproveitamento do retrato de Filipe II no segundo cartão da União Ibérica. A vista de Itamaracá, de Frans Post, e a estampa da ofensiva em Olinda mostram lugares ligados à ocupação. A pintura de Almeida Júnior e o retrato de Nassau são posteriores aos fatos destacados nos cartões. O acervo da reprodução da Defenestração e a atribuição exata da gravura seguem em aberto.

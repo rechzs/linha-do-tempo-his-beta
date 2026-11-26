@@ -11,3 +11,5 @@
 - Capítulo 9 recebeu ilustrações nos oito cartões, com cinco novas reproduções.
 
 - Capítulo 10 recebeu oito reescritas e vínculos com exercícios sobre a ocupação neerlandesa.
+
+- Oito cartões do capítulo 10 receberam imagens e legendas com referências.

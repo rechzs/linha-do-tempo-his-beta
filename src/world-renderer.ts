@@ -78,6 +78,11 @@ export function mountWorld(
   let transitionElapsed = transitionDuration;
   let layerTransition: { layer: PhaserTypes.GameObjects.Graphics; from: number; to: number }[] = [];
   let landscapeDetail: PhaserTypes.GameObjects.Graphics | undefined;
+  let cameraFlight: {
+    elapsed: number;
+    fromX: number; fromY: number; fromZoom: number;
+    toX: number; toY: number; toZoom: number;
+  } | undefined;
   let camera: PhaserTypes.Cameras.Scene2D.Camera | undefined;
   let layers: readonly (readonly [(typeof stages)[number], PhaserTypes.GameObjects.Graphics])[] = [];
   let quality = 'auto';
@@ -126,12 +131,20 @@ export function mountWorld(
     if (!camera) return;
     transitionLayers(animate);
     selectionRing?.clear();
-    camera.panEffect.reset();
+    cameraFlight = undefined;
     if (selected) {
       selectionRing?.lineStyle(3, 0xffdb83).strokeCircle(selected.x, selected.y, 18);
-      if (camera.zoom < 1.4) setZoom(1.4);
-      if (motionIsReduced()) camera.centerOn(selected.x, selected.y);
-      else camera.pan(selected.x, selected.y, 380, 'Sine.easeInOut', true);
+      const targetZoom = Math.max(camera.zoom, 1.4);
+      if (!animate || motionIsReduced()) {
+        setZoom(targetZoom);
+        camera.centerOn(selected.x, selected.y);
+      } else {
+        cameraFlight = {
+          elapsed: 0,
+          fromX: camera.scrollX + width / 2, fromY: camera.scrollY + height / 2,
+          fromZoom: camera.zoom, toX: selected.x, toY: selected.y, toZoom: targetZoom,
+        };
+      }
     }
   }
 
@@ -143,6 +156,7 @@ export function mountWorld(
   }
 
   function zoom(delta: number) {
+    cameraFlight = undefined;
     if (camera) setZoom(camera.zoom + delta);
   }
 
@@ -258,7 +272,7 @@ export function mountWorld(
             pinchPointers.add(firstTouch.id);
             pinchPointers.add(secondTouch.id);
             pinchDistance = Phaser.Math.Distance.Between(firstTouch.x, firstTouch.y, secondTouch.x, secondTouch.y);
-            mainCamera.panEffect.reset();
+            cameraFlight = undefined;
           });
           const endPinch = () => { pinchDistance = 0; };
           this.input.on('pointerup', endPinch);
@@ -275,7 +289,7 @@ export function mountWorld(
               pinchDistance = distance;
               return;
             }
-            mainCamera.panEffect.reset();
+            cameraFlight = undefined;
             mainCamera.scrollX -= (pointer.x - pointer.prevPosition.x) / mainCamera.zoom;
             mainCamera.scrollY -= (pointer.y - pointer.prevPosition.y) / mainCamera.zoom;
           });
@@ -290,6 +304,18 @@ export function mountWorld(
         }
       },
       update(time: number, delta: number) {
+        if (camera && cameraFlight) {
+          const flight = cameraFlight;
+          flight.elapsed += delta;
+          const progress = Math.min(flight.elapsed / 380, 1);
+          const eased = (1 - Math.cos(Math.PI * progress)) / 2;
+          setZoom(Phaser.Math.Linear(flight.fromZoom, flight.toZoom, eased));
+          camera.centerOn(
+            Phaser.Math.Linear(flight.fromX, flight.toX, eased),
+            Phaser.Math.Linear(flight.fromY, flight.toY, eased),
+          );
+          if (progress === 1) cameraFlight = undefined;
+        }
         if (reportFrames || (quality === 'auto' && (currentCount > 0 || showsAtmosphere(density)))) {
           const interval = previousFrame === undefined ? 0 : time - previousFrame;
           previousFrame = document.hidden ? undefined : time;
@@ -364,13 +390,13 @@ export function mountWorld(
     zoom,
     overview() {
       if (!camera) return;
-      camera.panEffect.reset();
+      cameraFlight = undefined;
       setZoom(1);
       camera.centerOn(width / 2, height / 2);
     },
     pan(horizontal: number, vertical: number) {
       if (!camera) return;
-      camera.panEffect.reset();
+      cameraFlight = undefined;
       camera.scrollX += horizontal / camera.zoom;
       camera.scrollY += vertical / camera.zoom;
     },

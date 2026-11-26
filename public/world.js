@@ -199,7 +199,11 @@ async function initialize() {
       button.addEventListener('click', () => renderer.zoom(delta));
     }
     window.addEventListener('pagehide', event => {
-      if (!event.persisted) renderer.destroy();
+      if (event.persisted) renderer.suspend();
+      else renderer.destroy();
+    });
+    window.addEventListener('pageshow', event => {
+      if (event.persisted) renderer.resume();
     });
   } catch {
     map.hidden = true;

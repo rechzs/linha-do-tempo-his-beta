@@ -133,6 +133,7 @@ export function mountWorld(
     height,
     parent,
     input: { activePointers: 2 },
+    callbacks: { postBoot: () => queueMicrotask(syncVisibility) },
     backgroundColor: '#445037',
     scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
     scene: {
@@ -284,7 +285,13 @@ export function mountWorld(
     slowWindows = 0;
   }
   reducedMotion.addEventListener('change', onMotionChange);
-  document.addEventListener('visibilitychange', resetMeasurements);
+  function syncVisibility() {
+    resetMeasurements();
+    if (!game.isRunning) return;
+    if (document.hidden) game.loop.sleep();
+    else game.loop.wake();
+  }
+  document.addEventListener('visibilitychange', syncVisibility);
 
   return {
     select(id: string) {
@@ -305,10 +312,17 @@ export function mountWorld(
       resetMeasurements();
       applyQuality();
     },
+    suspend() {
+      if (game.isRunning) game.loop.sleep();
+      resetMeasurements();
+    },
+    resume: syncVisibility,
     destroy() {
       reducedMotion.removeEventListener('change', onMotionChange);
-      document.removeEventListener('visibilitychange', resetMeasurements);
+      document.removeEventListener('visibilitychange', syncVisibility);
       game.destroy(true);
+      // Phaser processes pending destruction on the next iteration.
+      if (game.isRunning) game.loop.wake();
     },
   };
 }

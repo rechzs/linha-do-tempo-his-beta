@@ -50,3 +50,7 @@ O acervo das reproduções consultadas do retrato de Pombal e do mapa ainda prec
 ## Capítulo 15
 
 Cinco reproduções foram conferidas visualmente e associadas a seis cartões. Os dois cartões de Paris usam a mesma folha do tratado. As legendas distinguem o fac-símile oitocentista da Declaração e a pintura posterior de Yorktown dos documentos constitucionais de época. Permanecem em pesquisa as imagens para Santo Ildefonso e a Rebelião de Túpac Amaru II.
+
+## Capítulo 16
+
+Quatro novas reproduções foram conferidas visualmente. Para a Constituição francesa, foi extraída a folha de rosto da edição de 1791, pois a miniatura automática mostrava somente a capa. O cartão da Bastilha reaproveita a aquarela de Houël. Permanecem em pesquisa os cartões de Conjurações no Brasil colonial, Inconfidência Mineira e Proclamação da Primeira República Francesa, além da confirmação do acervo do exemplar impresso da Constituição.

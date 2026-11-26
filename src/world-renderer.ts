@@ -148,6 +148,7 @@ export function mountWorld(
     scene: {
       create(this: PhaserTypes.Scene) {
         const terrain = this.add.graphics();
+        terrain.fillStyle(0x445037).fillRect(0, 0, width, height);
         terrain.fillStyle(0x8d744a).fillPoints([
           { x: 560, y: 0 }, { x: width, y: 0 }, { x: width, y: height },
           { x: 120, y: height }, { x: 420, y: 321 },
@@ -160,6 +161,11 @@ export function mountWorld(
           terrain.lineStyle(18, 0x294841).strokePoints(points);
           terrain.lineStyle(2, 0x52766b, 0.7).strokePoints(points);
         }
+
+        const terrainTexture = 'world-terrain';
+        terrain.generateTexture(terrainTexture, width, height);
+        this.add.image(0, 0, terrainTexture).setOrigin(0).setDepth(-1);
+        terrain.destroy();
 
         webgl = this.game.renderer.type === Phaser.WEBGL;
         currents = riverOffsets.flatMap(() => Array.from({ length: profiles.ultra }, () =>

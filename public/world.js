@@ -190,6 +190,10 @@ async function initialize() {
     interventions.disabled = false;
     renderer.setInterventionsVisible(interventions.checked);
     interventions.addEventListener('change', () => renderer.setInterventionsVisible(interventions.checked));
+    const water = document.querySelector('#map-water');
+    renderer.setWaterAnimated(water.checked);
+    water.disabled = false;
+    water.addEventListener('change', () => renderer.setWaterAnimated(water.checked));
     const quality = document.querySelector('#quality');
     quality.disabled = false;
     renderer.setQuality(quality.value);

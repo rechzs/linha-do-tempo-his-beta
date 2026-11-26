@@ -80,6 +80,7 @@ export function mountWorld(
   let camera: PhaserTypes.Cameras.Scene2D.Camera | undefined;
   let layers: readonly (readonly [(typeof stages)[number], PhaserTypes.GameObjects.Graphics])[] = [];
   let quality = 'auto';
+  let waterAnimated = true;
   let webgl = false;
   let currents: PhaserTypes.GameObjects.Ellipse[] = [];
   let density = 0;
@@ -88,7 +89,7 @@ export function mountWorld(
   let elapsed = 0;
 
   function applyQuality() {
-    const maximum = currentDensity(quality, webgl, reducedMotion.matches);
+    const maximum = currentDensity(quality, webgl, reducedMotion.matches || !waterAnimated);
     density = quality === 'auto' ? Math.min(autoDensity ?? maximum, maximum) : maximum;
     for (const [index, current] of currents.entries()) {
       current.setVisible(index % profiles.ultra < density);
@@ -284,6 +285,7 @@ export function mountWorld(
   });
 
   function onMotionChange() {
+    resetMeasurements();
     applyQuality();
     if (reducedMotion.matches) render(false);
   }
@@ -317,6 +319,12 @@ export function mountWorld(
     setInterventionsVisible(visible: boolean) {
       showInterventions = visible;
       transitionLayers(false);
+    },
+    setWaterAnimated(enabled: boolean) {
+      if (waterAnimated === enabled) return;
+      waterAnimated = enabled;
+      resetMeasurements();
+      applyQuality();
     },
     setQuality(value: string) {
       quality = value;

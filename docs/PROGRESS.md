@@ -41,3 +41,5 @@ No navegador desktop com viewport de 390 × 844 px, a página manteve largura de
 Um clique no marcador dentro do canvas selecionou a Revolução Neolítica e exibiu campos e moradias. Na timeline inferior, Próximo selecionou Metalurgia e indicou ausência de representação espacial. Anterior restaurou a Revolução Neolítica e suas camadas, visíveis novamente na captura. O teste foi feito em desktop local.
 
 O mapa agora ajusta sua largura à altura disponível, preservando 16:9. Em 1280 × 720 px, a borda inferior do mapa ficou 8 px acima da timeline fixa. Em 390 × 844 px, o mapa permaneceu com 358 px de largura e a página coube na janela sem rolagem horizontal. Build, typecheck e oito testes passaram.
+
+O mapa oferece controles independentes para a camada de intervenções históricas e para a animação da água. Desligar a corrente mantém os rios, os estágios e a qualidade escolhida. A preferência de movimento reduzido do sistema também interrompe a corrente. Os dois controles ainda precisam de conferência visual na revisão atual.

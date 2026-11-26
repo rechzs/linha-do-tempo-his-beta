@@ -186,6 +186,10 @@ async function initialize() {
       else return;
       event.preventDefault();
     });
+    const interventions = document.querySelector('#map-interventions');
+    interventions.disabled = false;
+    renderer.setInterventionsVisible(interventions.checked);
+    interventions.addEventListener('change', () => renderer.setInterventionsVisible(interventions.checked));
     const quality = document.querySelector('#quality');
     quality.disabled = false;
     renderer.setQuality(quality.value);

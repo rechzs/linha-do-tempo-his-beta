@@ -72,6 +72,8 @@ export function mountWorld(
   const samples: number[] = [];
   let previousFrame: number | undefined;
   let selected: ReturnType<typeof resolveWorldStage>;
+  let showInterventions = true;
+  let selectionRing: PhaserTypes.GameObjects.Graphics | undefined;
   let transitionElapsed = transitionDuration;
   let layerTransition: { layer: PhaserTypes.GameObjects.Graphics; from: number; to: number }[] = [];
   let landscapeDetail: PhaserTypes.GameObjects.Graphics | undefined;
@@ -101,15 +103,21 @@ export function mountWorld(
     }
   }
 
-  function render(animate = true) {
-    if (!camera) return;
+  function transitionLayers(animate: boolean) {
     layerTransition = layers.map(([stage, layer]) => ({
-      layer, from: layer.visible ? layer.alpha : 0, to: Number(stage === selected),
+      layer, from: layer.visible ? layer.alpha : 0, to: Number(showInterventions && stage === selected),
     }));
     transitionElapsed = animate && !reducedMotion.matches ? 0 : transitionDuration;
     updateLayers(transitionElapsed / transitionDuration);
+  }
+
+  function render(animate = true) {
+    if (!camera) return;
+    transitionLayers(animate);
+    selectionRing?.clear();
     camera.panEffect.reset();
     if (selected) {
+      selectionRing?.lineStyle(3, 0xffdb83).strokeCircle(selected.x, selected.y, 18);
       if (camera.zoom < 1.4) setZoom(1.4);
       if (reducedMotion.matches) camera.centerOn(selected.x, selected.y);
       else camera.pan(selected.x, selected.y, 380, 'Sine.easeInOut', true);
@@ -180,7 +188,6 @@ export function mountWorld(
               }
             }
           }
-          layer.lineStyle(3, 0xffdb83).strokeCircle(stage.x, stage.y, 18);
           this.add.circle(stage.x, stage.y, 10, 0xf1be6b)
             .setInteractive(new Phaser.Geom.Circle(10, 10, 20), Phaser.Geom.Circle.Contains)
             .on('pointerup', (pointer: PhaserTypes.Input.Pointer) => {
@@ -194,6 +201,7 @@ export function mountWorld(
           return [stage, layer] as const;
         });
 
+        selectionRing = this.add.graphics();
         const mainCamera = this.cameras.main;
         camera = mainCamera;
         mainCamera.setBounds(0, 0, width, height);
@@ -305,6 +313,10 @@ export function mountWorld(
       camera.panEffect.reset();
       camera.scrollX += horizontal / camera.zoom;
       camera.scrollY += vertical / camera.zoom;
+    },
+    setInterventionsVisible(visible: boolean) {
+      showInterventions = visible;
+      transitionLayers(false);
     },
     setQuality(value: string) {
       quality = value;

@@ -159,9 +159,16 @@ async function initialize() {
         document.head.append(script);
       }),
     ]);
+    const performanceLabel = document.querySelector('#map-performance');
+    const reportFrames = new URLSearchParams(location.search).get('diagnostico') === '1'
+      ? ({ fps, p95, webgl, quality }) => {
+        performanceLabel.hidden = false;
+        performanceLabel.textContent = `${webgl ? 'WebGL' : 'Canvas'} · ${quality} · ${fps.toFixed(1)} FPS médios · P95 ${p95.toFixed(1)} ms`;
+      }
+      : undefined;
     renderer = mountWorld(window.Phaser, map, id => {
       if (catalog.has(id)) location.hash = id;
-    });
+    }, reportFrames);
     renderMap();
     map.tabIndex = 0;
     tour.hidden = tourHint.hidden = tourEvents.length < 2;
@@ -180,7 +187,10 @@ async function initialize() {
     const quality = document.querySelector('#quality');
     quality.disabled = false;
     renderer.setQuality(quality.value);
-    quality.addEventListener('change', () => renderer.setQuality(quality.value));
+    quality.addEventListener('change', () => {
+      if (reportFrames) performanceLabel.textContent = 'Medindo o novo nível de qualidade…';
+      renderer.setQuality(quality.value);
+    });
     for (const [id, delta] of [['#zoom-out', -0.25], ['#zoom-in', 0.25]]) {
       const button = document.querySelector(id);
       button.disabled = false;

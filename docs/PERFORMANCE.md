@@ -17,3 +17,5 @@ O service worker agora busca Phaser quando o mapa ou a animação clássica pede
 - Medir tempo de quadro em desktop e celular durante arraste, zoom e troca de estágio. Avaliar a meta de 60 FPS e o fallback de 30 FPS por perfil e renderizador.
 - Repetir trocas de estágio e saídas do mapa para verificar estabilidade de memória e descarte dos recursos.
 - Conferir o fallback Canvas e o comportamento com movimento reduzido.
+
+Em /world?diagnostico=1, o mapa exibe o renderizador, o perfil selecionado, FPS médio e P95 do intervalo entre quadros. Cada leitura usa uma janela de 120 intervalos e é reiniciada ao trocar a qualidade. Os números são locais e não são enviados a um servidor. O diagnóstico mede cadência observada do loop Phaser no navegador e serve para comparar a mesma sequência de ações no mesmo dispositivo. A coleta comparativa em desktop e celular continua pendente.

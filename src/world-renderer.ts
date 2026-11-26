@@ -16,6 +16,13 @@ export function currentDensity(quality: string, webgl: boolean, reducedMotion: b
   return webgl ? requested : Math.min(requested, profiles.medium);
 }
 
+export function summarizeFrames(samples: readonly number[]) {
+  if (samples.length === 0) return undefined;
+  const mean = samples.reduce((sum, time) => sum + time, 0) / samples.length;
+  const sorted = [...samples].sort((a, b) => a - b);
+  return { fps: 1_000 / mean, p95: sorted[Math.ceil(sorted.length * 0.95) - 1] ?? mean };
+}
+
 function drawLandscape(graphics: PhaserTypes.GameObjects.Graphics) {
   const hills = [
     { x: 96, y: 88, size: 61 }, { x: 181, y: 68, size: 68 },
@@ -43,7 +50,14 @@ function drawLandscape(graphics: PhaserTypes.GameObjects.Graphics) {
   }
 }
 
-export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSelect: (id: string) => void) {
+export function mountWorld(
+  Phaser: typeof PhaserTypes,
+  parent: HTMLElement,
+  onSelect: (id: string) => void,
+  reportFrames?: (measurement: { fps: number; p95: number; webgl: boolean; quality: string }) => void,
+) {
+  const samples: number[] = [];
+  let previousFrame: number | undefined;
   let selected: ReturnType<typeof resolveWorldStage>;
   let transitionElapsed = transitionDuration;
   let layerTransition: { layer: PhaserTypes.GameObjects.Graphics; from: number; to: number }[] = [];
@@ -187,7 +201,19 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
         });
         render(false);
       },
-      update(_time: number, delta: number) {
+      update(time: number, delta: number) {
+        if (reportFrames) {
+          const interval = previousFrame === undefined ? 0 : time - previousFrame;
+          previousFrame = document.hidden ? undefined : time;
+          if (!document.hidden && interval > 0) {
+            samples.push(interval);
+            if (samples.length === 120) {
+              const result = summarizeFrames(samples);
+              if (result) reportFrames({ ...result, webgl, quality });
+              samples.length = 0;
+            }
+          }
+        }
         if (transitionElapsed < transitionDuration) {
           transitionElapsed = Math.min(transitionDuration, transitionElapsed + delta);
           updateLayers(transitionElapsed / transitionDuration);
@@ -234,6 +260,8 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
     },
     setQuality(value: string) {
       quality = value;
+      samples.length = 0;
+      previousFrame = undefined;
       applyQuality();
     },
     destroy() {

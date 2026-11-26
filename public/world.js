@@ -38,7 +38,18 @@ async function initialize() {
     points.append(item);
     pointLinks.set(point.id, link);
   }
+  const reading = document.querySelector('#reading');
+  const editorial = document.querySelector('#editorial');
+  let renderedEntryId;
   let selection;
+
+  function renderReading() {
+    if (!reading.open || !selection || renderedEntryId === selection.event.id) return;
+    editorial.replaceChildren(drawBody(selection.event));
+    renderedEntryId = selection.event.id;
+  }
+
+  reading.addEventListener('toggle', renderReading);
   let renderer;
   const map = document.querySelector('#world-map');
   const mapStatus = document.querySelector('#map-status');
@@ -68,7 +79,7 @@ async function initialize() {
     later.disabled = !selection.later;
     document.querySelector('#classic').href = '/#' + encodeURIComponent(entry.id);
     document.querySelector('#entry-title').textContent = entry.title;
-    document.querySelector('#editorial').replaceChildren(drawBody(entry));
+    renderReading();
   }
   picker.addEventListener('change', () => { location.hash = picker.value; });
   earlier.addEventListener('click', () => { if (selection.earlier) location.hash = selection.earlier.id; });

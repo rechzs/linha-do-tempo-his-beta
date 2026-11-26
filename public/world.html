@@ -16,6 +16,7 @@
       <small id="map-keys">Com o mapa em foco, use as setas para mover e + ou − para ajustar o zoom.</small>
       <p id="map-status" role="status"></p>
       <ul id="map-points" aria-label="Pontos de interesse"></ul>
+      <div class="map-controls">
       <button id="zoom-out" type="button" disabled>Reduzir mapa</button>
       <button id="zoom-in" type="button" disabled>Aproximar mapa</button>
       <label for="quality">Qualidade do mapa</label>
@@ -26,6 +27,7 @@
         <option value="high">Alta</option>
         <option value="ultra">Ultra</option>
       </select>
+      </div>
     </section>
     <label for="event">Evento</label>
     <select id="event"></select>
@@ -39,7 +41,10 @@
     </form>
     <article aria-labelledby="entry-title">
       <h2 id="entry-title" tabindex="-1"></h2>
-      <div id="editorial"></div>
+      <details id="reading">
+        <summary>Texto e imagens do evento</summary>
+        <div id="editorial"></div>
+      </details>
     </article>
     <nav id="chapters" aria-label="Capítulos cronológicos"></nav>
   </section>

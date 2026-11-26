@@ -26,3 +26,10 @@ main { padding-bottom: calc(5rem + env(safe-area-inset-bottom)); }
 #map-points { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; }
 #map-points a { display: inline-flex; min-height: 44px; align-items: center; padding-inline: .75rem; }
 #map-points [aria-current] { color: #f1be6b; text-decoration-thickness: 2px; }
+.map-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block: .75rem 1.5rem; }
+.map-controls button, .map-controls select { margin: 0; }
+#reading { border-block: 1px solid #646958; }
+#reading summary { padding: .75rem .25rem; cursor: pointer; }
+#editorial { max-width: 72ch; overflow-wrap: anywhere; }
+#editorial figure { margin-inline: 0; }
+#editorial .source-table { overflow-x: auto; }

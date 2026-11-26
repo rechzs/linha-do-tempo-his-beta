@@ -187,19 +187,46 @@ async function initialize() {
       event.preventDefault();
     });
     const interventions = document.querySelector('#map-interventions');
-    interventions.disabled = false;
-    renderer.setInterventionsVisible(interventions.checked);
-    interventions.addEventListener('change', () => renderer.setInterventionsVisible(interventions.checked));
     const water = document.querySelector('#map-water');
-    renderer.setWaterAnimated(water.checked);
-    water.disabled = false;
-    water.addEventListener('change', () => renderer.setWaterAnimated(water.checked));
     const quality = document.querySelector('#quality');
-    quality.disabled = false;
+    const preferencesKey = 'history-timeline:world:graphics';
+    try {
+      const stored = JSON.parse(localStorage.getItem(preferencesKey));
+      if (typeof stored?.interventions === 'boolean') interventions.checked = stored.interventions;
+      if (typeof stored?.water === 'boolean') water.checked = stored.water;
+      if ([...quality.options].some(option => option.value === stored?.quality)) quality.value = stored.quality;
+    } catch {
+      // Storage may be unavailable in restricted browsing contexts.
+    }
+
+    function savePreferences() {
+      try {
+        localStorage.setItem(preferencesKey, JSON.stringify({
+          interventions: interventions.checked,
+          water: water.checked,
+          quality: quality.value,
+        }));
+      } catch {
+        // The settings still apply for this visit.
+      }
+    }
+
+    renderer.setInterventionsVisible(interventions.checked);
+    renderer.setWaterAnimated(water.checked);
     renderer.setQuality(quality.value);
+    for (const control of [interventions, water, quality]) control.disabled = false;
+    interventions.addEventListener('change', () => {
+      renderer.setInterventionsVisible(interventions.checked);
+      savePreferences();
+    });
+    water.addEventListener('change', () => {
+      renderer.setWaterAnimated(water.checked);
+      savePreferences();
+    });
     quality.addEventListener('change', () => {
       if (reportFrames) performanceLabel.textContent = 'Medindo o novo nível de qualidade…';
       renderer.setQuality(quality.value);
+      savePreferences();
     });
     for (const [id, delta] of [['#zoom-out', -0.25], ['#zoom-in', 0.25]]) {
       const button = document.querySelector(id);

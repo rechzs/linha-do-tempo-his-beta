@@ -202,11 +202,11 @@ async function initialize() {
       if (catalog.has(id)) location.hash = id;
     }, { reportFrames, canvas: diagnostic && params.get('renderizador') === 'canvas' });
     window.addEventListener('pagehide', event => {
-      if (event.persisted) renderer.suspend();
-      else renderer.destroy();
+      if (event.persisted) renderer?.suspend();
+      else renderer?.destroy();
     });
     window.addEventListener('pageshow', event => {
-      if (event.persisted) renderer.resume();
+      if (event.persisted) renderer?.resume();
     });
     await renderer.ready;
     mapReady = true;
@@ -283,7 +283,11 @@ async function initialize() {
     const overview = document.querySelector('#map-overview');
     overview.disabled = false;
     overview.addEventListener('click', () => renderer.overview());
-  } catch {
+  } catch (error) {
+    mapReady = false;
+    renderer?.destroy();
+    renderer = undefined;
+    console.warn('Falha ao inicializar o mapa histórico.', error);
     map.hidden = true;
     document.querySelector('#map-keys').hidden = true;
     mapStatus.textContent = 'O mapa está indisponível nesta sessão.';

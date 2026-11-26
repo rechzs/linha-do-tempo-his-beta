@@ -143,8 +143,13 @@ export function mountWorld(
     if (camera) setZoom(camera.zoom + delta);
   }
 
+  let destroyed = false;
   let signalReady: () => void;
-  const ready = new Promise<void>(resolve => { signalReady = resolve; });
+  let signalFailure: (error: unknown) => void;
+  const ready = new Promise<void>((resolve, reject) => {
+    signalReady = resolve;
+    signalFailure = reject;
+  });
 
   const game = new Phaser.Game({
     type: options.canvas ? Phaser.CANVAS : Phaser.AUTO,
@@ -157,104 +162,108 @@ export function mountWorld(
     scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
     scene: {
       create(this: PhaserTypes.Scene) {
-        const terrain = this.add.graphics();
-        terrain.fillStyle(background).fillRect(0, 0, width, height);
-        terrain.fillStyle(plains.color).fillPoints(plains.border.map(([x, y]) => ({ x, y })), true);
-        landscapeDetail = this.add.graphics().setVisible(false);
-        drawLandscape(terrain, landscapeDetail, landscape);
-        for (const river of rivers) {
-          const points = river.map(([x, y]) => ({ x, y }));
-          terrain.lineStyle(24, 0x333f31).strokePoints(points);
-          terrain.lineStyle(18, 0x294841).strokePoints(points);
-          terrain.lineStyle(2, 0x52766b, 0.7).strokePoints(points);
-        }
-
-        const terrainTexture = 'world-terrain';
-        terrain.generateTexture(terrainTexture, width, height);
-        this.add.image(0, 0, terrainTexture).setOrigin(0).setDepth(-1);
-        terrain.destroy();
-
-        webgl = this.game.renderer.type === Phaser.WEBGL;
-        currents = rivers.flatMap(() => Array.from({ length: profiles.ultra }, () =>
-          this.add.ellipse(-20, -20, 9, 2, 0xa2c9b8, 0.54)));
-        mist = this.add.container(0, 0);
-        for (const [x, y] of [[width * 0.22, height * 0.28], [width * 0.75, height * 0.57]] as const) {
-          for (const scale of [1, 0.78, 0.56]) {
-            mist.add(this.add.ellipse(x, y, 310 * scale, 52 * scale, 0xecdfaf, 0.025));
+        try {
+          const terrain = this.add.graphics();
+          terrain.fillStyle(background).fillRect(0, 0, width, height);
+          terrain.fillStyle(plains.color).fillPoints(plains.border.map(([x, y]) => ({ x, y })), true);
+          landscapeDetail = this.add.graphics().setVisible(false);
+          drawLandscape(terrain, landscapeDetail, landscape);
+          for (const river of rivers) {
+            const points = river.map(([x, y]) => ({ x, y }));
+            terrain.lineStyle(24, 0x333f31).strokePoints(points);
+            terrain.lineStyle(18, 0x294841).strokePoints(points);
+            terrain.lineStyle(2, 0x52766b, 0.7).strokePoints(points);
           }
-        }
-        applyQuality();
 
-        const firstTouch = this.input.pointer1;
-        const secondTouch = this.input.pointer2;
-        const pinchPointers = new Set<number>();
-        let pinchDistance = 0;
+          const terrainTexture = 'world-terrain';
+          terrain.generateTexture(terrainTexture, width, height);
+          this.add.image(0, 0, terrainTexture).setOrigin(0).setDepth(-1);
+          terrain.destroy();
 
-        layers = stages.map(stage => {
-          const layer = this.add.graphics();
-          for (const detail of stage.layers) {
-            if (detail.kind === 'canals') {
-              layer.lineStyle(5, detail.color);
-              for (const path of detail.paths) layer.strokePoints(path.map(([x, y]) => ({ x, y })));
-            } else {
-              for (const [x, y, blockWidth, blockHeight] of detail.rectangles) {
-                if (detail.kind === 'buildings') {
-                  layer.fillStyle(0x332719, 0.48).fillRect(x + 3, y + 4, blockWidth, blockHeight);
-                }
-                layer.fillStyle(detail.color).fillRect(x, y, blockWidth, blockHeight);
-                if (detail.kind === 'buildings') {
-                  layer.fillStyle(0xf0cc91, 0.56).fillRect(x, y, blockWidth, 2);
+          webgl = this.game.renderer.type === Phaser.WEBGL;
+          currents = rivers.flatMap(() => Array.from({ length: profiles.ultra }, () =>
+            this.add.ellipse(-20, -20, 9, 2, 0xa2c9b8, 0.54)));
+          mist = this.add.container(0, 0);
+          for (const [x, y] of [[width * 0.22, height * 0.28], [width * 0.75, height * 0.57]] as const) {
+            for (const scale of [1, 0.78, 0.56]) {
+              mist.add(this.add.ellipse(x, y, 310 * scale, 52 * scale, 0xecdfaf, 0.025));
+            }
+          }
+          applyQuality();
+
+          const firstTouch = this.input.pointer1;
+          const secondTouch = this.input.pointer2;
+          const pinchPointers = new Set<number>();
+          let pinchDistance = 0;
+
+          layers = stages.map(stage => {
+            const layer = this.add.graphics();
+            for (const detail of stage.layers) {
+              if (detail.kind === 'canals') {
+                layer.lineStyle(5, detail.color);
+                for (const path of detail.paths) layer.strokePoints(path.map(([x, y]) => ({ x, y })));
+              } else {
+                for (const [x, y, blockWidth, blockHeight] of detail.rectangles) {
+                  if (detail.kind === 'buildings') {
+                    layer.fillStyle(0x332719, 0.48).fillRect(x + 3, y + 4, blockWidth, blockHeight);
+                  }
+                  layer.fillStyle(detail.color).fillRect(x, y, blockWidth, blockHeight);
+                  if (detail.kind === 'buildings') {
+                    layer.fillStyle(0xf0cc91, 0.56).fillRect(x, y, blockWidth, 2);
+                  }
                 }
               }
             }
-          }
-          this.add.circle(stage.x, stage.y, 10, 0xf1be6b)
-            .setInteractive(new Phaser.Geom.Circle(10, 10, 20), Phaser.Geom.Circle.Contains)
-            .on('pointerup', (pointer: PhaserTypes.Input.Pointer) => {
-              if (!pinchPointers.has(pointer.id) && Phaser.Math.Distance.Between(pointer.downX, pointer.downY, pointer.x, pointer.y) < 8) {
-                onSelect(stage.id);
-              }
+            this.add.circle(stage.x, stage.y, 10, 0xf1be6b)
+              .setInteractive(new Phaser.Geom.Circle(10, 10, 20), Phaser.Geom.Circle.Contains)
+              .on('pointerup', (pointer: PhaserTypes.Input.Pointer) => {
+                if (!pinchPointers.has(pointer.id) && Phaser.Math.Distance.Between(pointer.downX, pointer.downY, pointer.x, pointer.y) < 8) {
+                  onSelect(stage.id);
+                }
+              });
+            this.add.text(stage.x + 21, stage.y - 12, stage.label, {
+              fontFamily: 'Georgia', fontSize: '20px', color: '#fff0ce', backgroundColor: '#25281e',
             });
-          this.add.text(stage.x + 21, stage.y - 12, stage.label, {
-            fontFamily: 'Georgia', fontSize: '20px', color: '#fff0ce', backgroundColor: '#25281e',
+            return [stage, layer] as const;
           });
-          return [stage, layer] as const;
-        });
 
-        selectionRing = this.add.graphics();
-        const mainCamera = this.cameras.main;
-        camera = mainCamera;
-        mainCamera.setBounds(0, 0, width, height);
-        this.input.on('wheel', (_pointer: PhaserTypes.Input.Pointer, _objects: unknown[], _x: number, dy: number) => zoom(Math.sign(-dy) * 0.15));
-        this.input.on('pointerdown', (pointer: PhaserTypes.Input.Pointer) => {
-          pinchPointers.delete(pointer.id);
-          if (!firstTouch.isDown || !secondTouch.isDown) return;
-          pinchPointers.add(firstTouch.id);
-          pinchPointers.add(secondTouch.id);
-          pinchDistance = Phaser.Math.Distance.Between(firstTouch.x, firstTouch.y, secondTouch.x, secondTouch.y);
-          mainCamera.panEffect.reset();
-        });
-        const endPinch = () => { pinchDistance = 0; };
-        this.input.on('pointerup', endPinch);
-        this.input.on('pointerupoutside', endPinch);
-        this.input.on('pointermove', (pointer: PhaserTypes.Input.Pointer) => {
-          if (!pointer.isDown) return;
-          if (pinchPointers.has(pointer.id)) {
+          selectionRing = this.add.graphics();
+          const mainCamera = this.cameras.main;
+          camera = mainCamera;
+          mainCamera.setBounds(0, 0, width, height);
+          this.input.on('wheel', (_pointer: PhaserTypes.Input.Pointer, _objects: unknown[], _x: number, dy: number) => zoom(Math.sign(-dy) * 0.15));
+          this.input.on('pointerdown', (pointer: PhaserTypes.Input.Pointer) => {
+            pinchPointers.delete(pointer.id);
             if (!firstTouch.isDown || !secondTouch.isDown) return;
-            const distance = Phaser.Math.Distance.Between(firstTouch.x, firstTouch.y, secondTouch.x, secondTouch.y);
-            if (pinchDistance > 0 && distance > 0) {
-              const nextZoom = mainCamera.zoom * distance / pinchDistance;
-              setZoom(nextZoom);
+            pinchPointers.add(firstTouch.id);
+            pinchPointers.add(secondTouch.id);
+            pinchDistance = Phaser.Math.Distance.Between(firstTouch.x, firstTouch.y, secondTouch.x, secondTouch.y);
+            mainCamera.panEffect.reset();
+          });
+          const endPinch = () => { pinchDistance = 0; };
+          this.input.on('pointerup', endPinch);
+          this.input.on('pointerupoutside', endPinch);
+          this.input.on('pointermove', (pointer: PhaserTypes.Input.Pointer) => {
+            if (!pointer.isDown) return;
+            if (pinchPointers.has(pointer.id)) {
+              if (!firstTouch.isDown || !secondTouch.isDown) return;
+              const distance = Phaser.Math.Distance.Between(firstTouch.x, firstTouch.y, secondTouch.x, secondTouch.y);
+              if (pinchDistance > 0 && distance > 0) {
+                const nextZoom = mainCamera.zoom * distance / pinchDistance;
+                setZoom(nextZoom);
+              }
+              pinchDistance = distance;
+              return;
             }
-            pinchDistance = distance;
-            return;
-          }
-          mainCamera.panEffect.reset();
-          mainCamera.scrollX -= (pointer.x - pointer.prevPosition.x) / mainCamera.zoom;
-          mainCamera.scrollY -= (pointer.y - pointer.prevPosition.y) / mainCamera.zoom;
-        });
-        render(false);
-        signalReady();
+            mainCamera.panEffect.reset();
+            mainCamera.scrollX -= (pointer.x - pointer.prevPosition.x) / mainCamera.zoom;
+            mainCamera.scrollY -= (pointer.y - pointer.prevPosition.y) / mainCamera.zoom;
+          });
+          render(false);
+          signalReady();
+        } catch (error) {
+          signalFailure(error);
+        }
       },
       update(time: number, delta: number) {
         if (reportFrames || (quality === 'auto' && (currentCount > 0 || showsAtmosphere(density)))) {
@@ -320,7 +329,7 @@ export function mountWorld(
   reducedMotion.addEventListener('change', onMotionChange);
   function syncVisibility() {
     resetMeasurements();
-    if (!game.isRunning) return;
+    if (destroyed || !game.isRunning) return;
     if (document.hidden) game.loop.sleep();
     else game.loop.wake();
   }
@@ -373,6 +382,8 @@ export function mountWorld(
     },
     resume: syncVisibility,
     destroy() {
+      if (destroyed) return;
+      destroyed = true;
       reducedMotion.removeEventListener('change', onMotionChange);
       document.removeEventListener('visibilitychange', syncVisibility);
       game.destroy(true);

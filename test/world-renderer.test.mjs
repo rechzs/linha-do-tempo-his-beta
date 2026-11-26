@@ -31,3 +31,10 @@ test('individual landscape details are enabled only at close camera scales', asy
   assert.equal(showsLandscapeDetail(1.6), true);
   assert.equal(showsLandscapeDetail(3), true);
 });
+
+test('atmospheric motion requires a high effect budget', async () => {
+  const { showsAtmosphere } = await import('../dist/world-renderer.js');
+  assert.equal(showsAtmosphere(currentDensity('high', true, false)), true);
+  assert.equal(showsAtmosphere(currentDensity('ultra', false, false)), false);
+  assert.equal(showsAtmosphere(currentDensity('auto', true, true)), false);
+});

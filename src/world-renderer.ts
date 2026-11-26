@@ -12,6 +12,10 @@ export function currentDensity(quality: string, webgl: boolean, reducedMotion: b
   return webgl ? requested : Math.min(requested, profiles.medium);
 }
 
+export function showsAtmosphere(density: number) {
+  return density >= profiles.high;
+}
+
 export function summarizeFrames(samples: readonly number[]) {
   if (samples.length === 0) return undefined;
   const mean = samples.reduce((sum, time) => sum + time, 0) / samples.length;
@@ -80,16 +84,20 @@ export function mountWorld(
   let waterAnimated = true;
   let webgl = false;
   let currents: PhaserTypes.GameObjects.Ellipse[] = [];
+  let currentCount = 0;
   let density = 0;
+  let mist: PhaserTypes.GameObjects.Container | undefined;
   let autoDensity: number | undefined;
   let slowWindows = 0;
   let elapsed = 0;
 
   function applyQuality() {
-    const maximum = currentDensity(quality, webgl, reducedMotion.matches || !waterAnimated);
+    const maximum = currentDensity(quality, webgl, reducedMotion.matches);
     density = quality === 'auto' ? Math.min(autoDensity ?? maximum, maximum) : maximum;
+    currentCount = waterAnimated ? density : 0;
+    mist?.setVisible(showsAtmosphere(density));
     for (const [index, current] of currents.entries()) {
-      current.setVisible(index % profiles.ultra < density);
+      current.setVisible(index % profiles.ultra < currentCount);
     }
   }
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -164,6 +172,12 @@ export function mountWorld(
         webgl = this.game.renderer.type === Phaser.WEBGL;
         currents = rivers.flatMap(() => Array.from({ length: profiles.ultra }, () =>
           this.add.ellipse(-20, -20, 9, 2, 0xa2c9b8, 0.54)));
+        mist = this.add.container(0, 0);
+        for (const [x, y] of [[width * 0.22, height * 0.28], [width * 0.75, height * 0.57]] as const) {
+          for (const scale of [1, 0.78, 0.56]) {
+            mist.add(this.add.ellipse(x, y, 310 * scale, 52 * scale, 0xecdfaf, 0.025));
+          }
+        }
         applyQuality();
 
         const firstTouch = this.input.pointer1;
@@ -237,7 +251,7 @@ export function mountWorld(
         render(false);
       },
       update(time: number, delta: number) {
-        if (reportFrames || (quality === 'auto' && density > 0)) {
+        if (reportFrames || (quality === 'auto' && (currentCount > 0 || showsAtmosphere(density)))) {
           const interval = previousFrame === undefined ? 0 : time - previousFrame;
           previousFrame = document.hidden ? undefined : time;
           if (!document.hidden && interval > 0) {
@@ -246,7 +260,7 @@ export function mountWorld(
               const result = summarizeFrames(samples);
               if (result) {
                 reportFrames?.({ ...result, webgl, quality });
-                if (quality === 'auto' && density > 0) {
+                if (quality === 'auto' && (currentCount > 0 || showsAtmosphere(density))) {
                   slowWindows = result.fps < 45 && result.p95 > 25 ? slowWindows + 1 : 0;
                   if (slowWindows >= 2) {
                     autoDensity = reduceCurrentDensity(density);
@@ -263,11 +277,14 @@ export function mountWorld(
           transitionElapsed = Math.min(transitionDuration, transitionElapsed + delta);
           updateLayers(transitionElapsed / transitionDuration);
         }
-        if (!density) return;
-        elapsed = (elapsed + delta) % 10_000;
+        const fogVisible = showsAtmosphere(density);
+        if (!currentCount && !fogVisible) return;
+        elapsed = (elapsed + delta) % 20_000;
+        if (fogVisible) mist?.setX(Math.sin(elapsed / 20_000 * Math.PI * 2) * 18);
+        if (!currentCount) return;
         for (const [riverIndex, river] of rivers.entries()) {
-          for (let index = 0; index < density; index++) {
-            const progress = ((elapsed / 10_000 + index / density + riverIndex * 0.13) % 1) * (river.length - 1);
+          for (let index = 0; index < currentCount; index++) {
+            const progress = ((elapsed / 10_000 + index / currentCount + riverIndex * 0.13) % 1) * (river.length - 1);
             const segment = Math.floor(progress);
             const start = river[segment];
             const end = river[segment + 1];

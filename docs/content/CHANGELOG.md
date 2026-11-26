@@ -41,3 +41,5 @@
 - Capítulo 17 recebeu oito reescritas e registro de fontes documentais.
 
 - Capítulo 17 recebeu o Código Civil de 1804 e reaproveitou a declaração haitiana no cartão da proclamação.
+
+- Capítulo 18 recebeu oito reescritas e registro de fontes.

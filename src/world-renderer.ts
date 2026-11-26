@@ -2,6 +2,7 @@ import type PhaserTypes from 'phaser';
 
 import { resolveWorldStage, stages } from './world-stages.js';
 
+const transitionDuration = 280;
 const width = 960;
 const height = 540;
 const riverOffsets = [0, 122];
@@ -17,6 +18,8 @@ export function currentDensity(quality: string, webgl: boolean, reducedMotion: b
 
 export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSelect: (id: string) => void) {
   let selected: ReturnType<typeof resolveWorldStage>;
+  let transitionElapsed = transitionDuration;
+  let layerTransition: { layer: PhaserTypes.GameObjects.Graphics; from: number; to: number }[] = [];
   let camera: PhaserTypes.Cameras.Scene2D.Camera | undefined;
   let layers: readonly (readonly [(typeof stages)[number], PhaserTypes.GameObjects.Graphics])[] = [];
   let quality = 'auto';
@@ -33,9 +36,20 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
   }
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
-  function render() {
+  function updateLayers(progress: number) {
+    for (const { layer, from, to } of layerTransition) {
+      const alpha = Phaser.Math.Linear(from, to, progress);
+      layer.setAlpha(alpha).setVisible(alpha > 0);
+    }
+  }
+
+  function render(animate = true) {
     if (!camera) return;
-    for (const [stage, layer] of layers) layer.setVisible(stage === selected);
+    layerTransition = layers.map(([stage, layer]) => ({
+      layer, from: layer.visible ? layer.alpha : 0, to: Number(stage === selected),
+    }));
+    transitionElapsed = animate && !reducedMotion.matches ? 0 : transitionDuration;
+    updateLayers(transitionElapsed / transitionDuration);
     camera.panEffect.reset();
     if (selected) {
       if (camera.zoom < 1.4) camera.setZoom(1.4);
@@ -109,9 +123,13 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
           mainCamera.scrollX -= (pointer.x - pointer.prevPosition.x) / mainCamera.zoom;
           mainCamera.scrollY -= (pointer.y - pointer.prevPosition.y) / mainCamera.zoom;
         });
-        render();
+        render(false);
       },
       update(_time: number, delta: number) {
+        if (transitionElapsed < transitionDuration) {
+          transitionElapsed = Math.min(transitionDuration, transitionElapsed + delta);
+          updateLayers(transitionElapsed / transitionDuration);
+        }
         if (!density) return;
         elapsed = (elapsed + delta) % 10_000;
         for (const [riverIndex, offset] of riverOffsets.entries()) {
@@ -133,7 +151,11 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
     },
   });
 
-  reducedMotion.addEventListener('change', applyQuality);
+  function onMotionChange() {
+    applyQuality();
+    if (reducedMotion.matches) render(false);
+  }
+  reducedMotion.addEventListener('change', onMotionChange);
 
   return {
     select(id: string) {
@@ -153,7 +175,7 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
       applyQuality();
     },
     destroy() {
-      reducedMotion.removeEventListener('change', applyQuality);
+      reducedMotion.removeEventListener('change', onMotionChange);
       game.destroy(true);
     },
   };

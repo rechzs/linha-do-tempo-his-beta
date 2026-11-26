@@ -10,6 +10,7 @@ async function initialize() {
   const picker = document.querySelector('#event');
   const earlier = document.querySelector('#earlier');
   const later = document.querySelector('#later');
+  const timelineEvent = document.querySelector('#timeline-event');
   const chapters = document.querySelector('#chapters');
   const chapterLinks = catalog.chapters.map((chapter, index) => {
     const link = make('a', chapter.label);
@@ -63,6 +64,7 @@ async function initialize() {
     if (!selection) throw new Error('Catálogo vazio.');
     const entry = selection.event;
     picker.value = entry.id;
+    timelineEvent.textContent = entry.title;
     for (const [id, link] of pointLinks) {
       if (id === entry.id) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');

@@ -31,8 +31,6 @@
     </section>
     <label for="event">Evento</label>
     <select id="event"></select>
-    <button id="earlier" type="button">Anterior</button>
-    <button id="later" type="button">Próximo</button>
     <form id="year-jump">
       <label for="year">Ano</label>
       <input id="year" name="year" type="number" step="1" required aria-describedby="year-hint">
@@ -46,7 +44,14 @@
         <div id="editorial"></div>
       </details>
     </article>
-    <nav id="chapters" aria-label="Capítulos cronológicos"></nav>
+    <nav id="world-timeline" aria-label="Linha do tempo">
+      <div class="timeline-steps">
+        <button id="earlier" type="button" aria-label="Evento anterior">← <span>Anterior</span></button>
+        <p id="timeline-event" aria-live="polite" aria-atomic="true"></p>
+        <button id="later" type="button" aria-label="Próximo evento"><span>Próximo</span> →</button>
+      </div>
+      <div id="chapters" role="group" aria-label="Capítulos cronológicos"></div>
+    </nav>
   </section>
 </main>
 </html>

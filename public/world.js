@@ -1,4 +1,4 @@
-import { eventForWorldFragment, region } from './world-stages.js';
+import { eventForWorldFragment, regionForWorldFragment, regions } from './world-stages.js';
 import { createHistoricalCatalog } from './historical-core.js';
 import { drawBody, loadHistory, make } from './historical-content.js';
 
@@ -28,6 +28,17 @@ async function initialize() {
   const yearForm = document.querySelector('#year-jump');
   const yearInput = document.querySelector('#year');
   yearInput.addEventListener('input', () => yearInput.setCustomValidity(''));
+  const region = regionForWorldFragment(location.hash.slice(1));
+  document.querySelector('#map-title').textContent = region.title;
+  const regionLinks = document.querySelector('#map-regions');
+  for (const candidate of regions) {
+    const link = make('a', candidate.label);
+    const url = new URL(location.href);
+    url.hash = candidate.fragment;
+    link.href = url.href;
+    if (candidate === region) link.setAttribute('aria-current', 'location');
+    regionLinks.append(link);
+  }
   const points = document.querySelector('#map-points');
   const pointLinks = new Map();
   for (const point of region.points) {
@@ -60,7 +71,7 @@ async function initialize() {
       ?? 'Este evento ainda não tem representação neste mapa.';
   }
   function render() {
-    selection = catalog.resolve(eventForWorldFragment(location.hash.slice(1)));
+    selection = catalog.resolve(eventForWorldFragment(location.hash.slice(1), region));
     if (!selection) throw new Error('Catálogo vazio.');
     const entry = selection.event;
     picker.value = entry.id;
@@ -138,6 +149,13 @@ async function initialize() {
   });
   window.addEventListener('hashchange', () => {
     stopTour();
+    const fragment = location.hash.slice(1);
+    const targetRegion = regionForWorldFragment(fragment);
+    if (targetRegion !== region && (targetRegion.fragment === fragment
+      || targetRegion.points.some(point => point.id === fragment))) {
+      location.reload();
+      return;
+    }
     render();
   });
   window.addEventListener('pagehide', () => stopTour());

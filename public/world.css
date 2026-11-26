@@ -66,3 +66,6 @@ main { padding-bottom: calc(9rem + env(safe-area-inset-bottom)); }
 #editorial { max-width: 72ch; overflow-wrap: anywhere; }
 #editorial figure { margin-inline: 0; }
 #editorial .source-table { overflow-x: auto; }
+#map-regions { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+#map-regions a { display: inline-flex; min-height: 44px; align-items: center; }
+#map-regions [aria-current] { color: #f1be6b; }

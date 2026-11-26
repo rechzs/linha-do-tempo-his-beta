@@ -52,7 +52,7 @@ export const stages: readonly WorldStage[] = [
 ];
 
 export function resolveWorldStage(id: string) {
-  return stages.find(stage => stage.id === id);
+  return regionForWorldFragment(id).points.find(stage => stage.id === id);
 }
 
 export interface WorldLandscape {
@@ -81,6 +81,8 @@ const landscape: WorldLandscape = {
 export interface WorldRegion {
   readonly id: string;
   readonly fragment: string;
+  readonly label: string;
+  readonly title: string;
   readonly entryEventId: string;
   readonly points: readonly WorldStage[];
   readonly landscape: WorldLandscape;
@@ -88,12 +90,48 @@ export interface WorldRegion {
 
 export const region: WorldRegion = {
   id: 'crescente-fertil',
+  label: 'Crescente Fértil',
+  title: 'Tigre e Eufrates',
   fragment: 'regiao/crescente-fertil',
   entryEventId: stages[0]?.id ?? '',
   points: stages,
   landscape,
 };
 
-export function eventForWorldFragment(fragment: string) {
-  return !fragment || fragment === region.fragment ? region.entryEventId : fragment;
+const egyptStage: WorldStage = {
+  id: '2-c-3-100-a-c-30-a-c-egito-antigo',
+  label: 'Vale do Nilo', x: 462, y: 297,
+  description: 'As faixas de cultivo junto ao rio ilustram a importância das cheias do Nilo para a agricultura egípcia.',
+  layers: [
+    { kind: 'cultivation', color: 0xadb979, rectangles: [
+      [391, 265, 26, 12], [386, 282, 27, 12], [381, 299, 28, 12],
+      [491, 270, 25, 13], [495, 289, 25, 12], [499, 308, 25, 12],
+    ] },
+  ],
+};
+
+export const regions: readonly WorldRegion[] = [region, {
+  id: 'vale-do-nilo',
+  fragment: 'regiao/vale-do-nilo',
+  label: 'Vale do Nilo',
+  title: 'Rio Nilo',
+  entryEventId: egyptStage.id,
+  points: [egyptStage],
+  landscape: {
+    width: 960, height: 540, background: 0xa68658,
+    plains: { color: 0x687b50, border: [[422, 0], [555, 0], [513, 161], [474, 253],
+      [553, 540], [460, 540], [384, 262], [415, 163]] },
+    hills: [{ x: 222, y: 169, size: 68 }, { x: 737, y: 373, size: 78 }],
+    groves: [[452, 103], [452, 228], [505, 437]],
+    rivers: [[[483, 540], [448, 394], [428, 255], [469, 145], [494, 0]]],
+  },
+}];
+
+export function regionForWorldFragment(fragment: string) {
+  return regions.find(candidate => candidate.fragment === fragment
+    || candidate.points.some(point => point.id === fragment)) ?? region;
+}
+
+export function eventForWorldFragment(fragment: string, activeRegion = regionForWorldFragment(fragment)) {
+  return !fragment || fragment === activeRegion.fragment ? activeRegion.entryEventId : fragment;
 }

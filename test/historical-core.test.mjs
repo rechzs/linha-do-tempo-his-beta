@@ -45,3 +45,14 @@ test('the region deep link restores a mapped event and preserves explicit event 
   const { id } = events.at(-1);
   assert.equal(eventForWorldFragment(id), id);
 });
+
+test('the Nile map resolves from its region link and the existing Egypt event', async () => {
+  const { regions, eventForWorldFragment, regionForWorldFragment, resolveWorldStage } =
+    await import('../dist/world-stages.js');
+  const nile = regionForWorldFragment('regiao/vale-do-nilo');
+  assert.equal(nile.id, 'vale-do-nilo');
+  assert.equal(eventForWorldFragment(nile.fragment), nile.entryEventId);
+  assert.equal(regionForWorldFragment(nile.entryEventId), nile);
+  assert.equal(resolveWorldStage(nile.entryEventId), nile.points[0]);
+  assert.ok(regions.flatMap(region => region.points).every(point => catalog.has(point.id)));
+});

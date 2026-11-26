@@ -1553,5 +1553,59 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "5-c-1600-1750-expansao-territorial-bandeiras-e-quilombos-referencia-6-48": [
+    {
+      "path": "/media/8a472041593ccb93b2784d202c650acc63a168d2c7a08bd67c4521926284723f.jpg",
+      "width": 960,
+      "height": 783,
+      "alt": "Mapa da parte sul da capitania, com uma cena de povoamento junto a uma torre.",
+      "caption": "Publicado em 1647, o mapa representa Palmares décadas antes da tomada do Macaco. A posição da vinheta ajuda a situar a presença de comunidades palmarinas na parte sul de Pernambuco.",
+      "credit": "Frans Post (atribuição da ficha)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapa_da_Capitania_de_Pernambuco,_com_representa%C3%A7%C3%A3o_do_Quilombo_dos_Palmares_(1647).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Mapa_da_Capitania_de_Pernambuco%2C_com_representa%C3%A7%C3%A3o_do_Quilombo_dos_Palmares_%281647%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Mapa da Capitania de Pernambuco, com representação do Quilombo dos Palmares (1647).jpg",
+      "portugueseTitle": "Palmares em mapa da Capitania de Pernambuco",
+      "productionDate": "1647",
+      "depictedDate": "1647",
+      "representation": "Mapa histórico",
+      "holdingInstitution": null,
+      "relationship": "Publicado em 1647, o mapa representa Palmares décadas antes da tomada do Macaco. A posição da vinheta ajuda a situar a presença de comunidades palmarinas na parte sul de Pernambuco.",
+      "commonsPageId": 91474838,
+      "supportingSources": [
+        "https://www.brasilianaiconografica.art.br/obras/18303/praefecturae-paranambucae-pars-meridionalis"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-6-1": [
+    {
+      "path": "/media/0b8713a5b1312b8b37528d3ced26526e806e1329b4d3e4a90d9058f11780670f.jpg",
+      "width": 960,
+      "height": 900,
+      "alt": "Vista de Utrecht com cenas de negociação e uma alegoria central da paz.",
+      "caption": "Estampa sobre a paz de 1713 entre a França e os aliados. A edição reaproveitou uma matriz feita para a Paz de Rijswijk de 1697. As cenas apresentam a celebração europeia da paz.",
+      "credit": "Laurens Scherm (gravura), Abraham Allard e Pieter van der Aa (edição)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vrede_van_Utrecht,_1713,_RP-P-OB-83.037-49.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Vrede_van_Utrecht%2C_1713%2C_RP-P-OB-83.037-49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Vrede van Utrecht, 1713, RP-P-OB-83.037-49.jpg",
+      "portugueseTitle": "A Paz de Utrecht em estampa neerlandesa",
+      "productionDate": "1697 e/ou 1713, segundo o acervo",
+      "depictedDate": "1713 (paz representada)",
+      "representation": "Estampa histórica",
+      "holdingInstitution": "Rijksmuseum",
+      "relationship": "Estampa sobre a paz de 1713 entre a França e os aliados. A edição reaproveitou uma matriz feita para a Paz de Rijswijk de 1697. As cenas apresentam a celebração europeia da paz.",
+      "commonsPageId": 147960042,
+      "supportingSources": [
+        "https://hdl.handle.net/10934/RM0001.COLLECT.469289"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

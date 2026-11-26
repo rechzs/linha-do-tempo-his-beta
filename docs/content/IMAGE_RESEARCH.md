@@ -32,3 +32,11 @@ Cinco novas reproduções foram conferidas visualmente. O cartão do Bill of Rig
 
 - **Habeas Corpus Act de 1679** — A transcrição oficial confirma o teor da lei. A busca ainda precisa identificar uma reprodução do exemplar de época e seus direitos. [Legislation.gov.uk](https://www.legislation.gov.uk/aep/Cha2/31/2)
 - **Revolta de Beckman** — O projeto da UFF identifica o decreto de expulsão dos jesuítas. A ficha e a fonte textual foram localizadas. A proveniência e os direitos de uma reprodução incorporável ainda precisam ser conferidos. [Ficha da UFF](https://www.historia.uff.br/impressoesrebeldes/documento/decreto-de-expulsao-dos-jesuitas-do-maranhao/)
+
+## Lote iconográfico do capítulo 13
+
+- **Palmares** — O mapa de 1647 tem uma vinheta de Palmares e foi incorporado como contexto anterior à tomada do Macaco. O acervo que guarda o exemplar reproduzido ainda precisa ser confirmado. [Ficha Brasiliana Iconográfica](https://www.brasilianaiconografica.art.br/obras/18303/praefecturae-paranambucae-pars-meridionalis)
+- **Utrecht** — A estampa neerlandesa foi incorporada como registro da celebração europeia da paz. A legenda explica a reutilização de uma matriz de 1697. A estampa trata da paz entre a França e os aliados e não reproduz as cláusulas sobre as possessões portuguesas. [Rijksmuseum](https://hdl.handle.net/10934/RM0001.COLLECT.469289)
+- **Zumbi** — A fotografia do busto em Petrópolis tem licença declarada no Commons. Sua atribuição e os direitos da escultura precisam de confirmação antes da incorporação. [Ficha da fotografia](https://commons.wikimedia.org/wiki/Special:Redirect/page/15497112)
+- **Vila Rica** — A ficha da sentença de 1720 é candidata a fonte visual. A disponibilidade de uma reprodução incorporável e seus direitos seguem em aberto. [Ficha da UFF](https://www.historia.uff.br/impressoesrebeldes/documento/sentenca-condenando-a-morte-filipe-dos-santos-1720/)
+- **Methuen, Emboabas e Mascates** — Continuam na fila de pesquisa de documentos e imagens diretamente relacionados.

@@ -23,3 +23,5 @@
 - Capítulo 12 recebeu ilustrações em seis cartões e candidatos documentados para os dois restantes.
 
 - Capítulo 13 recebeu oito reescritas e vínculos com exercícios sobre revoltas coloniais.
+
+- Capítulo 13 recebeu duas reproduções e pendências iconográficas documentadas.

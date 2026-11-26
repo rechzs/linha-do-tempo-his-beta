@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { currentDensity } from '../public/world-renderer.js';
+import { currentDensity } from '../dist/world-renderer.js';
 
 test('water animation respects quality, renderer capability and reduced motion', () => {
   const levels = ['low', 'medium', 'high', 'ultra', 'auto'];

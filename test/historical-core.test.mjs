@@ -24,3 +24,14 @@ test('the nearest event handles BCE, exact hits and invalid years', () => {
   assert.equal(catalog.nearestTo(313).date.label, '313');
   for (const invalid of [0, 1.5, NaN]) assert.equal(catalog.nearestTo(invalid), undefined);
 });
+
+test('map stage layers resolve reversibly by real catalog event IDs', async () => {
+  const { stages, resolveWorldStage } = await import('../dist/world-stages.js');
+  assert.equal(new Set(stages.map(stage => stage.id)).size, stages.length);
+  assert.ok(stages.every(stage => catalog.has(stage.id)));
+  const [early, late] = stages;
+  assert.deepEqual(resolveWorldStage(early.id).layers.map(layer => layer.kind), ['cultivation', 'buildings']);
+  assert.deepEqual(resolveWorldStage(late.id).layers.map(layer => layer.kind), ['canals', 'buildings']);
+  assert.equal(resolveWorldStage(events[0].id), undefined);
+  assert.equal(resolveWorldStage(early.id), early);
+});

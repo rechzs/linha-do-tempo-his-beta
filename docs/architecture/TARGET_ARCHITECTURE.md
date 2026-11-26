@@ -1,0 +1,7 @@
+# Arquitetura do Mundo Histórico
+
+As duas rotas usam historical-content.js para ler o catálogo e os complementos editoriais. O núcleo TypeScript valida IDs e resolve capítulos e eventos. O fragmento da URL mantém o ID durante a navegação, inclusive entre as duas rotas.
+
+A rota /world carrega o renderer e o registro de estágios sob demanda. world-stages.ts associa cada estágio espacial a um ID existente. As coordenadas são locais ao mapa e os campos, canais e construções têm função ilustrativa. Para adicionar um estágio ao mapa atual, registre o ID, o ponto, a legenda e as camadas. O teste confere que todos os IDs existem no catálogo. A resolução depende do evento selecionado, o que permite revisitar qualquer estágio na ordem escolhida pelo leitor.
+
+A cena Phaser mantém uma base de terreno e água e alterna a visibilidade das camadas. O callback de seleção traduz o clique em um ID histórico. Futuras interações, como aproximação de uma entidade, podem acionar o mesmo callback. Antes de adicionar um segundo mapa, será preciso definir um registro de regiões e a política de carregamento e descarte de seus recursos.

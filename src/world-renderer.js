@@ -1,3 +1,5 @@
+import { resolveWorldStage, stages } from './world-stages.js';
+
 const width = 960;
 const height = 540;
 const riverOffsets = [0, 122];
@@ -10,19 +12,6 @@ export function currentDensity(quality, webgl, reducedMotion) {
   const requested = Object.hasOwn(profiles, quality) ? profiles[quality] : profiles.medium;
   return webgl ? requested : Math.min(requested, profiles.medium);
 }
-
-const stages = [
-  {
-    id: '1-c-10-000-4-000-a-c-revolucao-neolitica',
-    label: 'Crescente Fértil', x: 258, y: 174,
-    description: 'Campos cultivados e moradias representam agricultura e sedentarização.',
-  },
-  {
-    id: '2-c-3-500-a-c-em-diante-mesopotamia',
-    label: 'Ur e Uruk', x: 680, y: 370,
-    description: 'Canais e construções representam a irrigação e as cidades-Estado.',
-  },
-];
 
 export function mountWorld(Phaser, parent, onSelect) {
   let selected;
@@ -82,15 +71,16 @@ export function mountWorld(Phaser, parent, onSelect) {
           this.add.ellipse(-20, -20, 9, 2, 0xa2c9b8, 0.54)));
         applyQuality();
 
-        layers = stages.map((stage, index) => {
+        layers = stages.map(stage => {
           const layer = this.add.graphics();
-          if (index === 0) {
-            for (let row = 0; row < 5; row++) layer.fillStyle(0xb49a56).fillRect(172, 202 + 7 * row, 60, 4);
-            for (let house = 0; house < 3; house++) layer.fillStyle(0xc68b5a).fillRect(250 + 16 * house, 209, 10, 13);
-          } else {
-            layer.lineStyle(5, 0x789d8d).beginPath().moveTo(587, 351)
-              .lineTo(636, 398).lineTo(764, 398).moveTo(642, 398).lineTo(642, 335).strokePath();
-            for (let block = 0; block < 5; block++) layer.fillStyle(0xc68b5a).fillRect(656 + 17 * block, 409, 12, 15);
+          for (const detail of stage.layers) {
+            if (detail.kind === 'canals') {
+              layer.lineStyle(5, detail.color);
+              for (const path of detail.paths) layer.strokePoints(path.map(([x, y]) => ({ x, y })));
+            } else {
+              layer.fillStyle(detail.color);
+              for (const rectangle of detail.rectangles) layer.fillRect(...rectangle);
+            }
           }
           layer.lineStyle(3, 0xffdb83).strokeCircle(stage.x, stage.y, 18);
           this.add.circle(stage.x, stage.y, 10, 0xf1be6b)
@@ -140,7 +130,7 @@ export function mountWorld(Phaser, parent, onSelect) {
 
   return {
     select(id) {
-      selected = stages.find(stage => stage.id === id);
+      selected = resolveWorldStage(id);
       render();
       return selected?.description;
     },

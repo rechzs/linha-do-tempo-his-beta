@@ -90,3 +90,9 @@ A validação textual é parcial. A pesquisa iconográfica e o cruzamento exaust
 - **Haiti** — A explicação separa independência em 1804 e reconhecimento francês condicionado em 1825. A definição de haitianismo foi cotejada com o Livro 2 e ligada ao uso político do medo nas sociedades escravistas. [Documentação sobre a indenização](https://www.diplomatie.gouv.fr/fr/IMG/pdf/rapport_haiti.pdf)
 
 A conferência textual é parcial. Restam a revisão questão por questão e o lote iconográfico do capítulo.
+
+## Capítulo 17
+
+A revisão distingue o Terror da Convenção como um todo, separa a ocupação dos Sete Povos das cláusulas de Badajoz e conecta o Decreto de Berlim às diferentes crises de soberania em Portugal e na Espanha. Na Conjuração Baiana, os boletins e os autos documentam as reivindicações e a repressão, com limites para atribuir um programa único aos envolvidos. [Autos publicados pela EDUFBA](https://repositorio.ufba.br/bitstream/ri/26246/1/Sedi%C3%A7%C3%A3oIntentadaNaBahiaEm1798-UFBA70Anos_EDUFBA_2016.pdf) · [Tratado de Badajoz](https://bd.camara.leg.br/bd/items/e773a7f0-a3e6-4d62-9b1a-2b288e52d6e4) · [Decreto de Berlim](https://www.napoleon-empire.org/en/official-texts/berlin-decree-1806.php) · [Codificação napoleônica](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/consulat-et-premier-empire/la-codification-juridique) · [Atos da independência haitiana](https://www.haitidocs.org/doc/ht-lois-actes-dessalines-1804-1806)
+
+A validação textual é parcial. Continuam pendentes a verificação questão por questão e a cobertura iconográfica.

@@ -37,3 +37,5 @@
 - Capítulo 16 recebeu oito reescritas sobre as revoluções Francesa e Haitiana e as conjurações coloniais.
 
 - Capítulo 16 recebeu quatro novas reproduções associadas a cinco cartões, contando o reaproveitamento da aquarela da Bastilha.
+
+- Capítulo 17 recebeu oito reescritas e registro de fontes documentais.

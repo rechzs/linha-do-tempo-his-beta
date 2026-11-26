@@ -143,6 +143,9 @@ export function mountWorld(
     if (camera) setZoom(camera.zoom + delta);
   }
 
+  let signalReady: () => void;
+  const ready = new Promise<void>(resolve => { signalReady = resolve; });
+
   const game = new Phaser.Game({
     type: options.canvas ? Phaser.CANVAS : Phaser.AUTO,
     width,
@@ -251,6 +254,7 @@ export function mountWorld(
           mainCamera.scrollY -= (pointer.y - pointer.prevPosition.y) / mainCamera.zoom;
         });
         render(false);
+        signalReady();
       },
       update(time: number, delta: number) {
         if (reportFrames || (quality === 'auto' && (currentCount > 0 || showsAtmosphere(density)))) {
@@ -323,6 +327,7 @@ export function mountWorld(
   document.addEventListener('visibilitychange', syncVisibility);
 
   return {
+    ready,
     select(id: string) {
       selected = stages.find(stage => stage.id === id);
       render();

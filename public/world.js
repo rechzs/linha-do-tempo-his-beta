@@ -72,10 +72,11 @@ async function initialize() {
 
   reading.addEventListener('toggle', renderReading);
   let renderer;
+  let mapReady = false;
   const map = document.querySelector('#world-map');
   const mapStatus = document.querySelector('#map-status');
   function renderMap() {
-    if (!renderer) return;
+    if (!mapReady) return;
     mapStatus.textContent = renderer.select(selection.event.id)
       ?? 'Este evento ainda não tem representação neste mapa.';
   }
@@ -200,6 +201,15 @@ async function initialize() {
     renderer = mountWorld(window.Phaser, map, region.points, landscape, id => {
       if (catalog.has(id)) location.hash = id;
     }, { reportFrames, canvas: diagnostic && params.get('renderizador') === 'canvas' });
+    window.addEventListener('pagehide', event => {
+      if (event.persisted) renderer.suspend();
+      else renderer.destroy();
+    });
+    window.addEventListener('pageshow', event => {
+      if (event.persisted) renderer.resume();
+    });
+    await renderer.ready;
+    mapReady = true;
     renderMap();
     map.tabIndex = 0;
     tour.hidden = tourHint.hidden = tourEvents.length < 2;
@@ -273,13 +283,6 @@ async function initialize() {
     const overview = document.querySelector('#map-overview');
     overview.disabled = false;
     overview.addEventListener('click', () => renderer.overview());
-    window.addEventListener('pagehide', event => {
-      if (event.persisted) renderer.suspend();
-      else renderer.destroy();
-    });
-    window.addEventListener('pageshow', event => {
-      if (event.persisted) renderer.resume();
-    });
   } catch {
     map.hidden = true;
     document.querySelector('#map-keys').hidden = true;

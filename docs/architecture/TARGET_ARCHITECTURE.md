@@ -1,13 +1,19 @@
 # Arquitetura do Mundo Histórico
 
-As duas rotas usam historical-content.js para ler o catálogo e os complementos editoriais. O núcleo TypeScript valida IDs e resolve capítulos e eventos. O fragmento da URL mantém o ID durante a navegação, inclusive entre as duas rotas.
+## Conteúdo e navegação
 
-A rota /world carrega o renderer e o registro de estágios sob demanda. world-stages.ts associa cada estágio espacial a um ID existente. As coordenadas são locais ao mapa e os campos, canais e construções têm função ilustrativa. Para adicionar um estágio ao mapa atual, registre o ID, o ponto, a legenda e as camadas. O teste confere que todos os IDs existem no catálogo. A resolução depende do evento selecionado, o que permite revisitar qualquer estágio na ordem escolhida pelo leitor.
+As rotas clássica e imersiva usam historical-content.js para ler o catálogo e os complementos editoriais. O núcleo TypeScript resolve capítulos e eventos. O fragmento da URL mantém o ID quando o leitor troca de experiência.
 
-A cena Phaser mantém uma base de terreno e água e alterna a visibilidade das camadas. O callback de seleção traduz o clique em um ID histórico. Futuras interações, como aproximação de uma entidade, podem acionar o mesmo callback. Antes de adicionar um segundo mapa, será preciso definir um registro de regiões e a política de carregamento e descarte de seus recursos.
+No Mundo Histórico, os links de região e os IDs de eventos mapeados determinam o cenário. Quando um evento sem representação própria é selecionado, o parâmetro regiao registra o cenário em uso para preservar o contexto ao voltar ou recarregar.
 
-O renderizador recebe um WorldRegion com dimensões, pontos e geometria da paisagem. Relevo, bosques e cursos de água do Crescente Fértil estão no registro de estágios. A cena converte essa geometria em textura estática e usa os mesmos cursos para animar as correntes. Uma nova região pode descrever um cenário diferente com o mesmo contrato. A seleção e a troca de múltiplas regiões na interface continuam pendentes.
+## Regiões e cenários
 
-A segunda região é o Vale do Nilo. Os links de região e os IDs de eventos mapeados determinam o cenário. Ao selecionar um evento sem cenário próprio, a rota mantém a paisagem em uso e inclui o parâmetro regiao quando necessário para restaurá-la ao recarregar. A troca de uma região por outra reinicializa o renderizador.
+O registro world-stages.ts associa pontos a IDs do catálogo e define o carregador de cada paisagem. Crescente Fértil e Vale do Nilo têm módulos de geometria próprios. O cliente importa a paisagem selecionada em paralelo com o renderizador. A troca de região reinicializa a cena.
 
-Cada região registra um carregador de geometria por importação dinâmica. O servidor entrega os módulos de paisagem em rotas próprias. A rota imersiva pede a paisagem ativa junto ao renderizador. O teste abre os dois módulos compilados, verifica os limites dos marcadores e confirma que os cursos d'água são distintos.
+Para adicionar uma região, registre o ID, o link, o título, o evento inicial, os pontos e o módulo de geometria. Registre a rota do módulo compilado em server.mjs. Os testes conferem a existência dos eventos, os limites dos marcadores e os cursos d’água. Para adicionar um estágio à região existente, registre o ID do evento, a legenda, o ponto e as camadas. As coordenadas, os campos, os canais e as construções no cenário são ilustrativos.
+
+## Renderização e ciclo de vida
+
+A cena Phaser rasteriza a base de terreno e água e alterna as camadas de intervenção conforme o evento. Os mesmos cursos que desenham os rios guiam as correntes animadas. Ao ocultar a página, o loop é suspenso. A cena é retomada ao voltar do cache de navegação. Se a página for descartada, o aplicativo solicita a destruição da cena e do canvas ao Phaser.
+
+Uma futura interação por proximidade de personagem pode acionar o callback de seleção por ID que os marcadores já usam. O estado de movimento, as colisões e as entidades pertencem à cena ou a uma camada de simulação, enquanto a seleção do evento continua no núcleo histórico. Uma futura integração Capacitor deve testar pausa e retomada no ciclo de vida nativo, safe areas, toque e preferências no WebView.

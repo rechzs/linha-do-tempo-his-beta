@@ -49,3 +49,5 @@ No navegador desktop, o perfil Alta permaneceu selecionado ao desligar a animaç
 Após recarregar o Mundo Histórico no navegador desktop, o perfil Médio e os controles de água e intervenções desligados foram restaurados. Com a água estática, o mapa aceitou zoom pelo teclado e as capturas antes e depois das setas diferiram com o foco mantido na região do mapa. O console permaneceu sem erros.
 
 O vale do Nilo é a segunda região esquemática. O link regional e o evento Egito Antigo selecionam o mesmo mapa. As faixas de cultivo acompanham a carta histórica do catálogo. A troca entre regiões recarrega a rota para liberar a cena anterior. A conferência no navegador ainda está pendente.
+
+No servidor local após o build, /, /world, /world-stages.js e as paisagens compiladas do Crescente Fértil e do Nilo responderam HTTP 200. Os módulos de paisagem foram entregues como JavaScript, com 633 e 425 bytes sem compressão. A aferição HTTP confirma a entrega; ainda falta observar no navegador qual módulo é requisitado ao trocar de região.

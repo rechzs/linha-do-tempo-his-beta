@@ -217,11 +217,13 @@ async function initialize() {
     });
     const interventions = document.querySelector('#map-interventions');
     const water = document.querySelector('#map-water');
+    const motion = document.querySelector('#map-motion');
     const quality = document.querySelector('#quality');
     const preferencesKey = 'history-timeline:world:graphics';
     try {
       const stored = JSON.parse(localStorage.getItem(preferencesKey));
       if (typeof stored?.interventions === 'boolean') interventions.checked = stored.interventions;
+      if (typeof stored?.reducedMotion === 'boolean') motion.checked = stored.reducedMotion;
       if (typeof stored?.water === 'boolean') water.checked = stored.water;
       if ([...quality.options].some(option => option.value === stored?.quality)) quality.value = stored.quality;
     } catch {
@@ -233,6 +235,7 @@ async function initialize() {
         localStorage.setItem(preferencesKey, JSON.stringify({
           interventions: interventions.checked,
           water: water.checked,
+          reducedMotion: motion.checked,
           quality: quality.value,
         }));
       } catch {
@@ -242,14 +245,19 @@ async function initialize() {
 
     renderer.setInterventionsVisible(interventions.checked);
     renderer.setWaterAnimated(water.checked);
+    renderer.setReducedMotion(motion.checked);
     renderer.setQuality(quality.value);
-    for (const control of [interventions, water, quality]) control.disabled = false;
+    for (const control of [interventions, water, motion, quality]) control.disabled = false;
     interventions.addEventListener('change', () => {
       renderer.setInterventionsVisible(interventions.checked);
       savePreferences();
     });
     water.addEventListener('change', () => {
       renderer.setWaterAnimated(water.checked);
+      savePreferences();
+    });
+    motion.addEventListener('change', () => {
+      renderer.setReducedMotion(motion.checked);
       savePreferences();
     });
     quality.addEventListener('change', () => {

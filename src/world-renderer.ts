@@ -82,6 +82,7 @@ export function mountWorld(
   let layers: readonly (readonly [(typeof stages)[number], PhaserTypes.GameObjects.Graphics])[] = [];
   let quality = 'auto';
   let waterAnimated = true;
+  let userReducesMotion = false;
   let webgl = false;
   let currents: PhaserTypes.GameObjects.Ellipse[] = [];
   let currentCount = 0;
@@ -92,7 +93,7 @@ export function mountWorld(
   let elapsed = 0;
 
   function applyQuality() {
-    const maximum = currentDensity(quality, webgl, reducedMotion.matches);
+    const maximum = currentDensity(quality, webgl, motionIsReduced());
     density = quality === 'auto' ? Math.min(autoDensity ?? maximum, maximum) : maximum;
     currentCount = waterAnimated ? density : 0;
     mist?.setVisible(showsAtmosphere(density));
@@ -101,6 +102,7 @@ export function mountWorld(
     }
   }
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const motionIsReduced = () => userReducesMotion || reducedMotion.matches;
 
   function updateLayers(progress: number) {
     for (const { layer, from, to } of layerTransition) {
@@ -113,7 +115,7 @@ export function mountWorld(
     layerTransition = layers.map(([stage, layer]) => ({
       layer, from: layer.visible ? layer.alpha : 0, to: Number(showInterventions && stage === selected),
     }));
-    transitionElapsed = animate && !reducedMotion.matches ? 0 : transitionDuration;
+    transitionElapsed = animate && !motionIsReduced() ? 0 : transitionDuration;
     updateLayers(transitionElapsed / transitionDuration);
   }
 
@@ -125,7 +127,7 @@ export function mountWorld(
     if (selected) {
       selectionRing?.lineStyle(3, 0xffdb83).strokeCircle(selected.x, selected.y, 18);
       if (camera.zoom < 1.4) setZoom(1.4);
-      if (reducedMotion.matches) camera.centerOn(selected.x, selected.y);
+      if (motionIsReduced()) camera.centerOn(selected.x, selected.y);
       else camera.pan(selected.x, selected.y, 380, 'Sine.easeInOut', true);
     }
   }
@@ -304,7 +306,7 @@ export function mountWorld(
   function onMotionChange() {
     resetMeasurements();
     applyQuality();
-    if (reducedMotion.matches) render(false);
+    if (motionIsReduced()) render(false);
   }
   function resetMeasurements() {
     samples.length = 0;
@@ -336,6 +338,11 @@ export function mountWorld(
     setInterventionsVisible(visible: boolean) {
       showInterventions = visible;
       transitionLayers(false);
+    },
+    setReducedMotion(enabled: boolean) {
+      if (userReducesMotion === enabled) return;
+      userReducesMotion = enabled;
+      onMotionChange();
     },
     setWaterAnimated(enabled: boolean) {
       if (waterAnimated === enabled) return;

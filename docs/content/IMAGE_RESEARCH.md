@@ -40,3 +40,9 @@ Cinco novas reproduções foram conferidas visualmente. O cartão do Bill of Rig
 - **Zumbi** — A fotografia do busto em Petrópolis tem licença declarada no Commons. Sua atribuição e os direitos da escultura precisam de confirmação antes da incorporação. [Ficha da fotografia](https://commons.wikimedia.org/wiki/Special:Redirect/page/15497112)
 - **Vila Rica** — A ficha da sentença de 1720 é candidata a fonte visual. A disponibilidade de uma reprodução incorporável e seus direitos seguem em aberto. [Ficha da UFF](https://www.historia.uff.br/impressoesrebeldes/documento/sentenca-condenando-a-morte-filipe-dos-santos-1720/)
 - **Methuen, Emboabas e Mascates** — Continuam na fila de pesquisa de documentos e imagens diretamente relacionados.
+
+## Capítulo 14
+
+Cinco cartões receberam quatro reproduções. Os dois cartões do Tratado de Madri compartilham o Mapa das Cortes, identificado como reprodução derivada de cópia posterior. A gravura da spinning jenny ilustra o funcionamento da máquina. A vista do Rio de Janeiro registra o acesso marítimo em 1760.
+
+O acervo das reproduções consultadas do retrato de Pombal e do mapa ainda precisa de confirmação. As imagens das Guerras Guaraníticas, do Diretório dos Índios e da expulsão dos jesuítas permanecem na fila.

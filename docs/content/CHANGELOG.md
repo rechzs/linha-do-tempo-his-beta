@@ -27,3 +27,5 @@
 - Capítulo 13 recebeu duas reproduções e pendências iconográficas documentadas.
 
 - Capítulo 14 recebeu oito reescritas e referências sobre fronteiras, reformas e industrialização.
+
+- Capítulo 14 recebeu quatro reproduções associadas a cinco cartões.

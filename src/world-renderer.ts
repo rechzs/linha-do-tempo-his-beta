@@ -329,6 +329,12 @@ export function mountWorld(
       return selected?.description;
     },
     zoom,
+    overview() {
+      if (!camera) return;
+      camera.panEffect.reset();
+      setZoom(1);
+      camera.centerOn(width / 2, height / 2);
+    },
     pan(horizontal: number, vertical: number) {
       if (!camera) return;
       camera.panEffect.reset();

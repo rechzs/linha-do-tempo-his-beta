@@ -270,6 +270,9 @@ async function initialize() {
       button.disabled = false;
       button.addEventListener('click', () => renderer.zoom(delta));
     }
+    const overview = document.querySelector('#map-overview');
+    overview.disabled = false;
+    overview.addEventListener('click', () => renderer.overview());
     window.addEventListener('pagehide', event => {
       if (event.persisted) renderer.suspend();
       else renderer.destroy();

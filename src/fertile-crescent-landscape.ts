@@ -10,5 +10,8 @@ export const landscape: WorldLandscape = {
     { x: 883, y: 115, size: 60 }, { x: 920, y: 74, size: 46 },
   ],
   groves: [[94, 171], [201, 118], [112, 301], [367, 284], [441, 399], [808, 278]],
-  rivers: [riverCourse, riverCourse.map(([x, y]) => [x + 122, y])],
+  rivers: [
+    { name: 'Eufrates', course: riverCourse, labelAt: [490, 253] },
+    { name: 'Tigre', course: riverCourse.map(([x, y]) => [x + 122, y]), labelAt: [669, 246] },
+  ],
 };

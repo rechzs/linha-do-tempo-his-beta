@@ -168,8 +168,8 @@ export function mountWorld(
           terrain.fillStyle(plains.color).fillPoints(plains.border.map(([x, y]) => ({ x, y })), true);
           landscapeDetail = this.add.graphics().setVisible(false);
           drawLandscape(terrain, landscapeDetail, landscape);
-          for (const river of rivers) {
-            const points = river.map(([x, y]) => ({ x, y }));
+          for (const { course } of rivers) {
+            const points = course.map(([x, y]) => ({ x, y }));
             terrain.lineStyle(24, 0x333f31).strokePoints(points);
             terrain.lineStyle(18, 0x294841).strokePoints(points);
             terrain.lineStyle(2, 0x52766b, 0.7).strokePoints(points);
@@ -179,6 +179,13 @@ export function mountWorld(
           terrain.generateTexture(terrainTexture, width, height);
           this.add.image(0, 0, terrainTexture).setOrigin(0).setDepth(-1);
           terrain.destroy();
+          for (const { name, labelAt: [x, y] } of rivers) {
+            this.add.text(x, y, name, {
+              fontFamily: 'Georgia', fontSize: '17px', fontStyle: 'italic',
+              color: '#dceee2', backgroundColor: '#27423e',
+              padding: { x: 4, y: 2 },
+            }).setOrigin(0.5);
+          }
 
           webgl = this.game.renderer.type === Phaser.WEBGL;
           currents = rivers.flatMap(() => Array.from({ length: profiles.ultra }, () =>
@@ -297,7 +304,7 @@ export function mountWorld(
         elapsed = (elapsed + delta) % 20_000;
         if (fogVisible) mist?.setX(Math.sin(elapsed / 20_000 * Math.PI * 2) * 18);
         if (!currentCount) return;
-        for (const [riverIndex, river] of rivers.entries()) {
+        for (const [riverIndex, { course: river }] of rivers.entries()) {
           for (let index = 0; index < currentCount; index++) {
             const progress = ((elapsed / 10_000 + index / currentCount + riverIndex * 0.13) % 1) * (river.length - 1);
             const segment = Math.floor(progress);

@@ -76,7 +76,7 @@ test('region loaders provide their own geometry with bounds for their markers', 
   const landscapes = await Promise.all(regions.map(async region => {
     const { landscape } = await region.loadLandscape();
     assert.ok(region.points.every(({ x, y }) => x >= 0 && y >= 0 && x < landscape.width && y < landscape.height));
-    assert.ok(landscape.rivers.every(course => course.length > 1));
+    assert.ok(landscape.rivers.every(({ course, name }) => course.length > 1 && name.length > 0));
     return landscape;
   }));
   assert.notDeepEqual(landscapes[0].rivers, landscapes[1].rivers);

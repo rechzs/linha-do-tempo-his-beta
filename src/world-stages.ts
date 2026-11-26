@@ -62,7 +62,11 @@ export interface WorldLandscape {
   readonly plains: { readonly color: number; readonly border: readonly Point[] };
   readonly hills: readonly { readonly x: number; readonly y: number; readonly size: number }[];
   readonly groves: readonly Point[];
-  readonly rivers: readonly (readonly Point[])[];
+  readonly rivers: readonly {
+    readonly name: string;
+    readonly course: readonly Point[];
+    readonly labelAt: Point;
+  }[];
 }
 
 export interface WorldRegion {

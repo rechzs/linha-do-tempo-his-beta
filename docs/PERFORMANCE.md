@@ -1,0 +1,19 @@
+# Desempenho do Mundo Histórico
+
+Medição HTTP local após build. As duas páginas e os quatro módulos abaixo responderam HTTP 200. Os tamanhos são bytes de resposta sem compressão e descrevem a versão medida antes da mudança de precache.
+
+- Linha do tempo clássica, 1.997 bytes de HTML.
+- Mundo Histórico, 2.321 bytes de HTML.
+- Núcleo compartilhado, 2.160 bytes.
+- Registro espacial, 1.590 bytes.
+- Renderizador do mapa, 8.041 bytes.
+- Phaser, 1.196.122 bytes.
+
+O service worker agora busca Phaser quando o mapa ou a animação clássica pede a biblioteca. Após uma resposta bem-sucedida, serve a cópia em cache caso a rede falhe. Em uma primeira visita sem rede, a animação clássica pode ficar indisponível até Phaser ser baixado. O conteúdo de leitura tem seu próprio precache.
+
+## Medições pendentes
+
+- Registrar solicitações, tamanho transferido e tempo de inicialização com cache frio e quente nas duas rotas.
+- Medir tempo de quadro em desktop e celular durante arraste, zoom e troca de estágio. Avaliar a meta de 60 FPS e o fallback de 30 FPS por perfil e renderizador.
+- Repetir trocas de estágio e saídas do mapa para verificar estabilidade de memória e descarte dos recursos.
+- Conferir o fallback Canvas e o comportamento com movimento reduzido.

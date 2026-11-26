@@ -23,3 +23,5 @@ A região Crescente Fértil tem link direto em /world#regiao/crescente-fertil, q
 As camadas dos estágios fazem transição de opacidade em 280 ms. Uma nova seleção durante a transição parte da opacidade atual de cada camada e converge para o estágio mais recente. Com movimento reduzido, a seleção aplica a configuração imediatamente. Build, typecheck e cinco testes passaram. A avaliação visual da transição segue pendente.
 
 O texto e as imagens do evento ficam em um painel recolhível. O título acompanha a seleção e o conteúdo é montado quando o leitor abre o painel. Isso evita montar imagens e texto para cada seleção feita com a leitura fechada. Build, typecheck e cinco testes passaram. A conferência visual continua pendente.
+
+As duas rotas e os módulos compilados responderam HTTP 200 no servidor local. Phaser respondeu com 1.196.122 bytes sem compressão. Seu download passou para o primeiro uso, com cache posterior. Os tamanhos observados e as medições gráficas pendentes estão em PERFORMANCE.md.

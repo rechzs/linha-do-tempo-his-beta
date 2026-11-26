@@ -1,7 +1,7 @@
-const cacheName = 'historia-v10';
+const cacheName = 'historia-v11';
 const mediaCacheName = 'historia-media-v1';
 const audioPaths = ['button1', 'button2', 'error', 'missioncomplete', 'sf6', 'start'].map(name => '/audio/' + name + '.m4a');
-const paths = ['/', '/timeline.js', '/historical-content.js', '/historical-core.js', '/catalog-events.js', '/illustrations.json', '/explanations.json', '/campaign.js', '/phaser.js', '/timeline.css', '/events.json'];
+const paths = ['/', '/timeline.js', '/historical-content.js', '/historical-core.js', '/catalog-events.js', '/illustrations.json', '/explanations.json', '/campaign.js', '/timeline.css', '/events.json'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll([...paths, ...audioPaths])));
 });
@@ -54,7 +54,7 @@ self.addEventListener('fetch', event => {
     }));
     return;
   }
-  if (!paths.includes(url.pathname)) return;
+  if (!paths.includes(url.pathname) && url.pathname !== '/phaser.js') return;
   const network = fetch(event.request);
   const update = network.then(response => {
     if (!response.ok) return;

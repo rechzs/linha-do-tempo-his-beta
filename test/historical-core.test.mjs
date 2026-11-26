@@ -40,6 +40,7 @@ test('the region deep link restores a mapped event and preserves explicit event 
   const { region, eventForWorldFragment, resolveWorldStage } = await import('../dist/world-stages.js');
   const entry = catalog.resolve(eventForWorldFragment(region.fragment)).event;
   assert.equal(entry.id, region.entryEventId);
+  assert.equal(eventForWorldFragment(''), entry.id);
   assert.ok(resolveWorldStage(entry.id));
   const { id } = events.at(-1);
   assert.equal(eventForWorldFragment(id), id);

@@ -63,5 +63,5 @@ export const region = {
 } as const;
 
 export function eventForWorldFragment(fragment: string) {
-  return fragment === region.fragment ? region.entryEventId : fragment;
+  return !fragment || fragment === region.fragment ? region.entryEventId : fragment;
 }

@@ -25,3 +25,5 @@ As camadas dos estágios fazem transição de opacidade em 280 ms. Uma nova sele
 O texto e as imagens do evento ficam em um painel recolhível. O título acompanha a seleção e o conteúdo é montado quando o leitor abre o painel. Isso evita montar imagens e texto para cada seleção feita com a leitura fechada. Build, typecheck e cinco testes passaram. A conferência visual continua pendente.
 
 As duas rotas e os módulos compilados responderam HTTP 200 no servidor local. Phaser respondeu com 1.196.122 bytes sem compressão. Seu download passou para o primeiro uso, com cache posterior. Os tamanhos observados e as medições gráficas pendentes estão em PERFORMANCE.md.
+
+A câmera aceita pinça com dois dedos além de arraste, roda e teclado. A pinça usa os mesmos limites de zoom dos demais controles e impede que o toque final selecione um marcador acidentalmente. O build, o typecheck e os cinco testes existentes passaram. O gesto ainda precisa ser exercitado em dispositivo móvel.

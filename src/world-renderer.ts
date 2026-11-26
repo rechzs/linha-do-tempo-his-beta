@@ -67,6 +67,7 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
     width,
     height,
     parent,
+    input: { activePointers: 2 },
     backgroundColor: '#445037',
     scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
     scene: {
@@ -88,6 +89,11 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
           this.add.ellipse(-20, -20, 9, 2, 0xa2c9b8, 0.54)));
         applyQuality();
 
+        const firstTouch = this.input.pointer1;
+        const secondTouch = this.input.pointer2;
+        const pinchPointers = new Set<number>();
+        let pinchDistance = 0;
+
         layers = stages.map(stage => {
           const layer = this.add.graphics();
           for (const detail of stage.layers) {
@@ -103,7 +109,7 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
           this.add.circle(stage.x, stage.y, 10, 0xf1be6b)
             .setInteractive(new Phaser.Geom.Circle(10, 10, 20), Phaser.Geom.Circle.Contains)
             .on('pointerup', (pointer: PhaserTypes.Input.Pointer) => {
-              if (Phaser.Math.Distance.Between(pointer.downX, pointer.downY, pointer.x, pointer.y) < 8) {
+              if (!pinchPointers.has(pointer.id) && Phaser.Math.Distance.Between(pointer.downX, pointer.downY, pointer.x, pointer.y) < 8) {
                 onSelect(stage.id);
               }
             });
@@ -117,8 +123,29 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
         camera = mainCamera;
         mainCamera.setBounds(0, 0, width, height);
         this.input.on('wheel', (_pointer: PhaserTypes.Input.Pointer, _objects: unknown[], _x: number, dy: number) => zoom(Math.sign(-dy) * 0.15));
+        this.input.on('pointerdown', (pointer: PhaserTypes.Input.Pointer) => {
+          pinchPointers.delete(pointer.id);
+          if (!firstTouch.isDown || !secondTouch.isDown) return;
+          pinchPointers.add(firstTouch.id);
+          pinchPointers.add(secondTouch.id);
+          pinchDistance = Phaser.Math.Distance.Between(firstTouch.x, firstTouch.y, secondTouch.x, secondTouch.y);
+          mainCamera.panEffect.reset();
+        });
+        const endPinch = () => { pinchDistance = 0; };
+        this.input.on('pointerup', endPinch);
+        this.input.on('pointerupoutside', endPinch);
         this.input.on('pointermove', (pointer: PhaserTypes.Input.Pointer) => {
           if (!pointer.isDown) return;
+          if (pinchPointers.has(pointer.id)) {
+            if (!firstTouch.isDown || !secondTouch.isDown) return;
+            const distance = Phaser.Math.Distance.Between(firstTouch.x, firstTouch.y, secondTouch.x, secondTouch.y);
+            if (pinchDistance > 0 && distance > 0) {
+              const nextZoom = mainCamera.zoom * distance / pinchDistance;
+              mainCamera.setZoom(Phaser.Math.Clamp(nextZoom, 1, 3));
+            }
+            pinchDistance = distance;
+            return;
+          }
           mainCamera.panEffect.reset();
           mainCamera.scrollX -= (pointer.x - pointer.prevPosition.x) / mainCamera.zoom;
           mainCamera.scrollY -= (pointer.y - pointer.prevPosition.y) / mainCamera.zoom;

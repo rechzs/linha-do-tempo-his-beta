@@ -39,3 +39,5 @@
 - Capítulo 16 recebeu quatro novas reproduções associadas a cinco cartões, contando o reaproveitamento da aquarela da Bastilha.
 
 - Capítulo 17 recebeu oito reescritas e registro de fontes documentais.
+
+- Capítulo 17 recebeu o Código Civil de 1804 e reaproveitou a declaração haitiana no cartão da proclamação.

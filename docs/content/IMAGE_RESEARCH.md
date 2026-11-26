@@ -54,3 +54,9 @@ Cinco reproduções foram conferidas visualmente e associadas a seis cartões. O
 ## Capítulo 16
 
 Quatro novas reproduções foram conferidas visualmente. Para a Constituição francesa, foi extraída a folha de rosto da edição de 1791, pois a miniatura automática mostrava somente a capa. O cartão da Bastilha reaproveita a aquarela de Houël. Permanecem em pesquisa os cartões de Conjurações no Brasil colonial, Inconfidência Mineira e Proclamação da Primeira República Francesa, além da confirmação do acervo do exemplar impresso da Constituição.
+
+## Capítulo 17
+
+A Era Napoleônica recebeu a folha de rosto do Código Civil de 1804. O cartão da proclamação haitiana reaproveita o exemplar de 1804 já associado à Revolução Haitiana.
+
+O arquivo indicado pela Biblioteca Digital da Câmara para Badajoz retornou HTML ao tentar baixar o PDF. A ficha do tratado está localizada e a reprodução continua pendente. A imagem da chegada da corte localizada no Commons remete a uma rede social e requer confirmação da procedência e dos direitos da obra original. Os demais cartões do capítulo ainda aguardam pesquisa iconográfica.

@@ -2039,5 +2039,59 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "6-1791-1804-1825-revolucao-haitiana-referencia-3-55": [
+    {
+      "path": "/media/de4dd850561af68780e299910fba6598652ed4279d5c213237772870e8b7611d.jpg",
+      "width": 960,
+      "height": 1290,
+      "alt": "Impresso em francês com o título Liberté ou la mort e três colunas de texto.",
+      "caption": "Exemplar impresso de 1804 da declaração que formalizou a ruptura com a França. A imagem documenta a proclamação haitiana, anterior ao reconhecimento francês de 1825.",
+      "credit": "Autor individual não indicado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deklarasyon_Endepandans_Ayiti,_1804.djvu",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Deklarasyon_Endepandans_Ayiti%2C_1804.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Deklarasyon Endepandans Ayiti, 1804.djvu",
+      "portugueseTitle": "Declaração de Independência do Haiti",
+      "productionDate": "1804",
+      "depictedDate": "1804",
+      "representation": "Documento impresso",
+      "holdingInstitution": "The National Archives (Reino Unido), MFQ 1/184",
+      "relationship": "Exemplar impresso de 1804 da declaração que formalizou a ruptura com a França. A imagem documenta a proclamação haitiana, anterior ao reconhecimento francês de 1825.",
+      "commonsPageId": 132402039,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/page/132402039"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1799-1815-era-napoleonica": [
+    {
+      "path": "/media/9e6f41b64407a80a5bd21f28336d58e65939719d6577df36243b0d9e1522893b.jpg",
+      "width": 960,
+      "height": 1296,
+      "alt": "Folha de rosto do Código Civil francês com título e emblema da República.",
+      "caption": "Folha de rosto da edição oficial de 1804 do Código Civil francês, impressa em Paris. O código reuniu normas sobre propriedade, contratos e família durante o Consulado.",
+      "credit": "Imprimerie de la République (edição); Yale Law Library (fotografia)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Code_civil_des_Fran%C3%A7ais_(1804).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Code_civil_des_Fran%C3%A7ais_%281804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Code civil des Français (1804)",
+      "portugueseTitle": "Código Civil francês de 1804",
+      "productionDate": "1804 (edição)",
+      "depictedDate": "1804",
+      "representation": "Documento impresso",
+      "holdingInstitution": "Yale Law Library (fonte da reprodução)",
+      "relationship": "A edição oficial documenta a codificação jurídica no período napoleônico.",
+      "commonsPageId": 94711330,
+      "supportingSources": [
+        "https://www.flickr.com/photos/yalelawlibrary/35085394610/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

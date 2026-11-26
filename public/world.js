@@ -80,8 +80,11 @@ async function initialize() {
     mapStatus.textContent = renderer.select(selection.event.id)
       ?? 'Este evento ainda não tem representação neste mapa.';
   }
+  function selectionFromUrl() {
+    return catalog.resolve(eventForWorldFragment(location.hash.slice(1), region));
+  }
   function render() {
-    selection = catalog.resolve(eventForWorldFragment(location.hash.slice(1), region));
+    selection = selectionFromUrl();
     if (!selection) throw new Error('Catálogo vazio.');
     const entry = selection.event;
     picker.value = entry.id;
@@ -140,8 +143,12 @@ async function initialize() {
   });
 
   picker.addEventListener('change', () => { location.hash = picker.value; });
-  earlier.addEventListener('click', () => { if (selection.earlier) location.hash = selection.earlier.id; });
-  later.addEventListener('click', () => { if (selection.later) location.hash = selection.later.id; });
+  for (const [button, direction] of [[earlier, 'earlier'], [later, 'later']]) {
+    button.addEventListener('click', () => {
+      const adjacent = selectionFromUrl()?.[direction];
+      if (adjacent) location.hash = encodeURIComponent(adjacent.id);
+    });
+  }
   yearForm.addEventListener('submit', event => {
     event.preventDefault();
     const nearest = catalog.nearestTo(yearInput.valueAsNumber);

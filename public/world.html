@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mundo histórico</title>
+<script type="module" src="/world.js"></script>
+<main>
+  <header><h1>Mundo histórico</h1><a id="classic" href="/">Linha do tempo clássica</a></header>
+  <p id="status" role="status">Carregando eventos…</p>
+  <section id="experience" hidden>
+    <label for="event">Evento</label>
+    <select id="event"></select>
+    <button id="earlier" type="button">Anterior</button>
+    <button id="later" type="button">Próximo</button>
+    <article aria-labelledby="entry-title">
+      <h2 id="entry-title"></h2>
+      <div id="editorial"></div>
+    </article>
+  </section>
+</main>
+</html>

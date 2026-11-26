@@ -1,4 +1,4 @@
-import { timelineEvents } from './catalog-events.js';
+import { drawBody, loadHistory, make } from './historical-content.js';
 import { startGame } from './campaign.js';
 
 const status = document.querySelector('#status');
@@ -9,11 +9,6 @@ const game = startGame();
 const journey = document.querySelector('#journey');
 const exploration = document.querySelector('#exploration');
 const explored = new Set();
-const make = (tag, value) => {
-  const node = document.createElement(tag);
-  if (value) node.textContent = value;
-  return node;
-};
 const marks = [
   [/\bnascimento\b/i, '★', 'Nascimento'],
   [/\b(morte|falecimento)\b/i, '†', 'Morte'],
@@ -22,106 +17,9 @@ const marks = [
   [/\b(revolu[cç](?:[aã]o|[oõ]es)|revoltas?|rebeli(?:[aã]o|[oõ]es))\b/i, '◇', 'Revolução ou revolta'],
   [/(?:^|\s)(?:leis?\b|constitui[cç](?:[aã]o|[oõ]es)\b|[ée]ditos?\b|ato adicional\b|ai-5\b|magna carta\b|bill of rights\b|habeas corpus act\b|homestead act\b|clt\b)/i, '¶', 'Lei ou norma'],
 ];
-function drawBody(entry) {
-  const article = make('article');
-  const appendText = (node, value) => {
-    for (const part of value.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g)) {
-      if (part.startsWith('**') && part.endsWith('**')) node.append(make('strong', part.slice(2, -2)));
-      else if (part.startsWith('*') && part.endsWith('*') && part.length > 2) node.append(make('em', part.slice(1, -1)));
-      else node.append(part);
-    }
-    return node;
-  };
-  let list;
-  let table;
-  for (const source of entry.lines) {
-    const line = source.trim();
-    const bullet = /^([-*]|\d+\.)\s+(.+)$/.exec(line);
-    if (bullet) {
-      table = null;
-      const tag = /\d/.test(bullet[1]) ? 'ol' : 'ul';
-      if (list?.localName !== tag) {
-        list = make(tag);
-        article.append(list);
-      }
-      list.append(appendText(make('li'), bullet[2]));
-      continue;
-    }
-    list = null;
-    if (line.startsWith('|') && line.endsWith('|')) {
-      const cells = line.slice(1, -1).split('|').map(cell => cell.trim());
-      if (cells.every(cell => /^:?-{3,}:?$/.test(cell))) continue;
-      const header = !table;
-      if (header) {
-        const scroller = make('div');
-        scroller.className = 'source-table';
-        scroller.tabIndex = 0;
-        scroller.setAttribute('role', 'region');
-        scroller.setAttribute('aria-label', 'Tabela do material de História');
-        table = make('table');
-        scroller.append(table);
-        article.append(scroller);
-      }
-      const row = header ? table.createTHead().insertRow() : (table.tBodies[0] ?? table.createTBody()).insertRow();
-      for (const cell of cells) {
-        const element = appendText(make(header ? 'th' : 'td'), cell);
-        if (header) element.scope = 'col';
-        row.append(element);
-      }
-      continue;
-    }
-    table = null;
-    if (!line || /^---+$/.test(line)) continue;
-    article.append(appendText(make('p'), line));
-  }
-  for (const media of entry.media ?? []) {
-    if (!/^\/media\/[a-z0-9_-]+\.(avif|webp|png|jpe?g)$/.test(media.path)) continue;
-    const figure = make('figure');
-    const image = make('img');
-    image.src = media.path;
-    image.alt = media.alt;
-    image.loading = 'lazy';
-    image.width = media.width;
-    image.height = media.height;
-    figure.append(image);
-    if (media.caption) {
-      const caption = make('figcaption', media.caption);
-      if (media.credit) caption.append(' · ' + media.credit);
-      for (const [label, url] of [['Imagem original', media.sourceUrl], [media.license, media.licenseUrl]]) {
-        if (!label || !/^https:\/\//i.test(url ?? '')) continue;
-        const link = make('a', label);
-        link.href = url;
-        caption.append(' · ', link);
-      }
-      figure.append(caption);
-    }
-    article.append(figure);
-  }
-  if (entry.source) {
-    const citation = make('a', entry.source.label);
-    citation.href = entry.source.url;
-    const reference = make('p', 'Fonte complementar · ');
-    reference.className = 'meta';
-    reference.append(citation);
-    article.append(reference);
-  }
-  return article;
-}
-
 async function initialize() {
-  const [response, illustrations, explanations] = await Promise.all([
-    fetch('/events.json'),
-    fetch('/illustrations.json').then(result => result.ok ? result.json() : {}).catch(() => ({})),
-    fetch('/explanations.json').then(result => result.ok ? result.json() : {}).catch(() => ({})),
-  ]);
-  if (!response.ok) throw new Error('Falha ao carregar eventos.');
-  const entries = await response.json();
-  const dated = timelineEvents(entries);
-  for (const entry of dated) {
-    entry.lines = explanations[entry.id] ?? entry.lines;
-    entry.markIndex = marks.findIndex(([pattern]) => pattern.test(entry.title));
-    entry.media = illustrations[entry.id] ?? entry.media?.filter(media => !media.milestone || entry.inline);
-  }
+  const dated = await loadHistory();
+  for (const entry of dated) entry.markIndex = marks.findIndex(([pattern]) => pattern.test(entry.title));
   const chapterSize = 8;
   const displayYear = year => {
     const magnitude = Math.abs(year);
@@ -267,6 +165,7 @@ async function initialize() {
     selectedMilestone.replaceChildren();
     const selectedEntry = steps[active];
     if (selectedEntry) {
+      document.querySelector('#world-link').href = '/world#' + encodeURIComponent(selectedEntry.id);
       const stamp = make('p', selectedEntry.date.label);
       stamp.className = 'event-stamp';
       const title = make('h2', selectedEntry.title.slice(selectedEntry.date.label.length + 3));

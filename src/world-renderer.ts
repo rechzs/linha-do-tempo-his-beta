@@ -63,8 +63,12 @@ export function mountWorld(
   Phaser: typeof PhaserTypes,
   parent: HTMLElement,
   onSelect: (id: string) => void,
-  reportFrames?: (measurement: { fps: number; p95: number; webgl: boolean; quality: string }) => void,
+  options: {
+    canvas?: boolean;
+    reportFrames?: (measurement: { fps: number; p95: number; webgl: boolean; quality: string }) => void;
+  } = {},
 ) {
+  const { reportFrames } = options;
   const samples: number[] = [];
   let previousFrame: number | undefined;
   let selected: ReturnType<typeof resolveWorldStage>;
@@ -124,7 +128,7 @@ export function mountWorld(
   }
 
   const game = new Phaser.Game({
-    type: Phaser.AUTO,
+    type: options.canvas ? Phaser.CANVAS : Phaser.AUTO,
     width,
     height,
     parent,

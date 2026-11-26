@@ -160,7 +160,9 @@ async function initialize() {
       }),
     ]);
     const performanceLabel = document.querySelector('#map-performance');
-    const reportFrames = new URLSearchParams(location.search).get('diagnostico') === '1'
+    const params = new URLSearchParams(location.search);
+    const diagnostic = params.get('diagnostico') === '1';
+    const reportFrames = diagnostic
       ? ({ fps, p95, webgl, quality }) => {
         performanceLabel.hidden = false;
         performanceLabel.textContent = `${webgl ? 'WebGL' : 'Canvas'} · ${quality} · ${fps.toFixed(1)} FPS médios · P95 ${p95.toFixed(1)} ms`;
@@ -168,7 +170,7 @@ async function initialize() {
       : undefined;
     renderer = mountWorld(window.Phaser, map, id => {
       if (catalog.has(id)) location.hash = id;
-    }, reportFrames);
+    }, { reportFrames, canvas: diagnostic && params.get('renderizador') === 'canvas' });
     renderMap();
     map.tabIndex = 0;
     tour.hidden = tourHint.hidden = tourEvents.length < 2;

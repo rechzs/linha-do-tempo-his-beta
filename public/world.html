@@ -3,11 +3,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mundo histórico</title>
+<link rel="stylesheet" href="/world.css">
 <script type="module" src="/world.js"></script>
 <main>
   <header><h1>Mundo histórico</h1><a id="classic" href="/">Linha do tempo clássica</a></header>
   <p id="status" role="status">Carregando eventos…</p>
   <section id="experience" hidden>
+    <section aria-labelledby="map-title">
+      <h2 id="map-title">Tigre e Eufrates</h2>
+      <p>Mapa esquemático do Crescente Fértil, sem escala.</p>
+      <div id="world-map"></div>
+      <p id="map-status" role="status"></p>
+      <button id="zoom-out" type="button" disabled>Reduzir mapa</button>
+      <button id="zoom-in" type="button" disabled>Aproximar mapa</button>
+    </section>
     <label for="event">Evento</label>
     <select id="event"></select>
     <button id="earlier" type="button">Anterior</button>
@@ -16,6 +25,7 @@
       <h2 id="entry-title"></h2>
       <div id="editorial"></div>
     </article>
+    <nav id="chapters" aria-label="Capítulos cronológicos"></nav>
   </section>
 </main>
 </html>

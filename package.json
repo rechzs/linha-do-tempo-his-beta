@@ -6,7 +6,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "build": "node --check server.mjs && node --check public/timeline.js && node --check public/historical-content.js && node --check public/world.js && node --check public/campaign.js && node --check public/sw.js && node db/check-catalog.mjs",
+    "build": "node --check server.mjs && node --check public/timeline.js && node --check public/historical-content.js && node --check public/world.js && node --check public/world-renderer.js && node --check public/campaign.js && node --check public/sw.js && node db/check-catalog.mjs",
     "start": "node server.mjs"
   },
   "dependencies": {

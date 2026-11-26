@@ -72,3 +72,7 @@ A pintura de Pedro Américo foi conferida visualmente e associada à Independên
 ## Capítulo 20
 
 A pintura de Delacroix foi associada às Três Gloriosas como alegoria produzida no mesmo ano da insurreição. A carta de abdicação documenta o ato de 7 de abril de 1831. Seis cartões continuam na fila iconográfica. [Louvre](https://collections.louvre.fr/ark:/53355/cl010065872) · [Museu Imperial](https://museuimperial.museus.gov.br/wp-content/uploads/2020/06/Anuario_MIMP_Ed_2020.pdf)
+
+## Capítulo 21
+
+A Cabanagem recebeu uma transcrição impressa da proclamação de Francisco Pedro Vinagre de 1835. O Golpe da Maioridade recebeu a proclamação de 1840, identificada pelo texto visível como ato da Assembleia Geral Legislativa em favor de D. Pedro II. Continuam em aberto a edição da coletânea que reproduz Vinagre e o acervo do exemplar de 1840. Os outros seis cartões do capítulo ainda estão na fila iconográfica.

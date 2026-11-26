@@ -2228,5 +2228,59 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "15-revoltas-guerras-e-movimentos-do-brasil-quadro-de-diferenciacao-quadro-14": [
+    {
+      "path": "/media/4d6e97826375ffaa29099c8f88547abf55177f642af6ae9d0c988821b75ab452.jpg",
+      "width": 960,
+      "height": 1401,
+      "alt": "Página impressa com a proclamação dirigida aos paraenses e assinada por Francisco Pedro Vinagre.",
+      "caption": "Transcrição impressa de uma proclamação de Francisco Pedro Vinagre de maio de 1835. O texto registra uma intervenção pública de Vinagre enquanto ocupava a presidência do Pará.",
+      "credit": "Francisco Pedro Vinagre (texto)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Documento_da_Cabanagem_de_1_de_maio_de_1835.pdf",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Documento_da_Cabanagem_de_1_de_maio_de_1835.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Documento da Cabanagem de 1 de maio de 1835.pdf",
+      "portugueseTitle": "Proclamação de Francisco Pedro Vinagre",
+      "productionDate": "Edição da coletânea não confirmada",
+      "depictedDate": "1 de maio de 1835",
+      "representation": "Documento em transcrição impressa",
+      "holdingInstitution": "Biblioteca Estadual do Espírito Santo (fonte da reprodução)",
+      "relationship": "Transcrição impressa de uma proclamação de Francisco Pedro Vinagre de maio de 1835. O texto registra uma intervenção pública de Vinagre enquanto ocupava a presidência do Pará.",
+      "commonsPageId": 148407427,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/page/148407427"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-revoltas-regenciais-marco-7-1": [
+    {
+      "path": "/media/6e39195b25b0896308a6e5f0bd8cac4b2820964fd63c957011d907cf4ae2121f.jpg",
+      "width": 960,
+      "height": 1378,
+      "alt": "Proclamação impressa com armas imperiais e texto da Assembleia Geral Legislativa.",
+      "caption": "A proclamação de 23 de julho de 1840 declara D. Pedro II maior. O cabeçalho identifica a Assembleia Geral Legislativa como a autoridade que anunciou a decisão.",
+      "credit": "Assembleia Geral Legislativa do Brasil",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Documento_maioridade_de_D._Pedro_II.png",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Documento_maioridade_de_D._Pedro_II.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Documento maioridade de D. Pedro II.png",
+      "portugueseTitle": "Proclamação da maioridade de D. Pedro II",
+      "productionDate": "1840",
+      "depictedDate": "23 de julho de 1840",
+      "representation": "Documento impresso",
+      "holdingInstitution": null,
+      "relationship": "A proclamação de 23 de julho de 1840 declara D. Pedro II maior. O cabeçalho identifica a Assembleia Geral Legislativa como a autoridade que anunciou a decisão.",
+      "commonsPageId": 117976872,
+      "supportingSources": [
+        "https://www2.senado.leg.br/jspui/handle/id/242439?mode=full"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

@@ -23,3 +23,11 @@ test('automatic density can step down through medium to static water', async () 
   assert.equal(reduceCurrentDensity(3), 0);
   assert.equal(reduceCurrentDensity(0), 0);
 });
+
+test('individual landscape details are enabled only at close camera scales', async () => {
+  const { showsLandscapeDetail } = await import('../dist/world-renderer.js');
+  assert.equal(showsLandscapeDetail(1), false);
+  assert.equal(showsLandscapeDetail(1.59), false);
+  assert.equal(showsLandscapeDetail(1.6), true);
+  assert.equal(showsLandscapeDetail(3), true);
+});

@@ -27,7 +27,11 @@ export function reduceCurrentDensity(density: number) {
   return density > profiles.medium ? profiles.medium : profiles.low;
 }
 
-function drawLandscape(graphics: PhaserTypes.GameObjects.Graphics) {
+export function showsLandscapeDetail(zoom: number) {
+  return zoom >= 1.6;
+}
+
+function drawLandscape(graphics: PhaserTypes.GameObjects.Graphics, detail: PhaserTypes.GameObjects.Graphics) {
   const hills = [
     { x: 96, y: 88, size: 61 }, { x: 181, y: 68, size: 68 },
     { x: 258, y: 86, size: 50 }, { x: 810, y: 91, size: 77 },
@@ -41,15 +45,16 @@ function drawLandscape(graphics: PhaserTypes.GameObjects.Graphics) {
 
   const groves = [[94, 171], [201, 118], [112, 301], [367, 284], [441, 399], [808, 278]] as const;
   for (const [centerX, centerY] of groves) {
+    graphics.fillStyle(0x3e5034, 0.7).fillEllipse(centerX, centerY, 78, 54);
     for (let index = 0; index < 22; index++) {
       const angle = index * 2.39996;
       const radius = 7 * Math.sqrt(index);
       const x = centerX + Math.cos(angle) * radius * 1.38;
       const y = centerY + Math.sin(angle) * radius;
       const crown = 4 + index % 5;
-      graphics.fillStyle(0x232e22, 0.45).fillEllipse(x + 3, y + 3, crown * 2, crown);
-      graphics.fillStyle(index % 3 === 0 ? 0x718052 : 0x515f3d).fillCircle(x, y, crown);
-      graphics.fillStyle(0xa1a46e, 0.38).fillCircle(x - 1, y - 2, crown * 0.44);
+      detail.fillStyle(0x232e22, 0.45).fillEllipse(x + 3, y + 3, crown * 2, crown);
+      detail.fillStyle(index % 3 === 0 ? 0x718052 : 0x515f3d).fillCircle(x, y, crown);
+      detail.fillStyle(0xa1a46e, 0.38).fillCircle(x - 1, y - 2, crown * 0.44);
     }
   }
 }
@@ -65,6 +70,7 @@ export function mountWorld(
   let selected: ReturnType<typeof resolveWorldStage>;
   let transitionElapsed = transitionDuration;
   let layerTransition: { layer: PhaserTypes.GameObjects.Graphics; from: number; to: number }[] = [];
+  let landscapeDetail: PhaserTypes.GameObjects.Graphics | undefined;
   let camera: PhaserTypes.Cameras.Scene2D.Camera | undefined;
   let layers: readonly (readonly [(typeof stages)[number], PhaserTypes.GameObjects.Graphics])[] = [];
   let quality = 'auto';
@@ -100,14 +106,21 @@ export function mountWorld(
     updateLayers(transitionElapsed / transitionDuration);
     camera.panEffect.reset();
     if (selected) {
-      if (camera.zoom < 1.4) camera.setZoom(1.4);
+      if (camera.zoom < 1.4) setZoom(1.4);
       if (reducedMotion.matches) camera.centerOn(selected.x, selected.y);
       else camera.pan(selected.x, selected.y, 380, 'Sine.easeInOut', true);
     }
   }
 
+  function setZoom(value: number) {
+    if (!camera) return;
+    const zoom = Phaser.Math.Clamp(value, 1, 3);
+    camera.setZoom(zoom);
+    landscapeDetail?.setVisible(showsLandscapeDetail(zoom));
+  }
+
   function zoom(delta: number) {
-    if (camera) camera.setZoom(Phaser.Math.Clamp(camera.zoom + delta, 1, 3));
+    if (camera) setZoom(camera.zoom + delta);
   }
 
   const game = new Phaser.Game({
@@ -125,7 +138,8 @@ export function mountWorld(
           { x: 560, y: 0 }, { x: width, y: 0 }, { x: width, y: height },
           { x: 120, y: height }, { x: 420, y: 321 },
         ], true);
-        drawLandscape(terrain);
+        landscapeDetail = this.add.graphics().setVisible(false);
+        drawLandscape(terrain, landscapeDetail);
         for (const offset of riverOffsets) {
           const points = river.map(([x, y]) => ({ x: x + offset, y }));
           terrain.lineStyle(24, 0x333f31).strokePoints(points);
@@ -197,7 +211,7 @@ export function mountWorld(
             const distance = Phaser.Math.Distance.Between(firstTouch.x, firstTouch.y, secondTouch.x, secondTouch.y);
             if (pinchDistance > 0 && distance > 0) {
               const nextZoom = mainCamera.zoom * distance / pinchDistance;
-              mainCamera.setZoom(Phaser.Math.Clamp(nextZoom, 1, 3));
+              setZoom(nextZoom);
             }
             pinchDistance = distance;
             return;

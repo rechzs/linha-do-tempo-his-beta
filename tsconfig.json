@@ -1,6 +1,5 @@
 {
   "compilerOptions": {
-    "allowJs": true,
     "target": "ES2022",
     "module": "NodeNext",
     "strict": true,
@@ -9,5 +8,5 @@
     "rootDir": "src",
     "outDir": "dist"
   },
-  "include": ["src/**/*.ts", "src/world-renderer.js"]
+  "include": ["src/**/*.ts"]
 }

@@ -15,3 +15,5 @@ O mapa tem animação de corrente nos dois rios com cinco níveis de qualidade. 
 O Mundo Histórico aceita salto por ano e mantém o capítulo ativo visível na barra inferior. A seleção temporal considera intervalos e, quando a distância empata, prefere o evento de menor duração. O formulário aceita anos negativos para a.C. e rejeita zero. A interface clássica continua seguindo as opções de navegação já solicitadas. O build, o typecheck e os três testes passaram.
 
 Os estágios espaciais agora são declarados em TypeScript e resolvidos por ID independentemente da cena Phaser. O teste confirma a distinção das camadas, a associação com eventos existentes e a resolução de um estágio anterior após a seleção de outros eventos. A validação gráfica no navegador segue pendente.
+
+O renderizador também passou para TypeScript estrito. Ao selecionar um estágio mapeado, a câmera aproxima o mapa antes de centralizar o marcador. Com foco no mapa, as setas movem a câmera e as teclas + e − controlam o zoom. Build, typecheck e quatro testes passaram. O uso pelo teclado e o enquadramento ainda precisam de verificação no navegador.

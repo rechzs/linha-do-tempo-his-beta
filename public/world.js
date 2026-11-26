@@ -28,6 +28,7 @@ async function initialize() {
   yearInput.addEventListener('input', () => yearInput.setCustomValidity(''));
   let selection;
   let renderer;
+  const map = document.querySelector('#world-map');
   const mapStatus = document.querySelector('#map-status');
   function renderMap() {
     if (!renderer) return;
@@ -88,10 +89,23 @@ async function initialize() {
         document.head.append(script);
       }),
     ]);
-    renderer = mountWorld(window.Phaser, document.querySelector('#world-map'), id => {
+    renderer = mountWorld(window.Phaser, map, id => {
       if (catalog.has(id)) location.hash = id;
     });
     renderMap();
+    map.tabIndex = 0;
+    const panSteps = new Map([
+      ['ArrowLeft', [-48, 0]], ['ArrowRight', [48, 0]],
+      ['ArrowUp', [0, -48]], ['ArrowDown', [0, 48]],
+    ]);
+    map.addEventListener('keydown', event => {
+      const step = panSteps.get(event.key);
+      if (step) renderer.pan(...step);
+      else if (event.key === '+') renderer.zoom(0.25);
+      else if (event.key === '-') renderer.zoom(-0.25);
+      else return;
+      event.preventDefault();
+    });
     const quality = document.querySelector('#quality');
     quality.disabled = false;
     renderer.setQuality(quality.value);
@@ -105,7 +119,8 @@ async function initialize() {
       if (!event.persisted) renderer.destroy();
     });
   } catch {
-    document.querySelector('#world-map').hidden = true;
+    map.hidden = true;
+    document.querySelector('#map-keys').hidden = true;
     mapStatus.textContent = 'O mapa está indisponível nesta sessão.';
   }
 }

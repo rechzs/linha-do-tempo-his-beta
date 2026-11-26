@@ -6,7 +6,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "build": "node --check server.mjs && node --check public/timeline.js && node --check public/historical-content.js && node --check public/world.js && node --check src/world-renderer.js && node --check public/campaign.js && node --check public/sw.js && node db/check-catalog.mjs && tsc",
+    "build": "node --check server.mjs && node --check public/timeline.js && node --check public/historical-content.js && node --check public/world.js && node --check public/campaign.js && node --check public/sw.js && node db/check-catalog.mjs && tsc",
     "start": "node server.mjs",
     "typecheck": "tsc --noEmit",
     "test": "npm run build && node --test test/*.test.mjs"

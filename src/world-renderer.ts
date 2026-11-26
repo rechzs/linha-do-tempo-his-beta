@@ -1,25 +1,27 @@
+import type PhaserTypes from 'phaser';
+
 import { resolveWorldStage, stages } from './world-stages.js';
 
 const width = 960;
 const height = 540;
 const riverOffsets = [0, 122];
-const river = [[310, 0], [393, 142], [487, 185], [587, 351], [735, height]];
-const profiles = { low: 0, medium: 3, high: 7, ultra: 12 };
+const river = [[310, 0], [393, 142], [487, 185], [587, 351], [735, height]] as const;
+const profiles: Readonly<Record<string, number>> & { low: number; medium: number; high: number; ultra: number } = { low: 0, medium: 3, high: 7, ultra: 12 };
 
-export function currentDensity(quality, webgl, reducedMotion) {
+export function currentDensity(quality: string, webgl: boolean, reducedMotion: boolean) {
   if (reducedMotion) return 0;
   if (quality === 'auto') return webgl ? profiles.high : profiles.medium;
-  const requested = Object.hasOwn(profiles, quality) ? profiles[quality] : profiles.medium;
+  const requested = Object.hasOwn(profiles, quality) ? (profiles[quality] ?? profiles.medium) : profiles.medium;
   return webgl ? requested : Math.min(requested, profiles.medium);
 }
 
-export function mountWorld(Phaser, parent, onSelect) {
-  let selected;
-  let camera;
-  let layers;
+export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSelect: (id: string) => void) {
+  let selected: ReturnType<typeof resolveWorldStage>;
+  let camera: PhaserTypes.Cameras.Scene2D.Camera | undefined;
+  let layers: readonly (readonly [(typeof stages)[number], PhaserTypes.GameObjects.Graphics])[] = [];
   let quality = 'auto';
   let webgl = false;
-  let currents = [];
+  let currents: PhaserTypes.GameObjects.Ellipse[] = [];
   let density = 0;
   let elapsed = 0;
 
@@ -32,16 +34,17 @@ export function mountWorld(Phaser, parent, onSelect) {
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
   function render() {
-    if (!layers) return;
+    if (!camera) return;
     for (const [stage, layer] of layers) layer.setVisible(stage === selected);
     camera.panEffect.reset();
     if (selected) {
+      if (camera.zoom < 1.4) camera.setZoom(1.4);
       if (reducedMotion.matches) camera.centerOn(selected.x, selected.y);
       else camera.pan(selected.x, selected.y, 380, 'Sine.easeInOut', true);
     }
   }
 
-  function zoom(delta) {
+  function zoom(delta: number) {
     if (camera) camera.setZoom(Phaser.Math.Clamp(camera.zoom + delta, 1, 3));
   }
 
@@ -53,7 +56,7 @@ export function mountWorld(Phaser, parent, onSelect) {
     backgroundColor: '#445037',
     scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
     scene: {
-      create() {
+      create(this: PhaserTypes.Scene) {
         const terrain = this.add.graphics();
         terrain.fillStyle(0x8d744a).fillPoints([
           { x: 560, y: 0 }, { x: width, y: 0 }, { x: width, y: height },
@@ -85,7 +88,7 @@ export function mountWorld(Phaser, parent, onSelect) {
           layer.lineStyle(3, 0xffdb83).strokeCircle(stage.x, stage.y, 18);
           this.add.circle(stage.x, stage.y, 10, 0xf1be6b)
             .setInteractive(new Phaser.Geom.Circle(10, 10, 20), Phaser.Geom.Circle.Contains)
-            .on('pointerup', pointer => {
+            .on('pointerup', (pointer: PhaserTypes.Input.Pointer) => {
               if (Phaser.Math.Distance.Between(pointer.downX, pointer.downY, pointer.x, pointer.y) < 8) {
                 onSelect(stage.id);
               }
@@ -93,32 +96,36 @@ export function mountWorld(Phaser, parent, onSelect) {
           this.add.text(stage.x + 21, stage.y - 12, stage.label, {
             fontFamily: 'Georgia', fontSize: '20px', color: '#fff0ce', backgroundColor: '#25281e',
           });
-          return [stage, layer];
+          return [stage, layer] as const;
         });
 
-        camera = this.cameras.main;
-        camera.setBounds(0, 0, width, height);
-        this.input.on('wheel', (_pointer, _objects, _x, dy) => zoom(Math.sign(-dy) * 0.15));
-        this.input.on('pointermove', pointer => {
+        const mainCamera = this.cameras.main;
+        camera = mainCamera;
+        mainCamera.setBounds(0, 0, width, height);
+        this.input.on('wheel', (_pointer: PhaserTypes.Input.Pointer, _objects: unknown[], _x: number, dy: number) => zoom(Math.sign(-dy) * 0.15));
+        this.input.on('pointermove', (pointer: PhaserTypes.Input.Pointer) => {
           if (!pointer.isDown) return;
-          camera.panEffect.reset();
-          camera.scrollX -= (pointer.x - pointer.prevPosition.x) / camera.zoom;
-          camera.scrollY -= (pointer.y - pointer.prevPosition.y) / camera.zoom;
+          mainCamera.panEffect.reset();
+          mainCamera.scrollX -= (pointer.x - pointer.prevPosition.x) / mainCamera.zoom;
+          mainCamera.scrollY -= (pointer.y - pointer.prevPosition.y) / mainCamera.zoom;
         });
         render();
       },
-      update(_time, delta) {
+      update(_time: number, delta: number) {
         if (!density) return;
         elapsed = (elapsed + delta) % 10_000;
         for (const [riverIndex, offset] of riverOffsets.entries()) {
           for (let index = 0; index < density; index++) {
             const progress = ((elapsed / 10_000 + index / density + riverIndex * 0.13) % 1) * (river.length - 1);
             const segment = Math.floor(progress);
-            const [x, y] = river[segment];
-            const [nextX, nextY] = river[segment + 1];
+            const start = river[segment];
+            const end = river[segment + 1];
+            if (!start || !end) continue;
+            const [x, y] = start;
+            const [nextX, nextY] = end;
             const fraction = progress - segment;
             currents[riverIndex * profiles.ultra + index]
-              .setPosition(x + offset + (nextX - x) * fraction, y + (nextY - y) * fraction)
+              ?.setPosition(x + offset + (nextX - x) * fraction, y + (nextY - y) * fraction)
               .setRotation(Math.atan2(nextY - y, nextX - x));
           }
         }
@@ -129,13 +136,19 @@ export function mountWorld(Phaser, parent, onSelect) {
   reducedMotion.addEventListener('change', applyQuality);
 
   return {
-    select(id) {
+    select(id: string) {
       selected = resolveWorldStage(id);
       render();
       return selected?.description;
     },
     zoom,
-    setQuality(value) {
+    pan(horizontal: number, vertical: number) {
+      if (!camera) return;
+      camera.panEffect.reset();
+      camera.scrollX += horizontal / camera.zoom;
+      camera.scrollY += vertical / camera.zoom;
+    },
+    setQuality(value: string) {
       quality = value;
       applyQuality();
     },

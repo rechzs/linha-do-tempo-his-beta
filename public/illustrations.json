@@ -2282,5 +2282,77 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "7-1840-1889-segundo-reinado-no-brasil": [
+    {
+      "path": "/media/63469a1176da0c3230d3b9c1201c01d405c9d48bf05cf433c0c480933b41cdb7.jpg",
+      "width": 960,
+      "height": 1288,
+      "alt": "Retrato fotográfico de D. Pedro II, de barba branca e traje escuro.",
+      "caption": "Retrato de D. Pedro II identificado pela Library of Congress como de 1876, durante o Segundo Reinado.",
+      "credit": "Coleção Brady-Handy",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_II_of_Brazil_-_Brady-Handy.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Pedro_II_of_Brazil_-_Brady-Handy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Pedro II of Brazil - Brady-Handy.jpg",
+      "portugueseTitle": "Retrato de D. Pedro II em 1876",
+      "productionDate": "1876",
+      "depictedDate": "1876",
+      "representation": "Retrato fotográfico",
+      "holdingInstitution": "Library of Congress",
+      "relationship": "Retrato de D. Pedro II identificado pela Library of Congress como de 1876, durante o Segundo Reinado.",
+      "commonsPageId": 1485268,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1820-1830-e-1848-ondas-revolucionarias-marco-6-1": [
+    {
+      "path": "/media/190661694a19a358c78ebe01b7a0edcebaf39bebefbd6076376bce4571b72536.jpg",
+      "width": 960,
+      "height": 791,
+      "alt": "Vista elevada de uma rua de Paris bloqueada por barricadas.",
+      "caption": "Registro de Charles François Thibault na manhã de 25 de junho de 1848. A barricada situa a resistência urbana das Jornadas de Junho após o fechamento dos Ateliês Nacionais.",
+      "credit": "Charles François Thibault",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barricades_dans_le_Faub.g_du_Temple_le_25_juin_1848,_%C3%A0_7h12_du_matin,_PH2861(1).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Barricades_dans_le_Faub.g_du_Temple_le_25_juin_1848%2C_%C3%A0_7h12_du_matin%2C_PH2861%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Barricades dans le Faub.g du Temple le 25 juin 1848, à 7h12 du matin, PH2861(1).jpg",
+      "portugueseTitle": "Barricadas do Faubourg du Temple",
+      "productionDate": "25 de junho de 1848",
+      "depictedDate": "25 de junho de 1848",
+      "representation": "Daguerreótipo",
+      "holdingInstitution": "Musée Carnavalet, PH2861(1)",
+      "relationship": "Registro de Charles François Thibault na manhã de 25 de junho de 1848. A barricada situa a resistência urbana das Jornadas de Junho após o fechamento dos Ateliês Nacionais.",
+      "commonsPageId": 136218434,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1848-em-diante-socialismos-e-critica-ao-capitalismo": [
+    {
+      "path": "/media/c385cb65d534e06ff2dcb788aab50dccdcfc6346c9b1adbfd5b55775f067ae6e.jpg",
+      "width": 960,
+      "height": 1628,
+      "alt": "Página de rosto em alemão, com moldura decorativa e a data de fevereiro de 1848.",
+      "caption": "A folha de rosto da edição londrina em alemão registra a publicação do Manifesto Comunista em 1848 e seu apelo à união dos trabalhadores de diferentes países.",
+      "credit": "Karl Marx e Friedrich Engels",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manifest_der_kommunistischen_Partei_(Marx)_p_001.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Manifest_der_kommunistischen_Partei_%28Marx%29_p_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Manifest der kommunistischen Partei (Marx) p 001.jpg",
+      "portugueseTitle": "Folha de rosto do Manifesto Comunista",
+      "productionDate": "Fevereiro de 1848",
+      "depictedDate": "Fevereiro de 1848",
+      "representation": "Documento impresso",
+      "holdingInstitution": null,
+      "relationship": "A folha de rosto da edição londrina em alemão registra a publicação do Manifesto Comunista em 1848 e seu apelo à união dos trabalhadores de diferentes países.",
+      "commonsPageId": 4819280,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

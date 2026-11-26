@@ -76,3 +76,7 @@ A pintura de Delacroix foi associada às Três Gloriosas como alegoria produzida
 ## Capítulo 21
 
 A Cabanagem recebeu uma transcrição impressa da proclamação de Francisco Pedro Vinagre de 1835. O Golpe da Maioridade recebeu a proclamação de 1840, identificada pelo texto visível como ato da Assembleia Geral Legislativa em favor de D. Pedro II. Continuam em aberto a edição da coletânea que reproduz Vinagre e o acervo do exemplar de 1840. Os outros seis cartões do capítulo ainda estão na fila iconográfica.
+
+## Capítulo 22
+
+Três cartões receberam reproduções conferidas visualmente: o retrato de D. Pedro II, o registro da barricada parisiense de junho de 1848 e a folha de rosto do Manifesto Comunista. O acervo do exemplar reproduzido do Manifesto ainda precisa de confirmação. Lei Interpretativa, Tarifa Alves Branco (dois cartões), Praieira e Lei de Terras permanecem em pesquisa.

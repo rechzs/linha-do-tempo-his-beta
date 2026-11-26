@@ -2174,5 +2174,59 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "7-1820-1830-e-1848-ondas-revolucionarias-referencia-5-3": [
+    {
+      "path": "/media/b0d923830722412e2a5fe256321bc8a5c578a929d1b6b09f07ab6613b0bc0089.jpg",
+      "width": 960,
+      "height": 760,
+      "alt": "Figura alegórica da Liberdade ergue a bandeira tricolor sobre uma barricada parisiense.",
+      "caption": "Eugène Delacroix pintou em 1830 uma alegoria das Três Gloriosas, a insurreição de julho que derrubou Carlos X. A bandeira tricolor e a barricada articulam a interpretação do pintor.",
+      "credit": "Eugène Delacroix",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Eugène Delacroix - La liberté guidant le peuple.jpg",
+      "portugueseTitle": "A Liberdade guiando o povo",
+      "productionDate": "1830",
+      "depictedDate": "1830",
+      "representation": "Pintura alegórica contemporânea",
+      "holdingInstitution": "Musée du Louvre, RF 129",
+      "relationship": "Eugène Delacroix pintou em 1830 uma alegoria das Três Gloriosas, a insurreição de julho que derrubou Carlos X. A bandeira tricolor e a barricada articulam a interpretação do pintor.",
+      "commonsPageId": 38989,
+      "supportingSources": [
+        "https://collections.louvre.fr/ark:/53355/cl010065872"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1831-abdicacao": [
+    {
+      "path": "/media/baa2b77cc067714f478f882a8ed9362755e865cb598a27a65149900f7d5bf0d2.jpg",
+      "width": 737,
+      "height": 594,
+      "alt": "Carta manuscrita em português assinada Pedro, com carimbo do Museu Imperial.",
+      "caption": "Na carta de 7 de abril de 1831, D. Pedro I declara sua abdicação em favor do filho Pedro de Alcântara. A menoridade do sucessor abriu o Período Regencial.",
+      "credit": "D. Pedro I",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carta_de_abdicagem_de_Pedro_I_1831.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Carta_de_abdicagem_de_Pedro_I_1831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Carta de abdicagem de Pedro I 1831.jpg",
+      "portugueseTitle": "Carta de abdicação de D. Pedro I",
+      "productionDate": "7 de abril de 1831",
+      "depictedDate": "7 de abril de 1831",
+      "representation": "Documento manuscrito",
+      "holdingInstitution": "Museu Imperial",
+      "relationship": "Na carta de 7 de abril de 1831, D. Pedro I declara sua abdicação em favor do filho Pedro de Alcântara. A menoridade do sucessor abriu o Período Regencial.",
+      "commonsPageId": 93528246,
+      "supportingSources": [
+        "https://museuimperial.museus.gov.br/wp-content/uploads/2020/06/Anuario_MIMP_Ed_2020.pdf"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

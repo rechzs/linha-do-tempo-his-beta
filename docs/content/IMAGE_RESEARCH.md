@@ -68,3 +68,7 @@ A Carta de Abertura dos Portos foi conferida visualmente e associada ao cartão 
 ## Capítulo 19
 
 A pintura de Pedro Américo foi conferida visualmente e associada à Independência do Brasil como obra de memória de 1888. A Constituição recebeu a reprodução CC0 da capa do exemplar custodiado pelo Arquivo Nacional. Os seis demais cartões seguem na fila iconográfica.
+
+## Capítulo 20
+
+A pintura de Delacroix foi associada às Três Gloriosas como alegoria produzida no mesmo ano da insurreição. A carta de abdicação documenta o ato de 7 de abril de 1831. Seis cartões continuam na fila iconográfica. [Louvre](https://collections.louvre.fr/ark:/53355/cl010065872) · [Museu Imperial](https://museuimperial.museus.gov.br/wp-content/uploads/2020/06/Anuario_MIMP_Ed_2020.pdf)

@@ -25,3 +25,5 @@
 - Capítulo 13 recebeu oito reescritas e vínculos com exercícios sobre revoltas coloniais.
 
 - Capítulo 13 recebeu duas reproduções e pendências iconográficas documentadas.
+
+- Capítulo 14 recebeu oito reescritas e referências sobre fronteiras, reformas e industrialização.

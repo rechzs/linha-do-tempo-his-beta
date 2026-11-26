@@ -65,3 +65,11 @@ Validação textual parcial. A pesquisa iconográfica e o cruzamento com os dema
 - **Utrecht** — A revisão distingue o acordo luso-francês sobre a fronteira norte do luso-espanhol sobre Sacramento. [Acervo da Biblioteca Nacional](https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/27648) · [Tratado de 1715](https://pt.wikisource.org/wiki/Tratado_de_Utrecht_%281715%29)
 
 Revisão textual parcial. A pesquisa de imagens e a conferência dos demais exercícios seguem em aberto.
+
+## Capítulo 14
+
+- **Madri e Guerras Guaraníticas** — A data do acordo foi cotejada com o documento de 1750, que também explicita as cessões de Sacramento e das missões. A resistência guarani foi contextualizada com pesquisa sobre a correspondência indígena. [Tratado de Madri](https://bd.camara.leg.br/bd/items/0f8a637d-1af2-4f77-9fca-5c2e5f2c188a) · [Pesquisa documental sobre o autogoverno guarani](https://www.scielo.br/j/rbh/a/qgCLC6zMV46GrrjGzqQwJhb/)
+- **Reformas, Diretório, expulsão e capital** — Foram explicitados o papel ministerial de Pombal, a diferença entre Diretório e expulsão e a articulação do Rio com o Centro-Sul. [Arquivo Nacional, Diretório](https://historialuso.an.gov.br/glossario/index.php/verbetes-glossario/15-verbetes-iniciados-em-d/683-diretorio-dos-indios) · [Pesquisa sobre a expulsão e as reformas no ensino](https://revistas.uepg.br/index.php/rhr/pt_BR/article/view/7091)
+- **Revolução Industrial** — A explicação responde aos conceitos de cercamento, disciplina fabril e conflito trabalhista presentes no L2, frente 2. O ludismo é contextualizado como ação ligada às condições de trabalho, e a Carta do Povo fundamenta as demandas do cartismo. [Cercamentos, Parlamento britânico](https://www.parliament.uk/about/living-heritage/transformingsociety/towncountry/landscape/overview/enclosingland/) · [Carta do Povo](https://www.londonmuseum.org.uk/collections/v/object-480931/the-peoples-charter/)
+
+A conferência textual é parcial. A associação de imagens e o rastreamento questão por questão continuam pendentes.

@@ -46,3 +46,13 @@ Validação textual parcial. A associação de imagens, a conferência individua
 - **Vestfália** — O texto dos acordos sustenta a referência aos reformados e às prerrogativas imperiais. Os dois cartões usam a mesma interpretação da continuidade institucional do Sacro Império. [Tratados de Vestfália](https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/peace-treaties-of-westphalia-october-14-24-1648)
 
 A revisão textual do capítulo é parcial. Restam a pesquisa de imagens, a conferência das afirmações complementares e o cruzamento sistemático com os demais exercícios.
+
+## Capítulo 12
+
+- **Restauração, habeas corpus, Revolução Gloriosa e Bill of Rights** — A revisão diferencia o retorno dos Stuart, a revisão judicial da prisão e os limites à prerrogativa régia. L2, frente 2, cap. 6, p. 141, questões 27 a 29. [Cronologia parlamentar](https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/key-dates/1640-1660/) · [Habeas Corpus Act](https://www.legislation.gov.uk/aep/Cha2/31/2) · [Bill of Rights](https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/) · [O conflito na Irlanda](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliamentandireland/overview/cromwell-to-the-boyne/)
+- **Iluminismo** — A noção de vontade geral foi conferida no L2, frente 2, cap. 7. A reescrita preserva a distinção entre interesse comum e agregação de interesses particulares. [Panorama das Luzes](https://plato.stanford.edu/entries/enlightenment/)
+- **Beckman** — A revisão explicita as duas frentes da revolta, comércio monopolista e disputa pela mão de obra indígena. [Pesquisa da UFF](https://www.historia.uff.br/impressoesrebeldes/revolta/revolta-de-beckman/) · [Decreto de expulsão dos jesuítas](https://www.historia.uff.br/impressoesrebeldes/documento/decreto-de-expulsao-dos-jesuitas-do-maranhao/)
+- **Fontainebleau** — O texto da revogação distingue a expulsão dos pastores da proibição de emigrar imposta a outros reformados. [Édito de Fontainebleau](https://museeprotestant.org/wp-content/uploads/2014/01/Edit-de-Fontainebleau-Revocation-de-lEdit-de-Nantes-1685-Musee-protestant.pdf)
+- **Mineração** — A revisão separa as formas de arrecadação e registra a mudança de regimes ao longo do século XVIII. [Pesquisa sobre capitação](https://www.scielo.br/j/vh/a/fc3Z97CSkMHwbmp38SSxXBL/) · [Pesquisa sobre a derrama](https://www.scielo.br/j/topoi/a/jStrwgGFM6HjxTzS3jLB4dq/)
+
+Validação textual parcial. A pesquisa iconográfica e o cruzamento com os demais exercícios seguem em aberto.

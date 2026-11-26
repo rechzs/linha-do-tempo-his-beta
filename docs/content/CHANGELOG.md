@@ -17,3 +17,5 @@
 - Capítulo 11 recebeu oito reescritas e vínculos com questões da UPF, UFPR e UEG.
 
 - Capítulo 11 recebeu ilustrações nos oito cartões, com sete arquivos novos.
+
+- Capítulo 12 recebeu oito reescritas e registro de fontes.

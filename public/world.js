@@ -120,11 +120,10 @@ async function initialize() {
 
   function showTourStep(index, first = false) {
     const hash = '#' + encodeURIComponent(tourEvents[index]);
-    if (location.hash !== hash) {
-      if (first) history.pushState(null, '', hash);
-      else history.replaceState(null, '', hash);
-      render();
-    }
+    const changed = location.hash !== hash;
+    if (first) history.pushState(null, '', hash);
+    else if (changed) history.replaceState(null, '', hash);
+    if (changed) render();
     timer = setTimeout(() => {
       if (index + 1 < tourEvents.length) showTourStep(index + 1);
       else stopTour();
@@ -139,7 +138,7 @@ async function initialize() {
     const resume = tour.textContent === 'Retomar comparação';
     const current = tourEvents.indexOf(selection.event.id);
     tour.textContent = 'Pausar comparação';
-    showTourStep(resume && current >= 0 ? current : 0, true);
+    showTourStep(resume && current >= 0 ? current : 0, !resume);
   });
 
   picker.addEventListener('change', () => { location.hash = picker.value; });
@@ -176,6 +175,8 @@ async function initialize() {
     }
     render();
   });
+  // The first step can have the same URL as the historical entry preceding it.
+  window.addEventListener('popstate', () => stopTour());
   window.addEventListener('pagehide', () => stopTour());
   document.addEventListener('visibilitychange', () => {
     if (document.hidden && timer !== undefined) stopTour('Retomar comparação');

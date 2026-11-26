@@ -6,7 +6,14 @@ h1, h2 { font-family: Georgia, serif; }
 a { color: inherit; }
 button, select { min-height: 44px; font: inherit; max-width: 100%; margin-bottom: .5rem; }
 img { max-width: 100%; height: auto; }
-#world-map { width: 100%; aspect-ratio: 16 / 9; background: #445037; touch-action: none; overflow: hidden; }
+#world-map {
+  width: min(100%, calc(max(14rem, 100svh - 22rem) * 16 / 9));
+  margin-inline: auto;
+  aspect-ratio: 16 / 9;
+  background: #445037;
+  touch-action: none;
+  overflow: hidden;
+}
 main { padding-bottom: calc(9rem + env(safe-area-inset-bottom)); }
 #world-timeline {
   position: fixed;

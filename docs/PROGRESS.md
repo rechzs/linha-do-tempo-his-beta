@@ -39,3 +39,5 @@ A comparação guiada foi exercitada no navegador desktop. Foi possível iniciar
 No navegador desktop com viewport de 390 × 844 px, a página manteve largura de 390 px, com o canvas de 358 px e a timeline fixa alinhada à base da janela. O link de Ur e Uruk selecionou Mesopotâmia e o painel expandido exibiu a fotografia da estela. O console não registrou erros. Essa verificação cobre o layout estreito. Pinça, desempenho e estabilidade em aparelho físico ainda precisam de testes.
 
 Um clique no marcador dentro do canvas selecionou a Revolução Neolítica e exibiu campos e moradias. Na timeline inferior, Próximo selecionou Metalurgia e indicou ausência de representação espacial. Anterior restaurou a Revolução Neolítica e suas camadas, visíveis novamente na captura. O teste foi feito em desktop local.
+
+O mapa agora ajusta sua largura à altura disponível, preservando 16:9. Em 1280 × 720 px, a borda inferior do mapa ficou 8 px acima da timeline fixa. Em 390 × 844 px, o mapa permaneceu com 358 px de largura e a página coube na janela sem rolagem horizontal. Build, typecheck e oito testes passaram.

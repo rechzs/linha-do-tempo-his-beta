@@ -54,3 +54,14 @@ export const stages: readonly WorldStage[] = [
 export function resolveWorldStage(id: string) {
   return stages.find(stage => stage.id === id);
 }
+
+export const region = {
+  id: 'crescente-fertil',
+  fragment: 'regiao/crescente-fertil',
+  entryEventId: stages[0]?.id ?? '',
+  points: stages,
+} as const;
+
+export function eventForWorldFragment(fragment: string) {
+  return fragment === region.fragment ? region.entryEventId : fragment;
+}

@@ -35,3 +35,12 @@ test('map stage layers resolve reversibly by real catalog event IDs', async () =
   assert.equal(resolveWorldStage(events[0].id), undefined);
   assert.equal(resolveWorldStage(early.id), early);
 });
+
+test('the region deep link restores a mapped event and preserves explicit event fragments', async () => {
+  const { region, eventForWorldFragment, resolveWorldStage } = await import('../dist/world-stages.js');
+  const entry = catalog.resolve(eventForWorldFragment(region.fragment)).event;
+  assert.equal(entry.id, region.entryEventId);
+  assert.ok(resolveWorldStage(entry.id));
+  const { id } = events.at(-1);
+  assert.equal(eventForWorldFragment(id), id);
+});

@@ -17,3 +17,5 @@ O Mundo Histórico aceita salto por ano e mantém o capítulo ativo visível na 
 Os estágios espaciais agora são declarados em TypeScript e resolvidos por ID independentemente da cena Phaser. O teste confirma a distinção das camadas, a associação com eventos existentes e a resolução de um estágio anterior após a seleção de outros eventos. A validação gráfica no navegador segue pendente.
 
 O renderizador também passou para TypeScript estrito. Ao selecionar um estágio mapeado, a câmera aproxima o mapa antes de centralizar o marcador. Com foco no mapa, as setas movem a câmera e as teclas + e − controlam o zoom. Build, typecheck e quatro testes passaram. O uso pelo teclado e o enquadramento ainda precisam de verificação no navegador.
+
+A região Crescente Fértil tem link direto em /world#regiao/crescente-fertil, que abre no evento da Revolução Neolítica. Os pontos de interesse também aparecem como links focáveis e sinalizam a seleção. A lista pode ser usada mesmo quando o canvas não carrega. O teste do link regional e os quatro testes anteriores passaram, assim como o build e o typecheck.

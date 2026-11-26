@@ -1,3 +1,4 @@
+import { eventForWorldFragment, region } from './world-stages.js';
 import { createHistoricalCatalog } from './historical-core.js';
 import { drawBody, loadHistory, make } from './historical-content.js';
 
@@ -26,6 +27,17 @@ async function initialize() {
   const yearForm = document.querySelector('#year-jump');
   const yearInput = document.querySelector('#year');
   yearInput.addEventListener('input', () => yearInput.setCustomValidity(''));
+  const points = document.querySelector('#map-points');
+  const pointLinks = new Map();
+  for (const point of region.points) {
+    if (!catalog.has(point.id)) continue;
+    const link = make('a', point.label);
+    link.href = '#' + encodeURIComponent(point.id);
+    const item = make('li');
+    item.append(link);
+    points.append(item);
+    pointLinks.set(point.id, link);
+  }
   let selection;
   let renderer;
   const map = document.querySelector('#world-map');
@@ -36,10 +48,14 @@ async function initialize() {
       ?? 'Este evento ainda não tem representação neste mapa.';
   }
   function render() {
-    selection = catalog.resolve(location.hash.slice(1));
+    selection = catalog.resolve(eventForWorldFragment(location.hash.slice(1)));
     if (!selection) throw new Error('Catálogo vazio.');
     const entry = selection.event;
     picker.value = entry.id;
+    for (const [id, link] of pointLinks) {
+      if (id === entry.id) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
     renderMap();
     for (const [index, link] of chapterLinks.entries()) {
       if (index === selection.chapterIndex) link.setAttribute('aria-current', 'step');

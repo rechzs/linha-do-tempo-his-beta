@@ -11,3 +11,9 @@ O manifesto reúne oito imagens conferidas visualmente. As folhas impressas de C
 O mapa-múndi oval de Battista Agnese, c. 1544, mostra a circum-navegação e uma rota distinta via Panamá. A legenda aponta os dois trajetos e o registro editorial identifica esse exemplar como uma versão semelhante à da questão da Fuvest. [Ficha do atlas](https://www.loc.gov/item/98687206/) · [Reprodução da folha](https://commons.wikimedia.org/wiki/Special:Redirect/page/69221852)
 
 O acervo do exemplar impresso de Augsburgo usado na reprodução e o acervo do exemplar digitalizado do mapa das capitanias ainda precisam de confirmação. As duas lacunas estão visíveis no inventário.
+
+## Lote iconográfico do capítulo 9
+
+Cinco novas reproduções foram examinadas e associadas aos cartões de Trento, Governo-Geral, Tamoios, Guerras de Religião e União Ibérica. As legendas explicitam que a gravura de Salvador registra a sede do Governo-Geral em 1625, e que a carta da Guanabara ajuda a localizar o conflito das décadas anteriores. A autoria e a datação da pintura de Trento e o acervo do exemplar digitalizado da gravura de Salvador permanecem em aberto.
+
+Os cartões que retomam capitanias ou a Paz de Augsburgo usam a mesma reprodução já cadastrada para cada assunto. O arquivo é compartilhado entre os cartões.

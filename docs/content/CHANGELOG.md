@@ -7,3 +7,5 @@
 - Capítulo 8 recebeu oito imagens históricas com legendas, procedência, licenças e vínculos documentados.
 
 - Capítulo 9 recebeu oito reescritas e um registro de fontes e exercícios.
+
+- Capítulo 9 recebeu ilustrações nos oito cartões, com cinco novas reproduções.

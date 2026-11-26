@@ -27,3 +27,5 @@ O texto e as imagens do evento ficam em um painel recolhível. O título acompan
 As duas rotas e os módulos compilados responderam HTTP 200 no servidor local. Phaser respondeu com 1.196.122 bytes sem compressão. Seu download passou para o primeiro uso, com cache posterior. Os tamanhos observados e as medições gráficas pendentes estão em PERFORMANCE.md.
 
 A câmera aceita pinça com dois dedos além de arraste, roda e teclado. A pinça usa os mesmos limites de zoom dos demais controles e impede que o toque final selecione um marcador acidentalmente. O build, o typecheck e os cinco testes existentes passaram. O gesto ainda precisa ser exercitado em dispositivo móvel.
+
+O mapa esquemático ganhou relevo, agrupamentos de árvores e sombras nas construções. O desenho estático reaproveita a camada de terreno entre estágios e dispensa novos arquivos de imagem. O posicionamento é ilustrativo e precisa de avaliação visual no navegador.

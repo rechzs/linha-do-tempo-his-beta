@@ -16,6 +16,33 @@ export function currentDensity(quality: string, webgl: boolean, reducedMotion: b
   return webgl ? requested : Math.min(requested, profiles.medium);
 }
 
+function drawLandscape(graphics: PhaserTypes.GameObjects.Graphics) {
+  const hills = [
+    { x: 96, y: 88, size: 61 }, { x: 181, y: 68, size: 68 },
+    { x: 258, y: 86, size: 50 }, { x: 810, y: 91, size: 77 },
+    { x: 883, y: 115, size: 60 }, { x: 920, y: 74, size: 46 },
+  ];
+  for (const { x, y, size } of hills) {
+    graphics.fillStyle(0x202b24, 0.36).fillEllipse(x + 12, y + 12, size * 1.9, size * 0.48);
+    graphics.fillStyle(0x535944).fillTriangle(x - size, y, x + size, y, x + 2, y - size * 0.8);
+    graphics.fillStyle(0x70745a).fillTriangle(x - size, y, x - 20, y - 8, x + 2, y - size * 0.8);
+  }
+
+  const groves = [[94, 171], [201, 118], [112, 301], [367, 284], [441, 399], [808, 278]] as const;
+  for (const [centerX, centerY] of groves) {
+    for (let index = 0; index < 22; index++) {
+      const angle = index * 2.39996;
+      const radius = 7 * Math.sqrt(index);
+      const x = centerX + Math.cos(angle) * radius * 1.38;
+      const y = centerY + Math.sin(angle) * radius;
+      const crown = 4 + index % 5;
+      graphics.fillStyle(0x232e22, 0.45).fillEllipse(x + 3, y + 3, crown * 2, crown);
+      graphics.fillStyle(index % 3 === 0 ? 0x718052 : 0x515f3d).fillCircle(x, y, crown);
+      graphics.fillStyle(0xa1a46e, 0.38).fillCircle(x - 1, y - 2, crown * 0.44);
+    }
+  }
+}
+
 export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSelect: (id: string) => void) {
   let selected: ReturnType<typeof resolveWorldStage>;
   let transitionElapsed = transitionDuration;
@@ -77,6 +104,7 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
           { x: 560, y: 0 }, { x: width, y: 0 }, { x: width, y: height },
           { x: 120, y: height }, { x: 420, y: 321 },
         ], true);
+        drawLandscape(terrain);
         for (const offset of riverOffsets) {
           const points = river.map(([x, y]) => ({ x: x + offset, y }));
           terrain.lineStyle(24, 0x333f31).strokePoints(points);
@@ -101,8 +129,15 @@ export function mountWorld(Phaser: typeof PhaserTypes, parent: HTMLElement, onSe
               layer.lineStyle(5, detail.color);
               for (const path of detail.paths) layer.strokePoints(path.map(([x, y]) => ({ x, y })));
             } else {
-              layer.fillStyle(detail.color);
-              for (const rectangle of detail.rectangles) layer.fillRect(...rectangle);
+              for (const [x, y, blockWidth, blockHeight] of detail.rectangles) {
+                if (detail.kind === 'buildings') {
+                  layer.fillStyle(0x332719, 0.48).fillRect(x + 3, y + 4, blockWidth, blockHeight);
+                }
+                layer.fillStyle(detail.color).fillRect(x, y, blockWidth, blockHeight);
+                if (detail.kind === 'buildings') {
+                  layer.fillStyle(0xf0cc91, 0.56).fillRect(x, y, blockWidth, 2);
+                }
+              }
             }
           }
           layer.lineStyle(3, 0xffdb83).strokeCircle(stage.x, stage.y, 18);

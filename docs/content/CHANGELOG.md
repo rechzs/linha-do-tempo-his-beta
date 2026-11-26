@@ -31,3 +31,5 @@
 - Capítulo 14 recebeu quatro reproduções associadas a cinco cartões.
 
 - Capítulo 15 recebeu oito reescritas e registro de fontes.
+
+- Capítulo 15 recebeu cinco reproduções associadas a seis cartões.

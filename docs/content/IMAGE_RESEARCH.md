@@ -46,3 +46,7 @@ Cinco novas reproduções foram conferidas visualmente. O cartão do Bill of Rig
 Cinco cartões receberam quatro reproduções. Os dois cartões do Tratado de Madri compartilham o Mapa das Cortes, identificado como reprodução derivada de cópia posterior. A gravura da spinning jenny ilustra o funcionamento da máquina. A vista do Rio de Janeiro registra o acesso marítimo em 1760.
 
 O acervo das reproduções consultadas do retrato de Pombal e do mapa ainda precisa de confirmação. As imagens das Guerras Guaraníticas, do Diretório dos Índios e da expulsão dos jesuítas permanecem na fila.
+
+## Capítulo 15
+
+Cinco reproduções foram conferidas visualmente e associadas a seis cartões. Os dois cartões de Paris usam a mesma folha do tratado. As legendas distinguem o fac-símile oitocentista da Declaração e a pintura posterior de Yorktown dos documentos constitucionais de época. Permanecem em pesquisa as imagens para Santo Ildefonso e a Rebelião de Túpac Amaru II.

@@ -47,3 +47,12 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 16. **FGV-SP 2019, pp. 26–27.** A expansão ibérica mobilizou interesses comerciais, conquista territorial e expansão cristã, com continuidades em relação à Reconquista. Ver **Grandes navegações**.
 17. **FGV-RJ 2020, p. 27.** O diário de Colombo articula a ordem régia de buscar a rota ocidental e o propósito de conversão. Ver **Conquista da América e encontro de mundos**.
 18. **Univesp 2017, p. 27.** A ênfase em razão e educação expressa a valorização humanista das capacidades humanas. A formulação da alternativa sobre antropocentrismo simplifica o humanismo cristão de Erasmo. Ver **Renascimento e Humanismo**.
+
+## L1, Frente 1, capítulo 2
+
+### Exercícios propostos, pp. 53–54
+
+1. **UECE 2020, p. 53.** Tordesilhas dividiu pretensões de exploração entre as coroas ibéricas, incluindo terras ainda por encontrar. O exclusivo comercial metropolitano é outro mecanismo. Ver **Tratado de Tordesilhas**.
+2. **Fuvest-SP 2020, pp. 53–54.** O portulano registra a rota com base em informações náuticas. A questão pede relacionar evidência cartográfica, relatos de viagem e representação plana da esfera terrestre. Ver **Grandes navegações**. [Atlas de Agnese, Library of Congress](https://www.loc.gov/item/2021668747/)
+3. **UEM/PAS-PR 2025, p. 54.** A comparação exige situar Ceuta no norte da África, a passagem de Dias em 1488 e as possibilidades e limitações da cartografia quinhentista. O enunciado simplifica a posição do Cabo da Boa Esperança, que não é o ponto mais meridional da África. Ver **Grandes navegações**.
+4. **Unesp 2019, p. 54.** O cronista apresenta a troca de Santa Cruz por Brasil em chave cristã e a relaciona à exploração do pau-brasil. Ver **Período pré-colonial no Brasil**.

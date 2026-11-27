@@ -214,9 +214,13 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 1
 
-### Exercícios propostos, pp. 116–117
+### Exercícios propostos, pp. 116–118
 
 1. **Enem PPL 2019, p. 116.** As crônicas acrescentam perspectivas etnográficas e permitem relativizar os registros oficiais pela comparação entre fontes. Ver **História, memória e fontes**.
 2. **UEL-PR 2023, p. 116.** A canção contrapõe o tempo da fábrica a outros ritmos de vida. A historicidade do cotidiano engloba experiências passadas e expectativas que orientam o presente. Ver **História, memória e fontes**.
 3. **Enem PPL 2019, pp. 116–117.** Orações latinas de origem antiga, reelaboradas em uma festa local, ilustram permanências culturais. Ver **História, memória e fontes**.
 4. **UFRGS 2025, p. 117.** O problema é a parcialidade dos registros e a dificuldade de reconstruir uma vida a partir de fragmentos produzidos por instituições, como o testemunho judicial citado por Hartman. Ver **História, memória e fontes**.
+5. **Fepar-PR 2019, p. 117.** Compare os marcos convencionais da periodização europeia com a Hégira de 622. A quantidade de fontes preservadas independe da extensão do período. A deposição de 476 e a conquista de Constantinopla em 1453 são marcos de processos mais longos. A declaração francesa de 1789 afirmou igualdade jurídica. A república só foi proclamada em 1792. Ver **História, memória e fontes**, **Hégira** e **Revolução Francesa**.
+6. **UEPG/PSS-PR 2023, p. 118.** Os itens 02 e 08 reconhecem concepções cíclicas e lineares e o papel dos ciclos naturais na organização da vida coletiva. Diferentes sociedades mediram o tempo antes dos relógios modernos e usaram calendários diversos. Ver **História, memória e fontes**.
+7. **Fatec-SP 2023, p. 118.** A domesticação de plantas e o desenvolvimento da agricultura integram a Revolução Neolítica. Foi uma transformação gradual, com ritmos e trajetórias regionais diferentes. Ver **Revolução Neolítica**.
+8. **UPE 2018, p. 118.** Os grafismos têm valor artístico e histórico. A identificação de formas humanas, animais e marcas de mãos oferece evidências sobre a produção cultural dos grupos estudados. Ver **História, memória e fontes**.

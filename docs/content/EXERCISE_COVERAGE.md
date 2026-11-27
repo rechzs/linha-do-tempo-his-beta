@@ -403,3 +403,14 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 1. **UFSC.** Judaísmo, cristianismo e islamismo compartilham figuras como Abraão, e Jerusalém é sagrada para as três tradições. O Alcorão é o livro sagrado do islã. A convivência histórica teve períodos de tolerância e de conflito. Corretos 01, 04 e 08. Soma 13.
 2. **Unisc-RS 2016.** Meca resistiu à pregação monoteísta. A Hégira foi o deslocamento de Maomé e seus seguidores a Medina em 622. Os desdobramentos da sucessão dizem respeito a sunitas e xiitas. Corretas I e III.
 3. **UFPel-RS 2019.** A Península Ibérica foi uma via de circulação de saberes do mundo islâmico para o Ocidente latino. Ver **Presença islâmica e Reconquista ibérica**.
+
+## L1, Frente 2, capítulo 5
+
+### Exercícios propostos, pp. 228–229, questões 1–6
+
+1. **UECE 2022, p. 228.** Deslocamentos e incursões também abriram contatos e oportunidades de comércio. As trajetórias de escandinavos, magiares e grupos muçulmanos foram distintas. A alternativa aborda os contatos, sem resumir todos os efeitos das incursões.
+2. **Enem 2022, pp. 228–229.** Na monarquia cristã, o socorro à fome fazia parte das responsabilidades de governo. A caridade individual ocupa primeiro plano no relato em razão do tipo de fonte. [Marcelo Cândido da Silva, Varia Historia](https://www.scielo.br/j/vh/a/bMF3gLD6NmmVJngcGBcBhRy/?format=html&lang=pt)
+3. **UEM-PR 2023, p. 229.** Carlos Magno reafirmou a aliança com a Igreja. Pepino, o Breve, iniciou a dinastia carolíngia. Condados e marcas integravam a gestão territorial de um império agrícola. Verdun repartiu o império em 843. O Renascimento Carolíngio envolve ensino e cultura escrita. Corretos 02, 08 e 16. Soma 26.
+4. **Unicamp-SP 2022, p. 229.** A tensão entre gula e abstinência aparece no contraste entre Carnaval e Quaresma. A associação entre gula e luxúria ligava alimentação e sexualidade à disciplina religiosa. A comparação pode indicar o maior peso de calendários litúrgicos e da classificação de condutas como pecados naquele contexto, diante da pluralidade contemporânea de normas e referências para o corpo.
+5. **Questão sobre Adalbéron de Laon, p. 229.** O bispo usou a divisão entre os que rezavam, combatiam e trabalhavam para justificar a sociedade estamental. A suposta complementaridade das funções convivia com a desigualdade.
+6. **Famema-SP 2021, p. 229.** O excerto destaca a influência das crenças e instituições religiosas nas relações sociais em sociedades medievais diversas.

@@ -624,7 +624,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 7
 
-### Exercícios propostos, pp. 89–96, questões 1–30
+### Exercícios propostos, pp. 89–97, questões 1–34
 
 1. **UEFS-BA 2018.** A expressão “ficção parlamentar” destaca que a formação e a queda dos gabinetes dependiam do imperador e do Poder Moderador, enquanto a maioria parlamentar tinha um papel diferente daquele observado no modelo britânico. [Senado Federal, parlamentarismo no Império](https://www12.senado.leg.br/noticias/materias/2007/02/09/parlamentarismo-no-brasil-vigorou-no-imperio-e-apos-renuncia-de-janio-quadros)
 2. **UEM-PR 2021.** A obra de Machado de Assis ilumina a sociedade oitocentista. A intervenção no Uruguai favoreceu Venâncio Flores e agravou as tensões que levaram à Guerra do Paraguai. Iluminação a gás, bondes de tração animal e redes de esgoto transformaram o Rio. O trabalho escravizado permaneceu central na expansão inicial do café, e a guerra gerou gastos e endividamento.
@@ -656,3 +656,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 28. **UEG-GO 2017, p. 96.** Oliveira Lima contrasta a percepção interna das guerras externas com a mobilização efetiva. Sua observação sobre o voluntariado põe em questão a imagem de apoio popular espontâneo à guerra.
 29. **Fuvest-SP 2019, p. 96.** Agostini compara López a Nero para responsabilizá-lo pela mortandade paraguaia. Na segunda charge, a persistência dos castigos escravistas diante do soldado que retorna da guerra estimula a crítica à escravidão no Brasil.
 30. **FGV-SP 2018, p. 96.** Doratioto destaca a formação dos Estados nacionais e as disputas entre Brasil, Paraguai, Argentina e Uruguai. Atribuir a guerra à direção britânica é uma interpretação historiográfica contestada.
+31. **Famerp-SP 2017, pp. 96–97.** O trecho de Schwarcz descreve uma parcela moderada do abolicionismo que defendia a emancipação gradual, temia revoltas e reproduzia preconceitos sobre a capacidade de ação política dos escravizados.
+32. **IFSul-RS 2016, p. 97.** Tratar pessoas escravizadas como propriedade sustentava reivindicações de indenização aos senhores. Essa reivindicação dificultou a emancipação, embora a Lei Áurea tenha abolido a escravidão sem indenizar os proprietários.
+33. **UEPG-PR 2023, p. 97.** Luiz Gama, Machado de Assis e José do Patrocínio são exemplos do protagonismo negro na vida intelectual. Saldanha Marinho atuou na maçonaria e nas campanhas republicana e abolicionista. Os irmãos Rebouças se destacaram na engenharia. A atuação de negros livres nas tipografias contraria a alegação de uma proibição geral.
+34. **UECE 2024, p. 97.** A implantação da República envolveu repressão militar a focos de oposição e a organização de elites oligárquicas para o controle político. A linguagem celebratória da Gazeta da Tarde deve ser lida como perspectiva do jornal.

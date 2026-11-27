@@ -722,7 +722,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 
 ## L2, Frente 2, capítulo 6
 
-### Exercícios propostos, pp. 126–131, questões 1–17
+### Exercícios propostos, pp. 126–131, questões 1–21
 
 1. **Unesp 2022, p. 126.** A justificação pela fé é central no luteranismo. A expansão missionária e educativa, com a atuação dos jesuítas, integra a Reforma Católica.
 2. **Fuvest-SP 2025, pp. 126–127.** Weber investiga afinidades entre trabalho disciplinado, austeridade religiosa e condutas adequadas ao capitalismo. A relação estudada é específica e admite influências recíprocas entre religião e economia.
@@ -741,3 +741,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 15. **FGV-SP 2020, p. 130.** C. As mudanças nos castelos e no lazer aristocrático sugerem a passagem da descentralização política à centralização monárquica.
 16. **UEMG 2023, p. 130.** D. A origem divina da autoridade régia legitima, em Bossuet, a monarquia hereditária.
 17. **Enem 2020, pp. 130–131.** A. O trânsito excepcional de Mozart pelas cortes contrasta com a rigidez das estruturas sociais do Antigo Regime.
+18. **UPF-RS, p. 131.** E. O enriquecimento da burguesia na transição para a modernidade não implicou a tomada do poder político por esse grupo.
+19. **Enem PPL 2017, p. 131.** A. A difusão gradual do garfo individual exemplifica a construção histórica de hábitos sociais.
+20. **Unisc-RS 2016, p. 131.** D. O excerto relaciona a arrecadação e a intervenção comercial à capacidade financeira e militar das monarquias.
+21. **Unesp, p. 131.** E. Novais vincula a organização da ocupação, do povoamento e da produção colonial à geração de lucros para a metrópole.

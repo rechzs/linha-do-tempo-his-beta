@@ -26,3 +26,10 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 18. **UFU-MG 2022, p. 19.** O patrocínio das monarquias organizou empresas marítimas mercantis. As rotas e a exploração colonial contribuíram para a acumulação de capitais na Europa ocidental. Ver **Grandes navegações**.
 19. **Unicamp-SP 2022, p. 19.** A esfericidade já era conhecida na Antiguidade, e a crença numa Terra plana atribuída aos contemporâneos de Colombo foi popularizada posteriormente. Ver **Grandes navegações**.
 20. **UPF-RS 2016, p. 20.** A questão distingue as expectativas da Coroa, dos comerciantes, da nobreza e da Igreja. Ver **Grandes navegações**.
+
+### Exercícios complementares, pp. 22–23
+
+1. **Unicamp-SP, p. 22.** A Reconquista foi a expansão territorial dos reinos cristãos ibéricos. O texto contrasta a resistência local de Covadonga com a releitura dos clérigos asturianos, que associaram o episódio à missão da monarquia. Ver **Presença islâmica e Reconquista ibérica**.
+2. **UECE 2021, p. 22.** A expansão dos califados reuniu populações diversas e favoreceu a adoção, transformação e circulação de saberes. Ver **Origem e expansão do islã**.
+3. **ACAFE-SC 2023, pp. 22–23.** As tradições médicas em árabe preservaram, combinaram e desenvolveram conhecimentos de várias origens. O enunciado situa a ocupação ibérica no século VII, embora a conquista omíada tenha começado em 711, no século VIII. A alternativa sobre o início da cirurgia também apresenta uma generalização histórica, e a difusão europeia descrita na alternativa D tem cronologia problemática. **Gabarito oficial a conferir.** Ver **Origem e expansão do islã** e **Presença islâmica e Reconquista ibérica**.
+4. **UEMG 2016, p. 23.** A resistência franca em Poitiers e a expansão posterior dos reinos cristãos ibéricos explicam a alternativa sobre limites territoriais à expansão. A questão agrega processos diferentes. Ver **Batalha de Poitiers** e **Presença islâmica e Reconquista ibérica**.

@@ -624,7 +624,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 7
 
-### Exercícios propostos, pp. 89–92, questões 1–14
+### Exercícios propostos, pp. 89–93, questões 1–17
 
 1. **UEFS-BA 2018.** A expressão “ficção parlamentar” destaca que a formação e a queda dos gabinetes dependiam do imperador e do Poder Moderador, enquanto a maioria parlamentar tinha um papel diferente daquele observado no modelo britânico. [Senado Federal, parlamentarismo no Império](https://www12.senado.leg.br/noticias/materias/2007/02/09/parlamentarismo-no-brasil-vigorou-no-imperio-e-apos-renuncia-de-janio-quadros)
 2. **UEM-PR 2021.** A obra de Machado de Assis ilumina a sociedade oitocentista. A intervenção no Uruguai favoreceu Venâncio Flores e agravou as tensões que levaram à Guerra do Paraguai. Iluminação a gás, bondes de tração animal e redes de esgoto transformaram o Rio. O trabalho escravizado permaneceu central na expansão inicial do café, e a guerra gerou gastos e endividamento.
@@ -640,3 +640,6 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 12. **UERJ 2024, p. 92.** A exposição tratava indígenas como representantes de uma etapa que os naturalistas chamavam de primitiva. Essa hierarquia associa sua representação à ideia de barbárie.
 13. **Famema-SP 2019, p. 92.** No Oeste paulista, o recrutamento de imigrantes e os investimentos em ferrovias fizeram parte da reorganização da cafeicultura. O trabalho escravizado e o livre coexistiram durante a transição.
 14. **Unioeste-PR 2022, p. 92.** A afirmação incorreta apresenta a lei como favorável, na prática, aos pequenos posseiros. A compra como regra dizia respeito às terras devolutas, e a lei também previa condições para legitimar certas posses anteriores. O dispositivo sobre compra está no artigo 1º. [Lei de Terras, 1850](https://planalto.gov.br/ccivil_03/leis/l0601-1850.htm)
+15. **FGV-SP 2016, p. 93.** O parecer emprega um argumento moral. Apresenta a escravidão como fonte de corrupção de toda a sociedade e, ao mesmo tempo, reproduz hierarquias raciais e estereótipos sobre as pessoas escravizadas.
+16. **Unicamp-SP, p. 93.** Célia Maria Marinho de Azevedo questiona a visão idealizada do Brasil como país livre de racismo, atribuída a abolicionistas dos Estados Unidos. A abolição jurídica conviveu com a continuidade da discriminação nos dois países.
+17. **Mackenzie-SP 2020, p. 93.** A Lei de Terras brasileira estabeleceu a compra como regra para adquirir terras devolutas. O Homestead Act abriu a requerentes elegíveis a possibilidade de titular lotes públicos após cumprir condições de residência e cultivo. [National Archives, Homestead Act](https://www.archives.gov/milestone-documents/homestead-act)

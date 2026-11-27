@@ -624,9 +624,16 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 7
 
-### Exercícios propostos, p. 89, questões 1–4
+### Exercícios propostos, pp. 89–91, questões 1–11
 
 1. **UEFS-BA 2018.** A expressão “ficção parlamentar” destaca que a formação e a queda dos gabinetes dependiam do imperador e do Poder Moderador, enquanto a maioria parlamentar tinha um papel diferente daquele observado no modelo britânico. [Senado Federal, parlamentarismo no Império](https://www12.senado.leg.br/noticias/materias/2007/02/09/parlamentarismo-no-brasil-vigorou-no-imperio-e-apos-renuncia-de-janio-quadros)
 2. **UEM-PR 2021.** A obra de Machado de Assis ilumina a sociedade oitocentista. A intervenção no Uruguai favoreceu Venâncio Flores e agravou as tensões que levaram à Guerra do Paraguai. Iluminação a gás, bondes de tração animal e redes de esgoto transformaram o Rio. O trabalho escravizado permaneceu central na expansão inicial do café, e a guerra gerou gastos e endividamento.
 3. **UECE 2019.** O voto censitário condicionava a participação eleitoral à renda. O sistema indireto diferenciava votantes de primeiro grau e eleitores, com exigências distintas.
 4. **UFMG.** A centralização imperial esteve em disputa ao longo do século XIX. A Praieira, em Pernambuco, envolveu a oposição de liberais locais à perda de controle político provincial, além de reivindicações mais amplas.
+5. **UFJF/Pism-MG 2022, p. 90.** A Lei do Ventre Livre de 1871 integrou uma estratégia gradual de emancipação. O segundo texto aponta a persistência de desigualdades raciais e de exposição à violência depois da abolição.
+6. **UEL-PR, p. 90.** Corretas II e IV. A questão destaca a relação do romantismo com a construção de uma identidade nacional pelas elites e a idealização do indígena e da natureza tropical.
+7. **Fuvest-SP, p. 90.** Gonçalves de Magalhães argumenta que os povos indígenas pertencem à história e à população do país. Essa valorização ajuda a entender sua presença como tema do romantismo brasileiro.
+8. **Enem PPL, pp. 90–91.** A alternativa associa o Partido Conservador ao unitarismo e o Liberal à descentralização provincial. A distinção indica tendências políticas, e as bases sociais dos partidos se sobrepunham.
+9. **Unesp 2024, p. 91.** O Poder Moderador permitia ao imperador intervir na formação dos gabinetes e dissolver a Câmara. Após 1889, a distribuição de poder entre União e estados e a estabilidade do novo regime ficaram em disputa, como mostram os conflitos entre Executivo e Congresso e as revoltas da década de 1890.
+10. **UECE 2017, p. 91.** Os requisitos escalonados de renda e o limite de eleitores por paróquia mostram que a participação era restrita. A população recenseada servia de base de cálculo, independentemente de quem podia votar.
+11. **UFJF/Pism-MG 2022, p. 91.** Os sambas destacam protagonistas diferentes na memória da abolição. Um enfatiza a resistência negra ligada a Zumbi e Palmares, e o outro celebra a assinatura da Lei Áurea por Isabel.

@@ -673,7 +673,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 A conclusão do texto registra resistências de chefias locais à convocação da Guarda Nacional e de proprietários à alforria para recrutamento, inclusive com indenização imperial.
 
-### Exercícios complementares, pp. 100–104, questões 1–18
+### Exercícios complementares, pp. 100–105, questões 1–22
 
 1. **Fuvest-SP, p. 100.** A antecipação da maioridade em 1840 encerrou a Regência e favoreceu a volta dos liberais ao governo. A primeira quadrinha celebra a união em torno de D. Pedro II. A segunda desconfia da continuidade dos mesmos dirigentes.
 2. **UFJF/Pism-MG 2022, p. 100.** Um fator da crise monárquica foi o atrito entre oficiais e governo durante a Questão Militar. Como atributo republicano, a chefia do Estado deixou de ser hereditária.
@@ -693,3 +693,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 16. **UECE 2021, p. 104.** Francisco José do Nascimento, o Dragão do Mar, participou da resistência dos jangadeiros ao embarque de pessoas escravizadas. A abolição no Ceará ocorreu em 25 de março de 1884. [Secretaria da Cultura do Ceará](https://www.ce.gov.br/secult/2026/03/18/dragao-do-mar-celebra-a-data-magna-com-realidade-aumentada/)
 17. **Unicamp-SP, p. 104.** Antes de 1850, o acesso incluía posse e compra, além das sesmarias até sua suspensão em 1822. A Lei de Terras tornou a compra a regra para adquirir terras devolutas. Ao elevar a barreira para obter um lote próprio, a medida ajudava a manter trabalhadores livres disponíveis para as fazendas.
 18. **Unifesp, p. 104.** Avé-Lallement contrapõe as promessas de remuneração às condições enfrentadas pelos imigrantes. Na parceria, famílias de alemães e suíços, entre outras, podiam acumular dívidas de viagem e sustento. A imigração ampliava a oferta de trabalho livre num período em que a escravidão ainda sustentava parte da economia.
+19. **UFRJ, pp. 104–105.** A agricultura absorvia parcela importante dos dois grupos da população livre. A proporção em ofícios manufatureiros e mecânicos era maior entre estrangeiros, embora o número absoluto fosse maior entre brasileiros. No Sul, núcleos coloniais agrícolas favoreceram pequenas propriedades. No Sudeste, o recrutamento esteve ligado em parte à demanda cafeeira.
+20. **UEM-PR 2023, p. 105.** Corretos 01, 08 e 16. O café inicialmente se expandiu com grandes propriedades e escravidão. Cacau e borracha ganharam importância nas exportações, e o algodão brasileiro enfrentou concorrência dos Estados Unidos. Soma 25.
+21. **Unesp, p. 105.** Pecuária e comércio de gado e couros são exemplos de práticas comuns no Prata colonial. A Guerra da Cisplatina é um conflito oitocentista da região. O Mercosul institucionalizou parte da integração comercial, com exceções nacionais à tarifa externa comum. [Mercosul, listas de exceções](https://polcom.mercosur.int/to/a_3/52)
+22. **Unesp 2018, p. 105.** Brasil, Argentina e Uruguai formaram a Tríplice Aliança contra o Paraguai. Disputas sobre fronteiras, navegação e influência no Uruguai estavam ligadas à consolidação dos Estados da região.

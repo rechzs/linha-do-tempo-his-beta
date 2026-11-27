@@ -722,7 +722,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 
 ## L2, Frente 2, capítulo 6
 
-### Exercícios propostos, pp. 126–128, questões 1–8
+### Exercícios propostos, pp. 126–129, questões 1–12
 
 1. **Unesp 2022, p. 126.** A justificação pela fé é central no luteranismo. A expansão missionária e educativa, com a atuação dos jesuítas, integra a Reforma Católica.
 2. **Fuvest-SP 2025, pp. 126–127.** Weber investiga afinidades entre trabalho disciplinado, austeridade religiosa e condutas adequadas ao capitalismo. A relação estudada é específica e admite influências recíprocas entre religião e economia.
@@ -732,3 +732,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 6. **UFPR 2022, p. 128.** A justificação pela fé e pela graça deslocava o papel atribuído à mediação clerical na salvação. As igrejas reformadas continuaram a ter ministros e formas de culto.
 7. **UFJF-MG 2022, p. 128.** Duas críticas foram à comercialização de indulgências e ao monopólio clerical da interpretação religiosa. A Reforma Católica promoveu instrução sob controle doutrinário e restringiu obras consideradas proibidas. O caso Menocchio mostra como leitura impressa e cultura oral podiam se combinar.
 8. **FGV-SP 2017, p. 128.** Os camponeses pediam reformas religiosas e sociais, como escolher pastores, recuperar acesso à madeira e limitar serviços senhoriais. Lutero condenou a revolta armada. [Doze Artigos dos camponeses da Suábia](https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/grievances-and-demands-the-twelve-articles-of-the-swabian-peasants-february-27-march-1-1525.pdf)
+9. **UFU-MG 2022, pp. 128–129.** IV e V. Trento reconheceu a Vulgata latina e o Santo Ofício continuou a funcionar. A Companhia de Jesus e o Index pertencem ao contexto mais amplo da Reforma Católica.
+10. **UFU-MG 2020, p. 129.** A versão impressa tem duas alternativas historicamente incorretas. Trento não definiu a infalibilidade papal, formalizada no Vaticano I em 1870, nem adotou línguas vernáculas como línguas oficiais da Igreja.
+11. **FGV-SP 2017, p. 129.** Segundo Pirenne, a burguesia buscava liberdades comerciais e jurídicas e autonomia administrativa urbana para atuar na ordem medieval vigente.
+12. **UECE 2022, p. 129.** Hobbes explica a instituição de um poder comum como resposta à insegurança do estado de natureza. A passagem de Maquiavel discute as escolhas do governante para conservar o poder.

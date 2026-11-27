@@ -290,7 +290,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 3
 
-### Exercícios propostos, pp. 168–171, questões 1–14
+### Exercícios propostos, pp. 168–172, questões 1–19
 
 1. **Unesp 2020.** Hartog lê a Odisseia como elaboração mítica de um passado heroico acabado. Seu contraste é com o diálogo entre temporalidades que caracteriza a investigação histórica. Ver **Formação do mundo grego**.
 2. **UEA-AM 2024.** A reorganização territorial dos cidadãos atenienses por Clístenes enfraqueceu as redes políticas da aristocracia local. A participação era direta e a cidadania tinha limites. Ver **Pólis gregas**.
@@ -306,3 +306,8 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 12. **UFRGS 2020, p. 170.** A isonomia aplicava-se aos cidadãos, e o direito de discursar na Eclésia não era privilégio da nobreza. Mulheres, estrangeiros residentes e pessoas escravizadas estavam excluídos da participação política. Corretas I e III. Ver **Pólis gregas**.
 13. **Famema-SP 2020, p. 170.** A apresentação à fratria e a efebia correspondem, no excerto, ao reconhecimento pelo grupo familiar e à preparação militar. O registro formal se dava no demo. [Constituição de Atenas, capítulo 42](https://classics.mit.edu/Aristotle/athenian_const.2.2.html)
 14. **UECE 2022, pp. 170–171.** A sequência didática é 3, 4, 2, 1: formação da pólis no Arcaico, consolidação democrática no Clássico, regime gentílico no Homérico e governos palacianos no Pré-Homérico. Ver **Formação do mundo grego**.
+15. **Unesp 2016, p. 171.** Péricles pede que os cidadãos sustentem a hegemonia de Atenas sobre sua rede de cidades aliadas e subordinadas. Ver **Pólis gregas**.
+16. **UEA-AM 2025, p. 171.** A conquista territorial favoreceu a concentração de terras e o uso de trabalho escravizado em grandes propriedades agrícolas. Ver **República Romana**.
+17. **Enem 2016, p. 171.** A publicação das Doze Tábuas permitiu conhecer as regras e fundamentar reivindicações. As penas por dívida mostram que a fixação escrita convivia com desigualdades. Ver **República Romana**.
+18. **UFPR 2024, p. 171.** A circulação do grego comum pela África e pela Ásia foi um traço da cultura helenística. Ver **Macedônia e Helenismo**.
+19. **Mackenzie-SP, pp. 171–172.** As vitórias sobre Cartago fortaleceram o domínio romano no Mediterrâneo. A expansão abasteceu mercados de pessoas escravizadas com prisioneiros de guerra. Ver **República Romana** e **Guerras Púnicas**.

@@ -824,9 +824,17 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 9. **UFRGS 2025, p. 155.** A. A divisão entre Legislativo, Executivo e Judiciário remete à formulação de Montesquieu sobre a limitação do poder.
 10. **Unicentro-PR, p. 155.** E. As críticas iluministas atingiram o absolutismo e os privilégios jurídicos do Antigo Regime.
 
-### Exercícios propostos, p. 156, questões 1–4
+### Exercícios propostos, pp. 156–158, questões 1–12
 
 1. **Uece 2024.** B. A autonomia intelectual é a capacidade de pensar sem tutela. O movimento abrangeu correntes diferentes, e a fisiocracia localizava na agricultura a criação do excedente.
 2. **Famerp-SP 2020.** B. Para Thompson, a fábrica impôs nova disciplina do trabalho e transformou hábitos sociais e ritmos cotidianos.
 3. **Famerp-SP 2020.** E. Ao enfatizar a imposição dos interesses patronais, Thompson caracteriza a industrialização britânica como afirmação de controle de classe.
 4. **UFJF-MG 2020.** E. A divisão de tarefas, a supervisão e os relógios permitiram sincronizar e controlar o trabalho assalariado segundo o tempo da jornada.
+5. **Fuvest-SP 2021, p. 157.** Montesquieu é um exemplo. A crítica ao arbítrio régio e aos privilégios jurídicos questionava o Antigo Regime. Na Convenção, a abolição da escravidão nas colônias francesas em 1794 exemplifica o impulso libertador. A adoção do sistema métrico decimal em 1795 exemplifica a padronização racional promovida por lei.
+6. **UEL-PR 2024, p. 157.** E. O ludismo envolveu disputas sobre salários e formas de contratar, inclusive tensões ligadas à remuneração menor das mulheres. A gravura pode ser estudada como fonte histórica, levando em conta sua autoria e convenções.
+7. **Unesp 2022, p. 157.** A. Poeira, calor, ruído e violência da supervisão caracterizam a insalubridade e a opressão nas primeiras fábricas.
+8. **UEPG-PR 2025, p. 158.** 02 + 04 + 08 = 14. A fábrica concentrou meios de produção, o algodão liderou a mecanização e sindicatos reivindicaram melhores condições. Cercamentos diziam respeito à terra, enquanto restrições a associações operárias pertenciam a outra legislação.
+9. **Uece 2022, p. 158.** A (I e III). O algodão liderou a industrialização têxtil. Os cercamentos contribuíram para a proletarização ao restringir usos comuns da terra, embora a migração direta às fábricas tenha variado. O trabalho livre e assalariado já existia.
+10. **Enem 2019, p. 158.** B. A expropriação das terras comunais reduziu meios de subsistência e compôs o contexto das revoltas rurais associadas ao Capitão Swing.
+11. **FGV-RJ 2020, p. 158.** E. Racionalismo, valorização da ciência, progresso e esclarecimento integram o vocabulário das Luzes.
+12. **Enem 2019, p. 158.** B. O primeiro texto descreve a defesa de monopólios régios e o segundo a crítica de Smith às restrições à livre concorrência.

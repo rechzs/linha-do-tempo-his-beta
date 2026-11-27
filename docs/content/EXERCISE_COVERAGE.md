@@ -327,7 +327,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **O Édipo Rei.** A releitura didática reúne episódios do mito tebano, como a consulta ao oráculo, o enigma da Esfinge e a descoberta da identidade dos pais de Édipo. A sequência ajuda a interpretar a tensão entre destino e ação humana. Ver **Pólis gregas**.
 
-### Exercícios complementares, pp. 176–178, questões 1–8
+### Exercícios complementares, pp. 176–179, questões 1–15
 
 1. **Fuvest-SP 2023, p. 176.** A alternância entre governar e obedecer expressa a participação isonômica dos cidadãos no modelo descrito por Vernant. Ver **Pólis gregas**.
 2. **UECE 2025, p. 176.** A Guerra do Peloponeso desgastou as pólis e contribuiu para o contexto em que avançou a Macedônia, décadas depois. Maratona e Termópilas pertencem às Guerras Médicas. A principal expansão colonial grega ocorreu no Arcaico.
@@ -337,3 +337,10 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 6. **UEG-GO 2019, p. 177.** A tradição atribui a Ilíada e a Odisseia a Homero, cuja biografia é incerta. Ver **Formação do mundo grego**.
 7. **Enem 2019, p. 177.** O controle da terra sustentava a concentração de poder em regimes aristocráticos ou oligárquicos. Em democracias, um grupo mais amplo de cidadãos livres podia participar. Ver **Pólis gregas**.
 8. **FGV-SP 2017, pp. 177–178.** As coalizões gregas repeliram as invasões persas. Organizada na sequência das grandes invasões, a Liga de Delos reuniu pólis sob a liderança ateniense para continuar a luta contra a Pérsia. Ver **Pólis gregas**.
+9. **Mackenzie-SP 2018, p. 178.** A remuneração de funções públicas, exemplificada pelo pagamento a jurados sob Péricles, favorecia a participação de cidadãos que dependiam do trabalho para viver. Ver **Pólis gregas**.
+10. **Enem, p. 178.** A ágora aparece na questão como espaço de encontro, discussão e deliberação cívica. A distinção espacial importa para Atenas: a Pnyx era a sede habitual das reuniões formais da Eclésia.
+11. **Fuvest-SP 2022, p. 178.** A vitória da Liga do Peloponeso em 404 a.C. encerrou a hegemonia ateniense naquele conflito. A alternativa aproxima esse desfecho da entrega formal das cidades gregas da Ásia ao rei persa, reconhecida depois, na Paz do Rei de 387/386 a.C. [Gabarito oficial da Fuvest](https://www.fuvest.br/wp-content/uploads/fuvest_2022_analise_1_fase_grupos.pdf)
+12. **Fuvest-SP 2017, p. 178.** No enquadramento da questão, ética e justiça se manifestavam no respeito às leis, costumes e convenções da pólis. Pensadores gregos também discutiam o que tornava uma lei justa.
+13. **UFPR 2020, p. 178.** Um legado político foi a formação dos reinos helenísticos pelos sucessores de Alexandre. Um legado cultural foi a circulação do grego comum em interação com línguas e tradições locais. Ver **Macedônia e Helenismo**.
+14. **Fuvest-SP, pp. 178–179.** A adaptação do alfabeto fenício exemplifica a apropriação cultural. Diferenças entre dialetos e entre formas de governo exemplificam a diversidade das comunidades gregas.
+15. **UFAM/PSI 2024, p. 179.** As pólis compartilhavam tradições religiosas, a língua grega com variações dialetais e festivais como os Jogos Olímpicos. Ver **Pólis gregas**.

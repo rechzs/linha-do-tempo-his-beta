@@ -183,7 +183,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 19. **UEPG-PR 2017, pp. 98–99.** O transporte em liteiras podia integrar serviços realizados por escravizados. A sociedade mineradora se distinguiu pela dinâmica urbana e pela diversidade de ofícios. A participação econômica ou política informal de mulheres não equivale a amplo acesso a cargos, e os povos indígenas enfrentaram coerção e exclusão. Ver **Montagem da colonização portuguesa** e **Ciclo do ouro no Brasil**.
 20. **UFSM-RS, p. 99.** O ciclo minerador e a diversificação de atividades urbanas favoreceram encomendas de arte sacra, como a igreja de São Francisco de Assis em Ouro Preto. Ver **Ciclo do ouro no Brasil**.
 
-### Texto complementar, p. 99
+### Texto complementar, pp. 99–100
 
 O **toque dos sinos** articula comunicação comunitária, liturgia e saberes transmitidos pelos sineiros. O texto destaca a presença de matrizes africanas nessa tradição. Ver **Ciclo do ouro no Brasil**. [Registro do Iphan](https://bcr.iphan.gov.br/bens-culturais/oficio-de-sineiro/)
 
@@ -667,6 +667,17 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 39. **FGV-SP, pp. 98–99.** O desgaste dos solos e a abolição contribuíram para a decadência do café no Vale do Paraíba. A perda de apoio de grandes proprietários foi um componente da crise imperial.
 40. **Famerp-SP 2018, p. 99.** O contraste entre trem e carruagem, no romance de Machado de Assis, indica como a modernização dos transportes alterou hábitos e percepções do tempo.
 
-### Texto complementar, p. 99
+### Texto complementar, pp. 99–100
 
 **Novas perspectivas sobre a Guerra do Paraguai.** A reportagem contrasta narrativas patrióticas, a tese revisionista da intervenção britânica e pesquisas sobre a geopolítica regional. Também destaca a ampliação das fontes e objetos de pesquisa, com estudos sobre recrutamento, mulheres, acampamentos e o diário do Conde d’Eu. [Pesquisa FAPESP, edição 343](https://revistapesquisa.fapesp.br/wp-content/uploads/2024/09/Pesquisa_343.pdf)
+
+A conclusão do texto registra resistências de chefias locais à convocação da Guarda Nacional e de proprietários à alforria para recrutamento, inclusive com indenização imperial.
+
+### Exercícios complementares, pp. 100–101, questões 1–6
+
+1. **Fuvest-SP, p. 100.** A antecipação da maioridade em 1840 encerrou a Regência e favoreceu a volta dos liberais ao governo. A primeira quadrinha celebra a união em torno de D. Pedro II. A segunda desconfia da continuidade dos mesmos dirigentes.
+2. **UFJF/Pism-MG 2022, p. 100.** Um fator da crise monárquica foi o atrito entre oficiais e governo durante a Questão Militar. Como atributo republicano, a chefia do Estado deixou de ser hereditária.
+3. **UFPR, pp. 100–101.** O liberalismo imperial combinou representação constitucional e garantias de propriedade com cidadania política restrita. A exigência de renda limitava o eleitorado, enquanto o sistema contemporâneo abrange grupos então excluídos, como mulheres e pessoas não alfabetizadas.
+4. **UEL-PR 2020, p. 101.** Coleções de fotografias, minerais e peças egípcias ajudavam D. Pedro II a projetar uma imagem de governante culto e ligado às ciências. Objetos de mineralogia e múmias são exemplos de patrimônio atingido pelo incêndio de 2018.
+5. **UERJ, p. 101.** O poema idealiza o guerreiro tamoio. O indianismo mobilizava figuras indígenas como símbolos de coragem e de origem nacional.
+6. **Unicamp-SP, p. 101.** A fotografia difundia conhecimento visual e ampliava formas de autorrepresentação. A escravidão e a grande propriedade voltada à exportação foram continuidades coloniais durante o Império.

@@ -211,3 +211,12 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 1. **Enem PPL.** O uso de materiais locais e a adaptação de modelos europeus caracterizam a produção artística mineira. O enunciado menciona o século XVII, mas Aleijadinho e Mestre Ataíde atuaram sobretudo entre o final do XVIII e o início do XIX. Ver **Ciclo do ouro no Brasil**.
 2. **Fatec-SP 2019.** Irmandades leigas organizavam festas e redes de auxílio e mantinham espaços de culto e sepultamento. Ver **Ciclo do ouro no Brasil**.
 3. **Enem Libras 2017.** A atração exercida pelas minas e o deslocamento de pessoas de diferentes origens exemplificam a alteração dos fluxos populacionais. Ver **Ciclo do ouro no Brasil**.
+
+## L1, Frente 2, capítulo 1
+
+### Exercícios propostos, pp. 116–117
+
+1. **Enem PPL 2019, p. 116.** As crônicas acrescentam perspectivas etnográficas e permitem relativizar os registros oficiais pela comparação entre fontes. Ver **História, memória e fontes**.
+2. **UEL-PR 2023, p. 116.** A canção contrapõe o tempo da fábrica a outros ritmos de vida. A historicidade do cotidiano engloba experiências passadas e expectativas que orientam o presente. Ver **História, memória e fontes**.
+3. **Enem PPL 2019, pp. 116–117.** Orações latinas de origem antiga, reelaboradas em uma festa local, ilustram permanências culturais. Ver **História, memória e fontes**.
+4. **UFRGS 2025, p. 117.** O problema é a parcialidade dos registros e a dificuldade de reconstruir uma vida a partir de fragmentos produzidos por instituições, como o testemunho judicial citado por Hartman. Ver **História, memória e fontes**.

@@ -108,3 +108,7 @@ Os dois cartões de Versalhes compartilham a pintura de William Orpen. A legenda
 ## Capítulo 29
 
 Duas fotografias foram conferidas visualmente. A foto modernista é apresentada como retrato de grupo, sem atribuir a cena às sessões do Theatro Municipal. A custódia dos exemplares e as imagens dos demais cartões seguem em pesquisa.
+
+## Capítulo 30
+
+O cartão da Grande Depressão recebeu a fotografia da multidão diante da Bolsa de Nova York. A custódia do exemplar e a autoria individual seguem em pesquisa, assim como as imagens dos sete cartões restantes.

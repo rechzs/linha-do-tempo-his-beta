@@ -2652,5 +2652,32 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "9-1929-grande-depressao": [
+    {
+      "path": "/media/a91d9b80514f3ca1f8d1ebf06164709c42bae1ebb54eb5d0c4fa863466b2d321.jpg",
+      "width": 718,
+      "height": 1024,
+      "alt": "Multidão reunida na rua em frente à Bolsa de Nova York.",
+      "caption": "Multidão diante da Bolsa de Nova York após a quebra de 1929. A fotografia registra a reação imediata ao colapso financeiro. A depressão se aprofundou nos anos seguintes, com falências bancárias e contração do crédito e do emprego.",
+      "credit": "Fotógrafo não identificado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Crowd_outside_nyse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Crowd outside NYSE",
+      "portugueseTitle": "Multidão diante da Bolsa de Nova York",
+      "productionDate": "1929",
+      "depictedDate": "1929",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "Registro de uma reação ao colapso da Bolsa, marco inicial estudado no cartão.",
+      "commonsPageId": 374410,
+      "supportingSources": [
+        "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

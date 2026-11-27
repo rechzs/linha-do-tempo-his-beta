@@ -81,11 +81,5 @@ img{filter:sepia(.22)}
 .settings summary:hover,.settings[open] summary{background:#92624718;color:#362013}
 .settings summary::-webkit-details-marker{display:none}
 .settings-panel{position:absolute;right:0;top:calc(100% + .45rem);width:10rem;padding:.4rem;border:1px solid #895935;border-radius:.45rem;background:#ffebc4;box-shadow:0 5px 15px #3a211b55}
-.settings-panel #sound{display:flex;align-items:center;gap:.45rem;width:100%;box-shadow:none;background:transparent;border:0}
-.microphone{font-family:system-ui,sans-serif;font-size:1.15rem}
-.switch-track{position:relative;margin-left:auto;width:2.25rem;height:1.3rem;border:1px solid #7b553a;border-radius:1rem;background:#a78769}
-.switch-track::before{content:"";position:absolute;left:.14rem;top:.12rem;width:.9rem;height:.9rem;border-radius:50%;background:#fff3d1;box-shadow:0 1px 2px #3a211b88;transition:transform .16s}
-#sound[aria-checked=true] .switch-track{background:#754d24}
-#sound[aria-checked=true] .switch-track::before{transform:translateX(.92rem)}
 main{padding-top:max(3.55rem,calc(env(safe-area-inset-top) + 3.1rem))}
 #selected-milestone figcaption{padding:.35rem .2rem 0;font-size:.85rem;color:#644126}

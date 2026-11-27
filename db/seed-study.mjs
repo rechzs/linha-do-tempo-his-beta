@@ -1,0 +1,64 @@
+import { readFile } from 'node:fs/promises';
+import pg from 'pg';
+import { studyBank } from '../dist/study-bank.js';
+
+const connectionString = process.env.DATABASE_URL_UNPOOLED;
+if (!connectionString || new URL(connectionString).hostname.includes('-pooler')) {
+  throw new Error('DATABASE_URL_UNPOOLED must contain the direct database connection.');
+}
+
+const catalog = JSON.parse(await readFile(new URL('../public/events.json', import.meta.url), 'utf8'));
+const chapters = catalog.filter(entry => entry.level === 1 && /^\d+\./.test(entry.title));
+const byId = new Map(catalog.map(entry => [entry.id, entry]));
+const sql = await readFile(new URL('./003_study.sql', import.meta.url), 'utf8');
+const client = new pg.Client({ connectionString, connectionTimeoutMillis: 10_000 });
+try {
+  await client.connect();
+  await client.query(sql);
+  await client.query('BEGIN');
+  await client.query("SELECT pg_advisory_xact_lock(hashtext('history-timeline.study.seed'))");
+  let objectiveCount = 0;
+  let questionCount = 0;
+  for (const [position, chapter] of chapters.entries()) {
+    const writtenChapter = await client.query(`
+      INSERT INTO study.chapter (id, position) VALUES ($1, $2)
+      ON CONFLICT (id) DO UPDATE SET position = EXCLUDED.position
+      WHERE chapter.position = EXCLUDED.position
+      RETURNING id
+    `, [chapter.id, position]);
+    if (writtenChapter.rowCount !== 1) throw new Error('Study chapter changed position: ' + chapter.id);
+
+    for (const objective of studyBank[chapter.id] ?? []) {
+      if (!objective.eventIds.every(id => byId.get(id)?.parent === chapter.id)) {
+        throw new Error('Study objective points outside its chapter: ' + objective.id);
+      }
+      const writtenObjective = await client.query(`
+        INSERT INTO study.objective (id, chapter_id, event_ids, difficulty) VALUES ($1, $2, $3, $4)
+        ON CONFLICT (id) DO UPDATE SET event_ids = EXCLUDED.event_ids, difficulty = EXCLUDED.difficulty
+        WHERE objective.chapter_id = EXCLUDED.chapter_id
+        RETURNING id
+      `, [objective.id, chapter.id, objective.eventIds, objective.difficulty]);
+      if (writtenObjective.rowCount !== 1) throw new Error('Study objective changed chapter: ' + objective.id);
+      objectiveCount++;
+
+      for (const question of objective.questions) {
+        const writtenQuestion = await client.query(`
+          INSERT INTO study.question (id, version, objective_id, definition) VALUES ($1, $2, $3, $4)
+          ON CONFLICT (id, version) DO UPDATE SET definition = EXCLUDED.definition
+          WHERE question.objective_id = EXCLUDED.objective_id AND question.definition = EXCLUDED.definition
+          RETURNING id
+        `, [question.id, question.version, objective.id, question]);
+        if (writtenQuestion.rowCount !== 1) throw new Error('Bump the version of changed question: ' + question.id);
+        questionCount++;
+      }
+    }
+  }
+  await client.query('COMMIT');
+  console.log(`Study catalog: ${chapters.length} chapters, ${objectiveCount} objectives, ${questionCount} question versions`);
+} catch (error) {
+  await client.query('ROLLBACK').catch(() => {});
+  console.error('Study migration failed:', error.code ?? error.name, error.message);
+  process.exitCode = 1;
+} finally {
+  await client.end();
+}

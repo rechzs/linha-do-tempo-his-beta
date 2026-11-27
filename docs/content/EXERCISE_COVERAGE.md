@@ -719,3 +719,12 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 1. **Enem PPL 2018.** A presença de ingredientes e pratos locais em banquetes da elite e da corte ajudou a construir referências de uma culinária nacional.
 2. **Enem.** Os retratos difundiam a imagem de um imperador adulto e comprometido com a ordem constitucional após a antecipação da maioridade.
 3. **Enem.** O primeiro texto acrescenta o significado político da abolição ao quadro demográfico do segundo. A Lei Áurea suprimiu a legitimidade jurídica da propriedade sobre pessoas, um efeito que ultrapassa o número de libertados naquele dia.
+
+## L2, Frente 2, capítulo 6
+
+### Exercícios propostos, pp. 126–127, questões 1–4
+
+1. **Unesp 2022, p. 126.** A justificação pela fé é central no luteranismo. A expansão missionária e educativa, com a atuação dos jesuítas, integra a Reforma Católica.
+2. **Fuvest-SP 2025, pp. 126–127.** Weber investiga afinidades entre trabalho disciplinado, austeridade religiosa e condutas adequadas ao capitalismo. A relação estudada é específica e admite influências recíprocas entre religião e economia.
+3. **UEA-AM 2025, p. 127.** A imagem remete à Reforma Luterana. A primazia das Escrituras e o acesso dos fiéis à Bíblia, inclusive em traduções, limitavam o monopólio clerical da interpretação.
+4. **UFU-MG 2019, p. 127.** Wycliffe e Hus são antecedentes medievais das críticas ao poder e às práticas do clero. As igrejas protestantes tiveram formas diversas de organização, e Calvino rejeitou a doutrina católica da transubstanciação.

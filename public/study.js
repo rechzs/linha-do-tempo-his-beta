@@ -439,29 +439,47 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
       }
       answer = quiz.options.map((_, position) => position);
       submit.disabled = false;
-      let dragged = null;
       const order = focus => {
         list.replaceChildren(...answer.map((index, position) => {
           const row = make('li');
           const label = quiz.options[index];
-          row.draggable = true;
-          row.addEventListener('dragstart', event => {
-            dragged = index;
-            event.dataTransfer.setData('text/plain', label);
-            event.dataTransfer.effectAllowed = 'move';
+          const handle = icon('grip');
+          handle.classList.add('study-drag-handle');
+          let pointerId = null;
+          let over = null;
+          const targetRow = event => {
+            const target = document.elementFromPoint(event.clientX, event.clientY)?.closest('li');
+            return target?.parentElement === list ? target : null;
+          };
+          const clearDrag = () => {
+            pointerId = null;
+            over?.classList.remove('study-drop-target');
+            over = null;
+            row.classList.remove('study-dragging');
+          };
+          handle.addEventListener('pointerdown', event => {
+            if (!event.isPrimary || event.button !== 0 || pointerId !== null) return;
+            pointerId = event.pointerId;
+            handle.setPointerCapture(pointerId);
+            row.classList.add('study-dragging');
           });
-          row.addEventListener('dragend', () => { dragged = null; });
-          row.addEventListener('dragover', event => {
-            if (dragged !== null) event.preventDefault();
+          handle.addEventListener('pointermove', event => {
+            if (event.pointerId !== pointerId) return;
+            over?.classList.remove('study-drop-target');
+            over = targetRow(event);
+            if (over !== row) over?.classList.add('study-drop-target');
           });
-          row.addEventListener('drop', event => {
-            if (dragged === null) return;
-            event.preventDefault();
-            answer.splice(answer.indexOf(dragged), 1);
-            answer.splice(position, 0, dragged);
-            dragged = null;
+          handle.addEventListener('pointerup', event => {
+            if (event.pointerId !== pointerId) return;
+            const target = targetRow(event);
+            const destination = target ? [...list.children].indexOf(target) : position;
+            clearDrag();
+            if (destination === position) return;
+            answer.splice(position, 1);
+            answer.splice(destination, 0, index);
             order();
           });
+          handle.addEventListener('lostpointercapture', clearDrag);
           const move = offset => {
             const next = position + offset;
             [answer[next], answer[position]] = [answer[position], answer[next]];
@@ -475,7 +493,7 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
           down.setAttribute('aria-label', 'Descer: ' + label);
           up.disabled = position === 0;
           down.disabled = position === answer.length - 1;
-          row.append(make('span', label), up, down);
+          row.append(handle, make('span', label), up, down);
           if (focus?.index === index) queueMicrotask(() => {
             const focused = focus.offset < 0 ? up : down;
             (focused.disabled ? (focused === up ? down : up) : focused).focus();

@@ -152,3 +152,7 @@ O lote distingue a quebra da Bolsa da depressão econômica, a continuidade da N
 ## Capítulo 31
 
 O lote distingue sufrágio feminino de obrigatoriedade eleitoral, a Revolução de 1932 da convocação da Constituinte e a discriminação legal nazista da escalada posterior rumo ao genocídio. O rastreamento por questão e a cobertura iconográfica seguem em aberto. [Código Eleitoral e voto feminino, TSE](https://www.tse.jus.br/comunicacao/noticias/2024/Fevereiro/justica-eleitoral-completa-92-anos-primeiro-codigo-eleitoral-garantiu-o-direito-ao-voto-as-mulheres) · [Eleições de 1933](https://www.tse.jus.br/hotsites/eleicoes-de-1933/index.html) · [Leis de Nuremberg, USHMM](https://encyclopedia.ushmm.org/content/en/article/the-nuremberg-race-laws)
+
+## Capítulo 32
+
+A revisão distingue o apaziguamento em Munique do pacto de não agressão de 1939, registra a participação estrangeira na Guerra Civil Espanhola e situa o pogrom de novembro na escalada da perseguição nazista. As ilustrações e o cruzamento individual dos exercícios seguem em aberto. [Reina Sofía, bombardeio de Guernica](https://guernica.museoreinasofia.es/en/contextos/bombing-gernika-6211) · [USHMM, pogrom de novembro](https://encyclopedia.ushmm.org/content/en/article/kristallnacht) · [USHMM, pacto germano-soviético](https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact)

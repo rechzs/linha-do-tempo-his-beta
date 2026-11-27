@@ -107,7 +107,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes condições de dependência e cativeiro. Ver **Fim do tráfico atlântico**.
 
-### Exercícios complementares, pp. 68–79
+### Exercícios complementares, pp. 68–80
 
 1. **Unicamp-SP 2020, p. 68.** Os autores criticam cobiça, pilhagem e violência, assim como os efeitos da expansão sobre a sociedade portuguesa. A diplomacia de Nzinga diante do avanço português oferece um exemplo de resistência. Ver **Grandes navegações** e **Fim do tráfico atlântico**.
 2. **Unicamp-SP 2019, p. 68.** A passagem de viajantes do Japão ao México e o interesse do cronista pelas roupas e armas exemplificam contatos culturais. O diário registra uma perspectiva indígena sobre as conexões que atravessavam a sociedade colonial. Ver **Conquista da América e encontro de mundos**.
@@ -149,3 +149,11 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 38. **Unesp 2022, p. 79.** Instrumentos náuticos e a combinação de interesses mercantis e religiosos favoreceram a expansão. Vasco da Gama chegou à Índia em 1498 e regressou em 1499. Ver **Grandes navegações**.
 39. **UEPG-PR 2020, p. 79.** A entrada por Paranaguá e o trabalho agropastoril nos Campos Gerais sustentam os itens 01 e 02. Curitiba também teve população escravizada, e o cativeiro permaneceu legal na província até 1888. Ver **Fim do tráfico atlântico**. [Pesquisa sobre terras e escravidão no Paraná](https://www.scielo.br/j/his/a/6SJbMYX6CfbGDXwmpybjZPD/?lang=pt)
 40. **Fuvest-SP 2025, p. 79.** Eckhout veio na comitiva de Nassau. O tecido e o cultivo ao fundo da primeira pintura remetem a padrões europeus. As folhas que cobrem o corpo e a alusão à antropofagia na segunda compõem a imagem de “selvageria” construída pelo pintor. Ver **Invasões neerlandesas no Brasil**. [Respostas esperadas da Fuvest](https://www.fuvest.br/wp-content/uploads/fuvest_2025_guia_respostas.pdf)
+41. **Unicamp-SP 2024, pp. 79–80.** Catequese e batismo acompanharam a repressão de práticas indígenas. A narrativa de desaparecimento confundiu mudanças culturais com extinção do povo. O manto é patrimônio de arte plumária e, segundo Glicéria Tupinambá, um ancestral. A repatriação devolve um bem a seu contexto de origem e favorece o protagonismo da comunidade. Ver **Período pré-colonial no Brasil**.
+42. **Unesp 2024, p. 80.** O excerto compara concepções sobre a presença do sagrado na vida social. A diferença apresentada não estabelece superioridade entre formas de compreender o mundo. Ver **Fim do tráfico atlântico**.
+
+### BNCC em foco, pp. 80–81
+
+1. **EM13CHS201, p. 80.** Conquista abrange a imposição do domínio político e militar. Colonização envolve a estruturação e manutenção da ordem colonial, inclusive seus regimes de trabalho. Las Casas denuncia violência e servidão. Ver **Conquista da América e encontro de mundos**.
+2. **UFSM-RS 2019, pp. 80–81.** As falas discutem recortes distintos: ocupação anterior a 1500, conquista e colonização, formação do Estado e protagonismo indígena e africano. A adequação do marco depende da pergunta histórica. Ver **História, memória e fontes** e **Conquista da América e encontro de mundos**.
+3. **UFSC 2019, p. 81.** A carta contrapõe a percepção do bispo à memória heroica posterior dos bandeirantes. Compare a origem de povoações no Sul, as expedições particulares e oficiais e as modalidades de apresamento, prospecção e sertanismo de contrato. A localização sugerida no item 32 exige cotejo com o gabarito oficial, pois o apresamento paulista alcançou também áreas como o Guairá. Ver **Expansão territorial, bandeiras e quilombos**.

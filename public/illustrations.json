@@ -2486,5 +2486,53 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "15-revoltas-guerras-e-movimentos-do-brasil-quadro-de-diferenciacao-quadro-20": [
+    {
+      "path": "/media/f44053a3399458de940ef0e6f70f671656ddb23cf06307a5baf177219613577c.jpg",
+      "width": 960,
+      "height": 1309,
+      "alt": "Paredes de pedra e vigas entre os escombros da igreja.",
+      "caption": "Flávio de Barros fotografou as ruínas da igreja do Bom Jesus em 1897. A imagem registra a destruição material do arraial durante a campanha militar.",
+      "credit": "Flávio de Barros",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruins_church_in_canudos_1897.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ruins_church_in_canudos_1897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Ruins church in canudos 1897.jpg",
+      "portugueseTitle": "Ruínas da igreja do Bom Jesus em Canudos",
+      "productionDate": "1897",
+      "depictedDate": "1897",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "Flávio de Barros fotografou as ruínas da igreja do Bom Jesus em 1897. A imagem registra a destruição material do arraial durante a campanha militar.",
+      "commonsPageId": 10197567,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "8-revoltas-urbanas-e-militares-marco-3-1": [
+    {
+      "path": "/media/1a483095af1f049f51d32f17abc6b73acb1bfc994e4c0393172d2f7be9c7cce6.jpg",
+      "width": 378,
+      "height": 460,
+      "alt": "Retrato de João Cândido com uniforme de marinheiro.",
+      "caption": "Publicado em A Illustração Brazileira em 1º de dezembro de 1910, o retrato registra João Cândido logo após a revolta contra os castigos corporais.",
+      "credit": "Fotógrafo não identificado; A Illustração Brazileira",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_C%C3%A2ndido,_1910.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Jo%C3%A3o_C%C3%A2ndido%2C_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "João Cândido, 1910.jpg",
+      "portugueseTitle": "João Cândido em 1910",
+      "productionDate": "1910",
+      "depictedDate": "1910",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "Arquivo Público do Estado de São Paulo",
+      "relationship": "Publicado em A Illustração Brazileira em 1º de dezembro de 1910, o retrato registra João Cândido logo após a revolta contra os castigos corporais.",
+      "commonsPageId": 149664111,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

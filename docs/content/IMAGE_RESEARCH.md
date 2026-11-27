@@ -92,3 +92,7 @@ Foram conferidas e incorporadas a fotografia de uma barricada da Comuna de Paris
 ## Capítulo 25
 
 O cartão da Lei Áurea recebeu a reprodução do Arquivo Nacional, disponibilizada sob CC0. Os dois artigos e a assinatura da regente aparecem na imagem. Os outros sete cartões seguem em pesquisa. [Reprodução da carta de lei](https://commons.wikimedia.org/wiki/Special:Redirect/page/63413715)
+
+## Capítulo 26
+
+A fotografia de Flávio de Barros documenta as ruínas da igreja de Canudos em 1897. Seu exemplar digital foi localizado em reprodução bibliográfica e o acervo físico segue por confirmar. O retrato de João Cândido foi publicado em dezembro de 1910 e está identificado no acervo do Arquivo Público do Estado de São Paulo. Os seis demais cartões permanecem em pesquisa. [Canudos](https://commons.wikimedia.org/wiki/Special:Redirect/page/10197567) · [João Cândido](https://commons.wikimedia.org/wiki/Special:Redirect/page/149664111)

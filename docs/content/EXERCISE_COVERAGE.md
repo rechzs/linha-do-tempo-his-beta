@@ -515,7 +515,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **2 de julho: a independência do Brasil na Bahia – a participação feminina.** A leitura da página renderizada por OCR recuperou as três seções. O texto apresenta o alistamento de Quitéria, o diário de Graham como testemunho da Independência e a memória da resistência de Felipa em Itaparica. A carta de Cochrane chega ao leitor mediada pelo diário de Graham. O relato sobre o incêndio de embarcações é apresentado em linguagem de hipótese no próprio material. [Fundação Joaquim Nabuco, Maria Quitéria](https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/maria-quiteria-primeira-mulher-do-exercito-brasileiro-e-heroina-da-independenci/)
 
-### Exercícios complementares, pp. 34–36, questões 1–16
+### Exercícios complementares, pp. 34–37, questões 1–21
 
 1. **UFV-MG.** A imposição do português favorecia o controle administrativo das povoações e integrava o projeto colonial de assimilação. Outra medida foi a administração por diretores leigos, com regulamentação do trabalho indígena. Ver **Reformas pombalinas**.
 2. **FMABC-SP 2021.** O ponto comum era a possibilidade de romper com a dominação metropolitana. As conjurações tinham bases sociais e propostas distintas. Ver **Inconfidência Mineira** e **Conjuração Baiana**.
@@ -533,3 +533,8 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 14. **Unicamp-SP 2020, p. 36.** A ruptura com a Espanha e as disputas entre projetos regionais marcaram as independências. O pessimismo da carta de 1830 evidencia os limites do projeto integrador de Bolívar.
 15. **Unicamp-SP 2022, p. 36.** No relato de C. L. R. James, reuniões coletivas e redes em torno do vodu permitiram trocar notícias e planejar a insurreição. A vitória criou um precedente de emancipação e independência e intensificou o medo de revoltas entre proprietários escravistas no Atlântico.
 16. **UFRGS 2024, p. 36.** Apenas II. As Luzes e a independência dos Estados Unidos influenciaram setores criollos. A Revolução Haitiana teve efeitos variados e despertou temor entre elites escravistas, o que impede generalizar seu papel como inspiração dessas elites.
+17. **UFG-GO, pp. 36–37.** A pintura de Jesús Helguera reúne o padre Miguel Hidalgo, associado ao Grito de Dolores, e a Virgem de Guadalupe em seu estandarte, símbolo religioso mobilizador. As correntes partidas reforçam a alegoria de libertação. A obra de 1959 interpreta o acontecimento de 1810.
+18. **UECE 2025, p. 37.** A formação do Estado preservou prerrogativas de setores das elites, como o controle da propriedade e a ordem escravista. A monarquia constitucional brasileira adotou instituições próprias, incluindo o Poder Moderador.
+19. **Unesp 2016, p. 37.** A abertura dos portos permitiu comércio direto com outras nações, e a instalação de órgãos como a Imprensa Régia transferiu funções administrativas e culturais para o Rio de Janeiro. São exemplos da interiorização da metrópole estudada por Maria Odila Leite da Silva Dias.
+20. **Unicamp-SP 2024, p. 37.** Povos indígenas participaram com projetos próprios, que podiam envolver adesão à Independência, defesa da autoridade de D. João VI ou reivindicações contra o trabalho forçado.
+21. **Famerp-SP 2021, p. 37.** O manifesto de D. Pedro apresenta o pacto colonial como instrumento de exploração, pois restringia os mercados em que os produtores podiam negociar.

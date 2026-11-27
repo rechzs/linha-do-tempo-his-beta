@@ -882,7 +882,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 
 ## L2 · Frente 2 · Capítulo 8 · Revoluções Atlânticas
 
-### Revisão da exposição, pp. 167–174
+### Revisão da exposição, pp. 167–176
 
 - **Página 167.** Mudança no sentido político de revolução. Hobsbawm enfatiza a transformação da ordem social e econômica. Palmer destaca a ruptura com privilégios de nascimento.
 - **Páginas 168–169.** Companhia de Londres, Jamestown, servidão por contrato, Maryland e comunidades puritanas da Nova Inglaterra. Expansão colonial e resistência indígena.
@@ -892,3 +892,5 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 - **Páginas 171–172.** Economia escravista de Saint-Domingue, Code Noir, marronage, discriminação contra pessoas livres de cor e insurreição de 1791. O conceito de haitianismo registra a reação de elites escravistas à revolução.
 - **Página 173.** Emancipação local em 1793, decreto francês em 1794, autonomia constitucional em 1801, expedição francesa de 1802, vitória em 1803 e independência em 1804. A expedição ameaçou a liberdade conquistada; a escravidão foi restaurada em outras colônias, como Guadalupe, mas não se restabeleceu de forma duradoura em Saint-Domingue. Separados os marcos da reunificação haitiana (1820), da incorporação do leste da ilha (1822) e do reconhecimento francês condicionado à indenização (1825).
 - **Página 174.** Crescimento econômico anterior à crise, dívida, guerra, privilégios e fragmentação jurídica. Opinião pública e limites institucionais da monarquia francesa.
+- **Página 175.** Reformas de Turgot, Necker e Calonne e resistência de grupos privilegiados. A Assembleia dos Notáveis que discutiu o plano de Calonne reuniu-se em 1787, como consta no próprio desenvolvimento da página, apesar da data divergente em seu parágrafo introdutório.
+- **Página 176.** Cadernos de queixas, voto por ordem ou por deputado, Assembleia Nacional, Juramento do Jogo da Pela e poder constituinte. A carestia e as mobilizações populares ampliaram a revolução para além da assembleia, com a tomada da Bastilha em Paris e o Grande Medo no campo.

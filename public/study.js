@@ -284,7 +284,7 @@ export function studyPrivacy({ openAccount, onDelete }) {
 
 export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canReport }) {
   let stopClock = () => null;
-  let advanceTimer;
+  let stopAdvance = () => {};
   let generation = 0;
   let active = false;
   const frame = make('div');
@@ -299,7 +299,7 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
   function close() {
     active = false;
     generation++;
-    clearTimeout(advanceTimer);
+    stopAdvance();
     stopClock();
   }
 
@@ -309,7 +309,7 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
   }
 
   function screen(title) {
-    clearTimeout(advanceTimer);
+    stopAdvance();
     stopClock();
     heading.textContent = title;
     notice.textContent = '';
@@ -369,8 +369,9 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
   function lesson(payload, control) {
     return run(async () => {
       const item = await api('lesson', payload);
-      return item ? () => question(item) : async () => {
-        const progress = await api('progress');
+      if (item) return () => question(item);
+      const progress = await api('progress');
+      return () => {
         onProgress(progress);
         const unlocked = progress.activeCycle !== startedCycle;
         startedCycle = progress.activeCycle;
@@ -597,13 +598,11 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
       answer = indexes.map(index => quiz.options[index]).join(quiz.format === 'chronology' ? ' → ' : ' · ');
     }
     block.append(make('strong', answer), make('p', result.explanation));
-    if (canReport()) {
-      block.append(studyReportButton({ itemId }, () => clearTimeout(advanceTimer)));
-    }
+    if (canReport()) block.append(studyReportButton({ itemId }, () => stopAdvance()));
     if (result.retryQueued) block.append(make('p', 'Você vai retomar este tema no fim da lição.'));
     if (result.spaced) block.append(make('p', 'Este cartão volta numa sessão futura.'));
     const action = button(result.finished ? 'Ver progresso' : 'Continuar', event => {
-      clearTimeout(advanceTimer);
+      stopAdvance();
       lesson(undefined, event.currentTarget);
     });
     frame.append(block, action);
@@ -621,14 +620,31 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
       }
       if (references.childElementCount) block.append(references);
     }
-    if (!result.correct && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    if (!result.correct && !motion.matches && !document.hidden) {
+      const listeners = new AbortController();
+      const { signal } = listeners;
       const wait = button('Pausar avanço automático', () => {
-        clearTimeout(advanceTimer);
-        wait.remove();
-        action.focus();
+        stopAdvance();
       }, 'study-secondary');
       frame.append(wait);
-      advanceTimer = setTimeout(() => action.click(), 12_000);
+      const advanceTimer = setTimeout(() => action.click(), 12_000);
+      stopAdvance = () => {
+        clearTimeout(advanceTimer);
+        listeners.abort();
+        if (document.activeElement === wait) action.focus({ preventScroll: true });
+        wait.remove();
+        stopAdvance = () => {};
+      };
+      const pause = () => stopAdvance();
+      block.addEventListener('focusin', pause, { signal });
+      block.addEventListener('pointerdown', pause, { signal });
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) pause();
+      }, { signal });
+      motion.addEventListener('change', () => {
+        if (motion.matches) pause();
+      }, { signal });
     }
   }
 

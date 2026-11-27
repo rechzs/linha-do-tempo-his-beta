@@ -1,4 +1,5 @@
 type Difficulty = 'easy' | 'medium' | 'hard';
+type Skill = 'identification' | 'chronology' | 'causality' | 'comparison' | 'interpretation';
 
 export interface QuestionImage {
   readonly path: string;
@@ -32,6 +33,7 @@ export interface Objective {
   readonly id: string;
   readonly eventIds: readonly string[];
   readonly difficulty: Difficulty;
+  readonly skill: Skill;
   readonly questions: readonly Question[];
 }
 
@@ -60,7 +62,7 @@ function short(id: string, prompt: string, answer: string, alternatives: readonl
 export const studyBank: Readonly<Record<string, readonly Objective[]>> = {
   [origins]: [
     {
-      id: 'origem-africana', eventIds: ['1-c-7-milhoes-300-mil-a-c-hominizacao-e-origem-africana'], difficulty: 'easy',
+      id: 'origem-africana', eventIds: ['1-c-7-milhoes-300-mil-a-c-hominizacao-e-origem-africana'], difficulty: 'easy', skill: 'identification',
       questions: [
         short('origem-africana-digitada', 'Escreva o nome do continente onde surgiu o Homo sapiens.', 'África', ['Continente africano'],
           'Os fósseis mais antigos atribuídos ao Homo sapiens situam a origem da espécie na África.'),
@@ -71,13 +73,13 @@ export const studyBank: Readonly<Record<string, readonly Objective[]>> = {
       ],
     },
     {
-      id: 'neolitico-excedente', eventIds: ['1-c-10-000-4-000-a-c-revolucao-neolitica'], difficulty: 'medium',
+      id: 'neolitico-excedente', eventIds: ['1-c-10-000-4-000-a-c-revolucao-neolitica'], difficulty: 'medium', skill: 'causality',
       questions: [choice('neolitico-armazenagem', 'Qual mudança ajudou a sustentar a especialização do trabalho em aldeias neolíticas?',
         ['Fim das trocas entre aldeias', 'Abandono da domesticação', 'Produção e armazenamento de excedentes'], 2,
         'Alimentos excedentes podiam sustentar pessoas que se dedicavam a atividades além da produção de comida.')],
     },
     {
-      id: 'neolitico-poder', eventIds: ['1-c-10-000-4-000-a-c-revolucao-neolitica'], difficulty: 'hard',
+      id: 'neolitico-poder', eventIds: ['1-c-10-000-4-000-a-c-revolucao-neolitica'], difficulty: 'hard', skill: 'interpretation',
       questions: [choice('neolitico-controle', 'Duas aldeias produzem excedentes. Em uma delas, poucas famílias controlam a terra e o estoque. O que essa diferença ajuda a investigar?',
         ['A formação de hierarquias pelo controle de recursos', 'A origem biológica de seus habitantes', 'O desaparecimento das distinções sociais'], 0,
         'O controle da terra e da armazenagem permitia concentrar recursos, favorecendo hierarquias e formas de poder centralizado.')],
@@ -85,19 +87,19 @@ export const studyBank: Readonly<Record<string, readonly Objective[]>> = {
   ],
   [eastern]: [
     {
-      id: 'mesopotamia-rios', eventIds: ['2-c-3-500-a-c-em-diante-mesopotamia'], difficulty: 'easy',
+      id: 'mesopotamia-rios', eventIds: ['2-c-3-500-a-c-em-diante-mesopotamia'], difficulty: 'easy', skill: 'identification',
       questions: [choice('mesopotamia-identificar-rios', 'Quais rios delimitam o núcleo da Mesopotâmia?',
         ['Nilo e Jordão', 'Indo e Ganges', 'Tigre e Eufrates'], 2,
         'A Mesopotâmia se desenvolveu sobretudo entre o Tigre e o Eufrates.')],
     },
     {
-      id: 'fenicios-comercio', eventIds: ['2-c-1-500-300-a-c-fenicios'], difficulty: 'medium',
+      id: 'fenicios-comercio', eventIds: ['2-c-1-500-300-a-c-fenicios'], difficulty: 'medium', skill: 'causality',
       questions: [choice('fenicios-entrepostos', 'Que estratégia fenícia ligava cidades do Mediterrâneo oriental a circuitos comerciais mais distantes?',
         ['Fundação de entrepostos e colônias marítimas', 'Implantação de satrapias no interior continental', 'Centralização das cidades sob o faraó'], 0,
         'Em suas redes de navegação e comércio, os fenícios estabeleceram entrepostos e colônias, entre elas Cartago.')],
     },
     {
-      id: 'persia-governo', eventIds: ['2-c-550-330-a-c-imperio-persa-aquemenida'], difficulty: 'hard',
+      id: 'persia-governo', eventIds: ['2-c-550-330-a-c-imperio-persa-aquemenida'], difficulty: 'hard', skill: 'causality',
       questions: [
         multiple('persia-articulacao', 'Quais medidas ajudaram o Império Aquemênida a governar territórios distantes e povos com tradições diferentes? Selecione todas as corretas.',
           ['Fiscalizar as satrapias', 'Manter estradas e correios', 'Exigir uma única religião em todo o império', 'Permitir relativa liberdade religiosa', 'Tornar as províncias politicamente independentes'],
@@ -109,7 +111,7 @@ export const studyBank: Readonly<Record<string, readonly Objective[]>> = {
   ],
   [classical]: [
     {
-      id: 'cesar-data', eventIds: ['3-509-27-a-c-republica-romana'], difficulty: 'easy',
+      id: 'cesar-data', eventIds: ['3-509-27-a-c-republica-romana'], difficulty: 'easy', skill: 'chronology',
       questions: [
         choice('cesar-ano-para-evento', 'O que aconteceu em 44 a.C. durante a crise da República Romana?',
           ['Começou a Primeira Guerra Púnica', 'Júlio César foi assassinado', 'Otávio recebeu o título de Augusto'], 1,
@@ -119,13 +121,13 @@ export const studyBank: Readonly<Record<string, readonly Objective[]>> = {
       ],
     },
     {
-      id: 'roma-cronologia', eventIds: ['3-509-27-a-c-republica-romana', '3-27-a-c-476-d-c-imperio-romano-do-ocidente'], difficulty: 'medium',
+      id: 'roma-cronologia', eventIds: ['3-509-27-a-c-republica-romana', '3-27-a-c-476-d-c-imperio-romano-do-ocidente'], difficulty: 'medium', skill: 'chronology',
       questions: [chronology('roma-ordenar-transicao', 'Ordene os marcos romanos do mais antigo ao mais recente. Cada marco tem uma posição única.',
         ['Início do Principado de Augusto', 'Início das Guerras Púnicas', 'Assassinato de Júlio César'], [1, 2, 0],
         'As Guerras Púnicas começaram em 264 a.C., César foi assassinado em 44 a.C. e o Principado começou em 27 a.C.')],
     },
     {
-      id: 'roma-formas-e-poder', eventIds: ['3-27-a-c-476-d-c-imperio-romano-do-ocidente'], difficulty: 'hard',
+      id: 'roma-formas-e-poder', eventIds: ['3-27-a-c-476-d-c-imperio-romano-do-ocidente'], difficulty: 'hard', skill: 'interpretation',
       questions: [choice('roma-augusto-formas', 'Um documento da época de Augusto ainda menciona instituições republicanas. Qual interpretação é compatível com o Principado?',
         ['As antigas instituições podiam coexistir com a concentração do comando no imperador', 'A menção prova que Augusto governava sem comando militar', 'A existência do Senado prova que não houve mudança de regime'], 0,
         'Augusto preservou formas republicanas enquanto o imperador concentrava poderes militares, políticos e religiosos.')],
@@ -133,13 +135,13 @@ export const studyBank: Readonly<Record<string, readonly Objective[]>> = {
   ],
   [medieval]: [
     {
-      id: 'hegira-data', eventIds: ['4-610-750-origem-e-expansao-do-isla'], difficulty: 'easy',
+      id: 'hegira-data', eventIds: ['4-610-750-origem-e-expansao-do-isla'], difficulty: 'easy', skill: 'chronology',
       questions: [choice('hegira-ano-evento', 'Que evento de 622 marca o início do calendário islâmico?',
         ['Pregação inicial em Meca', 'Saque de Constantinopla', 'Migração de Maomé para Medina'], 2,
         'A Hégira foi a migração de Maomé para Medina e é o marco inicial do calendário islâmico.')],
     },
     {
-      id: 'dois-cismas', eventIds: ['4-330-1453-imperio-bizantino', '4-seculos-xiv-xv-crise-do-feudalismo-e-transicao'], difficulty: 'medium',
+      id: 'dois-cismas', eventIds: ['4-330-1453-imperio-bizantino', '4-seculos-xiv-xv-crise-do-feudalismo-e-transicao'], difficulty: 'medium', skill: 'comparison',
       questions: [choice('cismas-identificar-diferenca', 'Como distinguir o Cisma do Oriente do Cisma do Ocidente?',
         ['O primeiro dividiu Roma e a Igreja Ortodoxa. O segundo envolveu papas rivais na Igreja ocidental.',
           'O primeiro envolveu papas rivais. O segundo separou Roma da Igreja Ortodoxa.',
@@ -147,7 +149,7 @@ export const studyBank: Readonly<Record<string, readonly Objective[]>> = {
         'O marco do Cisma do Oriente é 1054. O Cisma do Ocidente, entre 1378 e 1417, envolveu papas rivais e foi encerrado pelo Concílio de Constança.')],
     },
     {
-      id: 'peste-negociacao', eventIds: ['4-seculos-xiv-xv-crise-do-feudalismo-e-transicao'], difficulty: 'hard',
+      id: 'peste-negociacao', eventIds: ['4-seculos-xiv-xv-crise-do-feudalismo-e-transicao'], difficulty: 'hard', skill: 'causality',
       questions: [choice('peste-demografia-trabalho', 'Após a Peste Negra, uma região registrou menos trabalhadores e reivindicações camponesas mais fortes. Que mecanismo permite relacionar esses fatos?',
         ['A mortalidade eliminou imediatamente todas as formas de dependência', 'A concentração populacional tornou o trabalho mais abundante', 'Em algumas regiões, a escassez de mão de obra favoreceu reivindicações'], 2,
         'A mortalidade reduziu a oferta de trabalhadores e, em algumas regiões, isso favoreceu reivindicações camponesas. As reações e os resultados variaram.')],
@@ -155,18 +157,18 @@ export const studyBank: Readonly<Record<string, readonly Objective[]>> = {
   ],
   [maritime]: [
     {
-      id: 'tordesilhas-data', eventIds: ['5-1415-1522-grandes-navegacoes'], difficulty: 'easy',
+      id: 'tordesilhas-data', eventIds: ['5-1415-1522-grandes-navegacoes'], difficulty: 'easy', skill: 'chronology',
       questions: [choice('tordesilhas-quando', 'Em que ano Portugal e Castela firmaram o Tratado de Tordesilhas?',
         ['1488', '1494', '1500'], 1, 'Em 1494, o tratado definiu um meridiano para dividir áreas de conquista ultramarina entre os signatários.')],
     },
     {
-      id: 'navegacoes-sequencia', eventIds: ['5-1415-1522-grandes-navegacoes'], difficulty: 'medium',
+      id: 'navegacoes-sequencia', eventIds: ['5-1415-1522-grandes-navegacoes'], difficulty: 'medium', skill: 'chronology',
       questions: [choice('navegacoes-evento-entre-marcos', 'Qual marco ocorreu depois de Bartolomeu Dias contornar o cabo da Boa Esperança e antes de Cabral aportar na América?',
         ['Conquista portuguesa de Ceuta', 'Conclusão da primeira circum-navegação', 'Chegada de Vasco da Gama à Índia'], 2,
         'Dias contornou o cabo em 1488. Vasco da Gama chegou à Índia em 1498 e Cabral aportou na América em 1500.')],
     },
     {
-      id: 'expansao-interesses', eventIds: ['5-1383-1385-revolucao-de-avis', '5-1415-1522-grandes-navegacoes'], difficulty: 'hard',
+      id: 'expansao-interesses', eventIds: ['5-1383-1385-revolucao-de-avis', '5-1415-1522-grandes-navegacoes'], difficulty: 'hard', skill: 'causality',
       questions: [choice('expansao-coroa-mercadores', 'Qual leitura relaciona a Revolução de Avis à expansão marítima sem atribuir as navegações a uma causa única?',
         ['Apoio mercantil à nova dinastia e interesses partilhados com a Coroa contribuíram para a expansão junto com outros fatores.',
           'Os mercadores aboliram a monarquia e organizaram as navegações sem participação da Coroa.',

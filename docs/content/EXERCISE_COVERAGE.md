@@ -406,7 +406,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 5
 
-### Exercícios propostos, pp. 228–232, questões 1–15
+### Exercícios propostos, pp. 228–234, questões 1–21
 
 1. **UECE 2022, p. 228.** Deslocamentos e incursões também abriram contatos e oportunidades de comércio. As trajetórias de escandinavos, magiares e grupos muçulmanos foram distintas. A alternativa aborda os contatos, sem resumir todos os efeitos das incursões.
 2. **Enem 2022, pp. 228–229.** Na monarquia cristã, o socorro à fome fazia parte das responsabilidades de governo. A caridade individual ocupa primeiro plano no relato em razão do tipo de fonte. [Marcelo Cândido da Silva, Varia Historia](https://www.scielo.br/j/vh/a/bMF3gLD6NmmVJngcGBcBhRy/?format=html&lang=pt)
@@ -423,3 +423,9 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 13. **Enem 2021, p. 231.** A pregação em língua vulgar facilitava o acesso à mensagem e, junto à valorização da pobreza, aproximava Francisco de preocupações presentes em movimentos considerados heréticos. A ordem franciscana recebeu reconhecimento eclesiástico.
 14. **UFJF-MG 2019, pp. 231–232.** O mapa mostra que travessias marítimas e itinerários terrestres conectavam cidades e mercados da Europa, da África e da Ásia antes das Grandes Navegações.
 15. **Unesp 2023, p. 232.** A produção artística medieval empregava linguagens variadas, como iluminura, escultura, arquitetura e vitral, em contextos religiosos e seculares.
+16. **Unesp 2017, p. 232.** O sino para tecelões e outros trabalhadores sinaliza uma nova organização prática do tempo, vinculada aos horários dos ofícios.
+17. **FGV-SP 2018, pp. 232–233.** O registro judicial da insurreição de Ely vincula a revolta à resistência a cobranças e serviços senhoriais. A recusa das prestações e a tomada de documentos dão pistas sobre os alvos da mobilização.
+18. **Enem 2018, pp. 232–233.** A Ordem dos Hospitalários articulou assistência a peregrinos e atividade militar no contexto das Cruzadas. Essa combinação explica a expressão monasticismo guerreiro usada na alternativa.
+19. **UFU-MG 2018, p. 233.** A alternativa alude às condições sanitárias e nutricionais. A propagação da peste também dependeu das vias de circulação e da transmissão da bactéria. A Europa do período reunia centros urbanos e extensas áreas rurais.
+20. **Unicamp-SP 2022, p. 233.** A peste impulsionou representações macabras que aproximavam vivos, cadáveres e caveiras. O afresco de Clusone é uma representação posterior da mortalidade, com função simbólica.
+21. **FICSAE-SP 2017, pp. 233–234.** Traduções do grego e do árabe para o latim difundiram conhecimentos médicos no Ocidente. O acesso a obras antigas conviveu com a incorporação de estudos elaborados por autores como Avicena.

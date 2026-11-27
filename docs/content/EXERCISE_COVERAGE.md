@@ -759,8 +759,13 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 
 Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira, 2001, pp. 21–23. O exemplo de Benjamin Franklin introduz a noção de ganho lícito e disciplinado como dever. O texto distingue a formação social de uma ética econômica da busca de lucro por si só.
 
-### Exercícios complementares, p. 136, questões 1–3
+### Exercícios complementares, pp. 136–137, questões 1–8
 
 1. **Fuvest-SP.** No campo político-religioso, ruptura da unidade cristã ocidental e reorganização da autoridade eclesiástica, com novas igrejas e ampliação do controle de governantes sobre o culto em certos territórios. No campo socioeconômico, secularização de bens eclesiásticos em determinados territórios e, segundo Weber, afinidade entre práticas ascéticas protestantes e disciplina econômica.
 2. **FGV-SP 2018.** Erasmo critica a comercialização de indulgências. As reformas protestantes levaram a rupturas com Roma, enquanto a Reforma Católica reafirmou doutrinas e reformou a disciplina. A crítica a abusos e o incentivo à instrução religiosa apareceram nos dois campos. A disputa entre Francisco I e Carlos V, inclusive pelo domínio na península Itálica, mostra como a rivalidade dinástica atravessava as divisões religiosas.
 3. **CUSC-SP 2020.** B. O excerto relaciona a valorização religiosa do trabalho e da poupança a práticas econômicas compatíveis com a acumulação. A predestinação atribuía a Deus a salvação.
+4. **UEA-AM 2024, p. 136.** E. Lutero denuncia a prioridade dada às indulgências sobre a pregação das Escrituras. Na doutrina católica, a indulgência se refere à pena temporal por pecados cuja culpa já foi perdoada.
+5. **Unicamp-SP, p. 136.** Os reformados aparecem à esquerda de quem observa a pintura, em posição favorecida na alegoria. A frota neerlandesa, seus portos e companhias mercantis sustentaram a atuação marítima nas redes europeias, atlânticas e asiáticas. [Rijksmuseum, *A pesca de almas*](https://www.rijksmuseum.nl/en/collection/object/Fishing-for-Souls--2d91c5ede924aa0edd45beedc5272a0c).
+6. **Fuvest-SP 2019, pp. 136–137.** O tema é o iconoclasmo de 1566 nos Países Baixos. A Reforma mobilizou diversos grupos, de artesãos e trabalhadores urbanos a comerciantes e nobres. A rejeição do culto às imagens e da intercessão dos santos ajuda a explicar a destruição representada. [Rijksmuseum, gravura *Beeldenstorm, 1566*](https://www.rijksmuseum.nl/en/collection/object/Beeldenstorm-1566--92f7f94f9b2a541f5c21aa19138bc853).
+7. **PUC-Rio 2022, p. 137.** D. A Reforma rompeu a exclusividade da autoridade romana sobre a interpretação da mensagem cristã no Ocidente. A fixação pública das teses na porta da igreja é a versão tradicional do episódio.
+8. **Unicentro-PR 2023, p. 137.** A. A imprensa e as traduções vernáculas facilitaram a circulação da Bíblia. Certeau destaca a diversidade de leituras diante do enfraquecimento do controle institucional.

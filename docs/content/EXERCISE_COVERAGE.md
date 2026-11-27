@@ -475,3 +475,13 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 1. **UFRGS 2022.** Corretas I, II e III. Humanistas descreveram uma época intermediária entre a Antiguidade e seu presente. Românticos buscaram no medievo origens culturais e nacionais. A palavra “medieval” também é usada de forma depreciativa no presente.
 2. **UPF-RS.** A divisão em três ordens atribui aos trabalhadores a função econômica produtiva. É a afirmação de que a produção cabia indistintamente às três ordens que contraria o modelo do enunciado.
 3. **Unesp.** A carta de Fulberto de Chartres descreve deveres de fidelidade na vassalagem. A Igreja legitimava hierarquias, possuía terras, exercia poder local e participava de negociações entre autoridades.
+
+## L2, Frente 1, capítulo 4
+
+### Exercícios propostos, pp. 25–26, questões 1–5
+
+1. **ESPM-SP, p. 25.** Pombal acusava a Companhia de Jesus de exercer autoridade própria e resistir ao poder régio. A expulsão de 1759 inseriu-se na política de centralização.
+2. **Mackenzie-SP, p. 25.** Além do ensino, a disputa envolvia o controle das fronteiras, das populações missioneiras e dos recursos econômicos. Ver **Reformas pombalinas**.
+3. **UPF-RS, p. 26.** A resistência guarani à transferência prevista no Tratado de Madri levou à Guerra Guaranítica. Tropas de Portugal e Espanha derrotaram a resistência em 1756. O tratado foi firmado ainda no reinado de D. João V e sua execução avançou sob D. José I.
+4. **UFPR 2024, p. 26.** O despotismo esclarecido combinou reformas e produção de conhecimento com centralização monárquica. Informações sobre os domínios ajudavam a orientar sua exploração econômica. [Ângela Domingues, História, Ciências, Saúde – Manguinhos](https://www.scielo.br/j/hcsm/a/VrrTbgqkV4Ncg7DFRTvSQQQ/abstract/?lang=pt)
+5. **FCMSCSP 2022, p. 26.** A intervenção napoleônica fragilizou o domínio ibérico: a corte portuguesa transferiu-se para o Brasil, e a crise dinástica espanhola abriu espaço para juntas e disputas de soberania na América. Ver **Era Napoleônica** e **Independências na América espanhola**.

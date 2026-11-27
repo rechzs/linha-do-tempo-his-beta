@@ -124,3 +124,7 @@ A revisão separa a repressão ao tráfico atlântico da abolição da escravid�
 ## Capítulo 24
 
 A Lei do Ventre Livre foi cotejada com o texto legal, incluindo as opções aos oito anos e a idade de 21 anos. A revisão da Conferência de Berlim diferencia as disposições do Ato Geral da demarcação posterior. Para os Muckers, a pesquisa sustenta a cautela com a linguagem de fontes hostis. Seguem abertas a auditoria dos exercícios e a pesquisa de imagens. [Lei de 1871](https://www2.camara.leg.br/legin/fed/leimp/1824-1899/lei-2040-28-setembro-1871-538828-publicacaooriginal-35591-pl.html) · [Comuna de Paris](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-commune-de-paris) · [Pesquisa sobre os Muckers](https://www.scielo.br/j/mana/a/cH4hMSZvwj6BQVc8frY9ndt/?lang=pt) · [Ato Geral de Berlim](https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414)
+
+## Capítulo 25
+
+A revisão separa as condições da emancipação em 1885 da abolição formal, distingue a instauração da República do governo constitucional e explica os mecanismos de articulação das oligarquias. Ainda faltam a conferência questão por questão e as imagens. [Lei Saraiva-Cotegipe](https://www2.camara.leg.br/legin/fed/leimp/1824-1899/lei-3270-28-setembro-1885-543466-norma-pl.html) · [Rerum Novarum](https://www.vatican.va/content/leo-xiii/la/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html) · [Política dos governadores, CPDOC](https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/POL%C3%8DTICA%20DOS%20GOVERNADORES.pdf)

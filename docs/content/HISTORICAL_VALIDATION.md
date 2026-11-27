@@ -148,3 +148,7 @@ A revisão distingue a NEP da revolta de Kronstadt, a fundação da URSS das rev
 ## Capítulo 30
 
 O lote distingue a quebra da Bolsa da depressão econômica, a continuidade da NEP da consolidação de Stálin e a deposição de Washington Luís das etapas do Governo Provisório. O cruzamento integral com exercícios e a cobertura de imagens permanecem pendentes. [Coluna Prestes, CPDOC](https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/COLUNA%20PRESTES.pdf) · [Arquivos soviéticos](https://wwws.loc.gov/exhibits/archives/intn.html) · [Grande Depressão](https://www.federalreservehistory.org/essays/great-depression/) · [Revolução de 1930](https://cpdoc.fgv.br/artigos/revolucao-30)
+
+## Capítulo 31
+
+O lote distingue sufrágio feminino de obrigatoriedade eleitoral, a Revolução de 1932 da convocação da Constituinte e a discriminação legal nazista da escalada posterior rumo ao genocídio. O rastreamento por questão e a cobertura iconográfica seguem em aberto. [Código Eleitoral e voto feminino, TSE](https://www.tse.jus.br/comunicacao/noticias/2024/Fevereiro/justica-eleitoral-completa-92-anos-primeiro-codigo-eleitoral-garantiu-o-direito-ao-voto-as-mulheres) · [Eleições de 1933](https://www.tse.jus.br/hotsites/eleicoes-de-1933/index.html) · [Leis de Nuremberg, USHMM](https://encyclopedia.ushmm.org/content/en/article/the-nuremberg-race-laws)

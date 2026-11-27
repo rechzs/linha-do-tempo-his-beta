@@ -231,9 +231,16 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **Marc Bloch, Apologia da História.** O trecho relaciona a investigação das sociedades humanas à duração, à leitura de vestígios e ao diálogo com outras disciplinas. Ver **História, memória e fontes**.
 
-### Exercícios complementares, pp. 121–122
+### Exercícios complementares, pp. 121–123
 
 1. **Udesc 2018, p. 121.** A divisão escolar em quatro idades adota marcos relacionados sobretudo à história europeia. Isso sustenta a afirmação II. Ver **História, memória e fontes**.
 2. **UFU-MG 2022, p. 121.** Uma fonte é um vestígio usado para responder a uma pergunta histórica. A diferença entre fontes voluntárias e involuntárias envolve a intenção de seu produtor. Uma inscrição comemorativa procura legar uma memória. Um recibo pode informar sobre consumo sem ter sido produzido com essa finalidade. Ver **História, memória e fontes**.
 3. **UFPR 2025, p. 122.** Uma narrativa única pode reduzir sociedades africanas à escravização e ao domínio europeu. A estrutura política do Reino do Congo e a resistência de Nzinga são dois exemplos históricos para questionar essa redução. Ver **História, memória e fontes** e **Fim do tráfico atlântico**.
 4. **UEL-PR 2018, p. 122.** Experiências individuais e relatos orais integram a investigação histórica. Museus e cemitérios podem participar de disputas de memória que afetam o presente. História e memória interagem, e um acontecimento pode ser interpretado com base em fontes diversas. Sequência F, F, F, V, V. Ver **História, memória e fontes**.
+
+5. **UERJ 2023, p. 122.** A memória de Tereza de Benguela valoriza a ação de protagonistas plurais da formação brasileira. Ver **Expansão territorial, bandeiras e quilombos**. [Universidade Federal do Recôncavo da Bahia](https://www.ufrb.edu.br/bibliotecacecult/noticias/220-tereza-de-benguela-a-escrava-que)
+6. **Udesc 2018, pp. 122–123.** Os fósseis marroquinos reforçam a origem africana de Homo sapiens. Homo rudolfensis viveu muito antes de nossa espécie, e a coexistência de certos hominínios não estabelece uma linhagem direta. Ver **Hominização e origem africana**. [Smithsonian, Homo rudolfensis](https://humanorigins.si.edu/evidence/human-fossils/species/homo-rudolfensis)
+7. **Uece 2018, p. 123.** Os primeiros povoadores das Américas eram Homo sapiens. O alcance até a Terra do Fogo exemplifica a capacidade de adaptação a diferentes ambientes. Ver **Paleolítico**.
+8. **UEL-PR 2018, p. 123.** A questão associa pigmentos e possíveis significados mágicos à arte rupestre. A técnica e o significado devem ser avaliados para cada conjunto de pinturas. Ver **Paleolítico**.
+9. **UPE 2017, p. 123.** Mastodontes e preguiças-gigantes eram mamíferos da megafauna pleistocênica. A investigação do vale do São Francisco situa a história da ocupação humana muito antes da chegada portuguesa. Ver **Paleolítico**.
+10. **UFSM-RS, p. 123.** A Revolução Agrícola, ou Neolítica, envolve domesticação, cultivo e mudanças de subsistência que favoreceram a formação de aldeias. Ver **Revolução Neolítica**.

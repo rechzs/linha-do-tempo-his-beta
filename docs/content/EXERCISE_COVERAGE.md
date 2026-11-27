@@ -290,7 +290,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 3
 
-### Exercícios propostos, pp. 168–170, questões 1–10
+### Exercícios propostos, pp. 168–171, questões 1–14
 
 1. **Unesp 2020.** Hartog lê a Odisseia como elaboração mítica de um passado heroico acabado. Seu contraste é com o diálogo entre temporalidades que caracteriza a investigação histórica. Ver **Formação do mundo grego**.
 2. **UEA-AM 2024.** A reorganização territorial dos cidadãos atenienses por Clístenes enfraqueceu as redes políticas da aristocracia local. A participação era direta e a cidadania tinha limites. Ver **Pólis gregas**.
@@ -302,3 +302,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 8. **Famerp-SP 2018, p. 169.** O sorteio distribuía funções administrativas temporárias entre cidadãos elegíveis. A participação na assembleia seguia o direito de cidadania. Ver **Pólis gregas**.
 9. **UEA-AM 2025, p. 169.** O excerto de Henri-Irénée Marrou combina formação física, artística e cívica. A educação militar preservava um peso particular em Esparta. Ver **Pólis gregas**.
 10. **UFRGS 2017, pp. 169–170.** O orador escolhido para o elogio fúnebre mostra o prestígio da eloquência. A presença de estrangeiros e mulheres no rito não lhes conferia participação na assembleia. O sepultamento no campo de batalha foi excepcional no caso de Maratona. [Tucídides, História da Guerra do Peloponeso, 2.34](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-eng6/chapter%3A2.34/)
+11. **UEG-GO 2018, p. 170.** O discípulo de Aristóteles foi Alexandre da Macedônia. O vínculo identifica o personagem. A alegação de que a doutrina aristotélica da escravidão natural guiou as campanhas exige evidência própria. Ver **Macedônia e Helenismo**.
+12. **UFRGS 2020, p. 170.** A isonomia aplicava-se aos cidadãos, e o direito de discursar na Eclésia não era privilégio da nobreza. Mulheres, estrangeiros residentes e pessoas escravizadas estavam excluídos da participação política. Corretas I e III. Ver **Pólis gregas**.
+13. **Famema-SP 2020, p. 170.** A apresentação à fratria e a efebia correspondem, no excerto, ao reconhecimento pelo grupo familiar e à preparação militar. O registro formal se dava no demo. [Constituição de Atenas, capítulo 42](https://classics.mit.edu/Aristotle/athenian_const.2.2.html)
+14. **UECE 2022, pp. 170–171.** A sequência didática é 3, 4, 2, 1: formação da pólis no Arcaico, consolidação democrática no Clássico, regime gentílico no Homérico e governos palacianos no Pré-Homérico. Ver **Formação do mundo grego**.

@@ -327,7 +327,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **O Édipo Rei.** A releitura didática reúne episódios do mito tebano, como a consulta ao oráculo, o enigma da Esfinge e a descoberta da identidade dos pais de Édipo. A sequência ajuda a interpretar a tensão entre destino e ação humana. Ver **Pólis gregas**.
 
-### Exercícios complementares, pp. 176–180, questões 1–22
+### Exercícios complementares, pp. 176–183
 
 1. **Fuvest-SP 2023, p. 176.** A alternância entre governar e obedecer expressa a participação isonômica dos cidadãos no modelo descrito por Vernant. Ver **Pólis gregas**.
 2. **UECE 2025, p. 176.** A Guerra do Peloponeso desgastou as pólis e contribuiu para o contexto em que avançou a Macedônia, décadas depois. Maratona e Termópilas pertencem às Guerras Médicas. A principal expansão colonial grega ocorreu no Arcaico.
@@ -351,3 +351,17 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 20. **Enem, p. 180.** A passagem do costume oral à lei escrita, impulsionada pela pressão plebeia no relato citado, fortaleceu o acesso às normas e a possibilidade de contestar decisões. É esse avanço institucional que a alternativa associa à democratização.
 21. **Fuvest-SP, p. 180.** A escravização podia decorrer de nascimento, guerra ou condições previstas pelo direito civil. Suas formas e possibilidades de alforria variaram ao longo do tempo. Ver **República Romana**.
 22. **Unicamp-SP, p. 180.** O casamento reconhecido juridicamente garantia a filiação legítima e ajudava a perpetuar a comunidade de cidadãos. Pessoas escravizadas e estrangeiros sem concessão são exemplos de grupos excluídos. Ver **República Romana**.
+23. **p. 180.** As conquistas ampliaram a oferta de mão de obra escravizada, empregada na agricultura e em atividades urbanas. Ver **República Romana**.
+24. **UECE 2021, p. 181.** A condenação de banhos mistos, no excerto, ilustra mudanças nos valores e nas normas relativos à nudez, à sexualidade e ao casamento na sociedade romana cristianizada.
+25. **Unicamp-SP 2017, p. 181.** O mosaico de Nennig representa combate de gladiadores. Os espetáculos podiam entreter, reforçar valores militares e servir ao prestígio de quem os patrocinava.
+26. **Fuvest-SP 2019, pp. 181–182.** Os arcos triunfais celebravam vitórias militares. A expansão que esses monumentos comemoravam também fornecia prisioneiros para a escravização.
+27. **Famerp-SP 2025, p. 182.** Autoridades interpretavam a recusa de cultos públicos como ameaça política à ordem imperial. Ver **Império Romano do Ocidente**.
+28. **UFPR 2025, p. 182.** Eusébio descreve a repressão de Diocleciano. A tolerância de Galério em 311 e o acordo de Constantino e Licínio em 313 marcam a mudança na política imperial.
+29. **Fatec-SP 2022, p. 182.** A inclinação suave dos canais permitia que a gravidade conduzisse água até os centros abastecidos.
+30. **Unicamp-SP 2021, p. 183.** Vitrúvio prescreve construções diferentes segundo a riqueza e a posição dos moradores. O trecho trata essa hierarquia material como adequada à ordem social.
+
+### BNCC em foco, p. 183
+
+1. **Unicamp-SP.** A pólis reunia núcleo urbano, território e instituições próprias. A combinação de relevo montanhoso e litoral recortado condicionava a agricultura local e favorecia a navegação e as trocas. Ver **Pólis gregas**.
+2. **Unesp.** Tucídides destaca a fragmentação política e os limites da ação conjunta entre as comunidades gregas. Língua, mitos, cultos e festivais permitem falar em tradições culturais compartilhadas. Ver **Formação do mundo grego** e **Pólis gregas**.
+3. **Unicamp-SP.** A renovação urbana ajudou Augusto a representar estabilidade após as guerras civis. Um exemplo social são as leis matrimoniais. Um exemplo político é a manutenção do Senado com a concentração de poderes no príncipe. Ver **Império Romano do Ocidente**.

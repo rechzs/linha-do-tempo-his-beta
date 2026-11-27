@@ -624,7 +624,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 7
 
-### Exercícios propostos, pp. 89–93, questões 1–17
+### Exercícios propostos, pp. 89–94, questões 1–20
 
 1. **UEFS-BA 2018.** A expressão “ficção parlamentar” destaca que a formação e a queda dos gabinetes dependiam do imperador e do Poder Moderador, enquanto a maioria parlamentar tinha um papel diferente daquele observado no modelo britânico. [Senado Federal, parlamentarismo no Império](https://www12.senado.leg.br/noticias/materias/2007/02/09/parlamentarismo-no-brasil-vigorou-no-imperio-e-apos-renuncia-de-janio-quadros)
 2. **UEM-PR 2021.** A obra de Machado de Assis ilumina a sociedade oitocentista. A intervenção no Uruguai favoreceu Venâncio Flores e agravou as tensões que levaram à Guerra do Paraguai. Iluminação a gás, bondes de tração animal e redes de esgoto transformaram o Rio. O trabalho escravizado permaneceu central na expansão inicial do café, e a guerra gerou gastos e endividamento.
@@ -643,3 +643,6 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 15. **FGV-SP 2016, p. 93.** O parecer emprega um argumento moral. Apresenta a escravidão como fonte de corrupção de toda a sociedade e, ao mesmo tempo, reproduz hierarquias raciais e estereótipos sobre as pessoas escravizadas.
 16. **Unicamp-SP, p. 93.** Célia Maria Marinho de Azevedo questiona a visão idealizada do Brasil como país livre de racismo, atribuída a abolicionistas dos Estados Unidos. A abolição jurídica conviveu com a continuidade da discriminação nos dois países.
 17. **Mackenzie-SP 2020, p. 93.** A Lei de Terras brasileira estabeleceu a compra como regra para adquirir terras devolutas. O Homestead Act abriu a requerentes elegíveis a possibilidade de titular lotes públicos após cumprir condições de residência e cultivo. [National Archives, Homestead Act](https://www.archives.gov/milestone-documents/homestead-act)
+18. **Unesp 2016, p. 94.** Davatz descreve colonos submetidos a dívidas e à autoridade dos fazendeiros no sistema de parceria. A comparação feita por ele com a escravidão denuncia a coerção vivida pelos colonos. Os dois regimes eram juridicamente distintos e coexistiam.
+19. **Fuvest-SP, p. 94.** A expansão cafeeira do Sudeste aumentou a demanda por mão de obra imigrante. A série de 1881 a 1930 atravessa o fim do Império e a Primeira República, com oscilações no número de entradas.
+20. **Unesp 2022, p. 94.** A mortalidade elevada e a baixa natalidade produziam crescimento natural negativo nas populações escravizadas descritas no trecho. Enquanto o tráfico atlântico abasteceu a economia escravista, os proprietários recorriam à compra de africanos escravizados para recompor e ampliar a mão de obra.

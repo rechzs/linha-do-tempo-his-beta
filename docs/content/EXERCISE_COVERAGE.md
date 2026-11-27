@@ -406,7 +406,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 5
 
-### Exercícios propostos, pp. 228–234, questões 1–21
+### Exercícios propostos, pp. 228–235, questões 1–26
 
 1. **UECE 2022, p. 228.** Deslocamentos e incursões também abriram contatos e oportunidades de comércio. As trajetórias de escandinavos, magiares e grupos muçulmanos foram distintas. A alternativa aborda os contatos, sem resumir todos os efeitos das incursões.
 2. **Enem 2022, pp. 228–229.** Na monarquia cristã, o socorro à fome fazia parte das responsabilidades de governo. A caridade individual ocupa primeiro plano no relato em razão do tipo de fonte. [Marcelo Cândido da Silva, Varia Historia](https://www.scielo.br/j/vh/a/bMF3gLD6NmmVJngcGBcBhRy/?format=html&lang=pt)
@@ -429,3 +429,8 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 19. **UFU-MG 2018, p. 233.** A alternativa alude às condições sanitárias e nutricionais. A propagação da peste também dependeu das vias de circulação e da transmissão da bactéria. A Europa do período reunia centros urbanos e extensas áreas rurais.
 20. **Unicamp-SP 2022, p. 233.** A peste impulsionou representações macabras que aproximavam vivos, cadáveres e caveiras. O afresco de Clusone é uma representação posterior da mortalidade, com função simbólica.
 21. **FICSAE-SP 2017, pp. 233–234.** Traduções do grego e do árabe para o latim difundiram conhecimentos médicos no Ocidente. O acesso a obras antigas conviveu com a incorporação de estudos elaborados por autores como Avicena.
+22. **Famerp-SP 2024, p. 234.** Le Goff contesta a imagem de servos sempre presos à gleba. As cobranças podiam incentivar o deslocamento entre senhorios e para cidades.
+23. **Fuvest-SP 2017, p. 234.** O mapa situa o Império Otomano em rotas comerciais de longa distância. A busca de acesso alternativo ao Oriente foi um fator da expansão marítima europeia. Ver **Grandes Navegações**.
+24. **UFPR 2024, pp. 234–235.** O crescimento urbano e a ampliação das rotas comerciais fortaleceram Gênova e Veneza. A viagem da família Polo ilustra o alcance dessas redes.
+25. **UPF-RS 2021, p. 235.** Atividades artesanais e mercantis ampliavam oportunidades de mobilidade social nas cidades. Direito de residência, autonomia municipal e obrigações econômicas variavam.
+26. **Unesp 2021, p. 235.** A Pietà é uma obra devocional cuja representação do corpo exemplifica o interesse renascentista pela anatomia. [Basílica de São Pedro, Pietà de Michelangelo](https://www.basilicasanpietro.va/en/san-pietro/the-pieta-of-saint-peter-s)

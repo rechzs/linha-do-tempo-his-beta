@@ -103,13 +103,6 @@ await Promise.all([
   ...audioFiles.map(name => addRoute('/audio/' + name + '.m4a', './public/audio/' + name + '.m4a', 'audio/mp4', false)),
   addRoute('/', './public/index.html', 'text/html; charset=utf-8'),
   addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
-  addRoute('/world', './public/world.html', 'text/html; charset=utf-8'),
-  addRoute('/fertile-crescent-landscape.js', './dist/fertile-crescent-landscape.js', 'text/javascript; charset=utf-8'),
-  addRoute('/nile-landscape.js', './dist/nile-landscape.js', 'text/javascript; charset=utf-8'),
-  addRoute('/world-stages.js', './dist/world-stages.js', 'text/javascript; charset=utf-8'),
-  addRoute('/world-renderer.js', './dist/world-renderer.js', 'text/javascript; charset=utf-8'),
-  addRoute('/world.css', './public/world.css', 'text/css; charset=utf-8'),
-  addRoute('/world.js', './public/world.js', 'text/javascript; charset=utf-8'),
   addRoute('/historical-core.js', './dist/historical-core.js', 'text/javascript; charset=utf-8'),
   addRoute('/historical-content.js', './public/historical-content.js', 'text/javascript; charset=utf-8'),
   addRoute('/catalog-events.js', './public/catalog-events.js', 'text/javascript; charset=utf-8'),
@@ -152,6 +145,10 @@ const server = createServer((request, response) => {
     return finish(405, 'Método indisponível');
   }
   const path = request.url.split('?', 1)[0];
+  if (path === '/world' || path === '/world/') {
+    response.writeHead(302, { Location: '/', 'Cache-Control': 'no-store' });
+    return response.end();
+  }
   if (path === '/healthz') return finish(200, 'ok');
   const route = routes.get(path);
   if (!route) return finish(404, 'Página indisponível');

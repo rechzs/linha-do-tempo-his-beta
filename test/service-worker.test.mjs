@@ -3,56 +3,58 @@ import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import { runInNewContext } from 'node:vm';
 
-const worker = await readFile(new URL('../public/sw.js', import.meta.url), 'utf8');
-
-test('offline cache serves the visited landscape without precaching other regions', async () => {
+test('worker clears the previous World cache and retains offline reading', async () => {
+  const worker = await readFile(new URL('../public/sw.js', import.meta.url), 'utf8');
   const origin = 'https://history.test';
   const handlers = new Map();
-  const entries = new Map();
-  let online = true;
-  const cache = {
-    async addAll(paths) {
-      for (const path of paths) entries.set(path, new Response(path));
-    },
-    async match(path) { return entries.get(path)?.clone(); },
-    async put(path, response) { entries.set(path, response); },
-  };
-
+  const cachesByName = new Map([
+    ['historia-v12', new Map([['/world', new Response('old map')]])],
+    ['historia-media-v1', new Map()],
+    ['other', new Map()],
+  ]);
+  let claimed = false;
   runInNewContext(worker, {
     URL, Response,
-    self: { location: { origin }, addEventListener: (name, handler) => handlers.set(name, handler) },
-    caches: { open: async () => cache },
-    fetch: async request => {
-      if (!online) throw new TypeError('Network unavailable');
-      return new Response(new URL(request.url).pathname);
+    self: {
+      location: { origin },
+      addEventListener: (name, handler) => handlers.set(name, handler),
+      clients: { claim: async () => { claimed = true; } },
     },
+    caches: {
+      open: async name => {
+        if (!cachesByName.has(name)) cachesByName.set(name, new Map());
+        const entries = cachesByName.get(name);
+        return {
+          async addAll(paths) {
+            for (const path of paths) entries.set(path, new Response(path));
+          },
+          async match(path) { return entries.get(path)?.clone(); },
+        };
+      },
+      keys: async () => [...cachesByName.keys()],
+      delete: async name => cachesByName.delete(name),
+    },
+    fetch: async () => { throw new TypeError('Network unavailable'); },
   });
 
-  let installation;
-  handlers.get('install')({ waitUntil: promise => { installation = promise; } });
-  await installation;
-  assert.ok(entries.has('/'));
-  assert.ok(!entries.has('/phaser.js'));
-  assert.ok(!entries.has('/nile-landscape.js'));
+  for (const phase of ['install', 'activate']) {
+    let work;
+    handlers.get(phase)({ waitUntil: promise => { work = promise; } });
+    await work;
+  }
+  assert.equal(claimed, true);
+  assert.deepEqual([...cachesByName.keys()], ['historia-media-v1', 'other', 'historia-v13']);
 
-  async function request(path) {
-    const waits = [];
+  function request(path) {
     let response;
     handlers.get('fetch')({
       request: new Request(origin + path),
-      waitUntil: promise => waits.push(promise),
+      waitUntil() {},
       respondWith: promise => { response = promise; },
     });
-    await Promise.all(waits);
     return response;
   }
-
-  for (const path of ['/world', '/world.css', '/world.js', '/world-stages.js', '/world-renderer.js',
-    '/phaser.js', '/nile-landscape.js']) {
-    assert.equal((await request(path)).status, 200);
-  }
-  online = false;
-  assert.equal(await (await request('/world?regiao=vale-do-nilo')).text(), '/world');
-  assert.equal(await (await request('/nile-landscape.js')).text(), '/nile-landscape.js');
-  assert.equal((await request('/fertile-crescent-landscape.js')).status, 503);
+  assert.equal(await (await request('/')).text(), '/');
+  assert.equal(request('/world?regiao=vale-do-nilo'), undefined);
+  assert.equal(request('/world.js'), undefined);
 });

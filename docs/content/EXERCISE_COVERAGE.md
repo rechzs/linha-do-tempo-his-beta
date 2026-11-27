@@ -515,10 +515,17 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **2 de julho: a independência do Brasil na Bahia – a participação feminina.** A leitura da página renderizada por OCR recuperou as três seções. O texto apresenta o alistamento de Quitéria, o diário de Graham como testemunho da Independência e a memória da resistência de Felipa em Itaparica. A carta de Cochrane chega ao leitor mediada pelo diário de Graham. O relato sobre o incêndio de embarcações é apresentado em linguagem de hipótese no próprio material. [Fundação Joaquim Nabuco, Maria Quitéria](https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/maria-quiteria-primeira-mulher-do-exercito-brasileiro-e-heroina-da-independenci/)
 
-### Exercícios complementares, p. 34, questões 1–5
+### Exercícios complementares, pp. 34–35, questões 1–12
 
 1. **UFV-MG.** A imposição do português favorecia o controle administrativo das povoações e integrava o projeto colonial de assimilação. Outra medida foi a administração por diretores leigos, com regulamentação do trabalho indígena. Ver **Reformas pombalinas**.
 2. **FMABC-SP 2021.** O ponto comum era a possibilidade de romper com a dominação metropolitana. As conjurações tinham bases sociais e propostas distintas. Ver **Inconfidência Mineira** e **Conjuração Baiana**.
 3. **FMABC-SP 2021.** Ideias iluministas circularam entre participantes dos dois movimentos. A Independência do Haiti ocorreu em 1804, depois das duas conjurações.
 4. **UEA-AM 2022.** Oliveira Lima atribuiu conflitos das repúblicas hispano-americanas ao poder personalista dos caudilhos. O trecho apresenta a avaliação do autor. Ver **Independências da América espanhola**.
 5. **UEPG-PR 2021.** As pressões fiscais, a participação de letrados e os projetos de ruptura com Portugal sustentam os itens 01, 02 e 04. A conspiração foi denunciada antes do levante previsto. Soma 07.
+6. **UECE 2022, p. 35.** Gonzaga, autor das Cartas Chilenas sob o pseudônimo Critilo, e Cláudio Manuel da Costa, poeta árcade, participaram da Inconfidência Mineira.
+7. **FGV-SP 2017, p. 35.** Em Minas, militares, clérigos, proprietários e letrados articularam uma ruptura republicana sob influência das Luzes e da independência dos Estados Unidos. Na Bahia, artesãos, soldados e outros setores populares participaram de um movimento influenciado pela Revolução Francesa, com propostas de igualdade e abolição. Os inconfidentes mineiros divergiam sobre a escravidão.
+8. **Unesp 2021, p. 35.** Projetos e interesses de grupos sociais distintos se confrontaram na constituição dos novos Estados. Ver **Independências da América espanhola**.
+9. **UFPR 2017, p. 35.** Túpac Amaru II era o cacique José Gabriel Condorcanqui. Combateu a mita e os abusos coloniais. O bispo de Cusco apoiou a reação monarquista e o excomungou. [Biblioteca Nacional do Peru](https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/inocencia-justificada-contra-los-artificios-de-la-calumnia/17/)
+10. **Unicamp-SP, p. 35.** Na Carta da Jamaica, Bolívar reflete sobre a desagregação do domínio espanhol e a situação dos criollos entre os indígenas e os peninsulares. Setores das elites criollas lideraram movimentos de independência.
+11. **Unicamp-SP, p. 35.** O discurso defende emancipação e cidadania. Outros exemplos da atuação de Bolívar são a campanha pela independência da Nova Granada e a organização da Grã-Colômbia. Liberdade e igualdade jurídica orientam o argumento.
+12. **UFG-GO, p. 35.** Em Octavio Paz, a Conquista pode ser interpretada como ruptura violenta de instituições e referências indígenas. A Independência rompeu o vínculo colonial e abriu disputas sobre a identidade nacional, enquanto hierarquias herdadas da colonização persistiram.

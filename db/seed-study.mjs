@@ -4,6 +4,7 @@ import { studyChapterByEvent } from '../public/catalog-events.js';
 import { studyBank } from '../dist/study-bank.js';
 import { cycleTwoBank } from '../dist/study-bank-cycle-two.js';
 import { cycleThreeBank } from '../dist/study-bank-cycle-three.js';
+import { cycleFourBank } from '../dist/study-bank-cycle-four.js';
 
 const connectionString = process.env.DATABASE_URL_UNPOOLED;
 if (!connectionString || new URL(connectionString).hostname.includes('-pooler')) {
@@ -11,12 +12,14 @@ if (!connectionString || new URL(connectionString).hostname.includes('-pooler'))
 }
 
 const args = process.argv.slice(2);
-const includeCycleThree = args.includes('--include-cycle-three');
+const includeCycleFour = args.includes('--include-cycle-four');
+const includeCycleThree = includeCycleFour || args.includes('--include-cycle-three');
 const includeCycleTwo = includeCycleThree || args.includes('--include-cycle-two');
 const selectedBank = {
   ...studyBank,
   ...(includeCycleTwo && cycleTwoBank),
   ...(includeCycleThree && cycleThreeBank),
+  ...(includeCycleFour && cycleFourBank),
 };
 const catalog = JSON.parse(await readFile(new URL('../public/events.json', import.meta.url), 'utf8'));
 const chapters = catalog.filter(entry => entry.level === 1 && /^\d+\./.test(entry.title));

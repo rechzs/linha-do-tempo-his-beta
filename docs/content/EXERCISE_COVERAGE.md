@@ -270,3 +270,20 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 - **Trecho do Código de Hamurábi.** As disposições reproduzidas discutem acusação, testemunho e prova. O julgamento pelo rio exemplifica a atribuição de um veredito à intervenção divina. Ver **Mesopotâmia**.
 - **Emanuel Bouzon, A vida palacial.** O excerto descreve o papel da escrita na administração e a diferenciação entre as funções do templo e do palácio na Baixa Mesopotâmia pré-sargônica. Ver **Mesopotâmia**.
+
+### Exercícios complementares, pp. 143–144
+
+1. **Fuvest-SP, p. 143.** A escrita permitia registrar tributos, propriedades, estoques e transações. A agricultura gerava excedentes que instituições arrecadavam e usavam para sustentar funcionários e obras. Essa administração ampliava a capacidade de mobilizar trabalho. Ver **Mesopotâmia** e **Egito antigo**.
+2. **UFRGS 2025, p. 143.** O Crescente Fértil abrigou focos antigos de agricultura e domesticação. Sumérios, assírios e babilônios habitaram a Mesopotâmia, onde surgiu a escrita cuneiforme e se desenvolveram alguns dos primeiros centros urbanos. Sequência V, F, V, V.
+3. **Enem 2020, p. 143.** A estela especifica condutas e suas consequências jurídicas. A expressão “sexto rei sumério” no excerto deve ser lida com cautela. Hamurábi foi o sexto rei da primeira dinastia da Babilônia, e sua coleção pertence a uma tradição escrita com antecedentes. [Museu do Louvre](https://www.louvre.fr/en/the-code-of-hammurabi)
+4. **UECE 2023, p. 143.** A religião egípcia atribuía caráter divino a forças da natureza e admitia figuras animais, humanas e híbridas. O zoomorfismo integrava um repertório mais amplo de representações. Ver **Egito antigo**.
+5. **Fuvest-SP 2020, p. 143.** A menção a diques e barragens remete à base agrária, e a presença de vários deuses indica politeísmo. A caracterização guerreira e centralizada depende do contexto histórico além do mito. Ver **Mesopotâmia**.
+6. **UFRGS 2022, pp. 143–144.** Matrilinearidade é a transmissão de pertencimento ou direitos pela linha materna. Pode conferir importância política a vínculos maternos. A prática varia segundo a sociedade e não equivale automaticamente a governo de mulheres.
+7. **UEPG/PSS-PR 2022, p. 144.** O exercício mobiliza a autoridade sagrada dos faraós, o politeísmo, a preservação ritual dos corpos e a localização africana no vale do Nilo. O povoamento do vale envolveu contatos e migrações, e a fórmula de mistura entre dois povos simplifica esse processo.
+8. **UEL-PR 2025, p. 144.** A Mesopotâmia se desenvolveu nos vales do Tigre e do Eufrates. Sumérios, acádios, babilônios e assírios se associam a legados como a escrita cuneiforme, as cidades-Estado, a arquitetura monumental e tradições jurídicas. A Porta de Ishtar exemplifica a integração de religião politeísta, culto urbano e poder neobabilônico. Ver **Mesopotâmia**.
+
+### BNCC em foco, p. 144
+
+1. **UECE 2018.** A estela projetava Hamurábi como garantidor da justiça. A inscrição é evidência do programa régio, e seu uso em decisões concretas exige evidência específica. [Museu do Louvre](https://www.louvre.fr/en/the-code-of-hammurabi)
+2. **Crédito mesopotâmico.** Prata pesada permitia medir valor e quitar obrigações. Registros de empréstimos indicam prazos, juros e testemunhas. [Tabuleta de empréstimo, Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/325858)
+3. **Escrita fenícia.** Um repertório de sinais consonantais facilitava registros como os das transações comerciais. O alfabeto difundiu-se pelas redes mediterrâneas e foi adaptado por outros povos. Ver **Fenícios**.

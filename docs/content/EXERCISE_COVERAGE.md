@@ -443,7 +443,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **Guia Medieval.** A reportagem apresenta o indexador de pesquisas e recursos didáticos do Laboratório de Estudos Medievais e define neomedievalismo pela recriação contemporânea do passado medieval. [Jornal da USP](https://jornal.usp.br/universidade/o-que-voce-quer-saber-sobre-a-idade-media-guia-da-usp-ajuda-a-encontrar/)
 
-### Exercícios complementares, pp. 238–240, questões 1–10
+### Exercícios complementares, pp. 238–242, questões 1–15
 
 1. **PUC-PR 2022, p. 238.** Corretos 2, 3 e 4 na leitura proposta. O avanço huno pressionou outros grupos e contribuiu para migrações. Os deslocamentos tiveram causas variadas, e os romanos classificavam povos diversos sob o rótulo de bárbaros. Houve negociação entre hunos e romanos.
 2. **Unesp 2018, p. 238.** É a investidura de um cavaleiro. A bênção papal da espada e a invocação divina na fala do rei são os elementos religiosos. Rolando é sobrinho do rei e recebe dele a espada. A cena associa hierarquia, fidelidade e serviço guerreiro.
@@ -455,3 +455,8 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 8. **UFRGS 2023, p. 240.** Christine de Pizan questiona os julgamentos depreciativos sobre as mulheres que encontrou em obras de filósofos, poetas e moralistas. [Bibliothèque nationale de France, acervo de Christine de Pizan](https://gallica.bnf.fr/selections/fr/html/christine-de-pizan-et-la-defense-des-femmes)
 9. **UEPG-PR 2024, p. 240.** O exercício aborda a intensificação das trocas, o aumento da hostilidade religiosa e a memória literária de Ricardo Coração de Leão e Saladino. A redação do item 01 sugere que as especiarias só passaram a ser consumidas com as Cruzadas, embora já circulassem antes.
 10. **Unicamp-SP 2018, p. 240.** Especiarias eram produtos aromáticos empregados, entre outros fins, na culinária. Seu preço conferia prestígio ao consumo. O comércio de longa distância passava por intermediários asiáticos e mediterrâneos, incluindo mercadores de cidades italianas. Ver **Apogeu e expansão do mundo feudal**.
+11. **PUC-GO 2022, p. 241.** As rotas comerciais favoreceram a propagação da peste. A mortalidade alterou a disponibilidade de mão de obra e pressionou relações servis, com efeitos regionais diferentes. Ver **Crise do feudalismo e transição**.
+12. **UFPR 2022, p. 241.** A peste e as ondas de fome são dois exemplos das crises do século XIV relacionadas ao “país do medo” descrito por Delumeau.
+13. **UFPR, p. 241.** Michelet atribui a Joana d’Arc um papel simbólico na formação da identidade francesa. A Guerra dos Cem Anos contribuiu para o fortalecimento militar e fiscal da Coroa, dentro de uma transformação mais longa da ordem feudal.
+14. **Unioeste-PR 2023, pp. 241–242.** Federici relaciona a expansão capitalista à exploração colonial e à escravização, inclusive nas plantations, e examina formas de expropriação e violência que atingiram mulheres na Europa e nas colônias.
+15. **UPF-RS 2023, p. 242.** A alternativa incorreta atribui a queda do Império Romano às perseguições aos cristãos. A crise ocidental envolveu fatores militares, fiscais e políticos. A Igreja consolidou sua presença e preservou elementos da cultura romana durante a formação dos reinos germânicos.

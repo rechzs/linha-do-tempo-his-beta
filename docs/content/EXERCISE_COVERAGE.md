@@ -851,7 +851,7 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 
 Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico Negro*, Anais do XII Encontro Estadual de História ANPUH/RS, 2014, pp. 2–6. A trajetória marítima de Equiano conecta escravidão atlântica, Guerra dos Sete Anos, alforria e abolicionismo britânico. O texto reproduzido indica 1765 como ano da alforria. A autobiografia situa a compra em 1766, cronologia adotada pelo London Museum. [Autobiografia, excerto do capítulo V](https://d1lexza0zk46za.cloudfront.net/history/american-documents/documents/oequiano-autobiography-1789.pdf) · [London Museum](https://www.londonmuseum.org.uk/collections/london-stories/olaudah-equiano-writer-abolitionist/).
 
-### Exercícios complementares, pp. 162–164, questões 1–13
+### Exercícios complementares, pp. 162–166, questões 1–20
 
 1. **UFPR 2020.** Engels escreve no contexto da industrialização e urbanização britânicas. Concentração dos meios de produção e precariedade dos salários e da habitação caracterizam o quadro. A oposição é entre burguesia proprietária e proletariado.
 2. **UFU-MG 2018.** Expansão do trabalho fabril assalariado e urbanização reuniram trabalhadores em condições comuns. A identificação coletiva expressou-se em sindicatos, greves e mobilizações políticas. Exemplos de avanços na primeira metade do século XIX são a revogação da proibição geral de coalizões em 1824, os limites ao trabalho infantil da lei fabril de 1833 e os limites à jornada de mulheres e jovens de 1847 no setor abrangido.
@@ -866,3 +866,16 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 11. **Unicentro-PR 2017, p. 164.** A. Montesquieu teorizou a separação e a limitação recíproca dos poderes. Instituições judiciais existiam antes da transição mencionada no enunciado.
 12. **UFRGS 2022, p. 164.** B. Liberdade de pensamento e uso da razão articulam as Luzes, que abrigaram diversas posições religiosas.
 13. **Fuvest-SP 2018, p. 164.** O cerimonial e a disposição dos participantes do banquete expressam hierarquia social e centralidade do soberano. José II promoveu tolerância religiosa e reformas administrativas por iniciativa régia, mantendo a concentração do poder. A referência ao século XVII na legenda é incompatível com o contexto setecentista da obra e do personagem.
+14. **Unicamp-SP 2023, p. 165.** D. O enunciado adota 1784 como marco simbólico da industrialização a vapor. A difusão do consumo de massa no século XX acelerou as alterações ambientais. Antropoceno é usado como conceito de pesquisa, e sua proposta de formalização geológica foi rejeitada em 2024. [Comissão Internacional de Estratigrafia](https://quaternary.stratigraphy.org/working-groups/anthropocene).
+15. **Uerj, p. 165.** O globo e os impressos representam a investigação do mundo e a circulação do saber. O globo pode ser relacionado à produção de conhecimento apoiada em observação e medição.
+16. **UFF-RJ, p. 165.** Prússia e monarquia dos Habsburgo são exemplos do despotismo esclarecido. A racionalização da administração e a tolerância religiosa seletiva podiam ser promovidas de cima para baixo, mantendo-se a concentração de autoridade na Coroa.
+17. **Uerj 2016, p. 165.** Despotismo esclarecido ou reformismo ilustrado. Um exemplo é o Édito de Tolerância de José II em 1781, que ampliou a liberdade de culto de grupos cristãos não católicos nos domínios dos Habsburgo.
+18. **UEG-GO 2021, pp. 165–166.** C. Frederico II relaciona tolerância religiosa à paz civil e à estabilidade do Estado, associação característica do reformismo ilustrado.
+19. **Fuvest-SP, p. 166.** Em 1789, a França tinha economia predominantemente agrária, obrigações senhoriais, privilégios fiscais e crise financeira da Coroa, agravada pela carestia. Fisiocratas atribuíam à agricultura o excedente líquido e defendiam liberdade econômica. Práticas mercantilistas empregavam monopólios, tarifas e regulação do comércio para fortalecer o Estado.
+20. **Enem 2024, p. 166.** A. Cafés e salões ampliaram o debate e a circulação de textos, mas reuniam públicos com graus diferentes de acesso e prestígio.
+
+### Atividades finais, p. 166, questões 1–3
+
+1. **Fuvest-SP.** O setor têxtil gerava receitas aduaneiras para a Coroa, rendas para proprietários ligados à produção de lã e trabalho para fiandeiros, tecelões e outros ofícios. Essa base de mercados e conhecimentos produtivos favoreceu a industrialização posterior, liderada pela mecanização do algodão.
+2. **Unicamp-SP.** No texto, o trabalho aparece como castigo após a queda na leitura bíblica mobilizada pelo autor, dever moral para ideólogos burgueses e atividade desvalorizada entre aristocratas. A burguesia industrial organizou a disciplina por horários, fiscalização, divisão de tarefas e sanções.
+3. **UFU-MG.** A Enciclopédia de Diderot e d’Alembert sistematizou e divulgou conhecimentos de ciências, artes e ofícios. Reforçou a crítica intelectual, valorizou o conhecimento técnico e ampliou a circulação de ideias em meio à censura.

@@ -406,7 +406,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 5
 
-### Exercícios propostos, pp. 228–231, questões 1–11
+### Exercícios propostos, pp. 228–232, questões 1–15
 
 1. **UECE 2022, p. 228.** Deslocamentos e incursões também abriram contatos e oportunidades de comércio. As trajetórias de escandinavos, magiares e grupos muçulmanos foram distintas. A alternativa aborda os contatos, sem resumir todos os efeitos das incursões.
 2. **Enem 2022, pp. 228–229.** Na monarquia cristã, o socorro à fome fazia parte das responsabilidades de governo. A caridade individual ocupa primeiro plano no relato em razão do tipo de fonte. [Marcelo Cândido da Silva, Varia Historia](https://www.scielo.br/j/vh/a/bMF3gLD6NmmVJngcGBcBhRy/?format=html&lang=pt)
@@ -419,3 +419,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 9. **Enem 2019, p. 230.** A associação entre fogueiras do solstício e São João exemplifica a apropriação de cerimônias preexistentes e sua reelaboração em contexto cristão.
 10. **Unioeste-PR 2022, p. 230.** Os mosteiros foram centros de oração, estudo e disciplina e contribuíram para a difusão do cristianismo em áreas rurais. A Alta Idade Média também conheceu continuidades e intercâmbios entre tradições romanas e germânicas.
 11. **Fatec-SP 2020, pp. 230–231.** A queda demográfica do século XIV remete à Peste Negra. O surto chegou a diferentes regiões europeias a partir do fim da década de 1340 e continuou nos primeiros anos da década de 1350. O gráfico sintetiza uma tendência, e a mortalidade variou de região para região. Ver **Crise do feudalismo e transição**.
+12. **Unesp 2023, p. 231.** O juramento de vassalagem sobre objetos sagrados vinculava compromissos pessoais e religiosos. A cerimônia dizia respeito à fidelidade entre senhor e vassalo. Ver **Apogeu e expansão do mundo feudal**.
+13. **Enem 2021, p. 231.** A pregação em língua vulgar facilitava o acesso à mensagem e, junto à valorização da pobreza, aproximava Francisco de preocupações presentes em movimentos considerados heréticos. A ordem franciscana recebeu reconhecimento eclesiástico.
+14. **UFJF-MG 2019, pp. 231–232.** O mapa mostra que travessias marítimas e itinerários terrestres conectavam cidades e mercados da Europa, da África e da Ásia antes das Grandes Navegações.
+15. **Unesp 2023, p. 232.** A produção artística medieval empregava linguagens variadas, como iluminura, escultura, arquitetura e vitral, em contextos religiosos e seculares.

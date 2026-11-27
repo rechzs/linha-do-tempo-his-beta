@@ -882,8 +882,11 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 
 ## L2 · Frente 2 · Capítulo 8 · Revoluções Atlânticas
 
-### Revisão da exposição, pp. 167–169
+### Revisão da exposição, pp. 167–172
 
 - **Página 167.** Mudança no sentido político de revolução. Hobsbawm enfatiza a transformação da ordem social e econômica. Palmer destaca a ruptura com privilégios de nascimento.
 - **Páginas 168–169.** Companhia de Londres, Jamestown, servidão por contrato, Maryland e comunidades puritanas da Nova Inglaterra. Expansão colonial e resistência indígena.
 - **Página 169.** Plantation, escravidão e circuitos atlânticos. Diferenças regionais e espaços de autogoverno ajudam a explicar a reação posterior ao maior controle britânico.
+- **Páginas 170–171.** Guerra dos Sete Anos, resistência indígena, Proclamação Real de 1763 e leis imperiais. Os Congressos Continentais marcam a passagem da contestação dentro do Império à coordenação da guerra e à independência. O Tratado de Paris de 1783 reconheceu a independência, em um acordo distinto do de 1763.
+- **Página 171.** Da Confederação à federação. Federalistas e antifederalistas divergiram sobre o poder do governo central. O compromisso dos três quintos tratava de representação e impostos diretos, sem conferir direitos às pessoas escravizadas.
+- **Páginas 171–172.** Economia escravista de Saint-Domingue, Code Noir, marronage, discriminação contra pessoas livres de cor e insurreição de 1791. O conceito de haitianismo registra a reação de elites escravistas à revolução.

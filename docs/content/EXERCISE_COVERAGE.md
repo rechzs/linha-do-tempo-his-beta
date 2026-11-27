@@ -673,7 +673,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 A conclusão do texto registra resistências de chefias locais à convocação da Guarda Nacional e de proprietários à alforria para recrutamento, inclusive com indenização imperial.
 
-### Exercícios complementares, pp. 100–103, questões 1–15
+### Exercícios complementares, pp. 100–104, questões 1–18
 
 1. **Fuvest-SP, p. 100.** A antecipação da maioridade em 1840 encerrou a Regência e favoreceu a volta dos liberais ao governo. A primeira quadrinha celebra a união em torno de D. Pedro II. A segunda desconfia da continuidade dos mesmos dirigentes.
 2. **UFJF/Pism-MG 2022, p. 100.** Um fator da crise monárquica foi o atrito entre oficiais e governo durante a Questão Militar. Como atributo republicano, a chefia do Estado deixou de ser hereditária.
@@ -690,3 +690,6 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 13. **Fuvest-SP 2017, p. 103.** A cafeicultura imperial cresceu no Sudeste, primeiro com destaque para o Vale do Paraíba e depois para o Oeste paulista. Entre as economias das províncias rebeladas, o Rio Grande do Sul tinha pecuária e produção de charque, o Maranhão produzia algodão e o Pará combinava agricultura e extração de produtos florestais.
 14. **FGV-SP 2018, p. 103.** O Vale do Paraíba dependeu fortemente do trabalho escravizado e ocupou áreas de expansão anterior. No Oeste paulista, a frente produtora avançou com crescente uso de trabalho imigrante e investimentos ferroviários. Os comissários intermediavam vendas e forneciam crédito. O investimento de capital para reduzir custos de transporte e a expansão da contratação livre são dois aspectos úteis à comparação.
 15. **UEM-PR 2023, p. 103.** A Colônia Cecília foi uma experiência anarquista fundada por Giovanni Rossi já na República. A política paranaense de colonização também buscava ampliar a produção de alimentos para centros urbanos. O enunciado reúne um processo do século XIX e um exemplo posterior ao fim do Império.
+16. **UECE 2021, p. 104.** Francisco José do Nascimento, o Dragão do Mar, participou da resistência dos jangadeiros ao embarque de pessoas escravizadas. A abolição no Ceará ocorreu em 25 de março de 1884. [Secretaria da Cultura do Ceará](https://www.ce.gov.br/secult/2026/03/18/dragao-do-mar-celebra-a-data-magna-com-realidade-aumentada/)
+17. **Unicamp-SP, p. 104.** Antes de 1850, o acesso incluía posse e compra, além das sesmarias até sua suspensão em 1822. A Lei de Terras tornou a compra a regra para adquirir terras devolutas. Ao elevar a barreira para obter um lote próprio, a medida ajudava a manter trabalhadores livres disponíveis para as fazendas.
+18. **Unifesp, p. 104.** Avé-Lallement contrapõe as promessas de remuneração às condições enfrentadas pelos imigrantes. Na parceria, famílias de alemães e suíços, entre outras, podiam acumular dívidas de viagem e sustento. A imigração ampliava a oferta de trabalho livre num período em que a escravidão ainda sustentava parte da economia.

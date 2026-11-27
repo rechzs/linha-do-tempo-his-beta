@@ -78,6 +78,7 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     assert.equal(tabOne.retryQueued, true);
 
     let retrySeen = false;
+    const formatsSeen = new Set();
     let answered = 0;
     for (let count = 0; count < 24; count++) {
       item = await success('lesson');
@@ -88,11 +89,14 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
       }
       if (item.reason === 'retry') retrySeen = true;
       const question = questions.get(item.question.id);
+      formatsSeen.add(question.format);
+      assert.equal(Object.hasOwn(item.question, 'alternatives'), false);
       await success('answer', { itemId: item.id, submissionId: randomUUID(), answer: question.answer, activeMillis: 1 });
       answered++;
     }
     assert.equal(answered, 15);
     assert.equal(retrySeen, true);
+    assert.deepEqual([...formatsSeen].sort(), ['choice', 'chronology', 'multiple', 'short']);
     const progress = await success('progress');
     assert.equal(progress.activeCycle, 1);
     assert.equal(progress.metrics.firstAttempt.correct, 14);

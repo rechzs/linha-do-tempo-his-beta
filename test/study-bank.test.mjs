@@ -29,9 +29,18 @@ test('pilot questions have unique identities and scoreable answers', () => {
   for (const question of questions) {
     assert.ok(question.prompt && question.explanation, question.id);
     assert.ok(Number.isSafeInteger(question.version) && question.version > 0, question.id);
+    if (question.format === 'short') {
+      assert.equal(typeof question.answer, 'string', question.id);
+      assert.ok(question.answer.trim() && question.alternatives.every(value => value.trim()), question.id);
+      continue;
+    }
     assert.equal(new Set(question.options).size, question.options.length, question.id);
     if (question.format === 'chronology') {
       assert.deepEqual([...question.answer].sort((a, b) => a - b), question.options.map((_, index) => index), question.id);
+    } else if (question.format === 'multiple') {
+      assert.ok(question.answer.length > 1 && question.answer.length < question.options.length, question.id);
+      assert.equal(new Set(question.answer).size, question.answer.length, question.id);
+      assert.ok(question.answer.every(index => Number.isInteger(index) && typeof question.options[index] === 'string'), question.id);
     } else {
       assert.equal(question.format, 'choice', question.id);
       assert.equal(typeof question.options[question.answer], 'string', question.id);

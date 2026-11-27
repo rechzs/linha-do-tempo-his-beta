@@ -36,3 +36,24 @@ test('only a valid, slow measurement with sufficient history schedules a slow re
   assert.equal(invalid.activeMillis, null);
   assert.equal(invalid.grade, 'good');
 });
+
+test('short answers accept listed variants with accents, articles or spacing and keep the rubric private', () => {
+  const question = questions.find(item => item.id === 'origem-africana-digitada');
+  assert.deepEqual(Object.keys(publicQuestion(question)), ['id', 'version', 'format', 'prompt']);
+  for (const response of ['AFRICA', '  a África. ', 'Continente   africano']) {
+    assert.equal(gradeAttempt(question, response, timing, false).correct, true);
+  }
+  assert.equal(gradeAttempt(question, 'África ou Ásia', timing, false).correct, false);
+  assert.equal(gradeAttempt(question, '   ', timing, false), null);
+  assert.equal(gradeAttempt(question, 'x'.repeat(101), timing, false), null);
+});
+
+test('multiple selection accepts the exact set in any order', () => {
+  const question = questions.find(item => item.id === 'persia-articulacao');
+  assert.equal(gradeAttempt(question, [3, 0, 1], timing, false).correct, true);
+  assert.equal(gradeAttempt(question, [0, 1], timing, false).correct, false);
+  assert.equal(gradeAttempt(question, [0, 1, 2, 3], timing, false).correct, false);
+  for (const invalid of [[], [0, 1, 1], [0, 1, 9], [0, 1, '3']]) {
+    assert.equal(gradeAttempt(question, invalid, timing, false), null);
+  }
+});

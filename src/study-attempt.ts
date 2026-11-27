@@ -3,18 +3,26 @@ import type { Question } from './study-bank.js';
 export type ReviewGrade = 'again' | 'hard' | 'good';
 export type Retake = 'lesson-end' | 'spaced' | null;
 
-export const gradingPolicyVersion = 1;
+export const gradingPolicyVersion = 2;
 
 const slowAfter: Record<Question['format'], number> = {
   choice: 45_000,
   chronology: 75_000,
+  multiple: 60_000,
+  short: 60_000,
 };
 const latencyHistoryRequired = 5;
 const maximumActiveMillis = 15 * 60_000;
 
 export function publicQuestion(question: Question) {
-  const { id, version, format, prompt, options } = question;
-  return { id, version, format, prompt, options };
+  const { id, version, format, prompt } = question;
+  const publicFields = { id, version, format, prompt };
+  return question.format === 'short' ? publicFields : { ...publicFields, options: question.options };
+}
+
+function normalizeShort(value: string) {
+  return value.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase('pt-BR').trim()
+    .replace(/^[ao]\s+/, '').replace(/[.!?]+$/, '').trim().replace(/\s+/g, ' ');
 }
 
 function correctAnswer(question: Question, submitted: unknown): boolean | null {
@@ -24,10 +32,21 @@ function correctAnswer(question: Question, submitted: unknown): boolean | null {
     return submitted === question.answer;
   }
 
-  if (!Array.isArray(submitted) || submitted.length !== question.options.length ||
+  if (question.format === 'short') {
+    if (typeof submitted !== 'string' || submitted.length > 100) return null;
+    const normalized = normalizeShort(submitted);
+    if (!normalized) return null;
+    return [question.answer, ...question.alternatives].some(value => normalizeShort(value) === normalized);
+  }
+
+  if (!Array.isArray(submitted) || submitted.length === 0 || submitted.length > question.options.length ||
+    (question.format === 'chronology' && submitted.length !== question.options.length) ||
     new Set(submitted).size !== submitted.length ||
     !submitted.every(index => Number.isInteger(index) && index >= 0 && index < question.options.length)) {
     return null;
+  }
+  if (question.format === 'multiple') {
+    return submitted.length === question.answer.length && question.answer.every(index => submitted.includes(index));
   }
   return question.answer.every((index, position) => index === submitted[position]);
 }

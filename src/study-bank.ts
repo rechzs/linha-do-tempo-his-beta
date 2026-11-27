@@ -4,13 +4,13 @@ interface QuestionBase {
   readonly id: string;
   readonly version: number;
   readonly prompt: string;
-  readonly options: readonly string[];
   readonly explanation: string;
 }
 
 export type Question = QuestionBase & (
-  | { readonly format: 'choice'; readonly answer: number }
-  | { readonly format: 'chronology'; readonly answer: readonly number[] }
+  | { readonly format: 'choice'; readonly options: readonly string[]; readonly answer: number }
+  | { readonly format: 'chronology' | 'multiple'; readonly options: readonly string[]; readonly answer: readonly number[] }
+  | { readonly format: 'short'; readonly answer: string; readonly alternatives: readonly string[] }
 );
 
 export interface Objective {
@@ -34,11 +34,21 @@ function chronology(id: string, prompt: string, options: readonly string[], answ
   return { id, version: 1, format: 'chronology', prompt, options, answer, explanation };
 }
 
+function multiple(id: string, prompt: string, options: readonly string[], answer: readonly number[], explanation: string): Question {
+  return { id, version: 1, format: 'multiple', prompt, options, answer, explanation };
+}
+
+function short(id: string, prompt: string, answer: string, alternatives: readonly string[], explanation: string): Question {
+  return { id, version: 1, format: 'short', prompt, answer, alternatives, explanation };
+}
+
 export const studyBank: Readonly<Record<string, readonly Objective[]>> = {
   [origins]: [
     {
       id: 'origem-africana', eventIds: ['1-c-7-milhoes-300-mil-a-c-hominizacao-e-origem-africana'], difficulty: 'easy',
       questions: [
+        short('origem-africana-digitada', 'Escreva o nome do continente onde surgiu o Homo sapiens.', 'África', ['Continente africano'],
+          'Os fósseis mais antigos atribuídos ao Homo sapiens situam a origem da espécie na África.'),
         choice('origem-africana-local', 'Em qual continente surgiu o Homo sapiens?', ['Ásia', 'África', 'Europa'], 1,
           'Os fósseis mais antigos atribuídos ao Homo sapiens situam a origem da espécie na África.'),
         choice('origem-africana-fosseis', 'Qual região está associada aos primeiros fósseis de Homo sapiens?', ['África', 'Europa', 'América'], 0,
@@ -73,7 +83,11 @@ export const studyBank: Readonly<Record<string, readonly Objective[]>> = {
     },
     {
       id: 'persia-governo', eventIds: ['2-c-550-330-a-c-imperio-persa-aquemenida'], difficulty: 'hard',
-      questions: [choice('persia-coordenacao', 'Um império administra regiões distantes e abriga tradições religiosas distintas. Que combinação descreve a resposta aquemênida a esse problema?',
+      questions: [
+        multiple('persia-articulacao', 'Quais medidas ajudaram o Império Aquemênida a governar territórios distantes e povos com tradições diferentes? Selecione todas as corretas.',
+          ['Fiscalizar as satrapias', 'Manter estradas e correios', 'Exigir uma única religião em todo o império', 'Permitir relativa liberdade religiosa', 'Tornar as províncias politicamente independentes'],
+          [0, 1, 3], 'A fiscalização das satrapias mantinha a ligação com o centro. Estradas e correios facilitavam a comunicação, e a tolerância relativa ajudava a administrar populações diversas.'),
+        choice('persia-coordenacao', 'Um império administra regiões distantes e abriga tradições religiosas distintas. Que combinação descreve a resposta aquemênida a esse problema?',
         ['Abolição das administrações regionais e isolamento entre províncias', 'Satrapias fiscalizadas, rede de comunicações e relativa tolerância religiosa', 'Independência política das províncias e ausência de estradas'], 1,
         'O poder central fiscalizava as satrapias, enquanto estradas e correios ligavam as regiões e a tolerância relativa ajudava a governar populações diversas.')],
     },

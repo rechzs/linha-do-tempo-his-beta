@@ -73,3 +73,13 @@
   .study-dialog { width: calc(100% - .6rem); max-height: 96dvh }
   .study-chapters small { min-width: auto; font-size: .72rem }
 }
+
+.study-options .study-short-answer { display: grid; gap: .35rem }
+.study-options .study-short-answer input {
+  width: 100%;
+  min-height: 44px;
+  background: #fffaf0;
+  padding: .45rem .65rem;
+  border: 1px solid #a67b50;
+  border-radius: .25rem;
+}

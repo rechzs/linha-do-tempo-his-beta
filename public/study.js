@@ -294,14 +294,41 @@ async function mount() {
         }));
       };
       order();
+    } else if (quiz.format === 'short') {
+      const row = make('li');
+      const label = make('label', 'Resposta curta');
+      label.className = 'study-short-answer';
+      const control = make('input');
+      control.type = 'text';
+      control.maxLength = 100;
+      control.autocomplete = 'off';
+      control.addEventListener('input', () => {
+        answer = control.value;
+        submit.disabled = !answer.trim();
+      });
+      label.append(control);
+      row.append(label);
+      list.append(row);
     } else {
+      const multiple = quiz.format === 'multiple';
+      const selection = new Set();
       list.append(...quiz.options.map((text, index) => {
         const row = make('li');
         const label = make('label');
         const control = make('input');
-        control.type = 'radio';
+        control.type = multiple ? 'checkbox' : 'radio';
         control.name = 'history-answer';
-        control.addEventListener('change', () => { answer = index; submit.disabled = false; });
+        control.addEventListener('change', () => {
+          if (multiple) {
+            if (control.checked) selection.add(index);
+            else selection.delete(index);
+            answer = [...selection];
+            submit.disabled = selection.size === 0;
+          } else {
+            answer = index;
+            submit.disabled = false;
+          }
+        });
         label.append(control, make('span', text));
         row.append(label);
         return row;
@@ -326,7 +353,9 @@ async function mount() {
     const block = make('div');
     block.className = result.correct ? 'study-result' : 'study-result study-miss';
     block.setAttribute('role', 'status');
-    const answer = (Array.isArray(result.answer) ? result.answer : [result.answer]).map(index => quiz.options[index]).join(' → ');
+    const answer = quiz.format === 'short' ? result.answer
+      : (Array.isArray(result.answer) ? result.answer : [result.answer])
+        .map(index => quiz.options[index]).join(quiz.format === 'chronology' ? ' → ' : ' · ');
     block.append(make('strong', answer), make('p', result.explanation));
     if (result.retryQueued) block.append(make('p', 'Você vai retomar este tema no fim da lição.'));
     if (result.spaced) block.append(make('p', 'Este cartão volta numa sessão futura.'));

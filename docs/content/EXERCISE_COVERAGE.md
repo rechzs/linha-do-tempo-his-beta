@@ -50,7 +50,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 ## L1, Frente 1, capítulo 2
 
-### Exercícios propostos, pp. 53–62
+### Exercícios propostos, pp. 53–63
 
 1. **UECE 2020, p. 53.** Tordesilhas dividiu pretensões de exploração entre as coroas ibéricas, incluindo terras ainda por encontrar. O exclusivo comercial metropolitano é outro mecanismo. Ver **Tratado de Tordesilhas**.
 2. **Fuvest-SP 2020, pp. 53–54.** O portulano registra a rota com base em informações náuticas. A questão pede relacionar evidência cartográfica, relatos de viagem e representação plana da esfera terrestre. Ver **Grandes navegações**. [Atlas de Agnese, Library of Congress](https://www.loc.gov/item/2021668747/)
@@ -87,3 +87,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 33. **Fuvest-SP 2024, p. 62.** A estrutura açucareira concentrou privilégios entre senhores de engenho e reproduziu hierarquias entre proprietários, livres pobres e pessoas escravizadas. Ver **Montagem da colonização portuguesa**.
 34. **PUC-Campinas 2022, p. 62.** As capitanias adaptaram uma experiência ultramarina portuguesa. Donatários distribuíam sesmarias e exerciam poderes previstos na concessão. Ver **Capitanias hereditárias**.
 35. **Unesp 2022, p. 62.** O cronista descreve o parcelamento do território pela Coroa e a distribuição de terras pelos donatários, com limites para sua jurisdição. Ver **Capitanias hereditárias**.
+36. **UEM-PR 2019, pp. 62–63.** Os itens 01, 08 e 16 descrevem a autoridade patriarcal, as câmaras dos homens bons e a diversidade econômica colonial. A Inconfidência não tinha um programa unânime de abolição. A expressão café com leite pertence à Primeira República. Ver **Montagem da colonização portuguesa**, **Governo-Geral** e **Inconfidência Mineira**.
+37. **UEPG-PR 2017, p. 63.** O tráfico era lucrativo já no século XVI, e a sociedade colonial apresentava mobilidade restrita e fortes hierarquias. A redação do item 08 exagera o alcance do poder dos proprietários ao chamá-lo de absoluto. A casa-grande era a residência senhorial, e a miscigenação remonta aos primeiros séculos coloniais. Ver **Montagem da colonização portuguesa**.
+38. **UECE 2017, p. 63.** Antonil descreve a dependência dos engenhos em relação ao trabalho escravizado. Sérgio Buarque discute a adaptação das instituições aos privilégios das elites. Os textos permitem relacionar exploração e exclusão social. Ver **Montagem da colonização portuguesa**.
+39. **UEPG-PR 2016, p. 63.** O engenho era um centro produtivo e social. A casa-grande abrigava o senhor e sua família, e o trabalho escravizado coexistia com trabalhadores livres e pequenos lavradores. A formação de cidades coexistiu com o caráter predominantemente agrário dessa sociedade. Ver **Montagem da colonização portuguesa**.

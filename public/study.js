@@ -1,8 +1,6 @@
-import { drawBody, make } from './historical-content.js';
+import { make } from './historical-content.js';
 
 const route = '/api/study/';
-const params = new URLSearchParams(location.search);
-const initial = params.get('estudo');
 const labels = { easy: 'Fácil', medium: 'Médio', hard: 'Difícil' };
 
 async function api(path, payload) {
@@ -10,7 +8,11 @@ async function api(path, payload) {
     method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
   });
   const result = await response.json().catch(() => null);
-  if (!response.ok) throw new Error(result?.error ?? 'Estudo indisponível. Tente novamente.');
+  if (!response.ok) {
+    const error = new Error(result?.error ?? 'Estudo indisponível. Tente novamente.');
+    error.status = response.status;
+    throw error;
+  }
   return result;
 }
 
@@ -22,30 +24,57 @@ function button(text, action, className = '') {
   return control;
 }
 
-function saveUrl(chapter) {
-  const url = new URL(location.href);
-  if (chapter === null) url.searchParams.delete('estudo');
-  else url.searchParams.set('estudo', chapter);
-  history.replaceState(history.state, '', url);
+export async function loadStudyProgress() {
+  try {
+    return { enabled: true, progress: await api('progress') };
+  } catch (error) {
+    return { enabled: error.status !== 404, progress: null };
+  }
 }
 
-async function mount() {
-  const availability = await fetch(route + 'progress', { cache: 'no-store' });
-  if (![200, 401].includes(availability.status)) return;
-  let progress = availability.ok ? await availability.json() : null;
-  const titles = fetch('/events.json').then(response => response.json())
-    .then(entries => new Map(entries.map(entry => [entry.id, entry.title]))).catch(() => new Map());
+export async function confirmStudyReading(id, progress) {
+  const save = async () => {
+    if (!progress) await api('bootstrap', {});
+    return api('read', { chapterId: id });
+  };
+  return navigator.locks ? navigator.locks.request('history-timeline-reading', save) : save();
+}
 
+export function studyPrivacy(onDelete) {
+  const details = make('details');
+  details.className = 'study-privacy';
+  details.hidden = true;
+  const notice = make('p');
+  notice.setAttribute('role', 'status');
+  const manage = action => async event => {
+    const control = event.currentTarget;
+    control.disabled = true;
+    notice.textContent = '';
+    try { await action(); }
+    catch (error) { notice.textContent = error.message; }
+    finally { control.disabled = false; }
+  };
+  details.append(make('summary', 'Dados de estudo'), notice, button('Exportar progresso', manage(async () => {
+    const data = await api('export');
+    const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+    const link = make('a');
+    link.href = url;
+    link.download = 'history-timeline-progresso.json';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1_000);
+  })), button('Excluir progresso', manage(async () => {
+    if (!window.confirm('Excluir as leituras, sessões e revisões deste navegador?')) return;
+    await api('delete', {});
+    onDelete();
+  })));
+  return details;
+}
+
+export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
   let stopClock = () => null;
   let advanceTimer;
-  let reversed = 0;
-  const open = button('Estudar', () => show(), 'study-open');
-  open.setAttribute('aria-haspopup', 'dialog');
-  const dialog = make('dialog');
-  dialog.className = 'study-dialog';
-  dialog.setAttribute('aria-labelledby', 'study-heading');
-  const header = make('header');
-  header.className = 'study-header';
+  let generation = 0;
+  let active = false;
   const frame = make('div');
   frame.className = 'study-frame';
   const notice = make('p');
@@ -54,78 +83,57 @@ async function mount() {
   const heading = make('h2');
   heading.id = 'study-heading';
   heading.tabIndex = -1;
-  header.append(heading, button('Fechar', () => dialog.close(), 'study-secondary'));
-  dialog.append(header, notice, frame);
-  document.body.append(open, dialog);
 
-  dialog.addEventListener('close', () => {
-    reversed++;
+  function close() {
+    active = false;
+    generation++;
     clearTimeout(advanceTimer);
     stopClock();
-    saveUrl(null);
-    open.focus();
-  });
+  }
 
-  function screen(title, chapter = '') {
+  function exit() {
+    close();
+    onExit();
+  }
+
+  function screen(title) {
     clearTimeout(advanceTimer);
     stopClock();
     heading.textContent = title;
     notice.textContent = '';
     frame.replaceChildren();
-    dialog.scrollTop = 0;
-    saveUrl(chapter);
+    const header = make('header');
+    header.className = 'study-header';
+    header.append(heading, button('Voltar à leitura', exit, 'study-secondary'));
+    panel.classList.add('study-inline');
+    panel.replaceChildren(header, notice, frame);
     heading.focus({ preventScroll: true });
+    panel.scrollIntoView({ block: 'start' });
   }
 
   async function run(task, control) {
     if (control) control.disabled = true;
-    const turn = reversed;
+    const turn = generation;
     notice.textContent = 'Carregando…';
     try {
       const apply = await task();
-      if (dialog.open && turn === reversed) {
+      if (active && turn === generation) {
         notice.textContent = '';
         await apply?.();
       }
     } catch (error) {
-      if (dialog.open && turn === reversed) notice.textContent = error.message;
+      if (active && turn === generation) notice.textContent = error.message;
     } finally {
       if (control) control.disabled = false;
     }
   }
 
-  async function dashboard() {
-    screen('Estudo');
-    const names = await titles;
-    if (!dialog.open) return;
-    const { activeCycle, chapters, canStartLesson, hasOpenLesson, probeAvailable, metrics } = progress;
-    const current = chapters.filter(chapter => chapter.cycle === activeCycle);
-    const count = current.filter(chapter => chapter.read).length;
-    const intro = make('p', current.length
-      ? `Ciclo ${activeCycle + 1} · ${count} de ${current.length} leituras confirmadas`
-      : 'Todos os ciclos estudados.');
-    const meter = make('progress');
-    meter.max = current.length || 1;
-    meter.value = current.length ? count : 1;
-    meter.setAttribute('aria-label', 'Leituras do ciclo');
-    const action = hasOpenLesson
-      ? button('Retomar prática', event => lesson('lesson', undefined, event.currentTarget))
-      : button(canStartLesson ? 'Começar prática' : probeAvailable && !metrics.reviewsDue ? 'Testar lembrança' : 'Revisar cartões', event => lesson('lesson', {}, event.currentTarget));
-    action.disabled = !hasOpenLesson && !canStartLesson && !metrics.reviewsDue && !probeAvailable;
-    const list = make('ol');
-    list.className = 'study-chapters';
-    for (const chapter of chapters) {
-      const row = make('li');
-      const label = names.get(chapter.id) ?? `Capítulo ${chapters.indexOf(chapter) + 1}`;
-      const link = button(label, event => reading(chapter.id, event.currentTarget), 'study-chapter');
-      link.disabled = !chapter.accessible;
-      const status = !chapter.accessible ? 'Bloqueado' : chapter.mastered ? 'Concluído' : chapter.read ? 'Lido' : 'Disponível';
-      row.append(link, make('small', status));
-      list.append(row);
-    }
+  function summary(progress, unlocked) {
+    screen(unlocked ? 'Próximo bloco liberado' : 'Prática concluída');
+    if (unlocked) frame.append(make('p', 'Os próximos capítulos já estão disponíveis na linha do tempo.'));
+    const { firstAttempt, delayedProbe, reviewsDue, cards } = progress.metrics;
     const stats = make('div');
     stats.className = 'study-metrics';
-    const { firstAttempt, delayedProbe, reviewsDue, cards } = metrics;
     stats.append(make('p', `Primeira tentativa · ${firstAttempt.correct}/${firstAttempt.total}`),
       make('p', delayedProbe.total ? `Sondagens após pelo menos 3 dias · ${delayedProbe.correct}/${delayedProbe.total}`
         : 'Sondagens após pelo menos 3 dias · sem respostas'),
@@ -137,83 +145,34 @@ async function mount() {
       stats.append(make('p', `Estabilidade média prevista · ${number.format(stability)} dias (${cards.length} cartões)`),
         make('p', `Probabilidade média de recordar hoje · ${number.format(recall * 100)}%`));
     }
-    const privacy = make('details');
-    privacy.append(make('summary', 'Meu progresso'), make('p', 'O progresso fica associado a este navegador.'),
-      button('Exportar', event => run(async () => {
-        const data = await api('export');
-        return () => {
-          const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
-          const link = make('a');
-          link.href = url;
-          link.download = 'history-timeline-progresso.json';
-          link.click();
-          setTimeout(() => URL.revokeObjectURL(url), 1_000);
-        };
-      }, event.currentTarget), 'study-secondary'),
-      button('Excluir progresso', () => {
-        screen('Excluir progresso?');
-        frame.append(make('p', 'As leituras, sessões e revisões deste navegador serão apagadas.'),
-          button('Manter progresso', dashboard, 'study-secondary'),
-          button('Excluir definitivamente', event => run(async () => {
-            await api('delete', {});
-            return () => { progress = null; welcome(); };
-          }, event.currentTarget)));
-      }, 'study-secondary'));
-    frame.append(intro, meter, action, list, stats, privacy);
+    frame.append(stats);
+    if (progress.canStartLesson) frame.append(button('Continuar estudo', event => lesson({}, event.currentTarget)));
+    else if (unlocked) frame.append(button('Ler o próximo capítulo', () => {
+      close();
+      onExit(progress.chapters.find(chapter => chapter.cycle === progress.activeCycle)?.id);
+    }));
   }
 
-  function reading(id, control) {
+  let startedCycle = null;
+  function lesson(payload, control) {
     return run(async () => {
-      const entries = await api('chapter/' + encodeURIComponent(id));
-      return () => {
-        screen(entries[0].title, id);
-        frame.append(button('Voltar aos capítulos', dashboard, 'study-secondary'));
-        for (const [index, entry] of entries.entries()) {
-          if (index > 0) frame.append(make('h3', entry.title));
-          frame.append(drawBody(entry));
-        }
-        const chapter = progress.chapters.find(row => row.id === id);
-        if (!chapter.read) frame.append(button('Marcar como lido', event => run(async () => {
-          progress = await api('read', { chapterId: id });
-          return dashboard;
-        }, event.currentTarget)));
-      };
-    }, control);
-  }
-
-  function welcome(deep = null) {
-    screen('Estudo', deep ?? '');
-    frame.append(make('p', 'Leia os capítulos do ciclo, pratique e volte quando houver revisões.'),
-      button('Começar a estudar', event => run(async () => {
-        progress = await api('bootstrap', {});
-        return async () => {
-          await dashboard();
-          if (deep) await reading(deep);
-        };
-      }, event.currentTarget)));
-  }
-
-  async function show(deep = null) {
-    if (!dialog.open) dialog.showModal();
-    if (!progress) return welcome(deep);
-    screen('Estudo', deep ?? '');
-    await run(async () => {
-      progress = await api('progress');
-      return async () => {
-        await dashboard();
-        if (deep) await reading(deep);
-      };
-    });
-  }
-
-  function lesson(method, body, control) {
-    return run(async () => {
-      const item = await api(method, body);
+      const item = await api('lesson', payload);
       return item ? () => question(item) : async () => {
-        progress = await api('progress');
-        await dashboard();
+        const progress = await api('progress');
+        onProgress(progress);
+        const unlocked = progress.activeCycle !== startedCycle;
+        startedCycle = progress.activeCycle;
+        summary(progress, unlocked);
       };
     }, control);
+  }
+
+  function start(progress) {
+    close();
+    active = true;
+    startedCycle = progress.activeCycle;
+    screen('Estudar');
+    return lesson(progress.hasOpenLesson ? undefined : {});
   }
 
   function timer() {
@@ -361,25 +320,22 @@ async function mount() {
     if (result.spaced) block.append(make('p', 'Este cartão volta numa sessão futura.'));
     const action = button(result.finished ? 'Ver progresso' : 'Continuar', event => {
       clearTimeout(advanceTimer);
-      lesson('lesson', undefined, event.currentTarget);
+      lesson(undefined, event.currentTarget);
     });
     frame.append(block, action);
     if (result.eventIds.length) {
-      void titles.then(names => {
-        if (!block.isConnected) return;
-        const references = make('ul');
-        for (const id of result.eventIds) {
-          const name = names.get(id);
-          if (!name) continue;
-          const link = make('a', 'Rever na linha do tempo · ' + name);
-          link.href = '#' + encodeURIComponent(id);
-          link.addEventListener('click', () => dialog.close());
-          const row = make('li');
-          row.append(link);
-          references.append(row);
-        }
-        if (references.childElementCount) block.append(references);
-      });
+      const references = make('ul');
+      for (const id of result.eventIds) {
+        const name = eventTitles.get(id);
+        if (!name) continue;
+        const link = make('a', 'Rever na linha do tempo · ' + name);
+        link.href = '#' + encodeURIComponent(id);
+        link.addEventListener('click', exit);
+        const row = make('li');
+        row.append(link);
+        references.append(row);
+      }
+      if (references.childElementCount) block.append(references);
     }
     if (!result.correct && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       const wait = button('Pausar avanço automático', () => {
@@ -392,7 +348,5 @@ async function mount() {
     }
   }
 
-  if (initial !== null) await show(initial);
+  return { start, close, get active() { return active; } };
 }
-
-mount().catch(() => {});

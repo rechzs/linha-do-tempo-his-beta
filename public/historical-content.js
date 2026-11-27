@@ -100,9 +100,25 @@ export async function loadHistory() {
   if (!response.ok) throw new Error('Falha ao carregar eventos.');
   const entries = await response.json();
   const dated = timelineEvents(entries);
+  const numbered = entries.filter(entry => entry.level === 1 && /^\d+\./.test(entry.title));
+  const studyIds = new Set(numbered.map(entry => entry.id));
+  const byId = new Map([...entries, ...dated].map(entry => [entry.id, entry]));
   for (const entry of dated) {
+    let ancestor = byId.get(entry.parent);
+    while (ancestor && !studyIds.has(ancestor.id)) ancestor = byId.get(ancestor.parent);
+    entry.studyChapterId = ancestor?.id;
     entry.lines = explanations[entry.id] ?? entry.lines;
     entry.media = illustrations[entry.id] ?? entry.media?.filter(media => !media.milestone || entry.inline);
   }
-  return dated;
+  const grouped = new Map(numbered.map(entry => [entry.id, { id: entry.id, label: entry.title.replace(/^\d+\.\s*/, ''), events: [] }]));
+  for (const entry of dated) grouped.get(entry.studyChapterId)?.events.push(entry);
+  for (const chapter of grouped.values()) {
+    if (chapter.events.length) continue;
+    const start = entries.findIndex(entry => entry.id === chapter.id);
+    const end = entries.findIndex((entry, index) => index > start && entry.level === 1);
+    chapter.events = entries.slice(start, end < 0 ? undefined : end)
+      .filter(entry => entry.lines.some(line => line.trim()))
+      .map(entry => ({ ...entry, title: entry.title.replace(/^\d+\.\s*/, '') }));
+  }
+  return { dated, studyChapters: [...grouped.values()] };
 }

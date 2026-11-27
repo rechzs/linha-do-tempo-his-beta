@@ -1,5 +1,6 @@
 import { createHistoricalCatalog } from './historical-core.js';
 import { drawBody, loadHistory, make } from './historical-content.js';
+import { confirmStudyReading, createInlineStudy, loadStudyProgress, studyPrivacy } from './study.js';
 import { startGame } from './campaign.js';
 
 const status = document.querySelector('#status');
@@ -19,182 +20,246 @@ const marks = [
   [/(?:^|\s)(?:leis?\b|constitui[cç](?:[aã]o|[oõ]es)\b|[ée]ditos?\b|ato adicional\b|ai-5\b|magna carta\b|bill of rights\b|habeas corpus act\b|homestead act\b|clt\b)/i, '¶', 'Lei ou norma'],
 ];
 async function initialize() {
-  const dated = await loadHistory();
+  const [{ dated, studyChapters }, study] = await Promise.all([loadHistory(), loadStudyProgress()]);
   for (const entry of dated) entry.markIndex = marks.findIndex(([pattern]) => pattern.test(entry.title));
-  const catalog = createHistoricalCatalog(dated);
-  const campaign = catalog.chapters;
-  const challenge = document.querySelector('#challenge');
-  const options = document.querySelector('#challenge-options');
-  const feedback = document.querySelector('#challenge-feedback');
-  const newRound = document.querySelector('#challenge-next');
-  const mastered = new Set();
-  const wins = new Map();
-  let chapterIndex = -1;
-  let roundScope = '';
-  function deal() {
-    const pairs = steps.flatMap((first, index) => steps.slice(index + 1)
-      .filter(second => second.date.year !== first.date.year)
-      .map(second => ({ first, second, key: first.id + '|' + second.id })));
-    const chapterWins = wins.get(chapterIndex) ?? new Set();
-    const remaining = pairs.filter(pair => !chapterWins.has(pair.key));
-    const target = Math.min(3, pairs.length);
-    feedback.textContent = '';
-    newRound.hidden = true;
-    options.replaceChildren();
-    if (!target || !remaining.length) {
-      feedback.textContent = target ? 'Todos os pares desta seleção foram resolvidos.' : 'O desafio precisa de dois marcos com anos diferentes.';
-      return;
-    }
-    const { first, second, key } = remaining[Math.floor(Math.random() * remaining.length)];
-    const pair = Math.random() < .5 ? [first, second] : [second, first];
-    const label = entry => entry.title.slice(entry.date.label.length + 3);
-    options.replaceChildren(...pair.map(entry => {
-      const answer = make('button', label(entry));
-      answer.type = 'button';
-      answer.addEventListener('click', () => {
-        const correct = entry === first;
-        const hadSeal = mastered.has(chapterIndex);
-        if (correct) {
-          chapterWins.add(key);
-          wins.set(chapterIndex, chapterWins);
-          const chapterYears = campaign[chapterIndex].events.map(event => event.date.year);
-          const chapterPairs = chapterYears.flatMap((year, index) => chapterYears.slice(index + 1).filter(next => next !== year));
-          if (chapterWins.size >= Math.min(3, chapterPairs.length)) mastered.add(chapterIndex);
-        }
-        const earnedSeal = !hadSeal && mastered.has(chapterIndex);
-        if (earnedSeal) {
-          const current = chapters.querySelector('[aria-current] small');
-          if (current) current.textContent += ' · Selo obtido';
-        }
-        game.signal(earnedSeal ? 'seal' : correct ? 'victory' : 'miss');
-        const score = pairs.filter(item => chapterWins.has(item.key)).length;
-        feedback.textContent = (correct ? 'Correto. ' : 'O primeiro foi ' + label(first) + '. ') +
-          label(first) + ' · ' + first.date.label + ' / ' + label(second) + ' · ' + second.date.label +
-          (earnedSeal ? '. Selo do capítulo obtido!' : '. Acertos nesta seleção: ' + score + '.');
-        for (const button of options.children) button.disabled = true;
-        newRound.hidden = false;
-        newRound.focus();
-      });
-      return answer;
-    }));
-  }
-  challenge.addEventListener('toggle', () => {
-    if (challenge.open) {
-      if (!options.childElementCount) deal();
-      game.signal('start');
-    }
-  });
-  newRound.addEventListener('click', () => {
-    deal();
-    options.firstElementChild?.focus();
-  });
-  let steps = [];
-  let active = -1;
+
+  const campaign = study.enabled ? studyChapters : createHistoricalCatalog(dated).chapters;
+  const chapterById = new Map(campaign.map((chapter, index) => [chapter.id, index]));
+  const events = new Map(campaign.flatMap((chapter, index) =>
+    chapter.events.map(entry => [entry.id, { index, entry }])));
   const selectedMilestone = document.querySelector('#selected-milestone');
-  function selectMilestone(id, sound = 'turn') {
+  const chapterIndex = document.querySelector('.chapter-index');
+  let progress = study.progress;
+  let current = campaign[0];
+  const chaptersPerCycle = 5;
+  const initial = new URL(location.href);
+  const previousStudyLink = initial.searchParams.get('estudo');
+  if (previousStudyLink !== null) {
+    initial.searchParams.delete('estudo');
+    if (previousStudyLink) initial.hash = previousStudyLink;
+    history.replaceState(history.state, '', initial);
+  }
+
+  function stateFor(chapter, index) {
+    if (!study.enabled) return { accessible: true };
+    return progress?.chapters.find(state => state.id === chapter.id) ??
+      { cycle: Math.floor(index / chaptersPerCycle), accessible: index < chaptersPerCycle };
+  }
+
+  const privacy = studyPrivacy(() => {
+    progress = null;
+    history.replaceState(history.state, '', '#' + campaign[0].id);
+    render();
+  });
+  if (study.enabled) document.querySelector('.settings-panel').append(privacy);
+
+  const practice = createInlineStudy(selectedMilestone, {
+    eventTitles: new Map(dated.map(entry => [entry.id, entry.title])),
+    onProgress(next) { progress = next; drawDock(); },
+    onExit(nextId) {
+      if (nextId) select(nextId, 'chapter');
+      else render();
+      selectedMilestone.querySelector('h2')?.focus({ preventScroll: true });
+    },
+  });
+
+  function select(id, sound) {
     game.signal(sound);
-    const url = new URL(location.href);
-    url.hash = id;
-    if (url.href !== location.href) history.pushState(null, '', url);
+    if (location.hash.slice(1) !== id) history.pushState(null, '', '#' + id);
     render();
   }
+
+  function drawDock(center = false) {
+    privacy.hidden = !progress;
+    const tiles = [];
+    const savedScroll = chapters.scrollLeft;
+    const activeCycle = progress ? progress.activeCycle : 0;
+    for (const [index, chapter] of campaign.entries()) {
+      const state = stateFor(chapter, index);
+      const item = make('li');
+      const link = make(state.accessible ? 'a' : 'span');
+      link.className = 'chapter-tile';
+      if (state.accessible) {
+        link.href = '#' + (study.enabled ? chapter.id : chapter.events[0].id);
+        if (current === chapter && !practice.active) link.setAttribute('aria-current', 'step');
+        link.addEventListener('click', event => {
+          if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          select(link.hash.slice(1), 'chapter');
+          chapters.querySelector('[aria-current]')?.focus({ preventScroll: true });
+          window.scrollTo(0, 0);
+        });
+      } else {
+        item.className = 'chapter-locked';
+      }
+      const suffix = !state.accessible ? ' · Bloqueado' : state.mastered ? ' · Concluído' : state.read ? ' · Lido' : '';
+      link.append(make('small', 'Capítulo ' + (index + 1) + suffix), make('span', chapter.label));
+      item.append(link);
+      tiles.push(item);
+      if (!study.enabled || ((index + 1) % chaptersPerCycle !== 0 && index !== campaign.length - 1)) continue;
+
+      const gate = make('li');
+      gate.className = 'chapter-gate';
+      const cycle = state.cycle;
+      const done = activeCycle === null || cycle < activeCycle;
+      const currentGate = cycle === activeCycle;
+      const reviewReady = Boolean(progress?.metrics.reviewsDue || progress?.probeAvailable);
+      const studyReady = currentGate && Boolean(progress?.canStartLesson || progress?.hasOpenLesson);
+      if (studyReady || (currentGate && reviewReady) || (done && activeCycle === null && reviewReady)) {
+        const label = progress.hasOpenLesson ? 'Retomar estudo' : studyReady ? 'Estudar' : 'Revisar cartões';
+        const action = make('button', label);
+        action.type = 'button';
+        if (practice.active) action.setAttribute('aria-current', 'step');
+        action.addEventListener('click', () => {
+          chapterIndex.hidden = true;
+          void practice.start(progress);
+          drawDock();
+        });
+        gate.append(action);
+      } else {
+        const currentStates = progress?.chapters.filter(chapter => chapter.cycle === cycle) ?? [];
+        const read = currentStates.filter(chapter => chapter.read).length;
+        const count = currentStates.length || chaptersPerCycle;
+        const caption = done ? 'Bloco concluído' : currentGate
+          ? read < count ? `${read}/${count} capítulos lidos` : 'Prática em preparação'
+          : 'Estudo bloqueado';
+        if (!done) {
+          const lock = make('span', '🔒');
+          lock.className = 'chapter-lock-icon';
+          lock.setAttribute('aria-hidden', 'true');
+          gate.append(lock);
+        }
+        gate.append(make('small', caption));
+      }
+      tiles.push(gate);
+    }
+    chapters.replaceChildren(...tiles);
+    chapters.scrollLeft = savedScroll;
+    const selected = chapters.querySelector('[aria-current]');
+    if (center && selected) chapters.scrollLeft += selected.getBoundingClientRect().left - chapters.getBoundingClientRect().left -
+      (chapters.clientWidth - selected.clientWidth) / 2;
+  }
+
   chapters.addEventListener('keydown', event => {
-    const links = [...chapters.querySelectorAll('a')];
+    const links = [...chapters.querySelectorAll('a, button:enabled')];
     const index = links.indexOf(event.target);
     if (index < 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     const destination = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: links.length - 1 }[event.key];
     if (!Number.isInteger(destination)) return;
     event.preventDefault();
-    links[Math.max(0, Math.min(links.length - 1, destination))].focus();
+    links[Math.max(0, Math.min(links.length - 1, destination))]?.focus();
   });
   rail.addEventListener('keydown', event => {
-    const index = Number(event.target.closest('a[data-step]')?.dataset.step);
-    if (!Number.isInteger(index) || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    const target = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: steps.length - 1 }[event.key];
+    const links = [...rail.querySelectorAll('a')];
+    const index = links.indexOf(event.target);
+    if (index < 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    const target = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: links.length - 1 }[event.key];
     if (!Number.isInteger(target)) return;
     event.preventDefault();
-    const entry = steps[Math.max(0, Math.min(steps.length - 1, target))];
-    if (!entry) return;
-    selectMilestone(entry.id);
+    const next = links[Math.max(0, Math.min(links.length - 1, target))];
+    select(next.hash.slice(1), 'turn');
     rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
   });
 
-  function drawRail(id) {
-    const selected = catalog.resolve(id);
-    chapterIndex = selected?.chapterIndex ?? 0;
-    steps = campaign[chapterIndex]?.events ?? [];
-    active = selected?.chapterOffset ?? 0;
-    const scope = steps.map(entry => entry.id).join('|');
-    if (scope !== roundScope) {
-      roundScope = scope;
-      options.replaceChildren();
-      feedback.textContent = '';
-      newRound.hidden = true;
-      if (challenge.open) deal();
-    }
-    caption.textContent = 'Capítulo ' + (chapterIndex + 1);
-    chapters.replaceChildren(...campaign.map(({ events, label }, index) => {
-      const item = make('li');
-      const link = make('a');
-      link.href = '#' + events[0].id;
-      link.append(make('small', 'Capítulo ' + (index + 1) + (mastered.has(index) ? ' · Selo obtido' : '')), make('span', label));
-      if (index === chapterIndex) link.setAttribute('aria-current', 'step');
-      link.addEventListener('click', event => {
-        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        selectMilestone(events[0].id, 'chapter');
-        chapters.querySelector('[aria-current]')?.focus({ preventScroll: true });
-        window.scrollTo(0, 0);
-      });
-      item.append(link);
-      return item;
-    }));
-    const currentChapter = chapters.querySelector('[aria-current]');
-    if (currentChapter) chapters.scrollLeft += currentChapter.getBoundingClientRect().left - chapters.getBoundingClientRect().left - (chapters.clientWidth - currentChapter.clientWidth) / 2;
+  function render() {
+    practice.close();
+    chapterIndex.hidden = false;
+    selectedMilestone.classList.remove('study-inline');
+    const id = location.hash.slice(1);
+    const requested = events.get(id);
+    const index = requested?.index ?? chapterById.get(id) ?? 0;
+    current = campaign[index];
+    if (!current) return;
+    const state = stateFor(current, index);
+    const locked = !state.accessible;
+    status.textContent = locked ? 'Conclua o estudo do bloco anterior para liberar este capítulo.' : '';
+    status.hidden = !locked;
+    caption.textContent = 'Capítulo ' + (index + 1);
+    journey.hidden = false;
+    drawDock(true);
+    rail.replaceChildren();
     selectedMilestone.replaceChildren();
-    const selectedEntry = steps[active];
-    if (selectedEntry) {
-      const stamp = make('p', selectedEntry.date.label);
-      stamp.className = 'event-stamp';
-      const title = make('h2', selectedEntry.title.slice(selectedEntry.date.label.length + 3));
-      title.tabIndex = -1;
-      selectedMilestone.append(stamp, title, drawBody(selectedEntry));
-      explored.add(selectedEntry.id);
+    if (locked) {
+      chapterIndex.hidden = true;
+      selectedMilestone.append(make('h2', current.label));
+      return;
     }
-    journey.hidden = !steps.length;
-    const visited = steps.filter(entry => explored.has(entry.id)).length;
-    exploration.textContent = visited === steps.length ? 'Percurso concluído · ' + visited + ' marcos explorados' : visited + ' de ' + steps.length + ' marcos explorados';
-    rail.replaceChildren(...steps.map((entry, index) => {
+
+    const entry = requested?.entry ?? current.events[0];
+    if (!entry) return;
+    if (entry.date) {
+      const stamp = make('p', entry.date.label);
+      stamp.className = 'event-stamp';
+      selectedMilestone.append(stamp);
+    }
+    const title = make('h2', entry.date ? entry.title.slice(entry.date.label.length + 3) : entry.title);
+    title.tabIndex = -1;
+    selectedMilestone.append(title, drawBody(entry));
+    explored.add(entry.id);
+    const visited = current.events.filter(event => explored.has(event.id)).length;
+    exploration.textContent = visited + ' de ' + current.events.length + ' marcos explorados';
+    rail.append(...current.events.map(event => {
       const item = make('li');
       const link = make('a');
-      link.href = '#' + entry.id;
-      link.dataset.step = index;
-      link.addEventListener('click', event => {
-        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        selectMilestone(entry.id);
+      link.href = '#' + event.id;
+      const icon = marks[event.markIndex]?.[1] ?? '●';
+      if (event.date) link.append(make('small', icon + '  ' + event.date.label));
+      link.append(make('span', event.date ? event.title.slice(event.date.label.length + 3) : event.title));
+      if (event === entry) link.setAttribute('aria-current', 'step');
+      if (explored.has(event.id)) link.append(make('small', 'Explorado'));
+      link.addEventListener('click', action => {
+        if (action.button || action.metaKey || action.ctrlKey || action.shiftKey || action.altKey) return;
+        action.preventDefault();
+        select(event.id, 'turn');
         if (matchMedia('(max-width: 44rem)').matches) {
           selectedMilestone.querySelector('h2')?.focus({ preventScroll: true });
           selectedMilestone.scrollIntoView({ block: 'start' });
-        } else {
-          rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
-        }
+        } else rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
       });
-      const icon = marks[entry.markIndex]?.[1] ?? '●';
-      link.append(make('small', icon + '  ' + entry.date.label), make('span', entry.title.slice(entry.date.label.length + 3)));
-      if (explored.has(entry.id)) link.append(make('small', 'Explorado'));
-      if (index === active) link.setAttribute('aria-current', 'step');
       item.append(link);
       return item;
     }));
 
+    if (study.enabled && !state.read) {
+      const chapterId = current.id;
+      const readButton = make('button', 'Marcar capítulo como lido');
+      readButton.type = 'button';
+      readButton.className = 'chapter-read';
+      readButton.addEventListener('click', async () => {
+        readButton.disabled = true;
+        try {
+          progress = await confirmStudyReading(chapterId, progress);
+          if (current.id !== chapterId || practice.active) drawDock();
+          else {
+            render();
+            const gate = chapters.querySelector('.chapter-gate button');
+            if (progress.canStartLesson && gate) {
+              gate.focus({ preventScroll: true });
+              gate.scrollIntoView({ block: 'nearest', inline: 'center' });
+            } else selectedMilestone.querySelector('h2')?.focus({ preventScroll: true });
+          }
+        } catch (error) {
+          if (current.id === chapterId && !practice.active) {
+            status.textContent = error.message;
+            status.hidden = false;
+            readButton.disabled = false;
+          }
+        }
+      });
+      selectedMilestone.append(readButton);
+    } else if (state.read) {
+      const confirmation = make('p', 'Leitura confirmada');
+      confirmation.className = 'chapter-read meta';
+      selectedMilestone.append(confirmation);
+    }
   }
 
-  function render() {
-    drawRail(location.hash.slice(1));
-  }
   window.addEventListener('hashchange', render);
   window.addEventListener('popstate', render);
+  if (previousStudyLink === '' && study.enabled && !location.hash) {
+    const next = progress?.chapters.find(chapter => chapter.cycle === progress.activeCycle && !chapter.read);
+    if (next) history.replaceState(history.state, '', '#' + next.id);
+  }
   render();
 }
 

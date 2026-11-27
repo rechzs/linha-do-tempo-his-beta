@@ -39,3 +39,13 @@ Estas questões têm redação própria e estão preparadas para revisão editor
 - **Evidência.** [Revolução de Avis](https://linha-do-tempo-production.up.railway.app/#5-1383-1385-revolucao-de-avis).
 
 As duas questões ficam fora da fila do piloto até a revisão dos resultados de retenção e carga de estudo.
+
+### Marcos do mesmo ano
+
+- **Objetivo.** Ordenar por ano o saque de Constantinopla na Quarta Cruzada, a conquista otomana da cidade e o fim da Guerra dos Cem Anos.
+- **Enunciado.** Coloque os três marcos em ordem, do ano mais antigo ao mais recente. Se dois tiverem o mesmo ano, eles podem trocar de posição.
+- **Gabarito.** Saque de Constantinopla na Quarta Cruzada (1204), seguido pelo fim da Guerra dos Cem Anos e pela conquista otomana de Constantinopla (ambos em 1453, em qualquer ordem).
+- **Justificativa.** O ano é a unidade de comparação. Para distinguir acontecimentos de 1453 entre si, seria preciso uma questão que pedisse datas mais precisas.
+- **Evidência.** [Império Bizantino](https://linha-do-tempo-production.up.railway.app/#4-330-1453-imperio-bizantino) e [Crise do feudalismo e transição](https://linha-do-tempo-production.up.railway.app/#4-seculos-xiv-xv-crise-do-feudalismo-e-transicao).
+
+Esta questão foi preparada a partir dos verbetes do piloto e aguarda revisão antes de entrar na fila.

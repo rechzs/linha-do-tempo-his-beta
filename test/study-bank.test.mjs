@@ -37,6 +37,11 @@ test('pilot questions have unique identities and scoreable answers', () => {
     assert.equal(new Set(question.options).size, question.options.length, question.id);
     if (question.format === 'chronology') {
       assert.deepEqual([...question.answer].sort((a, b) => a - b), question.options.map((_, index) => index), question.id);
+      if (question.equivalentGroups) {
+        assert.ok(question.equivalentGroups.every(group => group.length) &&
+          question.equivalentGroups.some(group => group.length > 1), question.id);
+        assert.deepEqual(question.equivalentGroups.flat(), [...question.answer], question.id);
+      }
     } else if (question.format === 'multiple') {
       assert.ok(question.answer.length > 1 && question.answer.length < question.options.length, question.id);
       assert.equal(new Set(question.answer).size, question.answer.length, question.id);

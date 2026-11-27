@@ -9,7 +9,9 @@ interface QuestionBase {
 
 export type Question = QuestionBase & (
   | { readonly format: 'choice'; readonly options: readonly string[]; readonly answer: number }
-  | { readonly format: 'chronology' | 'multiple'; readonly options: readonly string[]; readonly answer: readonly number[] }
+  | { readonly format: 'chronology'; readonly options: readonly string[]; readonly answer: readonly number[];
+      readonly equivalentGroups?: readonly (readonly number[])[] }
+  | { readonly format: 'multiple'; readonly options: readonly string[]; readonly answer: readonly number[] }
   | { readonly format: 'short'; readonly answer: string; readonly alternatives: readonly string[] }
 );
 

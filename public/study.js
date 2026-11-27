@@ -317,6 +317,12 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
     submit.disabled = true;
     if (quiz.format === 'chronology') {
       list.setAttribute('aria-label', 'Ordem do mais antigo ao mais recente');
+      if (quiz.allowsEqualRank) {
+        const guidance = make('p', 'Quando dois marcos tiverem a mesma data na escala pedida, você pode trocar a ordem entre eles.');
+        guidance.id = 'study-chronology-guidance';
+        list.setAttribute('aria-describedby', guidance.id);
+        form.append(guidance);
+      }
       answer = quiz.options.map((_, position) => position);
       submit.disabled = false;
       let dragged = null;
@@ -423,9 +429,14 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
     const block = make('div');
     block.className = result.correct ? 'study-result' : 'study-result study-miss';
     block.setAttribute('role', 'status');
-    const answer = quiz.format === 'short' ? result.answer
-      : (Array.isArray(result.answer) ? result.answer : [result.answer])
-        .map(index => quiz.options[index]).join(quiz.format === 'chronology' ? ' → ' : ' · ');
+    let answer;
+    if (quiz.format === 'short') answer = result.answer;
+    else if (result.chronologyGroups) {
+      answer = result.chronologyGroups.map(group => group.map(index => quiz.options[index]).join(' e ')).join(' → ');
+    } else {
+      const indexes = Array.isArray(result.answer) ? result.answer : [result.answer];
+      answer = indexes.map(index => quiz.options[index]).join(quiz.format === 'chronology' ? ' → ' : ' · ');
+    }
     block.append(make('strong', answer), make('p', result.explanation));
     if (result.retryQueued) block.append(make('p', 'Você vai retomar este tema no fim da lição.'));
     if (result.spaced) block.append(make('p', 'Este cartão volta numa sessão futura.'));

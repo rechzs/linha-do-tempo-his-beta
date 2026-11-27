@@ -217,6 +217,8 @@ async function submitAnswer(db, learnerId, data, scheduler) {
   `, [item.session_id, item.id]);
   const result = {
     correct: score.correct, answer: item.definition.answer, explanation: item.definition.explanation,
+    ...(item.definition.format === 'chronology' && item.definition.equivalentGroups
+      ? { chronologyGroups: item.definition.equivalentGroups } : {}),
     eventIds: item.event_ids, retryQueued, spaced: score.grade === 'hard', finished: !remaining.pending,
   };
   await db.query(`

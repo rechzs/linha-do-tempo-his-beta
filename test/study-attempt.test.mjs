@@ -57,3 +57,24 @@ test('multiple selection accepts the exact set in any order', () => {
     assert.equal(gradeAttempt(question, invalid, timing, false), null);
   }
 });
+
+
+test('chronology accepts interchange only within the same declared rank', () => {
+  const tied = {
+    id: 'medieval-fins-1453', version: 1, format: 'chronology',
+    prompt: 'Ordene por ano. Marcos do mesmo ano podem trocar de posição.',
+    options: ['Fim da Guerra dos Cem Anos', 'Saque de Constantinopla na Quarta Cruzada',
+      'Conquista otomana de Constantinopla'],
+    answer: [1, 0, 2], equivalentGroups: [[1], [0, 2]],
+    explanation: 'A Quarta Cruzada saqueou Constantinopla em 1204. Os outros dois marcos ocorreram em 1453.',
+  };
+  for (const submitted of [[1, 2, 0], [1, 0, 2]]) {
+    assert.equal(gradeAttempt(tied, submitted, timing, false).correct, true);
+  }
+  assert.equal(gradeAttempt(tied, [2, 1, 0], timing, false).correct, false);
+  assert.equal(gradeAttempt(tied, [1, 0, 0], timing, false), null);
+  const projected = publicQuestion(tied);
+  assert.equal(projected.allowsEqualRank, true);
+  assert.equal(Object.hasOwn(projected, 'equivalentGroups'), false);
+  assert.equal(Object.hasOwn(projected, 'answer'), false);
+});

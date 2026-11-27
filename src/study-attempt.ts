@@ -3,7 +3,7 @@ import type { Question } from './study-bank.js';
 export type ReviewGrade = 'again' | 'hard' | 'good';
 export type Retake = 'lesson-end' | 'spaced' | null;
 
-export const gradingPolicyVersion = 2;
+export const gradingPolicyVersion = 3;
 
 const slowAfter: Record<Question['format'], number> = {
   choice: 45_000,
@@ -17,7 +17,10 @@ const maximumActiveMillis = 15 * 60_000;
 export function publicQuestion(question: Question) {
   const { id, version, format, prompt } = question;
   const publicFields = { id, version, format, prompt };
-  return question.format === 'short' ? publicFields : { ...publicFields, options: question.options };
+  if (question.format === 'short') return publicFields;
+  const options = { ...publicFields, options: question.options };
+  return question.format === 'chronology' && question.equivalentGroups
+    ? { ...options, allowsEqualRank: true } : options;
 }
 
 function normalizeShort(value: string) {
@@ -48,7 +51,13 @@ function correctAnswer(question: Question, submitted: unknown): boolean | null {
   if (question.format === 'multiple') {
     return submitted.length === question.answer.length && question.answer.every(index => submitted.includes(index));
   }
-  return question.answer.every((index, position) => index === submitted[position]);
+  if (!question.equivalentGroups) return question.answer.every((index, position) => index === submitted[position]);
+  let offset = 0;
+  for (const group of question.equivalentGroups) {
+    if (submitted.slice(offset, offset + group.length).some(index => !group.includes(index))) return false;
+    offset += group.length;
+  }
+  return offset === submitted.length;
 }
 
 export function gradeAttempt(

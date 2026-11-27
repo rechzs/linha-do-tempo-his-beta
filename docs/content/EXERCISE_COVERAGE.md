@@ -160,7 +160,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 
 ## L1, Frente 1, capítulo 3
 
-### Exercícios propostos, pp. 94–97
+### Exercícios propostos, pp. 94–98
 
 1. **Enem PPL 2021, p. 94.** O caso de Cachoeira mostra como critérios de ascendência restringiam a participação em instituições municipais. Ver **Governo-Geral**.
 2. **UECE 2020, p. 94.** A Insurreição Pernambucana retomou para Portugal as áreas ocupadas pelos neerlandeses no século XVII. Ver **Invasões neerlandesas no Brasil**.
@@ -173,3 +173,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 9. **Fuvest-SP 2023, p. 96.** Teixeira Coelho reconhece que as pessoas chamadas de vadias eram úteis às Minas. A passagem indica participação em atividades complementares e ajuda a explicar a tolerância mencionada na questão. Ver **Ciclo do ouro no Brasil**.
 10. **Famerp-SP 2020, p. 96.** Carpinteiros, padres e faiscadores exemplificam a diversidade de ocupações entre os extremos da hierarquia mineradora. Ver **Ciclo do ouro no Brasil**.
 11. **UFJF-MG 2018, pp. 96–97.** A pecuária contribuiu para a ocupação do sertão, acompanhando rios como o São Francisco. Ver **Expansão territorial, bandeiras e quilombos**.
+12. **UECE 2018, p. 97.** Emboabas, Beckman, Mascates e a revolta de Filipe dos Santos tiveram conflitos locais distintos. A categoria didática de revoltas nativistas não implica um programa comum de independência. A Insurreição Pernambucana foi dirigida contra o domínio neerlandês. Ver os cartões de cada conflito.
+13. **Unesp 2025, p. 97.** A mineração intensificou o comércio atlântico pelo Rio de Janeiro e levou a mudanças administrativas, como a transferência da capital em 1763. Ver **Ciclo do ouro no Brasil**.
+14. **UEPG/PSS-PR 2023, p. 97.** Emboabas opôs paulistas a concorrentes na mineração. Mascates envolveu Olinda e Recife. Beckman contestou o monopólio comercial maranhense. Filipe dos Santos liderou a revolta de Vila Rica em 1720. Ver os cartões das quatro revoltas.
+15. **UPE 2022, pp. 97–98.** As dificuldades da elite agrária de Olinda e a ascensão comercial do Recife se somaram à disputa por autonomia municipal. Ver **Guerra dos Mascates**.

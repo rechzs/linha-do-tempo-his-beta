@@ -50,7 +50,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 ## L1, Frente 1, capítulo 2
 
-### Exercícios propostos, pp. 53–63
+### Exercícios propostos, pp. 53–65
 
 1. **UECE 2020, p. 53.** Tordesilhas dividiu pretensões de exploração entre as coroas ibéricas, incluindo terras ainda por encontrar. O exclusivo comercial metropolitano é outro mecanismo. Ver **Tratado de Tordesilhas**.
 2. **Fuvest-SP 2020, pp. 53–54.** O portulano registra a rota com base em informações náuticas. A questão pede relacionar evidência cartográfica, relatos de viagem e representação plana da esfera terrestre. Ver **Grandes navegações**. [Atlas de Agnese, Library of Congress](https://www.loc.gov/item/2021668747/)
@@ -91,3 +91,11 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 37. **UEPG-PR 2017, p. 63.** O tráfico era lucrativo já no século XVI, e a sociedade colonial apresentava mobilidade restrita e fortes hierarquias. A redação do item 08 exagera o alcance do poder dos proprietários ao chamá-lo de absoluto. A casa-grande era a residência senhorial, e a miscigenação remonta aos primeiros séculos coloniais. Ver **Montagem da colonização portuguesa**.
 38. **UECE 2017, p. 63.** Antonil descreve a dependência dos engenhos em relação ao trabalho escravizado. Sérgio Buarque discute a adaptação das instituições aos privilégios das elites. Os textos permitem relacionar exploração e exclusão social. Ver **Montagem da colonização portuguesa**.
 39. **UEPG-PR 2016, p. 63.** O engenho era um centro produtivo e social. A casa-grande abrigava o senhor e sua família, e o trabalho escravizado coexistia com trabalhadores livres e pequenos lavradores. A formação de cidades coexistiu com o caráter predominantemente agrário dessa sociedade. Ver **Montagem da colonização portuguesa**.
+40. **UEM-PR, p. 64.** A autoridade do senhor, as expectativas de gênero e as redes de compadrio caracterizam a sociedade patriarcal. O trabalho escravizado era central na produção. Ver **Montagem da colonização portuguesa**.
+41. **ACAFE-SC 2018, p. 64.** A companhia neerlandesa foi criada pelas Províncias Unidas. A União Ibérica agravou o conflito comercial e militar, Nassau negociou com produtores e a expulsão foi seguida por maior concorrência açucareira antilhana. Ver **Invasões neerlandesas no Brasil**.
+42. **UEPG-PR 2020, p. 64.** Vestígios no Piauí, escrita e arquitetura maias e práticas religiosas mexicas sustentam os itens 01, 02 e 04. A América do Norte também era habitada antes do contato europeu. Ver **Conquista da América e encontro de mundos**.
+43. **UECE 2017, p. 64.** As denúncias contra Branca Dias indicam a atuação inquisitorial e a perseguição a práticas consideradas judaizantes. Ver **Montagem da colonização portuguesa**.
+44. **UCS-RS, pp. 64–65.** Fortes e missões foram instrumentos diferentes de ocupação. Belém e Manaus estão associados aos fortes de 1616 e 1669, respectivamente. O item III atribui o funcionamento das missões a um estereótipo e ignora os conhecimentos e o trabalho indígenas. Ver **União Ibérica e expansão colonial**. [Manaus, Iphan](https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/conjuntos-urbanos-tombados-cidades-historicas/norte/manaus-am)
+45. **PUC-Campinas 2017, p. 65.** Nassau combinou relações comerciais com produtores locais, tolerância religiosa relativa e manutenção da escravidão. Ver **Invasões neerlandesas no Brasil**.
+46. **UECE 2018, p. 65.** A presença de franceses, neerlandeses e espanhóis mostra que Tordesilhas não determinou sozinho o controle do território. Ver **Tratado de Tordesilhas**, **União Ibérica e expansão colonial** e **Invasões neerlandesas no Brasil**.
+47. **UECE 2018, p. 65.** A união das coroas ibéricas inseriu possessões portuguesas no conflito com as Províncias Unidas. A disputa pelo complexo açucareiro ajuda a explicar a ocupação neerlandesa no Nordeste. Ver **União Ibérica e expansão colonial** e **Invasões neerlandesas no Brasil**.

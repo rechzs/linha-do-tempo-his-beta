@@ -588,7 +588,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 6
 
-### Exercícios propostos, pp. 65–66, questões 1–7
+### Exercícios propostos, pp. 65–68
 
 1. **UECE 2024, p. 65.** Os liberais moderados eram monarquistas constitucionais e defendiam maior peso do Legislativo. O Ato Adicional ampliou atribuições provinciais.
 2. **FGV-SP 2017, p. 65.** Feijó renunciou em 1837 em meio à dificuldade de conter rebeliões e à perda de apoio político com o avanço regressista.
@@ -597,3 +597,10 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 5. **UEL-PR 2025, p. 66.** Indígenas, pessoas negras escravizadas e outros grupos populares participaram da Cabanagem. Governos cabanos controlaram Belém em 1835 e 1836, enquanto a resistência e a repressão prosseguiram no interior.
 6. **UECE 2017, p. 66.** A Regência foi marcada pela Revolta dos Malês, pela Cabanagem, pela Sabinada e pela Farroupilha. Cada movimento teve projetos e bases sociais próprios, e a classificação da Cabanagem como separatista simplifica essa diversidade.
 7. **UEPG-PR 2025, p. 66.** Corretos 04 e 16 na formulação da questão. A Guarda Nacional fortaleceu a influência de lideranças locais na manutenção da ordem. A maioridade de D. Pedro II foi antecipada em 1840.
+8. **UEA-AM 2025, p. 67.** A tomada de Belém e a deposição de Malcher mostram que a Cabanagem reuniu grupos sociais com reivindicações distintas.
+9. **UFJF-MG 2022, p. 67.** A alternativa identifica a oposição de elites regionais à centralização imperial. O próprio quadro também evidencia a diversidade social dos levantes e inclui a Praieira, já no Segundo Reinado.
+10. **Unicamp-SP 2017, pp. 67–68.** A antecipação da maioridade permitiu que D. Pedro II assumisse aos 14 anos. José de Alencar usa a anedota do chocolate para satirizar os interesses particulares dos políticos envolvidos.
+
+### Texto complementar, p. 68
+
+**A participação da população negra na Revolução Farroupilha.** Daniela Vallandro de Carvalho e Vinicius Pereira de Oliveira examinam as formas de recrutamento, as expectativas de alforria e a atuação de negros livres, libertos e escravizados nas tropas e na economia de guerra. O depoimento de José, soldado negro que desertou, e a correspondência de Antônio de Souza Netto permitem estudar o recrutamento por perspectivas diferentes. A página foi conferida por OCR.

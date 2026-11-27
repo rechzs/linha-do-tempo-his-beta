@@ -59,6 +59,9 @@ test('Account authentication isolates accounts and restores settings and progres
     }
     assert.ok(ready);
     assert.deepEqual(await first('account'), { user: null });
+    const report = { reportId: randomUUID(), eventId: firstEvent, category: 'visibility',
+      description: 'A imagem do evento não aparece.' };
+    await first('report', report, 401);
     await first('progress', undefined, 401);
     await first('bootstrap', {}, 401);
     await first('sign-up', { ...credentials, password: '1234567' }, 400);
@@ -69,9 +72,18 @@ test('Account authentication isolates accounts and restores settings and progres
     await first('read', { chapterId: firstChapter });
     await first('visit', { eventId: sixthChapter }, 403);
     await first('visit', { eventId: firstEvent });
+    assert.deepEqual(await first('report', { ...report, description: 'Um dois três quatro.' }, 400),
+      { error: 'Escreva mais um pouco...' });
+    await first('report', { ...report, eventId: sixthChapter }, 403);
+    await first('report', { ...report, category: 'other' }, 400);
+    await first('report', report);
+    await first('report', report);
     await first('preferences', { soundEnabled: true });
     for (const chapter of signup.progress.chapters.slice(1, 5)) await first('read', { chapterId: chapter.id });
     const reviewedItem = await first('lesson', {});
+    const questionReport = { reportId: randomUUID(), itemId: reviewedItem.id, category: 'concept',
+      description: 'Este enunciado precisa de mais contexto.' };
+    await first('report', questionReport);
     const question = Object.values(studyBank).flatMap(chapter => chapter.flatMap(objective => objective.questions))
       .find(candidate => candidate.id === reviewedItem.question.id);
     await first('answer', { itemId: reviewedItem.id, submissionId: randomUUID(), answer: question.answer });
@@ -85,6 +97,8 @@ test('Account authentication isolates accounts and restores settings and progres
       assert.equal(otherExport.reading.length, 0);
       assert.equal(otherExport.visit.length, 0);
       assert.equal(otherExport.memory.length, 0);
+      assert.deepEqual(otherExport.report, []);
+      await second('report', questionReport, 404);
       assert.equal(otherExport.preferences.soundEnabled, false);
       await second('answer', { itemId: pendingItem.id, submissionId: randomUUID(), answer: 0 }, 409);
     } finally {
@@ -105,6 +119,9 @@ test('Account authentication isolates accounts and restores settings and progres
     assert.deepEqual(data.account, { name: credentials.name, email: credentials.email });
     assert.equal(data.reading.length, 5);
     assert.equal(data.visit.length, 1);
+    assert.equal(data.report.length, 2);
+    assert.ok(data.report.some(row => row.event_id === firstEvent && row.description === report.description));
+    assert.ok(data.report.some(row => row.item_id === reviewedItem.id && row.category === 'concept'));
     assert.equal(data.preferences.soundEnabled, true);
     await second('delete-account', { password: newPassword });
     clean = null;

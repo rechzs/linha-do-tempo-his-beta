@@ -294,7 +294,7 @@ async function exportProgress(db, learnerId, user) {
   const exportData = {};
   const tables = ['reading', 'session', 'session_item', 'attempt', 'memory'];
   if (user) {
-    tables.push('visit');
+    tables.push('visit', 'report');
     exportData.account = { name: user.name, email: user.email };
     const { rows: [prefs] } = await db.query('SELECT sound_enabled FROM study.learner WHERE id=$1', [learnerId]);
     exportData.preferences = { soundEnabled: prefs.sound_enabled };
@@ -310,6 +310,7 @@ const studyRoutes = new Set([
   'POST /api/study/bootstrap', 'GET /api/study/progress', 'POST /api/study/read',
   'GET /api/study/lesson', 'POST /api/study/lesson', 'POST /api/study/answer',
   'GET /api/study/export', 'POST /api/study/delete', 'POST /api/study/visit',
+  'POST /api/study/report',
 ]);
 
 const accountRoutes = new Set([
@@ -468,6 +469,35 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
         case 'POST /api/study/answer':
           result = await submitAnswer(db, id, data, scheduler);
           break;
+        case 'POST /api/study/report': {
+          if (!user) throw new StudyError(401, 'Entre na sua conta para enviar um relato.');
+          const { reportId, itemId, eventId, category } = data;
+          const description = typeof data.description === 'string' ? data.description.trim() : '';
+          if (typeof reportId !== 'string' || !uuidPattern.test(reportId) ||
+              !['platform', 'concept', 'visibility'].includes(category) ||
+              (itemId === undefined) === (eventId === undefined)) {
+            throw new StudyError(400, 'Escolha uma categoria para relatar o problema.');
+          }
+          if ((description.match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)?.length ?? 0) < 5) {
+            throw new StudyError(400, 'Escreva mais um pouco...');
+          }
+          if (description.length > 1000 || description.includes('\0')) throw new StudyError(400, 'Use até 1.000 caracteres.');
+          if (eventId !== undefined) {
+            readableChapter(await progressFor(db, id), chapterForEvent(eventId));
+          } else {
+            if (typeof itemId !== 'string' || !uuidPattern.test(itemId)) throw new StudyError(404, 'Questão indisponível.');
+            const { rowCount } = await db.query(`
+              SELECT 1 FROM study.session_item WHERE id=$1 AND learner_id=$2 AND presented_at IS NOT NULL
+            `, [itemId, id]);
+            if (!rowCount) throw new StudyError(404, 'Questão indisponível.');
+          }
+          await db.query(`
+            INSERT INTO study.report (learner_id, id, event_id, item_id, category, description)
+            VALUES ($1,$2,$3,$4,$5,$6) ON CONFLICT (learner_id,id) DO NOTHING
+          `, [id, reportId, eventId ?? null, itemId ?? null, category, description]);
+          result = { saved: true };
+          break;
+        }
         case 'GET /api/study/export':
           result = await exportProgress(db, id, user);
           break;

@@ -2,7 +2,7 @@ import { writeFile } from 'node:fs/promises';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import {
-  IconChevronDown, IconChevronUp, IconCircle, IconFileCertificate, IconGavel, IconLock,
+  IconChevronDown, IconChevronUp, IconCircle, IconFileCertificate, IconFlag, IconGavel, IconLock,
   IconSettings, IconSkull, IconSparkles, IconSwords,
 } from '@tabler/icons-react';
 
@@ -12,6 +12,7 @@ const icons = {
   milestone: IconCircle,
   treaty: IconFileCertificate,
   law: IconGavel,
+  flag: IconFlag,
   lock: IconLock,
   settings: IconSettings,
   death: IconSkull,

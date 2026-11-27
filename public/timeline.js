@@ -1,6 +1,6 @@
 import { createHistoricalCatalog } from './historical-core.js';
 import { drawBody, loadHistory, make } from './historical-content.js';
-import { confirmStudyReading, createInlineStudy, loadStudyChapter, loadStudyProgress, saveStudySound, saveStudyVisit, showStudyAccount, studyPrivacy } from './study.js';
+import { confirmStudyReading, createInlineStudy, loadStudyChapter, loadStudyProgress, saveStudySound, saveStudyVisit, showStudyAccount, studyPrivacy, studyReportButton } from './study.js';
 import { icon, mountAccountButton, styleStudyButton } from './study-ui.js';
 import { startGame } from './campaign.js';
 
@@ -92,6 +92,7 @@ async function initialize() {
 
   const practice = createInlineStudy(selectedMilestone, {
     eventTitles: new Map(dated.map(entry => [entry.id, entry.title])),
+    canReport: () => Boolean(user),
     onProgress(next) { progress = next; drawDock(); },
     onExit(nextId) {
       if (nextId) select(nextId, 'chapter');
@@ -299,7 +300,11 @@ async function initialize() {
     const title = make('h2', entry.date ? entry.title.slice(entry.date.label.length + 3) : entry.title);
     title.tabIndex = -1;
     const reading = make('div');
-    selectedMilestone.append(title, reading);
+    const cardHeading = make('div');
+    cardHeading.className = 'study-report-heading';
+    cardHeading.append(title);
+    if (user) cardHeading.append(studyReportButton({ eventId: entry.id }));
+    selectedMilestone.append(cardHeading, reading);
     if (!entry.restricted) reading.append(drawBody(entry));
     else {
       reading.setAttribute('aria-live', 'polite');

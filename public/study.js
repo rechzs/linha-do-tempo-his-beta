@@ -26,6 +26,94 @@ function button(text, action, className = '') {
   return control;
 }
 
+export function studyReportButton(target, onOpen) {
+  const wrapper = make('div');
+  wrapper.className = 'study-report';
+  const dialog = make('dialog');
+  dialog.className = 'study-report-dialog shadcn-surface';
+  const title = make('h2', 'Relatar um problema');
+  title.id = 'study-report-' + crypto.randomUUID();
+  dialog.setAttribute('aria-labelledby', title.id);
+  const trigger = button('', () => {
+    onOpen?.();
+    dialog.showModal();
+  }, 'study-report-trigger');
+  trigger.append(icon('flag'));
+  trigger.setAttribute('aria-label', 'Relatar um problema neste cartão');
+  trigger.title = 'Relatar um problema';
+
+  const form = make('form');
+  const categoryLabel = make('label', 'Categoria');
+  const category = make('select');
+  category.required = true;
+  for (const [value, text] of [
+    ['', 'Selecione uma categoria'],
+    ['platform', 'Erro na plataforma'],
+    ['concept', 'Erro conceitual'],
+    ['visibility', 'Não consigo visualizar o conteúdo'],
+  ]) {
+    const option = make('option', text);
+    option.value = value;
+    category.append(option);
+  }
+  categoryLabel.append(category);
+  const explanationLabel = make('label', 'Explique melhor');
+  const description = make('textarea');
+  description.rows = 4;
+  description.maxLength = 1000;
+  description.placeholder = 'Escreva pelo menos 5 palavras';
+  explanationLabel.append(description);
+  const message = make('p');
+  message.setAttribute('role', 'status');
+  message.id = title.id + '-status';
+  description.setAttribute('aria-describedby', message.id);
+  const result = make('span');
+  result.className = 'study-report-result';
+  result.setAttribute('role', 'status');
+  const actions = make('div');
+  actions.className = 'study-report-actions';
+  const cancel = button('Cancelar', () => dialog.close(), 'study-secondary');
+  const send = make('button', 'Enviar');
+  send.type = 'submit';
+  styleStudyButton(send);
+  actions.append(cancel, send);
+  form.append(categoryLabel, explanationLabel, message, actions);
+  dialog.append(title, form);
+  wrapper.append(trigger, dialog, result);
+  let reportId = crypto.randomUUID();
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (send.disabled) return;
+    const value = description.value.trim();
+    if ((value.match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)?.length ?? 0) < 5) {
+      message.textContent = 'Escreva mais um pouco...';
+      description.setAttribute('aria-invalid', 'true');
+      description.focus();
+      return;
+    }
+    message.textContent = '';
+    send.disabled = true;
+    try {
+      await api('report', { ...target, reportId, category: category.value, description: value });
+      form.reset();
+      reportId = crypto.randomUUID();
+      result.textContent = 'Relato enviado.';
+      dialog.close();
+    } catch (error) {
+      message.textContent = error.message;
+    } finally {
+      send.disabled = false;
+    }
+  });
+  description.addEventListener('input', () => {
+    if (description.hasAttribute('aria-invalid')) {
+      description.removeAttribute('aria-invalid');
+      message.textContent = '';
+    }
+  });
+  return wrapper;
+}
+
 export async function loadStudyProgress() {
   const [account, progress] = await Promise.allSettled([api('account'), api('progress')]);
   return {
@@ -178,7 +266,7 @@ export function studyPrivacy({ openAccount, onDelete }) {
   };
 }
 
-export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
+export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canReport }) {
   let stopClock = () => null;
   let advanceTimer;
   let generation = 0;
@@ -310,7 +398,9 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
   function question(item) {
     screen('Prática');
     const { question: quiz } = item;
-    const info = make('p', `Questão ${item.position} de ${item.total} · ${labels[item.difficulty]}`);
+    const info = make('div');
+    info.className = 'study-report-heading';
+    info.append(make('p', `Questão ${item.position} de ${item.total} · ${labels[item.difficulty]}`));
     const prompt = make('h3', quiz.prompt);
     prompt.id = 'study-prompt';
     const form = make('form');
@@ -424,10 +514,17 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
       if (activeMillis === undefined) activeMillis = stopClock();
       void run(async () => {
         const outcome = await api('answer', { itemId: item.id, submissionId, answer, activeMillis });
-        return () => feedback(outcome, quiz);
+        return () => feedback(outcome, quiz, item.id);
       }, submit);
     });
     form.append(list, submit);
+    if (canReport()) {
+      info.append(studyReportButton({ itemId: item.id }, () => {
+        stopClock();
+        stopClock = () => null;
+        activeMillis = null;
+      }));
+    }
     frame.append(info, prompt);
     const source = quiz.image && drawFigure(quiz.image, 'eager');
     stopClock = () => null;
@@ -446,7 +543,7 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
     frame.append(form);
   }
 
-  function feedback(result, quiz) {
+  function feedback(result, quiz, itemId) {
     screen(result.correct ? 'Resposta correta' : 'Resposta incorreta');
     const block = make('div');
     block.className = result.correct ? 'study-result' : 'study-result study-miss';
@@ -460,6 +557,9 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
       answer = indexes.map(index => quiz.options[index]).join(quiz.format === 'chronology' ? ' → ' : ' · ');
     }
     block.append(make('strong', answer), make('p', result.explanation));
+    if (canReport()) {
+      block.append(studyReportButton({ itemId }, () => clearTimeout(advanceTimer)));
+    }
     if (result.retryQueued) block.append(make('p', 'Você vai retomar este tema no fim da lição.'));
     if (result.spaced) block.append(make('p', 'Este cartão volta numa sessão futura.'));
     const action = button(result.finished ? 'Ver progresso' : 'Continuar', event => {

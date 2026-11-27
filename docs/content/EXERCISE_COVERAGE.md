@@ -107,7 +107,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes condições de dependência e cativeiro. Ver **Fim do tráfico atlântico**.
 
-### Exercícios complementares, pp. 68–76
+### Exercícios complementares, pp. 68–77
 
 1. **Unicamp-SP 2020, p. 68.** Os autores criticam cobiça, pilhagem e violência, assim como os efeitos da expansão sobre a sociedade portuguesa. A diplomacia de Nzinga diante do avanço português oferece um exemplo de resistência. Ver **Grandes navegações** e **Fim do tráfico atlântico**.
 2. **Unicamp-SP 2019, p. 68.** A passagem de viajantes do Japão ao México e o interesse do cronista pelas roupas e armas exemplificam contatos culturais. O diário registra uma perspectiva indígena sobre as conexões que atravessavam a sociedade colonial. Ver **Conquista da América e encontro de mundos**.
@@ -134,3 +134,6 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 23. **UFGD-MS 2024, p. 75.** O escravismo moldou relações sociais e fez de raça e cor marcadores de desigualdade para além da produção econômica. Ver **Montagem da colonização portuguesa**.
 24. **Unesp 2017, p. 76.** As capitanias delegavam poderes a donatários por concessões hereditárias e organizavam a administração por circunscrição. O Governo-Geral acrescentou coordenação supracapitanias exercida por um governador nomeado pela Coroa. Ver **Capitanias hereditárias** e **Governo-Geral**.
 25. **UFJF/Pism-MG 2020, p. 76.** A sequência capitanias e Governo-Geral identifica a alternativa esperada. A redação simplifica a trajetória das capitanias, que tiveram resultados variados e coexistiram com a nova administração. Ver **Capitanias hereditárias** e **Governo-Geral**.
+26. **UFPR 2025, p. 76.** A França Antártica e a aliança franco-tupinambá contra os portugueses explicam o contato descrito por Thevet. A trajetória do manto permite examinar a retirada de objetos indígenas e o significado da repatriação para o patrimônio e a memória tupinambás. Ver **Período pré-colonial no Brasil**. [Museu Nacional, Manto Tupinambá](https://www.museunacional.ufrj.br/see/objetos_manto_tupinamba.html)
+27. **Unesp, p. 76.** A questão relaciona concessões territoriais da Coroa e produção para o mercado externo. A noção de usufruto vitalício da alternativa resume de modo impreciso arranjos que também comportavam transmissão hereditária. Ver **Capitanias hereditárias**.
+28. **Fuvest-SP 2022, p. 77.** Para Caio Prado Júnior, a orientação principal da produção colonial era o comércio externo. Essa tese descreve o eixo do empreendimento e convive com o estudo dos mercados internos. Ver **Montagem da colonização portuguesa**.

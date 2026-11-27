@@ -2873,5 +2873,28 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "11-1945-1991-guerra-fria-referencia-5-6": [
+    {
+      "path": "/media/3148306c0ff58865fcc51e2107e6ac5e463c7c9891d95e0334a7a993f027f5a6.jpg",
+      "width": 797,
+      "height": 541,
+      "alt": "Trabalhadores guiam um bloco de concreto suspenso por um guindaste atrás do arame farpado.",
+      "caption": "Em agosto de 1961, trabalhadores instalam blocos de concreto atrás do arame farpado em Berlim. A foto mostra a passagem das barreiras provisórias para uma estrutura permanente na fronteira fechada pela Alemanha Oriental.",
+      "credit": "Bundesarchiv, Bild 173-1321 / Helmut J. Wolf / CC BY-SA 3.0 DE",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_173-1321,_Berlin,_Mauerbau.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Bundesarchiv_Bild_173-1321%2C_Berlin%2C_Mauerbau.jpg",
+      "originalTitle": "Berlin, Mauerbau",
+      "portugueseTitle": "Construção do Muro de Berlim",
+      "productionDate": "Agosto de 1961",
+      "depictedDate": "Agosto de 1961",
+      "representation": "Fotografia documental",
+      "holdingInstitution": "Bundesarchiv, Nachlass Helmut J. Wolf",
+      "relationship": "Registro direto da instalação das barreiras descritas no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

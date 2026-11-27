@@ -140,3 +140,7 @@ A fotografia de Panmunjom permite identificar as duas delegações na assinatura
 ## Capítulo 37 — Sputnik
 
 A fotografia da NASA mostra uma réplica museológica. A legenda vincula as antenas à transmissão dos sinais recebidos na Terra. A data da fotografia permanece sem identificação. [NASA](https://apod.nasa.gov/apod/ap071004.html) · [Ficha da reprodução e direitos](https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg)
+
+## Capítulo 38 — Construção do Muro de Berlim
+
+A fotografia de Helmut J. Wolf mostra a colocação de blocos de concreto atrás do arame farpado em agosto de 1961. A reprodução foi incorporada sem alterar o arquivo baixado, com crédito do Bundesarchiv e licença CC BY-SA 3.0 DE. [Ficha do arquivo](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_173-1321,_Berlin,_Mauerbau.jpg)

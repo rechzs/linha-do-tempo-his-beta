@@ -2911,5 +2911,31 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-18-1": [
+    {
+      "path": "/media/0ab4110adddaec761581be5ea0f46eb0fcb05995c599f4e0f39b54ae11d12a6e.jpg",
+      "width": 1200,
+      "height": 788,
+      "alt": "Anwar Sadat e Menachem Begin apertam as mãos diante de Jimmy Carter.",
+      "caption": "Anwar Sadat, Jimmy Carter e Menachem Begin na Casa Branca, em 17 de setembro de 1978, após a assinatura dos Acordos de Camp David. A negociação mediada por Carter preparou o tratado de paz entre Egito e Israel, assinado em março de 1979.",
+      "credit": "U.S. National Archives, NAID 181393. Fotógrafo não identificado na ficha da reprodução.",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anwar_Sadat_Jimmy_Carter_Menachem_Begin_sign_Camp_David_Accords-1978.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Anwar_Sadat_Jimmy_Carter_Menachem_Begin_sign_Camp_David_Accords-1978.jpg",
+      "originalTitle": "Anwar Sadat, Jimmy Carter and Menahem Begin at the Camp David Accords Signing Ceremony.",
+      "portugueseTitle": "Cerimônia dos Acordos de Camp David",
+      "productionDate": "17 de setembro de 1978",
+      "depictedDate": "17 de setembro de 1978",
+      "representation": "Fotografia documental",
+      "holdingInstitution": "U.S. National Archives, NAID 181393",
+      "supportingSources": [
+        "https://catalog.archives.gov/id/181393"
+      ],
+      "relationship": "Registro direto da cerimônia de 1978, realizada na Casa Branca após as negociações em Camp David.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

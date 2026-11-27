@@ -114,3 +114,14 @@ Questão preparada para revisão editorial antes de entrar na fila.
 - **Gabarito de resposta curta.** Retorno das eleições presidenciais diretas. Aceitar variantes como “voto direto para presidente” e “eleição direta para presidente”.
 - **Justificativa.** A campanha pressionou o Congresso a aprovar a Emenda Dante de Oliveira. A proposta ficou abaixo do quórum exigido e a eleição presidencial de 1985 foi indireta.
 - **Dificuldade editorial.** Fácil, por cobrar a identificação da reivindicação.
+
+### Conjuração Baiana e Revolução Haitiana
+
+- **Referência.** L2, Frente 1, p. 10, e Frente 2, pp. 171–173 e 195, exercício 13.
+- **Objetivo.** `bahia-haiti-ruptura-abolicao`. Comparar a circulação de reivindicações abolicionistas e os resultados políticos dos dois movimentos.
+- **Enunciado.** Qual comparação explica por que a Conjuração Baiana e a Revolução Haitiana pertencem à história das lutas atlânticas contra a escravidão?
+- **Opções.** A. Em Salvador, setores populares articularam reivindicações de igualdade e abolição numa conspiração reprimida. Em Saint-Domingue, a mobilização de pessoas escravizadas derrubou a ordem colonial e levou à independência. B. Em Salvador, a conspiração consolidou uma república independente. Em Saint-Domingue, a insurreição deixou intacto o domínio colonial francês. C. Nos dois casos, a ruptura com a metrópole foi liderada pelos grandes proprietários para preservar a escravidão.
+- **Gabarito.** A.
+- **Justificativa.** A comparação exige reconhecer a presença de pautas antiescravistas e distinguir os desfechos. A Conjuração Baiana foi reprimida em 1798–1799. A revolução iniciada em 1791 em Saint-Domingue resultou na independência do Haiti em 1804.
+- **Dificuldade editorial.** Média, pela comparação entre processos e desfechos.
+- **Evidência.** [Conjuração Baiana](https://linha-do-tempo-production.up.railway.app/#6-1798-conjuracao-baiana-revolta-dos-alfaiates) · [Revolução Haitiana](https://linha-do-tempo-production.up.railway.app/#6-1791-1804-1825-revolucao-haitiana)

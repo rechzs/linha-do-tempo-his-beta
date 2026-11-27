@@ -478,10 +478,15 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 4
 
-### Exercícios propostos, pp. 25–26, questões 1–5
+### Exercícios propostos, pp. 25–27, questões 1–10
 
 1. **ESPM-SP, p. 25.** Pombal acusava a Companhia de Jesus de exercer autoridade própria e resistir ao poder régio. A expulsão de 1759 inseriu-se na política de centralização.
 2. **Mackenzie-SP, p. 25.** Além do ensino, a disputa envolvia o controle das fronteiras, das populações missioneiras e dos recursos econômicos. Ver **Reformas pombalinas**.
 3. **UPF-RS, p. 26.** A resistência guarani à transferência prevista no Tratado de Madri levou à Guerra Guaranítica. Tropas de Portugal e Espanha derrotaram a resistência em 1756. O tratado foi firmado ainda no reinado de D. João V e sua execução avançou sob D. José I.
 4. **UFPR 2024, p. 26.** O despotismo esclarecido combinou reformas e produção de conhecimento com centralização monárquica. Informações sobre os domínios ajudavam a orientar sua exploração econômica. [Ângela Domingues, História, Ciências, Saúde – Manguinhos](https://www.scielo.br/j/hcsm/a/VrrTbgqkV4Ncg7DFRTvSQQQ/abstract/?lang=pt)
 5. **FCMSCSP 2022, p. 26.** A intervenção napoleônica fragilizou o domínio ibérico: a corte portuguesa transferiu-se para o Brasil, e a crise dinástica espanhola abriu espaço para juntas e disputas de soberania na América. Ver **Era Napoleônica** e **Independências na América espanhola**.
+6. **PUC-Campinas 2018, p. 26.** A articulação precária e as divergências entre os conspiradores ajudam a explicar por que a Inconfidência não se tornou um levante. A denúncia e a investigação interromperam os preparativos.
+7. **PUC-Campinas 2018, p. 26.** Na leitura do excerto de Kenneth Maxwell, assumir a responsabilidade favorecia a defesa de companheiros como Cláudio Manuel da Costa e Tomás Antônio Gonzaga. Isso não estabelece a inocência deles. Ver **Tiradentes**.
+8. **PUC-Campinas 2018, p. 27.** A alternativa relaciona o desgaste do exclusivo colonial às transformações econômicas do século XVIII. As reformas da Coroa procuravam reforçar o controle, enquanto a expansão comercial e industrial ampliava as pressões sobre os monopólios.
+9. **Mackenzie-SP 2023, p. 27.** Os panfletos afixados em Salvador em 1798 remetem à Conjuração Baiana, também chamada Revolta dos Alfaiates. O movimento articulou propostas de república, igualdade e abolição.
+10. **Enem 2021, p. 27.** O ponto de divergência é o peso das instituições de ensino na formação de identidades. José Murilo de Carvalho destaca a formação burocrática das elites, enquanto Alfredo Ávila Rueda atribui maior peso à circulação de impressos na construção de regionalismos hispano-americanos.

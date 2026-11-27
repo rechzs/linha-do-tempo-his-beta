@@ -104,3 +104,7 @@ O cartão da marcha sufragista recebeu a fotografia de G. V. Buck. A cópia foi 
 ## Capítulo 28
 
 Os dois cartões de Versalhes compartilham a pintura de William Orpen. A legenda identifica a delegação alemã no ato da assinatura. Os seis demais cartões seguem na fila iconográfica.
+
+## Capítulo 29
+
+Duas fotografias foram conferidas visualmente. A foto modernista é apresentada como retrato de grupo, sem atribuir a cena às sessões do Theatro Municipal. A custódia dos exemplares e as imagens dos demais cartões seguem em pesquisa.

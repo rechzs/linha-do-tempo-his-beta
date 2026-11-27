@@ -2598,5 +2598,59 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "8-revoltas-urbanas-e-militares-referencia-4-4": [
+    {
+      "path": "/media/6d5bba2c996bc19d1f70f9eec68221688d1a6546bfa83d114758918f27f1f4f0.jpg",
+      "width": 897,
+      "height": 406,
+      "alt": "Militares e um civil caminham pela Avenida Atlântica.",
+      "caption": "A fotografia de 1922 registra parte do grupo que deixou o Forte de Copacabana e marchou pela Avenida Atlântica.",
+      "credit": "Atribuição a Zenóbio Couto no Commons",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Os_18_do_Forte.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Os_18_do_Forte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Os 18 do Forte.jpg",
+      "portugueseTitle": "Marcha dos revoltosos de Copacabana",
+      "productionDate": "1922",
+      "depictedDate": "1922",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "A fotografia de 1922 registra parte do grupo que deixou o Forte de Copacabana e marchou pela Avenida Atlântica.",
+      "commonsPageId": 4375047,
+      "supportingSources": [
+        "https://cpdoc.fgv.br/artigos/revoltas-julho"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "8-economia-sociedade-e-cultura-marco-7-1": [
+    {
+      "path": "/media/4929d2ed16fbc57911c240762ad9f649536360c88f220794e70d1eca35f9d51e.jpg",
+      "width": 620,
+      "height": 758,
+      "alt": "Grupo de artistas posa diante de quadros em São Paulo.",
+      "caption": "Retrato de grupo em São Paulo, em 1922, com Mário de Andrade, Anita Malfatti e Zina Aita, participantes da Semana. A fotografia situa os artistas no ambiente modernista daquele ano.",
+      "credit": "Fotógrafo não identificado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arte-moderna-1922.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Arte-moderna-1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Arte-moderna-1922.jpg",
+      "portugueseTitle": "Artistas do modernismo em São Paulo",
+      "productionDate": "1922",
+      "depictedDate": "1922",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "Retrato de grupo em São Paulo, em 1922, com Mário de Andrade, Anita Malfatti e Zina Aita, participantes da Semana. A fotografia situa os artistas no ambiente modernista daquele ano.",
+      "commonsPageId": 4444564,
+      "supportingSources": [
+        "https://bndigital.bn.gov.br/artigos/centenario-semana-de-arte-moderna-uma-jovem-centenaria/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

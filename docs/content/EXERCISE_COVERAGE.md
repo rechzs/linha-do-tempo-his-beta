@@ -585,3 +585,15 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 1. **FGV-SP.** O mapa mostra províncias que permaneceram ligadas a Lisboa e zonas de conflito, indicando o caráter gradual e disputado da adesão ao novo governo.
 2. **FGV-RJ.** Dolhnikoff destaca a negociação dos interesses das elites regionais no Parlamento, ao lado da exclusão política e social de outros setores.
 3. **Fuvest-SP.** Em Til, a recusa de Jão Fera diante da enxada reflete o estigma que a escravidão projetava sobre o trabalho braçal. O mutirão é uma forma de auxílio coletivo.
+
+## L2, Frente 1, capítulo 6
+
+### Exercícios propostos, pp. 65–66, questões 1–7
+
+1. **UECE 2024, p. 65.** Os liberais moderados eram monarquistas constitucionais e defendiam maior peso do Legislativo. O Ato Adicional ampliou atribuições provinciais.
+2. **FGV-SP 2017, p. 65.** Feijó renunciou em 1837 em meio à dificuldade de conter rebeliões e à perda de apoio político com o avanço regressista.
+3. **UEMG 2023, p. 65.** Corretas I e III. Pessoas escravizadas foram agentes da luta pela liberdade. Fugas, quilombos e revoltas antecederam o século XIX e integraram uma história de resistência à escravidão.
+4. **Fuvest-SP 2021, pp. 65–66.** A Cabanagem evidencia a violência e a exclusão social que marcaram a construção do Estado nacional.
+5. **UEL-PR 2025, p. 66.** Indígenas, pessoas negras escravizadas e outros grupos populares participaram da Cabanagem. Governos cabanos controlaram Belém em 1835 e 1836, enquanto a resistência e a repressão prosseguiram no interior.
+6. **UECE 2017, p. 66.** A Regência foi marcada pela Revolta dos Malês, pela Cabanagem, pela Sabinada e pela Farroupilha. Cada movimento teve projetos e bases sociais próprios, e a classificação da Cabanagem como separatista simplifica essa diversidade.
+7. **UEPG-PR 2025, p. 66.** Corretos 04 e 16 na formulação da questão. A Guarda Nacional fortaleceu a influência de lideranças locais na manutenção da ordem. A maioridade de D. Pedro II foi antecipada em 1840.

@@ -2754,5 +2754,49 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-17-1": [
+    {
+      "path": "/media/bcf1b192e11b03163585bfc1db84766fc70ac77f152814f463eb72b82880f08c.jpg",
+      "width": 1200,
+      "height": 987,
+      "alt": "Churchill, Roosevelt e Stálin sentados lado a lado em Yalta.",
+      "caption": "Churchill, Roosevelt e Stálin em Yalta, em fevereiro de 1945, quando os Aliados negociavam a ocupação da Alemanha antes da capitulação.",
+      "credit": "U.S. Army Signal Corps / National Archives and Records Administration, 531340",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Yalta_Conference_%28Churchill%2C_Roosevelt%2C_Stalin%29_%28B%26W%29.jpg",
+      "originalTitle": "“Big Three” met at Yalta",
+      "portugueseTitle": "Líderes aliados em Yalta",
+      "productionDate": "Fevereiro de 1945",
+      "depictedDate": "Fevereiro de 1945",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "National Archives and Records Administration, 531340",
+      "relationship": "Registro direto de uma das duas conferências apresentadas no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    },
+    {
+      "path": "/media/e58802146979344a423dfbe90c77e082e52a98c1bf85bba2996ab0814ffd7440.jpg",
+      "width": 800,
+      "height": 574,
+      "alt": "Churchill, Truman e Stálin sentados lado a lado em Potsdam.",
+      "caption": "Churchill, Truman e Stálin em Potsdam, em julho de 1945. Truman sucedera Roosevelt, e Churchill seria substituído por Clement Attlee durante a conferência.",
+      "credit": "U.S. Army Signal Corps / Harry S. Truman Library & Museum, 58-1",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://www.trumanlibrary.gov/photograph-records/58-1",
+      "originalFileUrl": "https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/58/58-1.jpg",
+      "originalTitle": "Churchill, Truman, and Stalin at Potsdam",
+      "portugueseTitle": "Líderes aliados em Potsdam",
+      "productionDate": "Julho de 1945",
+      "depictedDate": "Julho de 1945",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "Harry S. Truman Library & Museum, 58-1",
+      "relationship": "Registro direto de uma das duas conferências apresentadas no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

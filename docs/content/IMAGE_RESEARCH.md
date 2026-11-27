@@ -124,3 +124,7 @@ Jesse Owens recebeu a fotografia do salto em distância em Berlim, sob licença 
 ## Capítulo 33
 
 O cartão de Pearl Harbor recebeu uma fotografia do USS Arizona em chamas, identificada no catálogo do NARA. A legenda situa o ataque em relação à declaração americana de guerra. Os demais cartões permanecem na fila iconográfica.
+
+## Capítulo 34 — Conferências aliadas de 1945
+
+As fotografias de Yalta e Potsdam foram escolhidas como par para comparar as delegações em fevereiro e julho. As duas são registros contemporâneos em domínio público. A reprodução de Yalta foi redimensionada. O ato de rendição de Reims (NAID 1747981) permanece candidato para o cartão da capitulação alemã, com direitos da reprodução a conferir. [Yalta, NARA](https://catalog.archives.gov/id/531340) · [Potsdam, Truman Library](https://www.trumanlibrary.gov/photograph-records/58-1) · [Ato de Reims](https://www.archives.gov/milestone-documents/surrender-of-germany)

@@ -443,7 +443,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **Guia Medieval.** A reportagem apresenta o indexador de pesquisas e recursos didáticos do Laboratório de Estudos Medievais e define neomedievalismo pela recriação contemporânea do passado medieval. [Jornal da USP](https://jornal.usp.br/universidade/o-que-voce-quer-saber-sobre-a-idade-media-guia-da-usp-ajuda-a-encontrar/)
 
-### Exercícios complementares, pp. 238–242, questões 1–15
+### Exercícios complementares, pp. 238–243, questões 1–20
 
 1. **PUC-PR 2022, p. 238.** Corretos 2, 3 e 4 na leitura proposta. O avanço huno pressionou outros grupos e contribuiu para migrações. Os deslocamentos tiveram causas variadas, e os romanos classificavam povos diversos sob o rótulo de bárbaros. Houve negociação entre hunos e romanos.
 2. **Unesp 2018, p. 238.** É a investidura de um cavaleiro. A bênção papal da espada e a invocação divina na fala do rei são os elementos religiosos. Rolando é sobrinho do rei e recebe dele a espada. A cena associa hierarquia, fidelidade e serviço guerreiro.
@@ -460,3 +460,8 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 13. **UFPR, p. 241.** Michelet atribui a Joana d’Arc um papel simbólico na formação da identidade francesa. A Guerra dos Cem Anos contribuiu para o fortalecimento militar e fiscal da Coroa, dentro de uma transformação mais longa da ordem feudal.
 14. **Unioeste-PR 2023, pp. 241–242.** Federici relaciona a expansão capitalista à exploração colonial e à escravização, inclusive nas plantations, e examina formas de expropriação e violência que atingiram mulheres na Europa e nas colônias.
 15. **UPF-RS 2023, p. 242.** A alternativa incorreta atribui a queda do Império Romano às perseguições aos cristãos. A crise ocidental envolveu fatores militares, fiscais e políticos. A Igreja consolidou sua presença e preservou elementos da cultura romana durante a formação dos reinos germânicos.
+16. **UEM/PAS-PR 2024, p. 242.** A expansão agrícola e as corporações de ofício explicam os itens 01 e 08. As alianças entre mercadores e autoridades variavam conforme interesses locais. As Cruzadas ligadas à Terra Santa tinham Jerusalém como referência.
+17. **Mackenzie-SP, p. 242.** A expansão marítima portuguesa articulou interesses da Coroa, da nobreza e de mercadores. Abrir rotas próprias favorecia o acesso ao comércio de longa distância. Ver **Grandes Navegações**.
+18. **Unesp 2017, p. 243.** A Igreja cristã se institucionalizou no Império Romano e continuou a atuar após a desagregação ocidental, transmitindo e reelaborando elementos da cultura clássica. Ver **Reinos germânicos e formação do feudalismo**.
+19. **UFPR 2020, p. 243.** A crítica retrospectiva podia tomar como alvos o fracionamento do poder, as restrições econômicas da ordem senhorial e a suposta inferioridade cultural em relação aos clássicos. Exemplos da economia medieval incluem agricultura, obrigações servis e redes comerciais urbanas.
+20. **Unioeste-PR 2023, p. 243.** A alternativa sobre a chegada da peste a partir de 1347 é a compatível com a cronologia. Estimativas de mortalidade variam. A Grande Fome, a Guerra dos Cem Anos e o Cisma do Ocidente foram processos distintos. Ver **Crise do feudalismo e transição**.

@@ -50,7 +50,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 ## L1, Frente 1, capítulo 2
 
-### Exercícios propostos, pp. 53–58
+### Exercícios propostos, pp. 53–59
 
 1. **UECE 2020, p. 53.** Tordesilhas dividiu pretensões de exploração entre as coroas ibéricas, incluindo terras ainda por encontrar. O exclusivo comercial metropolitano é outro mecanismo. Ver **Tratado de Tordesilhas**.
 2. **Fuvest-SP 2020, pp. 53–54.** O portulano registra a rota com base em informações náuticas. A questão pede relacionar evidência cartográfica, relatos de viagem e representação plana da esfera terrestre. Ver **Grandes navegações**. [Atlas de Agnese, Library of Congress](https://www.loc.gov/item/2021668747/)
@@ -73,3 +73,6 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 19. **Enem PPL 2018, p. 58.** As mercês recompensavam serviços e fortaleciam a lealdade dos súditos à monarquia. Ver **Conquista da América e encontro de mundos**.
 20. **UPF-RS 2018, p. 58.** A encomienda submeteu comunidades indígenas a tributos e, em certos contextos, a serviços compulsórios. A relação entre trabalho forçado e mortalidade deve ser entendida junto a outros fatores, como epidemias e deslocamentos. Ver **Conquista da América e encontro de mundos**.
 21. **FGV-RJ 2018, p. 58.** Vice-reinados organizavam grandes territórios, enquanto cabildos governavam municípios e davam espaço a elites locais. Ver **Conquista da América e encontro de mundos**.
+22. **Unesp 2020, p. 59.** A cultura citada na carta de Vieira é o tabaco. O açúcar, de maior peso entre as exportações coloniais no contexto da questão, é o “primo rico”. Ver **Montagem da colonização portuguesa**.
+23. **ESPM-SP 2019, p. 59.** Pernambuco e Bahia foram polos açucareiros. O controle comercial português coexistiu com a participação de neerlandeses no transporte e em outras etapas do circuito atlântico. Ver **Montagem da colonização portuguesa** e **Invasões neerlandesas no Brasil**.
+24. **Enem 2021, p. 59.** O texto jesuítico justifica o cativeiro pela demanda de trabalho nas casas e colégios da ordem. Ver **Montagem da colonização portuguesa**.

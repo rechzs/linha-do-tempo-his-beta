@@ -114,6 +114,22 @@ export function studyReportButton(target, onOpen) {
   return wrapper;
 }
 
+function drawQuestionExcerpt(excerpt) {
+  const figure = make('figure');
+  figure.className = 'study-source study-excerpt';
+  const credit = make('figcaption', excerpt.attribution);
+  credit.id = 'study-excerpt-credit';
+  if (/^https:\/\//i.test(excerpt.sourceUrl ?? '')) {
+    const link = make('a', 'Consultar fonte');
+    link.href = excerpt.sourceUrl;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    credit.append(' · ', link);
+  }
+  figure.append(...excerpt.paragraphs.map(paragraph => make('p', paragraph)), credit);
+  return figure;
+}
+
 export async function loadStudyProgress() {
   const [account, progress] = await Promise.allSettled([api('account'), api('progress')]);
   return {
@@ -526,12 +542,17 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
       }));
     }
     frame.append(info, prompt);
-    const source = quiz.image && drawFigure(quiz.image, 'eager');
+    const sourceLabels = [];
+    if (quiz.excerpt) {
+      frame.append(drawQuestionExcerpt(quiz.excerpt));
+      sourceLabels.push('study-excerpt-credit');
+    }
     stopClock = () => null;
+    const source = quiz.image && drawFigure(quiz.image, 'eager');
     if (source) {
       source.className = 'study-source';
       source.id = 'study-question-source';
-      form.setAttribute('aria-describedby', source.id);
+      sourceLabels.push(source.id);
       frame.append(source);
       const image = source.querySelector('img');
       const startAfterImage = () => {
@@ -540,6 +561,7 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
       if (image.complete && image.naturalWidth) startAfterImage();
       else image.addEventListener('load', startAfterImage, { once: true });
     } else if (item.timingEligible) stopClock = timer();
+    if (sourceLabels.length) form.setAttribute('aria-describedby', sourceLabels.join(' '));
     frame.append(form);
   }
 

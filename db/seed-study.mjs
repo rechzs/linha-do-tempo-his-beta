@@ -42,6 +42,15 @@ try {
       objectiveCount++;
 
       for (const question of objective.questions) {
+        if (question.excerpt) {
+          const { paragraphs, attribution, sourceUrl } = question.excerpt;
+          if (!Array.isArray(paragraphs) || !paragraphs.length || paragraphs.length > 6 ||
+              !paragraphs.every(value => typeof value === 'string' && value.trim() && value.length <= 2000) ||
+              typeof attribution !== 'string' || !attribution.trim() ||
+              (sourceUrl !== undefined && (!URL.canParse(sourceUrl) || new URL(sourceUrl).protocol !== 'https:'))) {
+            throw new Error('Invalid study excerpt metadata: ' + question.id);
+          }
+        }
         if (question.image) {
           const { path, alt, width, height, caption, credit, license, licenseUrl, sourceUrl } = question.image;
           if (!/^\/media\/[a-f0-9]{64}\.(avif|webp|png|jpe?g)$/.test(path) ||

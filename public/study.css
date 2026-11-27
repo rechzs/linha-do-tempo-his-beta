@@ -145,6 +145,11 @@ button.study-ui-button:hover:enabled { background: color-mix(in srgb, var(--prim
   object-fit: contain;
   filter: none;
 }
+#selected-milestone .study-excerpt {
+  border-inline-start: 3px solid var(--border);
+  padding-inline-start: 1rem;
+}
+#selected-milestone .study-excerpt figcaption { font-size: .825rem }
 .study-report-heading {
   display: flex;
   align-items: start;

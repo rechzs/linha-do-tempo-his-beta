@@ -13,12 +13,19 @@ export interface QuestionImage {
   readonly sourceUrl: string;
 }
 
+export interface QuestionExcerpt {
+  readonly paragraphs: readonly string[];
+  readonly attribution: string;
+  readonly sourceUrl?: string;
+}
+
 interface QuestionBase {
   readonly id: string;
   readonly version: number;
   readonly prompt: string;
   readonly explanation: string;
   readonly image?: QuestionImage;
+  readonly excerpt?: QuestionExcerpt;
 }
 
 export type Question = QuestionBase & (

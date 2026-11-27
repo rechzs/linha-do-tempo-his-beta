@@ -30,6 +30,7 @@ try {
     WITH observations AS (
       SELECT i.reason, COALESCE($1::jsonb ->> i.objective_id, 'unclassified') AS skill,
         o.difficulty, q.definition->>'format' AS format, q.definition ? 'image' AS has_image,
+        q.definition ? 'excerpt' AS has_excerpt,
         i.learner_id, a.correct, a.active_millis,
         a.grade IS NOT NULL AND i.presented_at - history.last_answer >= interval '72 hours' AS delayed
       FROM study.attempt a
@@ -45,7 +46,7 @@ try {
       WHERE a.submitted_at >= now() - interval '14 days'
         AND i.reason IN ('new', 'probe', 'due', 'slow')
     )
-    SELECT reason, skill, difficulty, format, has_image,
+    SELECT reason, skill, difficulty, format, has_image, has_excerpt,
       count(DISTINCT learner_id)::int AS participants,
       count(*)::int AS attempts, count(*) FILTER (WHERE correct)::int AS correct,
       count(*) FILTER (WHERE delayed)::int AS delayed_attempts,
@@ -53,8 +54,8 @@ try {
       count(active_millis)::int AS timed_attempts,
       round(percentile_cont(0.5) WITHIN GROUP (ORDER BY active_millis)::numeric)::int AS median_active_millis
     FROM observations
-    GROUP BY reason, skill, difficulty, format, has_image
-    ORDER BY reason, skill, difficulty, format, has_image
+    GROUP BY reason, skill, difficulty, format, has_image, has_excerpt
+    ORDER BY reason, skill, difficulty, format, has_image, has_excerpt
   `, [skills]);
 
   const { rows: workload } = await db.query(`

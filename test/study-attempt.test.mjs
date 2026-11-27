@@ -98,3 +98,16 @@ test('visual source metadata is available before answering and uses its own timi
   assert.equal(score.grade, 'good');
   assert.equal(score.retake, null);
 });
+
+test('a reading excerpt keeps the rubric private and captures time without a speed penalty', () => {
+  const excerpt = { paragraphs: ['Texto para leitura.', 'Segunda parte.'], attribution: 'Leitura adaptada' };
+  const question = { ...choice, excerpt };
+  const projected = publicQuestion(question);
+  assert.deepEqual(projected.excerpt, excerpt);
+  assert.equal(Object.hasOwn(projected, 'answer'), false);
+  assert.equal(Object.hasOwn(projected, 'explanation'), false);
+  const score = gradeAttempt(question, question.answer, timing, false);
+  assert.equal(score.activeMillis, 50_000);
+  assert.equal(score.grade, 'good');
+  assert.equal(score.retake, null);
+});

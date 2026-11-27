@@ -673,7 +673,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 A conclusão do texto registra resistências de chefias locais à convocação da Guarda Nacional e de proprietários à alforria para recrutamento, inclusive com indenização imperial.
 
-### Exercícios complementares, pp. 100–101, questões 1–6
+### Exercícios complementares, pp. 100–102, questões 1–10
 
 1. **Fuvest-SP, p. 100.** A antecipação da maioridade em 1840 encerrou a Regência e favoreceu a volta dos liberais ao governo. A primeira quadrinha celebra a união em torno de D. Pedro II. A segunda desconfia da continuidade dos mesmos dirigentes.
 2. **UFJF/Pism-MG 2022, p. 100.** Um fator da crise monárquica foi o atrito entre oficiais e governo durante a Questão Militar. Como atributo republicano, a chefia do Estado deixou de ser hereditária.
@@ -681,3 +681,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 4. **UEL-PR 2020, p. 101.** Coleções de fotografias, minerais e peças egípcias ajudavam D. Pedro II a projetar uma imagem de governante culto e ligado às ciências. Objetos de mineralogia e múmias são exemplos de patrimônio atingido pelo incêndio de 2018.
 5. **UERJ, p. 101.** O poema idealiza o guerreiro tamoio. O indianismo mobilizava figuras indígenas como símbolos de coragem e de origem nacional.
 6. **Unicamp-SP, p. 101.** A fotografia difundia conhecimento visual e ampliava formas de autorrepresentação. A escravidão e a grande propriedade voltada à exportação foram continuidades coloniais durante o Império.
+7. **UFU-MG, p. 102.** A fórmula da coroação combina legitimação religiosa e aclamação pública. O título de imperador constitucional remete à Carta de 1824, e o de defensor perpétuo associa o monarca à proteção do Brasil. A aclamação ritual não equivalia a sufrágio universal.
+8. **Unicamp-SP 2018, p. 102.** No relato, o sapato funciona como sinal público da liberdade conquistada. Trabalho doméstico remunerado e comércio ambulante são dois exemplos de estratégias de sobrevivência no pós-abolição.
+9. **Unesp 2017, p. 102.** Bento apresenta as pessoas escravizadas como bens da família. Designações como Benguela e Moçambique remetem a circuitos africanos de origem ou embarque. O trecho mostra trabalho doméstico, rural, de ganho nas ruas e de aluguel a terceiros.
+10. **Fempar/Mackenzie-PR 2024, p. 102.** A questão compara o fim da escravidão nos Estados Unidos no contexto da Guerra Civil com a emancipação gradual no Brasil. Abolições no Atlântico e a Guerra do Paraguai integraram o contexto brasileiro. A exclusão racial persistiu nos dois países, embora a Reconstrução nos Estados Unidos tenha criado garantias constitucionais e oportunidades de participação política posteriormente restringidas.

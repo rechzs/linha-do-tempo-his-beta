@@ -754,3 +754,13 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 28. **Fuvest-SP 2020, p. 134.** B. A consolidação parlamentar no século XVIII favoreceu a negociação entre grupos dominantes após os conflitos do século XVII.
 29. **Fuvest-SP 2023, p. 134.** C. O Bill of Rights subordinou ações da Coroa, como a manutenção de tropas em tempo de paz, ao consentimento parlamentar.
 30. **Unesp 2021, p. 134.** B. A ampliação da atuação política e comercial dos comerciantes fundamenta a interpretação das revoluções como burguesas.
+
+### Texto complementar, p. 135
+
+Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira, 2001, pp. 21–23. O exemplo de Benjamin Franklin introduz a noção de ganho lícito e disciplinado como dever. O texto distingue a formação social de uma ética econômica da busca de lucro por si só.
+
+### Exercícios complementares, p. 136, questões 1–3
+
+1. **Fuvest-SP.** No campo político-religioso, ruptura da unidade cristã ocidental e reorganização da autoridade eclesiástica, com novas igrejas e ampliação do controle de governantes sobre o culto em certos territórios. No campo socioeconômico, secularização de bens eclesiásticos em determinados territórios e, segundo Weber, afinidade entre práticas ascéticas protestantes e disciplina econômica.
+2. **FGV-SP 2018.** Erasmo critica a comercialização de indulgências. As reformas protestantes levaram a rupturas com Roma, enquanto a Reforma Católica reafirmou doutrinas e reformou a disciplina. A crítica a abusos e o incentivo à instrução religiosa apareceram nos dois campos. A disputa entre Francisco I e Carlos V, inclusive pelo domínio na península Itálica, mostra como a rivalidade dinástica atravessava as divisões religiosas.
+3. **CUSC-SP 2020.** B. O excerto relaciona a valorização religiosa do trabalho e da poupança a práticas econômicas compatíveis com a acumulação. A predestinação atribuía a Deus a salvação.

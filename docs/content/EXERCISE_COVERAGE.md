@@ -290,7 +290,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 3
 
-### Exercícios propostos, pp. 168–172, questões 1–19
+### Exercícios propostos, pp. 168–173, questões 1–26
 
 1. **Unesp 2020.** Hartog lê a Odisseia como elaboração mítica de um passado heroico acabado. Seu contraste é com o diálogo entre temporalidades que caracteriza a investigação histórica. Ver **Formação do mundo grego**.
 2. **UEA-AM 2024.** A reorganização territorial dos cidadãos atenienses por Clístenes enfraqueceu as redes políticas da aristocracia local. A participação era direta e a cidadania tinha limites. Ver **Pólis gregas**.
@@ -311,3 +311,10 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 17. **Enem 2016, p. 171.** A publicação das Doze Tábuas permitiu conhecer as regras e fundamentar reivindicações. As penas por dívida mostram que a fixação escrita convivia com desigualdades. Ver **República Romana**.
 18. **UFPR 2024, p. 171.** A circulação do grego comum pela África e pela Ásia foi um traço da cultura helenística. Ver **Macedônia e Helenismo**.
 19. **Mackenzie-SP, pp. 171–172.** As vitórias sobre Cartago fortaleceram o domínio romano no Mediterrâneo. A expansão abasteceu mercados de pessoas escravizadas com prisioneiros de guerra. Ver **República Romana** e **Guerras Púnicas**.
+20. **UEPG/PSS-PR 2023, p. 172.** Pressões nas fronteiras e dificuldades econômicas integram a explicação da crise ocidental. A formulação sobre o colapso do escravismo é uma interpretação didática. O trabalho escravizado persistiu, e a formação do feudalismo foi gradual e regional.
+21. **Unioeste-PR 2023, p. 172.** Virgílio compôs a Eneida na época de Augusto. A epopeia narra as origens heroicas do povo romano a partir de Eneias. Ver **Império Romano do Ocidente**.
+22. **UFPR 2025, p. 172.** Estradas intensificaram a circulação e a ampliação da cidadania integrou juridicamente habitantes de diferentes províncias. O edito de Caracala abrangia quase todos os habitantes livres. [Universidade de Giessen, texto do edito](https://www.constitutio.de/en/constitutio-antoniniana/the-text-of-the-edict)
+23. **Famerp-SP 2019, pp. 172–173.** A fragilização do governo central e a perda de controle provincial dificultaram a cobrança de impostos e o pagamento das tropas. Ver **Império Romano do Ocidente**.
+24. **Mackenzie-SP 2019, p. 173.** A concentração de poderes sob Augusto e a promessa de estabilidade ajudam a explicar o apoio de setores das elites. A alternativa generaliza esse apoio, que variava entre famílias e grupos.
+25. **UFPR 2020, p. 173.** Acampamentos, postos de fronteira e abastecimento mostram funções militares, administrativas e econômicas do exército. Ver **Império Romano do Ocidente**.
+26. **Unioeste-PR 2018, p. 173.** O item incorreto trata os chamados bárbaros como um único povo. A expressão abrangia grupos diversos, ligados a processos de deslocamento, guerra e negociação em épocas diferentes.

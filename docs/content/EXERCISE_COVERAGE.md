@@ -797,3 +797,11 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 1. **Uerj 2018.** A imprensa difundiu traduções bíblicas, sermões e panfletos. A ação missionária católica, como a dos jesuítas nas possessões ibéricas, contribui para explicar a predominância institucional católica ali. O monumento de Genebra é uma comemoração seletiva.
 2. **UFG-GO.** A. A relação direta com a Bíblia, favorecida por traduções e impressos, é o exemplo de cultura escrita do século XVI cobrado na questão.
 3. **Unicamp-SP.** Concentração de autoridade na Coroa e legitimação divina são características expressas no trecho de Bossuet. O absolutismo marcou monarquias europeias durante a Idade Moderna, com cronologias diferentes. Nas democracias constitucionais, eleições e mecanismos institucionais de controle e responsabilização limitam os governantes.
+
+## L2 · Frente 2 · Capítulo 7 · O século XVIII: a Revolução Industrial e o Iluminismo
+
+### Revisão da exposição, pp. 143–145
+
+- **Páginas 144–145.** Artesanato, manufatura e maquinofatura, fontes de energia, fábrica e produtividade. O relato de Tocqueville põe em relação riqueza industrial e deterioração das condições urbanas.
+- **Páginas 144–145.** Pioneirismo britânico e setor algodoeiro. Mercados, crédito, medidas protecionistas, império colonial, escravidão e incentivo econômico à mecanização. Cercamentos e acumulação primitiva foram revistos sem pressupor migração imediata e uniforme às fábricas.
+- **Página 145.** A sequência de inovações distingue máquinas de fiar e de tecer e registra a base da comparação socioeconômica em Robert C. Allen, *The British Industrial Revolution in Global Perspective*, Cambridge University Press, 2009, p. 17.

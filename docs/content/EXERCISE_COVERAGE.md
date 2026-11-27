@@ -187,9 +187,13 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 
 O **toque dos sinos** articula comunicação comunitária, liturgia e saberes transmitidos pelos sineiros. O texto destaca a presença de matrizes africanas nessa tradição. Ver **Ciclo do ouro no Brasil**. [Registro do Iphan](https://bcr.iphan.gov.br/bens-culturais/oficio-de-sineiro/)
 
-### Exercícios complementares, p. 100
+### Exercícios complementares, pp. 100–102
 
 1. **Unicamp-SP 2021.** As câmaras aplicavam práticas administrativas comuns em diferentes territórios portugueses. Quilombos desafiaram a escravidão por meio da fuga e criaram formas de organização fora do controle direto da Coroa. Ver **Governo-Geral** e **Expansão territorial, bandeiras e quilombos**.
 2. **UECE 2021.** A quarteação remunerava o vaqueiro com parte das crias, na proporção indicada no exercício. Ver **Expansão territorial, bandeiras e quilombos**.
 3. **UECE 2018.** Financiamentos aos engenhos e tolerância religiosa relativa caracterizam a administração de Nassau durante a ocupação neerlandesa. Ver **Invasões neerlandesas no Brasil**.
 4. **Unesp 2021.** A extração aurífera levou à criação de órgãos específicos de administração, como as intendências. Ver **Ciclo do ouro no Brasil**.
+5. **UFPR 2019, pp. 100–101.** Apresamento e prospecção foram atividades bandeirantes. O mito posterior destacou o pioneirismo e a expansão territorial para afirmar uma identidade regional e a centralidade paulista na história nacional. A crítica recupera a coerção contra indígenas e quilombolas. Ver **Expansão territorial, bandeiras e quilombos**.
+6. **Famerp-SP 2021, p. 101.** Os protestos citados discutem homenagens públicas a figuras ligadas à escravidão. No Brasil, a crítica ao monumento bandeirante recupera o apresamento indígena e a repressão aos quilombos. Ver **Expansão territorial, bandeiras e quilombos**.
+7. **Unicamp-SP 2023, p. 101.** A crônica descreve uma rede de povoações fortificadas e articuladas politicamente, com Macaco em posição destacada. Ver **Expansão territorial, bandeiras e quilombos**.
+8. **UECE 2021, pp. 101–102.** Derrama e capitação eram mecanismos fiscais ligados à mineração. A primeira cobrava o valor necessário para completar a quota, e a segunda incidia sobretudo por pessoa escravizada registrada. Ver **Ciclo do ouro no Brasil**.

@@ -882,7 +882,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 
 ## L2 · Frente 2 · Capítulo 8 · Revoluções Atlânticas
 
-### Revisão da exposição, pp. 167–185
+### Revisão da exposição, pp. 167–187
 
 - **Página 167.** Mudança no sentido político de revolução. Hobsbawm enfatiza a transformação da ordem social e econômica. Palmer destaca a ruptura com privilégios de nascimento.
 - **Páginas 168–169.** Companhia de Londres, Jamestown, servidão por contrato, Maryland e comunidades puritanas da Nova Inglaterra. Expansão colonial e resistência indígena.
@@ -903,3 +903,5 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 - **Página 183.** Partidos da primeira república estadunidense, admissão de Vermont, Kentucky e Ohio depois de 1776 e compra da Louisiana em 1803. A expressão ‘América para os americanos’ é uma síntese posterior da mensagem de Monroe de 1823.
 - **Página 184.** Flórida, remoção indígena, Texas, Guerra Mexicano-Americana e Destino Manifesto. O acordo sobre a faixa de Gadsden foi concluído em 1854. A data de 1867 refere-se à compra do Alasca. [Office of the Historian, Compra de Gadsden](https://history.state.gov/milestones/1830-1860/gadsden-purchase).
 - **Página 185.** Ferrovias, corridas do ouro, resistências indígenas e disputas nas Black Hills. O Homestead Act previa 160 acres, cerca de 65 hectares. Little Bighorn e Wounded Knee são episódios distintos. [National Archives, Homestead Act](https://www.archives.gov/milestone-documents/homestead-act).
+- **Página 186.** Economias regionais, expansão da escravidão, abolicionismo, secessão e Reconstrução. Distinguem-se o anúncio preliminar de 1862, a Proclamação em vigor em 1863 e a abolição constitucional em 1865.
+- **Página 187.** Black Codes, Jim Crow e violência supremacista. Corolário Roosevelt de 1904 e Big Stick. Em Cuba, expansão do açúcar, Guerra dos Dez Anos, Pacto de Zanjón, Guerra Chiquita, José Martí e reconcentração de civis sob Weyler.

@@ -2679,5 +2679,29 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "9-1929-grande-depressao-referencia-4-63": [
+    {
+      "path": "/media/49f058f05a86a854ea55c82ed8ea0e9d76c1a4a464be4e866756f9f7abac0b14.jpg",
+      "width": 960,
+      "height": 753,
+      "alt": "Franklin Roosevelt assina um documento à mesa, cercado por autoridades.",
+      "caption": "Franklin D. Roosevelt assina a Lei de Seguridade Social em 14 de agosto de 1935. A medida instituiu mecanismos federais de proteção social durante o New Deal.",
+      "credit": "Social Security Administration (fonte da reprodução)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Signing_Of_The_Social_Security_Act.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Signing Of The Social Security Act",
+      "portugueseTitle": "Assinatura da Lei de Seguridade Social",
+      "productionDate": "14 de agosto de 1935",
+      "depictedDate": "14 de agosto de 1935",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "A assinatura registra uma medida específica do New Deal.",
+      "commonsPageId": 6626611,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

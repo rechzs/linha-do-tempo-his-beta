@@ -112,3 +112,7 @@ Duas fotografias foram conferidas visualmente. A foto modernista é apresentada 
 ## Capítulo 30
 
 O cartão da Grande Depressão recebeu a fotografia da multidão diante da Bolsa de Nova York. A custódia do exemplar e a autoria individual seguem em pesquisa, assim como as imagens dos sete cartões restantes.
+
+## Capítulo 31
+
+O cartão do New Deal recebeu a fotografia da assinatura da Lei de Seguridade Social em 1935. A custódia do exemplar e as imagens dos demais cartões seguem em pesquisa.

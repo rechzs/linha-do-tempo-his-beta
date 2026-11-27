@@ -759,7 +759,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 
 Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira, 2001, pp. 21–23. O exemplo de Benjamin Franklin introduz a noção de ganho lícito e disciplinado como dever. O texto distingue a formação social de uma ética econômica da busca de lucro por si só.
 
-### Exercícios complementares, pp. 136–138, questões 1–15
+### Exercícios complementares, pp. 136–139, questões 1–23
 
 1. **Fuvest-SP.** No campo político-religioso, ruptura da unidade cristã ocidental e reorganização da autoridade eclesiástica, com novas igrejas e ampliação do controle de governantes sobre o culto em certos territórios. No campo socioeconômico, secularização de bens eclesiásticos em determinados territórios e, segundo Weber, afinidade entre práticas ascéticas protestantes e disciplina econômica.
 2. **FGV-SP 2018.** Erasmo critica a comercialização de indulgências. As reformas protestantes levaram a rupturas com Roma, enquanto a Reforma Católica reafirmou doutrinas e reformou a disciplina. A crítica a abusos e o incentivo à instrução religiosa apareceram nos dois campos. A disputa entre Francisco I e Carlos V, inclusive pelo domínio na península Itálica, mostra como a rivalidade dinástica atravessava as divisões religiosas.
@@ -776,3 +776,11 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 13. **Uerj, p. 138.** Exército permanente e ampliação da administração fiscal fortaleceram a Coroa. Privilégios senhoriais e autonomias locais limitaram a centralização.
 14. **Uerj, p. 138.** A mobilidade horizontal predominava, com deslocamentos ou mudanças de atividade que preservavam a posição estamental. A passagem entre estamentos era mais restrita.
 15. **Uefs-BA, p. 138.** A. A sociedade estamental conferia direitos, deveres e privilégios distintos conforme o grupo jurídico e social.
+16. **UFG-GO, pp. 138–139.** Agostinho vincula a qualidade do governo à virtude cristã. Maquiavel examina a diferença entre a imagem religiosa ou moral do príncipe e as ações que podem ser necessárias para conservar seu poder.
+17. **Unesp 2021, p. 139.** A. A exploração colonial e a proteção comercial contribuíram para a concentração de capitais sob políticas mercantilistas.
+18. **FGV-SP 2017, p. 139.** E. As regras de navegação favoreceram o transporte inglês e, com a legislação subsequente, ampliaram o controle metropolitano sobre o comércio colonial.
+19. **UFRJ, p. 139.** Na interpretação apresentada, a ausência de comando político-militar unificado favoreceu o prolongamento das campanhas e a exploração de populações locais por tropas. Os saques e as requisições agravaram fome e deslocamentos.
+20. **UFG-GO, p. 139.** Em Maquiavel, a capacidade de preservar o Estado e adaptar a conduta às circunstâncias orienta a avaliação do príncipe. A virtude moral pessoal deixa de ser critério suficiente.
+21. **Uefs-BA, p. 139.** E. A intervenção econômica mercantilista servia ao fortalecimento do Estado por meio da arrecadação e do controle comercial.
+22. **Unicamp-SP 2025, p. 139.** O massacre atingiu huguenotes identificados por sua confissão. O casamento dinástico pretendia pacificar facções, e a disputa pelo poder na corte explica a dimensão política do ataque. Reformadores defenderam acesso direto à Bíblia em línguas vernáculas e muitas igrejas protestantes conservaram batismo e ceia, diante dos sete sacramentos católicos.
+23. **UEG-GO, p. 139.** Monarquia absolutista. O excerto legitima a obediência ao soberano pela origem divina de sua autoridade.

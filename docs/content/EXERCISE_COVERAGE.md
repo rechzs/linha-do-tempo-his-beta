@@ -722,7 +722,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 
 ## L2, Frente 2, capítulo 6
 
-### Exercícios propostos, pp. 126–131, questões 1–21
+### Exercícios propostos, pp. 126–133, questões 1–26
 
 1. **Unesp 2022, p. 126.** A justificação pela fé é central no luteranismo. A expansão missionária e educativa, com a atuação dos jesuítas, integra a Reforma Católica.
 2. **Fuvest-SP 2025, pp. 126–127.** Weber investiga afinidades entre trabalho disciplinado, austeridade religiosa e condutas adequadas ao capitalismo. A relação estudada é específica e admite influências recíprocas entre religião e economia.
@@ -745,3 +745,8 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 19. **Enem PPL 2017, p. 131.** A. A difusão gradual do garfo individual exemplifica a construção histórica de hábitos sociais.
 20. **Unisc-RS 2016, p. 131.** D. O excerto relaciona a arrecadação e a intervenção comercial à capacidade financeira e militar das monarquias.
 21. **Unesp, p. 131.** E. Novais vincula a organização da ocupação, do povoamento e da produção colonial à geração de lucros para a metrópole.
+22. **IFRR 2017, p. 132.** A (I, II e III). Concentração régia, equilíbrio precário entre nobreza e burguesia e legitimação pelo direito divino caracterizam o quadro proposto.
+23. **Unicentro-PR 2017, p. 132.** B. A redução de barreiras internas e a uniformização monetária podiam favorecer comerciantes, com ritmos distintos conforme a monarquia.
+24. **UFJF-MG 2017, p. 132.** A. Coroas ampliaram sua capacidade militar com exércitos permanentes e centralizados. A pintura de Mignard constrói a imagem régia de comando.
+25. **UEL-PR 2020, p. 133.** B. O retrato de Rigaud mobiliza símbolos visuais para construir a imagem pública de Luís XIV e da autoridade monárquica.
+26. **Enem 2021, p. 133.** A. Hill evidencia a pluralidade de demandas sociais, com agentes e motivações diferentes no mesmo processo revolucionário.

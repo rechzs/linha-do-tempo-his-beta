@@ -27,7 +27,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 19. **Unicamp-SP 2022, p. 19.** A esfericidade já era conhecida na Antiguidade, e a crença numa Terra plana atribuída aos contemporâneos de Colombo foi popularizada posteriormente. Ver **Grandes navegações**.
 20. **UPF-RS 2016, p. 20.** A questão distingue as expectativas da Coroa, dos comerciantes, da nobreza e da Igreja. Ver **Grandes navegações**.
 
-### Exercícios complementares, pp. 22–25
+### Exercícios complementares, pp. 22–27
 
 1. **Unicamp-SP, p. 22.** A Reconquista foi a expansão territorial dos reinos cristãos ibéricos. O texto contrasta a resistência local de Covadonga com a releitura dos clérigos asturianos, que associaram o episódio à missão da monarquia. Ver **Presença islâmica e Reconquista ibérica**.
 2. **UECE 2021, p. 22.** A expansão dos califados reuniu populações diversas e favoreceu a adoção, transformação e circulação de saberes. Ver **Origem e expansão do islã**.
@@ -37,3 +37,13 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 6. **Fatec-SP 2018, p. 24.** A presença de comunidades arabófonas desde a conquista iniciada em 711 ajuda a explicar os empréstimos do árabe no português. Ver **Presença islâmica e Reconquista ibérica**.
 7. **UESPI 2018, p. 24.** Metalismo e balança comercial favorável articulam acumulação de metais e estímulo às exportações com restrições às importações. Ver **Monarquias absolutas e compostas**.
 8. **Unicamp-SP 2018, pp. 24–25.** Aromáticos como pimenta e cravo eram temperos e bens de prestígio. O comércio ligava centros produtores asiáticos a circuitos do Índico e do Mediterrâneo, com distribuição europeia por comerciantes italianos. O texto atribui a demanda ao gosto e à cultura, e descreve técnicas próprias de conservação. Ver **Grandes navegações**.
+9. **Fuvest-SP 2021, p. 25.** A viagem de Colombo permite relacionar visão cristã da criação, evangelização e disputa por rotas e riquezas. O quinto centenário de 1992 e a proclamação americana do Dia dos Povos Indígenas em 2021 exemplificam enquadramentos distintos da memória. Ver **Conquista da América e encontro de mundos**.
+10. **Fuvest-SP, p. 25.** O comércio do ouro da Mina exemplifica a associação entre lucro mercantil e expansão da fé no discurso português. Ver **Grandes navegações**.
+11. **UFSC, p. 25.** Organização régia e experiência náutica ajudam a explicar o pioneirismo. Metalismo, protecionismo, balança favorável e colonialismo fornecem exemplos de práticas mercantilistas. Ver **Grandes navegações** e **Monarquias absolutas e compostas**.
+12. **FGV-SP, pp. 25–26.** O texto propõe entender a intervenção mercantilista como instrumento de fortalecimento do Estado. Ver **Monarquias absolutas e compostas**.
+13. **Unesp 2016, p. 26.** A centralização permitiu mobilizar recursos, enquanto cartografia e astronomia facilitaram a navegação. Ver **Grandes navegações**.
+14. **Unesp 2018, p. 26.** O excerto aponta sociedades densamente povoadas e recursos que, com a conquista, puderam ser apropriados mediante exploração de trabalho e metais. Ver **Conquista da América e encontro de mundos**.
+15. **UFPR 2024, p. 26.** A expansão urbana e mercantil fortaleceu centros como Veneza e Gênova. Ver **Apogeu e expansão do mundo feudal**.
+16. **FGV-SP 2019, pp. 26–27.** A expansão ibérica mobilizou interesses comerciais, conquista territorial e expansão cristã, com continuidades em relação à Reconquista. Ver **Grandes navegações**.
+17. **FGV-RJ 2020, p. 27.** O diário de Colombo articula a ordem régia de buscar a rota ocidental e o propósito de conversão. Ver **Conquista da América e encontro de mundos**.
+18. **Univesp 2017, p. 27.** A ênfase em razão e educação expressa a valorização humanista das capacidades humanas. A formulação da alternativa sobre antropocentrismo simplifica o humanismo cristão de Erasmo. Ver **Renascimento e Humanismo**.

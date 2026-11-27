@@ -160,7 +160,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 
 ## L1, Frente 1, capítulo 3
 
-### Exercícios propostos, pp. 94–95
+### Exercícios propostos, pp. 94–97
 
 1. **Enem PPL 2021, p. 94.** O caso de Cachoeira mostra como critérios de ascendência restringiam a participação em instituições municipais. Ver **Governo-Geral**.
 2. **UECE 2020, p. 94.** A Insurreição Pernambucana retomou para Portugal as áreas ocupadas pelos neerlandeses no século XVII. Ver **Invasões neerlandesas no Brasil**.
@@ -169,3 +169,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 5. **UFRGS 2024, p. 95.** A produção açucareira utilizou trabalho escravizado e houve movimentos de resistência em Minas e na Bahia. A fiscalização do ouro não eliminou o contrabando. A transferência da Corte portuguesa deve ser situada na crise do Antigo Regime e do sistema colonial. Ver **Montagem da colonização portuguesa**, **Ciclo do ouro no Brasil** e o cartão sobre a vinda da Corte.
 6. **UECE 2022, p. 95.** Na ordem dos parágrafos, as atividades são drogas do sertão (Amazônia), cana (zonas litorâneas), mineração (região central) e pecuária (sertões nordestinos e pampa). Ver **Expansão territorial, bandeiras e quilombos**.
 7. **PUC-Campinas 2018, p. 95.** A distinção didática associa entradas a iniciativas oficiais e bandeiras a particulares. Prospecção, apresamento e ocupação territorial foram objetivos que variaram entre expedições. Ver **Expansão territorial, bandeiras e quilombos**.
+8. **IFSC 2016, p. 96.** A sequência é bandeiras de iniciativa particular, sertanismo de contrato, bandeiras de prospecção e entradas patrocinadas por autoridades. Ver **Expansão territorial, bandeiras e quilombos**.
+9. **Fuvest-SP 2023, p. 96.** Teixeira Coelho reconhece que as pessoas chamadas de vadias eram úteis às Minas. A passagem indica participação em atividades complementares e ajuda a explicar a tolerância mencionada na questão. Ver **Ciclo do ouro no Brasil**.
+10. **Famerp-SP 2020, p. 96.** Carpinteiros, padres e faiscadores exemplificam a diversidade de ocupações entre os extremos da hierarquia mineradora. Ver **Ciclo do ouro no Brasil**.
+11. **UFJF-MG 2018, pp. 96–97.** A pecuária contribuiu para a ocupação do sertão, acompanhando rios como o São Francisco. Ver **Expansão territorial, bandeiras e quilombos**.

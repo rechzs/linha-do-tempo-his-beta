@@ -50,9 +50,14 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 ## L1, Frente 1, capítulo 2
 
-### Exercícios propostos, pp. 53–54
+### Exercícios propostos, pp. 53–56
 
 1. **UECE 2020, p. 53.** Tordesilhas dividiu pretensões de exploração entre as coroas ibéricas, incluindo terras ainda por encontrar. O exclusivo comercial metropolitano é outro mecanismo. Ver **Tratado de Tordesilhas**.
 2. **Fuvest-SP 2020, pp. 53–54.** O portulano registra a rota com base em informações náuticas. A questão pede relacionar evidência cartográfica, relatos de viagem e representação plana da esfera terrestre. Ver **Grandes navegações**. [Atlas de Agnese, Library of Congress](https://www.loc.gov/item/2021668747/)
 3. **UEM/PAS-PR 2025, p. 54.** A comparação exige situar Ceuta no norte da África, a passagem de Dias em 1488 e as possibilidades e limitações da cartografia quinhentista. O enunciado simplifica a posição do Cabo da Boa Esperança, que não é o ponto mais meridional da África. Ver **Grandes navegações**.
 4. **Unesp 2019, p. 54.** O cronista apresenta a troca de Santa Cruz por Brasil em chave cristã e a relaciona à exploração do pau-brasil. Ver **Período pré-colonial no Brasil**.
+5. **URCA-CE 2021, pp. 54–55.** A travessia era coercitiva. A alternativa que descreve a escravização como migração voluntária contradiz o funcionamento do tráfico. A descrição da alternativa E também simplifica a diversidade do trabalho rural. Ver **Fim do tráfico atlântico**.
+6. **Unicamp-SP 2022, p. 55.** A ação de Nzinga combinou alianças, diplomacia e aproveitamento da rivalidade entre Portugal e os neerlandeses, com intervenção nas redes do tráfico. Ver **Fim do tráfico atlântico**. [Perfil de Nzinga, Metropolitan Museum](https://www.metmuseum.org/essays/ana-nzinga-queen-of-ndongo)
+7. **Unicamp-SP 2020, p. 55.** Tamoios e Tupiniquins tinham interesses próprios. Suas alianças com europeus precisam ser entendidas também a partir das disputas indígenas. Ver **Período pré-colonial no Brasil**.
+8. **FGV-RJ 2020, p. 55.** A tomada de centros políticos permitiu aos conquistadores aproveitar estruturas hierárquicas e tributárias já existentes. Ver **Conquista da América e encontro de mundos**.
+9. **FICSAE-SP 2019, pp. 55–56.** Agricultura de coivara e navegação ajudaram a expansão de populações falantes de línguas tupi-guarani. Ver **Período pré-colonial no Brasil**.

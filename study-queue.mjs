@@ -1,6 +1,20 @@
 import { createHash } from 'node:crypto';
 
-export const lessonLimit = 12;
+export const defaultLessonLimit = 12;
+export const defaultLessonSeconds = 8 * 60;
+const estimatedSeconds = { easy: 25, medium: 40, hard: 55 };
+
+export function lessonConstraints(maxQuestions, estimatedDuration) {
+  const limit = maxQuestions === undefined ? defaultLessonLimit : Number(maxQuestions);
+  const seconds = estimatedDuration === undefined ? defaultLessonSeconds : Number(estimatedDuration);
+  if (!Number.isSafeInteger(limit) || limit < 1 || limit > 24) {
+    throw new RangeError('STUDY_LESSON_LIMIT must be an integer from 1 to 24.');
+  }
+  if (!Number.isSafeInteger(seconds) || seconds < 55 || seconds > 3600) {
+    throw new RangeError('STUDY_LESSON_SECONDS must be an integer from 55 to 3600.');
+  }
+  return { limit, seconds };
+}
 const minimumProbeAge = 3 * 86_400_000;
 
 export function eligibleProbes(objectives, progress, now) {
@@ -10,7 +24,9 @@ export function eligibleProbes(objectives, progress, now) {
     now - item.last_review_at >= minimumProbeAge && item.due_at > now && !item.slow_retake);
 }
 
-export function planLesson(objectives, progress, seed, now, limit = lessonLimit, allowProbe = true) {
+export function planLesson(objectives, progress, seed, now, {
+  limit = defaultLessonLimit, seconds = defaultLessonSeconds, allowProbe = true,
+} = {}) {
   const active = new Set(progress.chapters.filter(chapter => chapter.cycle === progress.activeCycle).map(chapter => chapter.id));
   const earlier = new Set(progress.chapters.filter(chapter => chapter.mastered && !active.has(chapter.id)).map(chapter => chapter.id));
   const current = objectives.filter(item => progress.canStartLesson && active.has(item.chapter_id) && !item.covered);
@@ -22,19 +38,30 @@ export function planLesson(objectives, progress, seed, now, limit = lessonLimit,
   probes.sort((a, b) => draw(a.id).localeCompare(draw(b.id)));
   const selected = new Set();
   const items = [];
-  const take = (item, reason) => {
-    if (!item || items.length >= limit || selected.has(item.id)) return;
+  let spent = 0;
+  const cost = item => estimatedSeconds[item?.difficulty] ?? estimatedSeconds.medium;
+  const take = (item, reason, ceiling = seconds) => {
+    if (!item || items.length >= limit || selected.has(item.id) || spent + cost(item) > ceiling) return;
     selected.add(item.id);
+    spent += cost(item);
     items.push({ id: item.id, reason });
   };
+  const dueReason = item => item.slow_retake ? 'slow' : 'due';
+  const currentReason = item => item.last_review_at ? 'continuation' : 'new';
   const reserve = Math.min(current.length, Math.ceil(limit / 2));
   const dueBudget = Math.min(due.length, limit - reserve);
+  // Hold a time slot for the next current objective while interleaving due reviews.
   for (let index = 0; index < Math.max(reserve, dueBudget); index++) {
-    if (index < dueBudget) take(due[index], due[index].slow_retake ? 'slow' : 'due');
-    if (index < reserve) take(current[index], current[index].last_review_at ? 'continuation' : 'new');
+    if (index < dueBudget) {
+      const nextCurrent = current[index];
+      const reserved = nextCurrent && !selected.has(nextCurrent.id) && due[index].id !== nextCurrent.id
+        ? cost(nextCurrent) : 0;
+      take(due[index], dueReason(due[index]), seconds - reserved);
+    }
+    if (index < reserve) take(current[index], currentReason(current[index]));
   }
   take(probes[0], 'probe');
-  for (const item of due) take(item, item.slow_retake ? 'slow' : 'due');
-  for (const item of current) take(item, item.last_review_at ? 'continuation' : 'new');
+  for (const item of due) take(item, dueReason(item));
+  for (const item of current) take(item, currentReason(item));
   return items;
 }

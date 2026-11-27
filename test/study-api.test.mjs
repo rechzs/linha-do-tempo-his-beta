@@ -5,6 +5,7 @@ import { setTimeout } from 'node:timers/promises';
 import { test } from 'node:test';
 import pg from 'pg';
 import { studyChapterByEvent, timelineEvents } from '../public/catalog-events.js';
+import { lessonConstraints } from '../study-queue.mjs';
 import { studyBank } from '../dist/study-bank.js';
 
 const connection = process.env.STUDY_TEST_DATABASE_URL;
@@ -122,6 +123,11 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     assert.ok(released.body.some(entry => entry.lines.some(line => line.includes('Iluminismo'))));
     const exported = await success('export');
     assert.equal(exported.attempt.length, 16);
+    const { limit } = lessonConstraints(process.env.STUDY_LESSON_LIMIT, process.env.STUDY_LESSON_SECONDS);
+    for (const session of exported.session) {
+      const items = exported.session_item.filter(entry => entry.session_id === session.id);
+      assert.ok(items.filter(item => item.reason !== 'retry').length <= limit);
+    }
     assert.equal(exported.attempt.filter(row => row.grade === null).length, 1);
     assert.equal(exported.attempt.some(row => row.active_millis === 1), true);
     const missedMemory = exported.memory.find(row => row.card.reps === 1 &&

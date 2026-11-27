@@ -4,7 +4,7 @@ import { accountFields, authError, createStudyIdentity, validPassword } from './
 import { gradeAttempt, publicQuestion } from './dist/study-attempt.js';
 import { studyProgress } from './dist/study-progress.js';
 import { createStudyScheduler } from './dist/study-scheduler.js';
-import { eligibleProbes, lessonLimit, planLesson } from './study-queue.mjs';
+import { eligibleProbes, lessonConstraints, planLesson } from './study-queue.mjs';
 
 const uuidPattern = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
 const day = 86_400_000;
@@ -68,7 +68,7 @@ function readableChapter(progress, id) {
 
 async function objectivesFor(db, learnerId) {
   const { rows } = await db.query(`
-    SELECT o.id, o.chapter_id, m.due_at, m.last_review_at, m.slow_retake,
+    SELECT o.id, o.chapter_id, o.difficulty, m.due_at, m.last_review_at, m.slow_retake,
       EXISTS (
         SELECT 1 FROM study.session_item i JOIN study.attempt a ON a.item_id = i.id
         JOIN study.session s ON s.id = i.session_id
@@ -125,13 +125,14 @@ async function nextItem(db, learnerId) {
   };
 }
 
-async function startLesson(db, learnerId, progress) {
+async function startLesson(db, learnerId, progress, constraints) {
   const resumed = await nextItem(db, learnerId);
   if (resumed) return resumed;
   const seed = randomUUID();
   const now = new Date();
-  const items = planLesson(await objectivesFor(db, learnerId), progress, seed, now, lessonLimit,
-    await probeAllowed(db, learnerId, now));
+  const items = planLesson(await objectivesFor(db, learnerId), progress, seed, now, {
+    ...constraints, allowProbe: await probeAllowed(db, learnerId, now),
+  });
   if (!items.length) throw new StudyError(409, 'Leia o ciclo atual ou aguarde as próximas revisões.');
   const id = randomUUID();
   const cycle = progress.canStartLesson ? progress.activeCycle : null;
@@ -198,10 +199,12 @@ async function submitAnswer(db, learnerId, data, scheduler) {
   let retryQueued = false;
   if (!score.correct && item.reason !== 'retry') {
     const { rows: [counts] } = await db.query(`
-      SELECT count(*)::int AS total, count(*) FILTER (WHERE objective_id = $2 AND reason = 'retry')::int AS retries
+      SELECT count(*) FILTER (WHERE reason <> 'retry')::int AS initial_items,
+        count(*) FILTER (WHERE reason = 'retry')::int AS retry_items,
+        bool_or(objective_id = $2 AND reason = 'retry') AS already_retried
       FROM study.session_item WHERE session_id = $1
     `, [item.session_id, item.objective_id]);
-    if (counts.total < lessonLimit * 2 && counts.retries === 0) {
+    if (counts.retry_items < counts.initial_items && !counts.already_retried) {
       await appendItem(db, item.session_id, learnerId, item.objective_id, 'retry', item.question_id);
       retryQueued = true;
     }
@@ -331,7 +334,8 @@ async function learnerForSubject(db, subject, guestToken) {
   return id;
 }
 
-export async function createStudyApi({ connectionString, readChapter, desiredRetention, identity, chapterForEvent }) {
+export async function createStudyApi({ connectionString, readChapter, desiredRetention, identity, chapterForEvent, maxQuestions, estimatedDuration }) {
+  const constraints = lessonConstraints(maxQuestions, estimatedDuration);
   const scheduler = await createStudyScheduler(desiredRetention);
   const pool = new pg.Pool({ connectionString, max: 5, connectionTimeoutMillis: 5_000, statement_timeout: 7_000 });
   const identify = identity && createStudyIdentity({ ...identity, database: pool });
@@ -453,7 +457,7 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
           result = await nextItem(db, id);
           break;
         case 'POST /api/study/lesson':
-          result = await startLesson(db, id, await progressFor(db, id));
+          result = await startLesson(db, id, await progressFor(db, id), constraints);
           break;
         case 'POST /api/study/answer':
           result = await submitAnswer(db, id, data, scheduler);

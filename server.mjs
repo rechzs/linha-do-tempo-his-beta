@@ -164,6 +164,8 @@ for (const name of media) {
 const studyApi = studyEnabled
   ? await createStudyApi({
       connectionString: process.env.STUDY_DATABASE_URL,
+      maxQuestions: process.env.STUDY_LESSON_LIMIT,
+      estimatedDuration: process.env.STUDY_LESSON_SECONDS,
       desiredRetention: process.env.STUDY_RETENTION === undefined ? undefined : Number(process.env.STUDY_RETENTION),
       identity: process.env.STUDY_AUTH_ORIGIN ? {
         origin: process.env.STUDY_AUTH_ORIGIN,

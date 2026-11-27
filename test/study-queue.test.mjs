@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { planLesson } from '../study-queue.mjs';
+import { lessonConstraints, planLesson } from '../study-queue.mjs';
 
 const now = new Date('2026-02-06T12:00:00Z');
 const earlier = new Date('2026-02-01T12:00:00Z');
@@ -23,11 +23,11 @@ test('mixes current and overdue goals with a seeded independent probe', () => {
     { id: 'slow', chapter_id: 'previous', last_review_at: earlier, due_at: earlier, slow_retake: true },
     { id: 'probe', chapter_id: 'previous', last_review_at: earlier, due_at: later },
   ];
-  assert.deepEqual(planLesson(objectives, progress, 'fixed', now, 5), [
+  assert.deepEqual(planLesson(objectives, progress, 'fixed', now, { limit: 5 }), [
     { id: 'slow', reason: 'slow' }, { id: 'new', reason: 'new' },
     { id: 'continue', reason: 'continuation' }, { id: 'probe', reason: 'probe' },
   ]);
-  assert.deepEqual(planLesson(objectives, { ...progress, canStartLesson: false }, 'fixed', now, 5), [
+  assert.deepEqual(planLesson(objectives, { ...progress, canStartLesson: false }, 'fixed', now, { limit: 5 }), [
     { id: 'slow', reason: 'slow' }, { id: 'probe', reason: 'probe' },
   ]);
 });
@@ -48,5 +48,28 @@ test('can offer a single delayed probe with no new or overdue cards', () => {
   ];
   const noLesson = { ...progress, canStartLesson: false };
   assert.deepEqual(planLesson(objectives, noLesson, 'fixed', now), [{ id: 'eligible', reason: 'probe' }]);
-  assert.deepEqual(planLesson(objectives, noLesson, 'fixed', now, 12, false), []);
+  assert.deepEqual(planLesson(objectives, noLesson, 'fixed', now, { allowProbe: false }), []);
+});
+
+
+test('dense objectives split into smaller lessons under the same time budget', () => {
+  const objectives = Array.from({ length: 8 }, (_, index) => ({
+    id: 'new-' + index, chapter_id: 'present', difficulty: 'hard',
+  }));
+  const settings = lessonConstraints('8', '110');
+  assert.equal(planLesson(objectives, progress, 'fixed', now, settings).length, 2);
+  const easier = objectives.map(item => ({ ...item, difficulty: 'easy' }));
+  assert.equal(planLesson(easier, progress, 'fixed', now, settings).length, 4);
+  assert.throws(() => lessonConstraints('0', '110'), /STUDY_LESSON_LIMIT/);
+  assert.throws(() => lessonConstraints('8', '54'), /STUDY_LESSON_SECONDS/);
+});
+
+test('preserves room for current material amid overdue reviews', () => {
+  const objectives = [
+    { id: 'due', chapter_id: 'previous', difficulty: 'hard', due_at: earlier },
+    { id: 'new', chapter_id: 'present', difficulty: 'hard' },
+  ];
+  assert.deepEqual(planLesson(objectives, progress, 'fixed', now, { limit: 4, seconds: 100 }), [
+    { id: 'new', reason: 'new' },
+  ]);
 });

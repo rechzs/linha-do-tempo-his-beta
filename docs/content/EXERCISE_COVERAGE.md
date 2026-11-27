@@ -4,7 +4,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 ## L1, Frente 1, capítulo 1
 
-### Exercícios propostos, pp. 15–16
+### Exercícios propostos, pp. 15–20
 
 1. **Unichristus-CE 2023, p. 15.** A produção agrária voltada à subsistência indica tendência à autossuficiência. O cartão **Apogeu e expansão do mundo feudal** agora define o conceito e situa sua convivência com as trocas comerciais.
 2. **Fatec-SP 2017, p. 15.** O comércio e a vida intelectual de Córdoba e Toledo ajudam a reconhecer o desenvolvimento urbano de Al-Andalus. O cartão **Presença islâmica e Reconquista ibérica** agora identifica esses centros e o papel das trocas.
@@ -21,3 +21,8 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 13. **UFRGS 2024, p. 18.** A disputa das investiduras evidencia o conflito político entre Império e Papado. Ver **Concordata de Worms**.
 14. **ACAFE-SC 2020, p. 18.** As tarifas protetoras restringiam a concorrência de importações. Metalismo, frota mercante e exclusivo colonial integram o vocabulário do tema. Ver **Monarquias absolutas e compostas**.
 15. **UECE 2025, p. 18.** A expansão marítima transferiu espécies, alimentos e populações através do Atlântico. Ver **Conquista da América e encontro de mundos**.
+16. **Unicamp-SP 2023, pp. 18–19.** Na Europa, cartas incorporavam informações de expedições e orientavam novas viagens e conquistas. No subcontinente indiano, mapas empregavam medições de escala local e registravam terras cultivadas e sua propriedade. Ver **Grandes navegações**.
+17. **UECE 2021, p. 19.** A lógica de soma zero expressa a ideia de uma riqueza comercial disputada pelos Estados. Ver **Monarquias absolutas e compostas**.
+18. **UFU-MG 2022, p. 19.** O patrocínio das monarquias organizou empresas marítimas mercantis. As rotas e a exploração colonial contribuíram para a acumulação de capitais na Europa ocidental. Ver **Grandes navegações**.
+19. **Unicamp-SP 2022, p. 19.** A esfericidade já era conhecida na Antiguidade, e a crença numa Terra plana atribuída aos contemporâneos de Colombo foi popularizada posteriormente. Ver **Grandes navegações**.
+20. **UPF-RS 2016, p. 20.** A questão distingue as expectativas da Coroa, dos comerciantes, da nobreza e da Igreja. Ver **Grandes navegações**.

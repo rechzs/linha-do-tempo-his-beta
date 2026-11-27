@@ -549,3 +549,13 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 1. **UFJF-MG 2017.** O cartaz de Rosas expressa lealdade política pessoal e federalismo. Caudilhos mobilizavam redes regionais, proprietários de terra e forças armadas, com bases sociais variáveis.
 2. **FGV-SP.** A alternativa ressalta a continuidade do poder econômico das elites criollas, das desigualdades e da abertura ao comércio britânico. A abolição seguiu ritmos diferentes.
 3. **Enem PPL.** Reformas urbanas e diversificação econômica no Rio de Janeiro conviveram com a exploração de pessoas escravizadas.
+
+## L2, Frente 1, capítulo 5
+
+### Exercícios propostos, pp. 48–50, questões 1–5
+
+1. **Unesp 2022, pp. 48–49.** José Bonifácio critica a dependência das elites em relação ao trabalho escravizado e associa essa dependência à indolência e à corrupção. A manifestação registra a posição do autor, enquanto a escravidão continuou após a independência.
+2. **UECE 2022, p. 49.** A formação de um Estado independente e a legislação nacional coexistiram com a manutenção da escravidão. O sistema eleitoral do Império era censitário e indireto.
+3. **UERJ 2025, p. 49.** A dissolução da Câmara e a nomeação de ministros exemplificam a concentração de decisões governamentais no imperador por meio do Poder Moderador. [Constituição de 1824, arts. 98–101](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao24.htm)
+4. **UEM-PR 2023, p. 49.** O Império era uma monarquia constitucional com poderes Legislativo, Executivo, Judicial e Moderador. O último intervinha nos demais. O imperador podia dissolver a Câmara nas condições previstas e nomeava os membros do Conselho de Estado. Corretos 01, 04 e 08 na formulação do exercício.
+5. **UECE 2022, pp. 49–50.** A dissolução da Constituinte em 1823 e a outorga da Carta de 1824 acentuaram a oposição à centralização imperial. A Confederação do Equador articulou uma reação republicana em províncias do Nordeste.

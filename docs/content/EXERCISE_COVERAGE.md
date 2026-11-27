@@ -624,7 +624,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 7
 
-### Exercícios propostos, pp. 89–97, questões 1–34
+### Exercícios propostos, pp. 89–99
 
 1. **UEFS-BA 2018.** A expressão “ficção parlamentar” destaca que a formação e a queda dos gabinetes dependiam do imperador e do Poder Moderador, enquanto a maioria parlamentar tinha um papel diferente daquele observado no modelo britânico. [Senado Federal, parlamentarismo no Império](https://www12.senado.leg.br/noticias/materias/2007/02/09/parlamentarismo-no-brasil-vigorou-no-imperio-e-apos-renuncia-de-janio-quadros)
 2. **UEM-PR 2021.** A obra de Machado de Assis ilumina a sociedade oitocentista. A intervenção no Uruguai favoreceu Venâncio Flores e agravou as tensões que levaram à Guerra do Paraguai. Iluminação a gás, bondes de tração animal e redes de esgoto transformaram o Rio. O trabalho escravizado permaneceu central na expansão inicial do café, e a guerra gerou gastos e endividamento.
@@ -660,3 +660,13 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 32. **IFSul-RS 2016, p. 97.** Tratar pessoas escravizadas como propriedade sustentava reivindicações de indenização aos senhores. Essa reivindicação dificultou a emancipação, embora a Lei Áurea tenha abolido a escravidão sem indenizar os proprietários.
 33. **UEPG-PR 2023, p. 97.** Luiz Gama, Machado de Assis e José do Patrocínio são exemplos do protagonismo negro na vida intelectual. Saldanha Marinho atuou na maçonaria e nas campanhas republicana e abolicionista. Os irmãos Rebouças se destacaram na engenharia. A atuação de negros livres nas tipografias contraria a alegação de uma proibição geral.
 34. **UECE 2024, p. 97.** A implantação da República envolveu repressão militar a focos de oposição e a organização de elites oligárquicas para o controle político. A linguagem celebratória da Gazeta da Tarde deve ser lida como perspectiva do jornal.
+35. **Unichristus-CE 2023, pp. 97–98.** A charge de Agostini satiriza a proximidade ideológica entre liberais e conservadores, apesar da rivalidade política.
+36. **Fuvest-SP 2017, p. 98.** A Lei Saraiva de 1881 introduziu voto direto e ampliou barreiras práticas à participação, incluindo a exigência de alfabetização. [Câmara dos Deputados, Decreto 3.029](https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-3029-9-janeiro-1881-546079-norma-pl.html)
+37. **Unesp 2018, p. 98.** A caricatura representa D. Pedro II como passivo diante das dificuldades do fim do Império. Trata-se de uma crítica política publicada em 1887.
+38. **Unesp, p. 98.** O federalismo atendia ao interesse de cafeicultores paulistas por menor interferência do centro e maior controle de recursos provinciais. O excerto distingue esses interesses dos de setores republicanos urbanos da capital.
+39. **FGV-SP, pp. 98–99.** O desgaste dos solos e a abolição contribuíram para a decadência do café no Vale do Paraíba. A perda de apoio de grandes proprietários foi um componente da crise imperial.
+40. **Famerp-SP 2018, p. 99.** O contraste entre trem e carruagem, no romance de Machado de Assis, indica como a modernização dos transportes alterou hábitos e percepções do tempo.
+
+### Texto complementar, p. 99
+
+**Novas perspectivas sobre a Guerra do Paraguai.** A reportagem contrasta narrativas patrióticas, a tese revisionista da intervenção britânica e pesquisas sobre a geopolítica regional. Também destaca a ampliação das fontes e objetos de pesquisa, com estudos sobre recrutamento, mulheres, acampamentos e o diário do Conde d’Eu. [Pesquisa FAPESP, edição 343](https://revistapesquisa.fapesp.br/wp-content/uploads/2024/09/Pesquisa_343.pdf)

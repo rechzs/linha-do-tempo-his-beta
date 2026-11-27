@@ -230,3 +230,10 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 ### Texto complementar, p. 120
 
 **Marc Bloch, Apologia da História.** O trecho relaciona a investigação das sociedades humanas à duração, à leitura de vestígios e ao diálogo com outras disciplinas. Ver **História, memória e fontes**.
+
+### Exercícios complementares, pp. 121–122
+
+1. **Udesc 2018, p. 121.** A divisão escolar em quatro idades adota marcos relacionados sobretudo à história europeia. Isso sustenta a afirmação II. Ver **História, memória e fontes**.
+2. **UFU-MG 2022, p. 121.** Uma fonte é um vestígio usado para responder a uma pergunta histórica. A diferença entre fontes voluntárias e involuntárias envolve a intenção de seu produtor. Uma inscrição comemorativa procura legar uma memória. Um recibo pode informar sobre consumo sem ter sido produzido com essa finalidade. Ver **História, memória e fontes**.
+3. **UFPR 2025, p. 122.** Uma narrativa única pode reduzir sociedades africanas à escravização e ao domínio europeu. A estrutura política do Reino do Congo e a resistência de Nzinga são dois exemplos históricos para questionar essa redução. Ver **História, memória e fontes** e **Fim do tráfico atlântico**.
+4. **UEL-PR 2018, p. 122.** Experiências individuais e relatos orais integram a investigação histórica. Museus e cemitérios podem participar de disputas de memória que afetam o presente. História e memória interagem, e um acontecimento pode ser interpretado com base em fontes diversas. Sequência F, F, F, V, V. Ver **História, memória e fontes**.

@@ -722,9 +722,13 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 
 ## L2, Frente 2, capítulo 6
 
-### Exercícios propostos, pp. 126–127, questões 1–4
+### Exercícios propostos, pp. 126–128, questões 1–8
 
 1. **Unesp 2022, p. 126.** A justificação pela fé é central no luteranismo. A expansão missionária e educativa, com a atuação dos jesuítas, integra a Reforma Católica.
 2. **Fuvest-SP 2025, pp. 126–127.** Weber investiga afinidades entre trabalho disciplinado, austeridade religiosa e condutas adequadas ao capitalismo. A relação estudada é específica e admite influências recíprocas entre religião e economia.
 3. **UEA-AM 2025, p. 127.** A imagem remete à Reforma Luterana. A primazia das Escrituras e o acesso dos fiéis à Bíblia, inclusive em traduções, limitavam o monopólio clerical da interpretação.
 4. **UFU-MG 2019, p. 127.** Wycliffe e Hus são antecedentes medievais das críticas ao poder e às práticas do clero. As igrejas protestantes tiveram formas diversas de organização, e Calvino rejeitou a doutrina católica da transubstanciação.
+5. **UECE 2023, p. 128.** A disciplina moral e a valorização do trabalho são os traços calvinistas destacados. A ruptura anglicana envolveu sucessão dinástica e autoridade régia.
+6. **UFPR 2022, p. 128.** A justificação pela fé e pela graça deslocava o papel atribuído à mediação clerical na salvação. As igrejas reformadas continuaram a ter ministros e formas de culto.
+7. **UFJF-MG 2022, p. 128.** Duas críticas foram à comercialização de indulgências e ao monopólio clerical da interpretação religiosa. A Reforma Católica promoveu instrução sob controle doutrinário e restringiu obras consideradas proibidas. O caso Menocchio mostra como leitura impressa e cultura oral podiam se combinar.
+8. **FGV-SP 2017, p. 128.** Os camponeses pediam reformas religiosas e sociais, como escolher pastores, recuperar acesso à madeira e limitar serviços senhoriais. Lutero condenou a revolta armada. [Doze Artigos dos camponeses da Suábia](https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/grievances-and-demands-the-twelve-articles-of-the-swabian-peasants-february-27-march-1-1525.pdf)

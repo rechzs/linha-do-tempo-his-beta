@@ -107,7 +107,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes condições de dependência e cativeiro. Ver **Fim do tráfico atlântico**.
 
-### Exercícios complementares, pp. 68–70
+### Exercícios complementares, pp. 68–72
 
 1. **Unicamp-SP 2020, p. 68.** Os autores criticam cobiça, pilhagem e violência, assim como os efeitos da expansão sobre a sociedade portuguesa. A diplomacia de Nzinga diante do avanço português oferece um exemplo de resistência. Ver **Grandes navegações** e **Fim do tráfico atlântico**.
 2. **Unicamp-SP 2019, p. 68.** A passagem de viajantes do Japão ao México e o interesse do cronista pelas roupas e armas exemplificam contatos culturais. O diário registra uma perspectiva indígena sobre as conexões que atravessavam a sociedade colonial. Ver **Conquista da América e encontro de mundos**.
@@ -117,3 +117,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 6. **Fuvest-SP 2025, pp. 69–70.** As amêndoas de cacau serviam de meio de troca e, torradas e moídas, compunham uma bebida de prestígio. O controle de áreas produtoras foi um dos interesses da expansão mexica. Ver **Conquista da América e encontro de mundos**.
 7. **FGV-SP 2016, p. 70.** A conquista articulou força militar e imposição de novas relações de trabalho. A alternativa correspondente cita também presságios e mitos, cuja circulação e interpretação exigem crítica das fontes. Ver **Conquista da América e encontro de mundos**.
 8. **Unicamp-SP 2025, p. 70.** Juana Antonia Gomiciaga procurou a justiça para reivindicar o reconhecimento da liberdade. A ação judicial constitui uma forma de resistência à escravidão. Ver **Conquista da América e encontro de mundos**.
+9. **Fuvest-SP 2020, p. 71.** As rotas transaarianas ligavam áreas auríferas da África ocidental aos mercados do norte da África e do Mediterrâneo. Gao, e não Timbuctu, era a capital de Songai. Ver **Núbia, Kush e outros mundos africanos**.
+10. **Unesp 2022, p. 71.** A moldura católica das irmandades coexistia com o uso ativo desses espaços por pessoas negras para recriar vínculos e práticas culturais. Ver **Montagem da colonização portuguesa**.
+11. **Unesp 2022, p. 71.** Coleta e agricultura integravam modos de subsistência diversos. O termo “rudimentar” da alternativa simplifica o conhecimento agrícola indígena. Ver **Período pré-colonial no Brasil**.
+12. **UFU-MG 2016, pp. 71–72.** As trocas internas sustentaram grupos mercantis e permitiram acumulação dentro da própria colônia, coexistindo com os circuitos de exportação. Ver **Montagem da colonização portuguesa**.

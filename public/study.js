@@ -286,14 +286,22 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
   function timer() {
     let elapsed = 0;
     let started = document.hidden ? null : performance.now();
-    function visibility() {
-      if (started !== null) elapsed += performance.now() - started;
-      started = document.hidden ? null : performance.now();
+    let pageHidden = false;
+    function visibility(event) {
+      if (event.type === 'pagehide') pageHidden = true;
+      if (event.type === 'pageshow') pageHidden = false;
+      const now = performance.now();
+      if (started !== null) elapsed += now - started;
+      started = document.hidden || pageHidden ? null : now;
     }
     document.addEventListener('visibilitychange', visibility);
+    window.addEventListener('pagehide', visibility);
+    window.addEventListener('pageshow', visibility);
     return () => {
       document.removeEventListener('visibilitychange', visibility);
-      if (started !== null && !document.hidden) elapsed += performance.now() - started;
+      window.removeEventListener('pagehide', visibility);
+      window.removeEventListener('pageshow', visibility);
+      if (started !== null && !document.hidden && !pageHidden) elapsed += performance.now() - started;
       started = null;
       return Math.round(elapsed) || null;
     };
@@ -421,7 +429,7 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
     });
     form.append(list, submit);
     frame.append(info, prompt, form);
-    stopClock = timer();
+    stopClock = item.timingEligible ? timer() : () => null;
   }
 
   function feedback(result, quiz) {

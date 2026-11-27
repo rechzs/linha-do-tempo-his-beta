@@ -73,7 +73,10 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     }
     let item = await success('lesson', {});
     assert.equal(Object.hasOwn(item.question, 'answer'), false);
-    assert.equal((await success('lesson')).id, item.id);
+    assert.equal(item.timingEligible, true);
+    const resumed = await success('lesson');
+    assert.equal(resumed.id, item.id);
+    assert.equal(resumed.timingEligible, false);
     const first = questions.get(item.question.id);
     assert.equal(first.format, 'choice');
     const wrong = (first.answer + 1) % first.options.length;

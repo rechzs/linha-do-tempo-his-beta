@@ -108,7 +108,7 @@ async function appendItem(db, sessionId, learnerId, objectiveId, reason, exclude
 
 async function nextItem(db, learnerId) {
   const { rows: [item] } = await db.query(`
-    SELECT i.id, i.session_id, i.reason, i.position, o.difficulty, q.definition,
+    SELECT i.id, i.session_id, i.reason, i.position, i.presented_at, o.difficulty, q.definition,
       (SELECT count(*)::int FROM study.session_item WHERE session_id = i.session_id) AS total
     FROM study.session s JOIN study.session_item i ON i.session_id = s.id
     JOIN study.question q ON (q.id, q.version) = (i.question_id, i.question_version)
@@ -118,10 +118,13 @@ async function nextItem(db, learnerId) {
     ORDER BY i.position LIMIT 1
   `, [learnerId]);
   if (!item) return null;
-  await db.query('UPDATE study.session_item SET presented_at = clock_timestamp() WHERE id = $1 AND presented_at IS NULL', [item.id]);
+  const firstPresentation = !item.presented_at;
+  if (firstPresentation) {
+    await db.query('UPDATE study.session_item SET presented_at = clock_timestamp() WHERE id = $1', [item.id]);
+  }
   return {
     id: item.id, sessionId: item.session_id, reason: item.reason, position: item.position + 1,
-    total: item.total, difficulty: item.difficulty, question: publicQuestion(item.definition),
+    total: item.total, timingEligible: firstPresentation, difficulty: item.difficulty, question: publicQuestion(item.definition),
   };
 }
 

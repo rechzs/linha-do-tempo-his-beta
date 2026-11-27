@@ -824,7 +824,7 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 9. **UFRGS 2025, p. 155.** A. A divisão entre Legislativo, Executivo e Judiciário remete à formulação de Montesquieu sobre a limitação do poder.
 10. **Unicentro-PR, p. 155.** E. As críticas iluministas atingiram o absolutismo e os privilégios jurídicos do Antigo Regime.
 
-### Exercícios propostos, pp. 156–158, questões 1–12
+### Exercícios propostos, pp. 156–160, questões 1–19
 
 1. **Uece 2024.** B. A autonomia intelectual é a capacidade de pensar sem tutela. O movimento abrangeu correntes diferentes, e a fisiocracia localizava na agricultura a criação do excedente.
 2. **Famerp-SP 2020.** B. Para Thompson, a fábrica impôs nova disciplina do trabalho e transformou hábitos sociais e ritmos cotidianos.
@@ -838,3 +838,10 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 10. **Enem 2019, p. 158.** B. A expropriação das terras comunais reduziu meios de subsistência e compôs o contexto das revoltas rurais associadas ao Capitão Swing.
 11. **FGV-RJ 2020, p. 158.** E. Racionalismo, valorização da ciência, progresso e esclarecimento integram o vocabulário das Luzes.
 12. **Enem 2019, p. 158.** B. O primeiro texto descreve a defesa de monopólios régios e o segundo a crítica de Smith às restrições à livre concorrência.
+13. **Unicamp-SP 2018, p. 159.** A alternativa C descreve a contribuição científica de Marie-Anne Paulze Lavoisier, mas a versão impressa traz século XVII, que deve ser XVIII. A Revolução Francesa não garantiu cidadania política plena às mulheres. Conservação da massa vale para o sistema fechado.
+14. **Uece 2021, p. 159.** A. A alternativa reúne razão, liberdade, progresso e governo constitucional. A relação entre religião e Estado recebeu respostas variadas entre os iluministas.
+15. **Unesp 2016, p. 159.** C. Direitos inalienáveis, consentimento e resistência a governos tirânicos vinculam a Declaração de 1776 a ideias iluministas.
+16. **Uerj 2019, p. 159.** Exame racional das crenças e igualdade humana são afinidades. Yacob aplica a igualdade às relações conjugais e condena a escravização, posições que não eram consenso entre os iluministas europeus.
+17. **Enem PPL 2017, p. 160.** D. Igualdade jurídica e liberdade de expressão são direitos civis. Voto e candidatura são direitos políticos, enquanto saúde e previdência são direitos sociais.
+18. **PUC-PR 2023, p. 160.** II e III correspondem à crítica social e à reflexão educacional de Rousseau. A assertiva I reduz indevidamente as diferenças naturais à força física. A IV descreve temas recorrentes, mas a influência revolucionária foi especialmente forte na França e sua extensão ao caso norte-americano pede cautela. Gabarito oficial por confirmar.
+19. **Uece 2023, p. 160.** V–F–F–V. Autonomia e universalidade pertencem ao vocabulário das Luzes. O abolicionismo não foi consenso. A crítica à corrupção do ser humano pela civilização remete a Rousseau, e a máxima laissez faire se opõe a entraves mercantilistas.

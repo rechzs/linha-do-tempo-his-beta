@@ -673,7 +673,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 A conclusão do texto registra resistências de chefias locais à convocação da Guarda Nacional e de proprietários à alforria para recrutamento, inclusive com indenização imperial.
 
-### Exercícios complementares, pp. 100–108, questões 1–33
+### Exercícios complementares, pp. 100–109
 
 1. **Fuvest-SP, p. 100.** A antecipação da maioridade em 1840 encerrou a Regência e favoreceu a volta dos liberais ao governo. A primeira quadrinha celebra a união em torno de D. Pedro II. A segunda desconfia da continuidade dos mesmos dirigentes.
 2. **UFJF/Pism-MG 2022, p. 100.** Um fator da crise monárquica foi o atrito entre oficiais e governo durante a Questão Militar. Como atributo republicano, a chefia do Estado deixou de ser hereditária.
@@ -708,3 +708,14 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 31. **Fuvest-SP, p. 108.** Castro Alves criticou a violência da escravização e do tráfico atlântico. A poesia fortaleceu a denúncia pública da escravidão. A abolição e a crise da monarquia decorreram de processos políticos e sociais mais amplos.
 32. **Fuvest-SP 2021, p. 108.** A compra tornou-se regra nas terras devolutas, favorecendo quem possuía capital. A barreira ao lote próprio ajudava a manter trabalhadores livres disponíveis para os cafezais e favorecia sua contratação nas propriedades. A lei também autorizou medidas de colonização.
 33. **Fuvest-SP, p. 108.** Caxias refere-se à Guerra do Paraguai, travada contra Brasil, Argentina e Uruguai. Para o Brasil, o conflito gerou despesas e endividamento e fortaleceu a projeção do Exército.
+34. **Unesp, p. 109.** A Questão Militar reuniu conflitos entre oficiais e governo na década de 1880, incluindo punições por manifestações públicas de militares. As disputas sobre disciplina e autonomia agravaram o afastamento de setores do Exército em relação à monarquia.
+35. **Unicamp-SP, p. 109.** Pavimentação e bondes exemplificam as mudanças urbanas do relato. A expansão cafeeira estimulou ferrovias, comércio e investimentos, enquanto a imigração transformou a composição da população.
+36. **EsPCEx-SP 2023, p. 109.** O lema Ordem e Progresso deriva do positivismo de Auguste Comte. A bandeira republicana reformulou símbolos já presentes na bandeira imperial.
+37. **Fuvest-SP, p. 109.** Organizações republicanas difundiram a oposição à monarquia e articularam interesses como a autonomia provincial. Entre os militares que derrubaram o regime havia oficiais influenciados pelo positivismo, como Benjamin Constant. A adesão à doutrina variava.
+38. **UECE 2023, p. 109.** IHGB, Academia Imperial de Belas Artes e romantismo indianista contribuíram para construir referências históricas e artísticas da identidade nacional. A Semana de Arte Moderna e o SPHAN pertencem ao século XX.
+
+### BNCC em foco, pp. 109–110
+
+1. **Enem PPL 2018.** A presença de ingredientes e pratos locais em banquetes da elite e da corte ajudou a construir referências de uma culinária nacional.
+2. **Enem.** Os retratos difundiam a imagem de um imperador adulto e comprometido com a ordem constitucional após a antecipação da maioridade.
+3. **Enem.** O primeiro texto acrescenta o significado político da abolição ao quadro demográfico do segundo. A Lei Áurea suprimiu a legitimidade jurídica da propriedade sobre pessoas, um efeito que ultrapassa o número de libertados naquele dia.

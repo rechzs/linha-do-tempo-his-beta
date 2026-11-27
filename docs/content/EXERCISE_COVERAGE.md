@@ -287,3 +287,13 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 1. **UECE 2018.** A estela projetava Hamurábi como garantidor da justiça. A inscrição é evidência do programa régio, e seu uso em decisões concretas exige evidência específica. [Museu do Louvre](https://www.louvre.fr/en/the-code-of-hammurabi)
 2. **Crédito mesopotâmico.** Prata pesada permitia medir valor e quitar obrigações. Registros de empréstimos indicam prazos, juros e testemunhas. [Tabuleta de empréstimo, Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/325858)
 3. **Escrita fenícia.** Um repertório de sinais consonantais facilitava registros como os das transações comerciais. O alfabeto difundiu-se pelas redes mediterrâneas e foi adaptado por outros povos. Ver **Fenícios**.
+
+## L1, Frente 2, capítulo 3
+
+### Exercícios propostos, p. 168, questões 1–5
+
+1. **Unesp 2020.** Hartog lê a Odisseia como elaboração mítica de um passado heroico acabado. Seu contraste é com o diálogo entre temporalidades que caracteriza a investigação histórica. Ver **Formação do mundo grego**.
+2. **UEA-AM 2024.** A reorganização territorial dos cidadãos atenienses por Clístenes enfraqueceu as redes políticas da aristocracia local. A participação era direta e a cidadania tinha limites. Ver **Pólis gregas**.
+3. **UECE 2023.** A tragédia e a comédia atenienses tiveram vínculos com festivais em honra a Dionísio. [Metropolitan Museum of Art](https://www.metmuseum.org/pt/essays/theater-in-ancient-greece)
+4. **Fuvest-SP 2023.** O helenismo corresponde à circulação da língua e de práticas gregas nos reinos formados após as conquistas de Alexandre, em interação com tradições locais. A reunião de manuscritos e a edição comentada de obras são dois exemplos da produção de memória em Alexandria. Entre os humanistas do Renascimento, a busca e tradução de manuscritos e a impressão ampliaram o acesso a obras clássicas. Ver **Macedônia e Helenismo** e **Renascimento e Humanismo**. [Library of Congress](https://www.loc.gov/exhibits/vatican/humanism.html)
+5. **UECE 2023.** A formação das pólis e a expansão colonial situam-se no período Arcaico. As Guerras Médicas e a disputa entre Atenas e Esparta que levou à Guerra do Peloponeso situam-se no Clássico. Ver **Pólis gregas**.

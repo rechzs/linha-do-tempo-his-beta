@@ -27,9 +27,13 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 19. **Unicamp-SP 2022, p. 19.** A esfericidade já era conhecida na Antiguidade, e a crença numa Terra plana atribuída aos contemporâneos de Colombo foi popularizada posteriormente. Ver **Grandes navegações**.
 20. **UPF-RS 2016, p. 20.** A questão distingue as expectativas da Coroa, dos comerciantes, da nobreza e da Igreja. Ver **Grandes navegações**.
 
-### Exercícios complementares, pp. 22–23
+### Exercícios complementares, pp. 22–25
 
 1. **Unicamp-SP, p. 22.** A Reconquista foi a expansão territorial dos reinos cristãos ibéricos. O texto contrasta a resistência local de Covadonga com a releitura dos clérigos asturianos, que associaram o episódio à missão da monarquia. Ver **Presença islâmica e Reconquista ibérica**.
 2. **UECE 2021, p. 22.** A expansão dos califados reuniu populações diversas e favoreceu a adoção, transformação e circulação de saberes. Ver **Origem e expansão do islã**.
 3. **ACAFE-SC 2023, pp. 22–23.** As tradições médicas em árabe preservaram, combinaram e desenvolveram conhecimentos de várias origens. O enunciado situa a ocupação ibérica no século VII, embora a conquista omíada tenha começado em 711, no século VIII. A alternativa sobre o início da cirurgia também apresenta uma generalização histórica, e a difusão europeia descrita na alternativa D tem cronologia problemática. **Gabarito oficial a conferir.** Ver **Origem e expansão do islã** e **Presença islâmica e Reconquista ibérica**.
 4. **UEMG 2016, p. 23.** A resistência franca em Poitiers e a expansão posterior dos reinos cristãos ibéricos explicam a alternativa sobre limites territoriais à expansão. A questão agrega processos diferentes. Ver **Batalha de Poitiers** e **Presença islâmica e Reconquista ibérica**.
+5. **UEL-PR 2025, pp. 23–24.** As iluminuras do Livro dos Jogos e o texto sobre a condição de dhimmi precisam ser lidos em seus contextos. A Reconquista designa a expansão dos reinos cristãos. A expulsão dos judeus em 1492 foi uma medida distinta da tomada de Granada. O item II comprime esses processos em uma só definição. Ver **Presença islâmica e Reconquista ibérica**.
+6. **Fatec-SP 2018, p. 24.** A presença de comunidades arabófonas desde a conquista iniciada em 711 ajuda a explicar os empréstimos do árabe no português. Ver **Presença islâmica e Reconquista ibérica**.
+7. **UESPI 2018, p. 24.** Metalismo e balança comercial favorável articulam acumulação de metais e estímulo às exportações com restrições às importações. Ver **Monarquias absolutas e compostas**.
+8. **Unicamp-SP 2018, pp. 24–25.** Aromáticos como pimenta e cravo eram temperos e bens de prestígio. O comércio ligava centros produtores asiáticos a circuitos do Índico e do Mediterrâneo, com distribuição europeia por comerciantes italianos. O texto atribui a demanda ao gosto e à cultura, e descreve técnicas próprias de conservação. Ver **Grandes navegações**.

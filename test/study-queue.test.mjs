@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { lessonConstraints, planLesson } from '../study-queue.mjs';
+import { lessonConstraints, planLesson, probeSchedule } from '../study-queue.mjs';
 
 const now = new Date('2026-02-06T12:00:00Z');
 const earlier = new Date('2026-02-01T12:00:00Z');
@@ -80,4 +80,16 @@ test('practice after the last FSRS review restarts the probe delay', () => {
   const queue = lastExposure => planLesson([{ ...objective, last_exposure_at: lastExposure }], progress, 'fixed', now);
   assert.deepEqual(queue(new Date(+boundary + 1)), []);
   assert.deepEqual(queue(boundary), [{ id: 'old', reason: 'probe' }]);
+});
+
+test('next probe respects the last exposure, cooldown and next scheduled review', () => {
+  const exposure = new Date(+now - 71 * 3_600_000);
+  const objective = { id: 'old', chapter_id: 'previous', last_review_at: earlier, last_exposure_at: exposure, due_at: later };
+  const expected = new Date(+now + 3_600_000);
+  assert.deepEqual(probeSchedule([objective], progress, now, 0), { available: false, next: expected });
+  assert.deepEqual(probeSchedule([objective], progress, expected, 0), { available: true, next: null });
+  const cooldown = new Date(+now + 24 * 3_600_000);
+  assert.deepEqual(probeSchedule([objective], progress, now, +cooldown), { available: false, next: cooldown });
+  assert.deepEqual(probeSchedule([{ ...objective, due_at: cooldown }], progress, now, +cooldown),
+    { available: false, next: null });
 });

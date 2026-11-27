@@ -18,12 +18,29 @@ export function lessonConstraints(maxQuestions, estimatedDuration) {
 export const minimumProbeDelayHours = 72;
 const minimumProbeAge = minimumProbeDelayHours * 3_600_000;
 
-export function eligibleProbes(objectives, progress, now) {
+function probeCandidates(objectives, progress, availableAfter) {
   const earlier = new Set(progress.chapters.filter(chapter => chapter.mastered && chapter.cycle !== progress.activeCycle)
     .map(chapter => chapter.id));
-  return objectives.filter(item => earlier.has(item.chapter_id) && item.last_review_at &&
-    now - Math.max(+item.last_review_at, +(item.last_exposure_at ?? item.last_review_at)) >= minimumProbeAge &&
-    item.due_at > now && !item.slow_retake);
+  return objectives.filter(item => earlier.has(item.chapter_id) && item.last_review_at && !item.slow_retake)
+    .map(item => ({
+      item,
+      startsAt: Math.max(+item.last_review_at + minimumProbeAge,
+        +(item.last_exposure_at ?? item.last_review_at) + minimumProbeAge, availableAfter),
+    }))
+    .filter(({ item, startsAt }) => startsAt < +item.due_at);
+}
+
+export function eligibleProbes(objectives, progress, now) {
+  return probeCandidates(objectives, progress, +now).filter(({ startsAt }) => startsAt === +now)
+    .map(({ item }) => item);
+}
+
+export function probeSchedule(objectives, progress, now, availableAfter) {
+  let next = Infinity;
+  for (const { startsAt } of probeCandidates(objectives, progress, Math.max(+now, availableAfter))) {
+    next = Math.min(next, startsAt);
+  }
+  return { available: next === +now, next: next > +now && Number.isFinite(next) ? new Date(next) : null };
 }
 
 export function planLesson(objectives, progress, seed, now, {

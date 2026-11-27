@@ -4,7 +4,7 @@ import { accountFields, authError, createStudyIdentity, validPassword } from './
 import { gradeAttempt, publicQuestion } from './dist/study-attempt.js';
 import { studyProgress } from './dist/study-progress.js';
 import { createStudyScheduler } from './dist/study-scheduler.js';
-import { eligibleProbes, lessonConstraints, planLesson } from './study-queue.mjs';
+import { lessonConstraints, planLesson, probeSchedule } from './study-queue.mjs';
 
 const uuidPattern = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
 const day = 86_400_000;
@@ -88,14 +88,13 @@ async function objectivesFor(db, learnerId) {
   return rows;
 }
 
-async function probeAllowed(db, learnerId, now) {
+async function nextProbeWindow(db, learnerId) {
   const { rows: [window] } = await db.query(`
-    SELECT NOT EXISTS (
-      SELECT 1 FROM study.attempt a JOIN study.session_item i ON i.id = a.item_id
-      WHERE a.learner_id = $1 AND a.submitted_at > $2 AND i.reason = 'probe'
-    ) AS available
-  `, [learnerId, new Date(+now - day)]);
-  return window.available;
+    SELECT max(a.submitted_at) AS last_probe
+    FROM study.attempt a JOIN study.session_item i ON i.id = a.item_id
+    WHERE a.learner_id = $1 AND i.reason = 'probe'
+  `, [learnerId]);
+  return window.last_probe ? +window.last_probe + day : 0;
 }
 
 async function appendItem(db, sessionId, learnerId, objectiveId, reason, excluded = null) {
@@ -139,7 +138,7 @@ async function startLesson(db, learnerId, progress, constraints) {
   const seed = randomUUID();
   const now = new Date();
   const items = planLesson(await objectivesFor(db, learnerId), progress, seed, now, {
-    ...constraints, allowProbe: await probeAllowed(db, learnerId, now),
+    ...constraints, allowProbe: await nextProbeWindow(db, learnerId) <= +now,
   });
   if (!items.length) throw new StudyError(409, 'Leia o ciclo atual ou aguarde as próximas revisões.');
   const id = randomUUID();
@@ -270,8 +269,9 @@ async function overview(db, learnerId, scheduler, user) {
   `, [learnerId]);
   const now = new Date();
   const progress = await progressFor(db, learnerId);
-  const probeAvailable = await probeAllowed(db, learnerId, now) &&
-    eligibleProbes(await objectivesFor(db, learnerId), progress, now).length > 0;
+  const probe = probeSchedule(await objectivesFor(db, learnerId), progress, now, await nextProbeWindow(db, learnerId));
+  const scheduledReview = memories.find(row => row.due_at > now)?.due_at ?? null;
+  const nextReview = probe.next && (!scheduledReview || probe.next < scheduledReview) ? probe.next : scheduledReview;
   const visits = user ? (await db.query(`
     SELECT event_id FROM study.visit WHERE learner_id=$1 ORDER BY last_viewed_at DESC, event_id
   `, [learnerId])).rows : [];
@@ -282,12 +282,12 @@ async function overview(db, learnerId, scheduler, user) {
     lastVisitedEventId: visits[0]?.event_id ?? null,
     visitedEventIds: visits.map(entry => entry.event_id),
     hasOpenLesson: session.open,
-    probeAvailable,
+    probeAvailable: probe.available,
     metrics: {
       firstAttempt: { correct: counts.first_correct, total: counts.first_total },
       delayedProbe: { correct: counts.probe_correct, total: counts.probe_total },
       reviewsDue: memories.filter(row => row.due_at <= now).length,
-      nextReview: memories.find(row => row.due_at > now)?.due_at ?? null,
+      nextReview,
       cards: memories.map(({ card }) => ({ objectiveId: card.cardId, ...scheduler.memory({
         ...card, lastReviewAt: new Date(card.lastReviewAt),
       }, now) })),

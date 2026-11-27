@@ -552,10 +552,19 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 5
 
-### Exercícios propostos, pp. 48–50, questões 1–5
+### Exercícios propostos, pp. 48–51
 
 1. **Unesp 2022, pp. 48–49.** José Bonifácio critica a dependência das elites em relação ao trabalho escravizado e associa essa dependência à indolência e à corrupção. A manifestação registra a posição do autor, enquanto a escravidão continuou após a independência.
 2. **UECE 2022, p. 49.** A formação de um Estado independente e a legislação nacional coexistiram com a manutenção da escravidão. O sistema eleitoral do Império era censitário e indireto.
 3. **UERJ 2025, p. 49.** A dissolução da Câmara e a nomeação de ministros exemplificam a concentração de decisões governamentais no imperador por meio do Poder Moderador. [Constituição de 1824, arts. 98–101](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao24.htm)
 4. **UEM-PR 2023, p. 49.** O Império era uma monarquia constitucional com poderes Legislativo, Executivo, Judicial e Moderador. O último intervinha nos demais. O imperador podia dissolver a Câmara nas condições previstas e nomeava os membros do Conselho de Estado. Corretos 01, 04 e 08 na formulação do exercício.
 5. **UECE 2022, pp. 49–50.** A dissolução da Constituinte em 1823 e a outorga da Carta de 1824 acentuaram a oposição à centralização imperial. A Confederação do Equador articulou uma reação republicana em províncias do Nordeste.
+6. **Fuvest-SP 2025, p. 50.** O manifesto da Confederação do Equador reage à dissolução da Constituinte em 1823 e à outorga da Carta de 1824. Defende instituições ajustadas aos povos americanos.
+7. **PUC-Campinas 2021, p. 50.** A Noite das Garrafadas, em março de 1831 no Rio de Janeiro, envolveu confrontos entre apoiadores e adversários de D. Pedro I e expôs o desgaste imperial.
+8. **Unesp 2023, p. 50.** João Paulo Pimenta distingue a articulação política da emancipação ao longo de 1822 da consagração posterior do Sete de Setembro como marco de memória.
+9. **FGV-SP 2023, pp. 50–51.** Ao dissolver a Constituinte, D. Pedro I contrariou interesses de parte das elites. O fragmento de José Bonifácio expõe as tensões entre autoridade imperial e limites constitucionais.
+10. **UEM/PAS-PR, p. 51.** O projeto de 1823 buscava limitar o imperador. A Carta de 1824 previa voto indireto e requisitos de renda, com exclusões adicionais. A mediação britânica ajudou a encerrar a Guerra da Cisplatina. Houve combates pela Independência e divergências na Constituinte.
+
+### Texto complementar, p. 51
+
+**Como a independência foi consolidada, Isabela Cruz.** O trecho relaciona a soberania à luta militar, ao reconhecimento externo e às negociações mediadas pela Grã-Bretanha. O título pessoal reservado a D. João VI e o compromisso financeiro ilustram as concessões do acordo com Portugal. A pressão britânica contra o tráfico conviveu com a continuidade da escravização. [Itamaraty, Tratado do Rio de Janeiro](https://concordia.itamaraty.gov.br/ApiConcordia/Acordo/integra-acordo-html/11)

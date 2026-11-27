@@ -515,7 +515,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **2 de julho: a independência do Brasil na Bahia – a participação feminina.** A leitura da página renderizada por OCR recuperou as três seções. O texto apresenta o alistamento de Quitéria, o diário de Graham como testemunho da Independência e a memória da resistência de Felipa em Itaparica. A carta de Cochrane chega ao leitor mediada pelo diário de Graham. O relato sobre o incêndio de embarcações é apresentado em linguagem de hipótese no próprio material. [Fundação Joaquim Nabuco, Maria Quitéria](https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/maria-quiteria-primeira-mulher-do-exercito-brasileiro-e-heroina-da-independenci/)
 
-### Exercícios complementares, pp. 34–37, questões 1–21
+### Exercícios complementares, pp. 34–39
 
 1. **UFV-MG.** A imposição do português favorecia o controle administrativo das povoações e integrava o projeto colonial de assimilação. Outra medida foi a administração por diretores leigos, com regulamentação do trabalho indígena. Ver **Reformas pombalinas**.
 2. **FMABC-SP 2021.** O ponto comum era a possibilidade de romper com a dominação metropolitana. As conjurações tinham bases sociais e propostas distintas. Ver **Inconfidência Mineira** e **Conjuração Baiana**.
@@ -538,3 +538,14 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 19. **Unesp 2016, p. 37.** A abertura dos portos permitiu comércio direto com outras nações, e a instalação de órgãos como a Imprensa Régia transferiu funções administrativas e culturais para o Rio de Janeiro. São exemplos da interiorização da metrópole estudada por Maria Odila Leite da Silva Dias.
 20. **Unicamp-SP 2024, p. 37.** Povos indígenas participaram com projetos próprios, que podiam envolver adesão à Independência, defesa da autoridade de D. João VI ou reivindicações contra o trabalho forçado.
 21. **Famerp-SP 2021, p. 37.** O manifesto de D. Pedro apresenta o pacto colonial como instrumento de exploração, pois restringia os mercados em que os produtores podiam negociar.
+22. **UFPR 2019, pp. 37–38.** A corte transferiu-se diante da invasão napoleônica. A abertura dos portos e a criação da Imprensa Régia exemplificam mudanças joaninas. Museus preservam fontes para pesquisa e dão acesso público ao patrimônio.
+23. **Fempar/Mackenzie-PR 2024, p. 38.** Apenas I. A Revolução Pernambucana reagiu à política joanina e à pressão fiscal. A Revolução do Porto defendia uma monarquia constitucional. D. João voltou a Portugal em 1821.
+24. **UPF-RS 2021, p. 38.** O poema apresenta as Cortes como opressoras e celebra D. Pedro. Reflete a oposição à recentralização planejada em Lisboa.
+25. **Fuvest-SP 2023, pp. 38–39.** Os orientais lutaram para romper com o domínio brasileiro na Cisplatina. A comitiva e as poses solenes ilustram a pompa em Pedro Américo. Os trajes comuns exemplificam o despojamento em Blanes. Maria Ligia Prado associa as escolhas ao imaginário monárquico e republicano, respectivamente. [Museu Blanes, estudo da obra](https://blanes.montevideo.gub.uy/sites/blanes.montevideo.gub.uy/files/articulos/descargas/la_restauracion_del_juramento_de_los_treinta_y_tres_orientales_de_juan_manuel_blanes_0.pdf)
+26. **FGV-SP 2020, p. 39.** A revolução de 1817 contestou o governo joanino e instituiu uma república provisória. A Confederação do Equador de 1824 reagiu à centralização de D. Pedro I. Autogoverno provincial e limitação do poder central são aspectos liberais compartilhados.
+
+### BNCC em foco, pp. 39–40
+
+1. **UFJF-MG 2017.** O cartaz de Rosas expressa lealdade política pessoal e federalismo. Caudilhos mobilizavam redes regionais, proprietários de terra e forças armadas, com bases sociais variáveis.
+2. **FGV-SP.** A alternativa ressalta a continuidade do poder econômico das elites criollas, das desigualdades e da abertura ao comércio britânico. A abolição seguiu ritmos diferentes.
+3. **Enem PPL.** Reformas urbanas e diversificação econômica no Rio de Janeiro conviveram com a exploração de pessoas escravizadas.

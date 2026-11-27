@@ -156,3 +156,7 @@ O lote distingue sufrágio feminino de obrigatoriedade eleitoral, a Revolução 
 ## Capítulo 32
 
 A revisão distingue o apaziguamento em Munique do pacto de não agressão de 1939, registra a participação estrangeira na Guerra Civil Espanhola e situa o pogrom de novembro na escalada da perseguição nazista. As ilustrações e o cruzamento individual dos exercícios seguem em aberto. [Reina Sofía, bombardeio de Guernica](https://guernica.museoreinasofia.es/en/contextos/bombing-gernika-6211) · [USHMM, pogrom de novembro](https://encyclopedia.ushmm.org/content/en/article/kristallnacht) · [USHMM, pacto germano-soviético](https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact)
+
+## Capítulo 33
+
+A revisão distingue as invasões da Polônia em setembro de 1939, a ruptura do pacto em junho de 1941 e a sequência de declarações de guerra após Pearl Harbor. Também contextualiza o alcance inicial da CLT e separa as instituições monetárias de Bretton Woods das instituições políticas da ONU. A verificação individual das questões e a cobertura visual continuam pendentes. [Invasão da Polônia](https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939) · [Operação Barbarossa](https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1939-1941/operation-barbarossa) · [Documentos sobre Pearl Harbor](https://www.archives.gov/legislative/features/pearl-harbor)

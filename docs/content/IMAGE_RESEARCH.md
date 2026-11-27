@@ -148,3 +148,7 @@ A fotografia de Helmut J. Wolf mostra a colocação de blocos de concreto atrás
 ## Capítulo 39 — Apollo 11
 
 A imagem existente foi conferida visualmente e identificada pelo quadro AS11-40-5903 do Johnson Space Center. Foram acrescentados a licença, a referência ao arquivo em alta resolução e o contexto da atividade extraveicular. A reprodução local foi preservada. [Ficha da NASA](https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=5903&mission=AS11&roll=40) · [Direitos da fotografia](https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg)
+
+## Capítulo 40 — Acordos de Camp David
+
+A fotografia registra a cerimônia na Casa Branca em setembro de 1978. A legenda distingue a sede das negociações da sede da assinatura e situa o tratado bilateral posterior. A versão JPEG do Commons tem recorte e ajuste de cor em relação ao original de acervo. A cópia local foi redimensionada. [Ficha da reprodução e direitos](https://commons.wikimedia.org/wiki/File:Anwar_Sadat_Jimmy_Carter_Menachem_Begin_sign_Camp_David_Accords-1978.jpg) · [Registro do acervo](https://catalog.archives.gov/id/181393)

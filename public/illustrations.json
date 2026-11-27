@@ -2847,5 +2847,31 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "11-1945-1991-guerra-fria-referencia-8-7": [
+    {
+      "path": "/media/180df67ea2336459a2512d50d160a58041732b996a3ba3573785ee513ca77349.jpg",
+      "width": 1094,
+      "height": 896,
+      "alt": "Réplica esférica metálica do Sputnik 1, com quatro antenas longas.",
+      "caption": "Réplica museológica do Sputnik 1. As antenas do satélite transmitiam sinais de rádio captados na Terra após o lançamento soviético de 4 de outubro de 1957.",
+      "credit": "NASA / National Space Science Data Center",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sputnik_asm.jpg",
+      "originalTitle": "Sputnik asm.jpg",
+      "portugueseTitle": "Réplica do Sputnik 1",
+      "productionDate": "Data da fotografia não identificada",
+      "depictedDate": "1957 (satélite representado)",
+      "representation": "Fotografia de réplica museológica",
+      "holdingInstitution": "National Air and Space Museum (réplica)",
+      "supportingSources": [
+        "https://apod.nasa.gov/apod/ap071004.html"
+      ],
+      "relationship": "A réplica mostra a forma e as antenas do satélite descrito no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

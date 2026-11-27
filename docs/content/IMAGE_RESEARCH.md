@@ -136,3 +136,7 @@ A fotografia dos aviões C-54 documenta a operação de abastecimento em 1948. O
 ## Capítulo 36 — Guerra da Coreia
 
 A fotografia de Panmunjom permite identificar as duas delegações na assinatura de 27 de julho de 1953. A ficha do Commons declara domínio público nos EUA. A identificação de Harrison e Nam Il e o contexto da cerimônia foram conferidos com a ficha educacional dos National Archives. [Reprodução](https://commons.wikimedia.org/wiki/File:Korean_War_armistice_agreement_1953.jpg) · [National Archives](https://docsteach.org/document/signing-korean-armistice/)
+
+## Capítulo 37 — Sputnik
+
+A fotografia da NASA mostra uma réplica museológica. A legenda vincula as antenas à transmissão dos sinais recebidos na Terra. A data da fotografia permanece sem identificação. [NASA](https://apod.nasa.gov/apod/ap071004.html) · [Ficha da reprodução e direitos](https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg)

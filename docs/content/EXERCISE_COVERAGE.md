@@ -50,7 +50,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 ## L1, Frente 1, capítulo 2
 
-### Exercícios propostos, pp. 53–59
+### Exercícios propostos, pp. 53–61
 
 1. **UECE 2020, p. 53.** Tordesilhas dividiu pretensões de exploração entre as coroas ibéricas, incluindo terras ainda por encontrar. O exclusivo comercial metropolitano é outro mecanismo. Ver **Tratado de Tordesilhas**.
 2. **Fuvest-SP 2020, pp. 53–54.** O portulano registra a rota com base em informações náuticas. A questão pede relacionar evidência cartográfica, relatos de viagem e representação plana da esfera terrestre. Ver **Grandes navegações**. [Atlas de Agnese, Library of Congress](https://www.loc.gov/item/2021668747/)
@@ -76,3 +76,8 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 22. **Unesp 2020, p. 59.** A cultura citada na carta de Vieira é o tabaco. O açúcar, de maior peso entre as exportações coloniais no contexto da questão, é o “primo rico”. Ver **Montagem da colonização portuguesa**.
 23. **ESPM-SP 2019, p. 59.** Pernambuco e Bahia foram polos açucareiros. O controle comercial português coexistiu com a participação de neerlandeses no transporte e em outras etapas do circuito atlântico. Ver **Montagem da colonização portuguesa** e **Invasões neerlandesas no Brasil**.
 24. **Enem 2021, p. 59.** O texto jesuítico justifica o cativeiro pela demanda de trabalho nas casas e colégios da ordem. Ver **Montagem da colonização portuguesa**.
+25. **UECE 2025, p. 60.** Alguns grupos davam aos prisioneiros destinos rituais distintos do cativeiro produtivo colonial. A prática variava entre povos. Ver **Período pré-colonial no Brasil**.
+26. **Unesp 2019, p. 60.** A carta do missionário combina negociação política, difusão religiosa e reabertura do comércio de cativos. Ver **Fim do tráfico atlântico**.
+27. **Fuvest-SP 2023, p. 60.** O soberano em posição de destaque e a disposição dos acompanhantes expressam hierarquia. Coroa e cetro remetem a convenções europeias de realeza. A audiência representa relações diplomáticas entre agentes portugueses e autoridades africanas. Ver **Fim do tráfico atlântico**. [Abordagens esperadas da Fuvest, questão H03](https://www.fuvest.br/wp-content/uploads/fuvest2023_abordagens_esperadas_2fase.pdf)
+28. **UECE 2019, p. 60.** Banto é uma categoria linguística que abrange muitos povos, entre eles populações do Congo, de Angola e de Moçambique. Ver **Fim do tráfico atlântico**.
+29. **FGV-SP 2017, p. 61.** Tributos, justiça e proteção mostram a hierarquia política do Reino do Congo. A mediação com espíritos e ancestrais indica a articulação entre autoridade política e religiosa. Ver **Fim do tráfico atlântico**.

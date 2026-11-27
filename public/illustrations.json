@@ -2727,5 +2727,32 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "10-1939-1945-segunda-guerra-mundial-referencia-4-68": [
+    {
+      "path": "/media/56c76acb8788a632de012b0f52318be529755ee420ad0a2e70c6ac7c0920b963.jpg",
+      "width": 960,
+      "height": 762,
+      "alt": "O encouraçado USS Arizona aparece inclinado entre nuvens de fumaça em Pearl Harbor.",
+      "caption": "O encouraçado USS Arizona arde após o ataque japonês a Pearl Harbor, em 7 de dezembro de 1941. Os Estados Unidos declararam guerra ao Japão no dia seguinte.",
+      "credit": "National Archives and Records Administration; fotógrafo não identificado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_USS_Arizona_(BB-39)_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_-_195617.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/The_USS_Arizona_%28BB-39%29_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_-_195617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "The USS Arizona (BB-39) burning after the Japanese attack on Pearl Harbor - NARA - 195617.jpg",
+      "portugueseTitle": "USS Arizona em chamas em Pearl Harbor",
+      "productionDate": "1941",
+      "depictedDate": "7 de dezembro de 1941",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "National Archives and Records Administration, 195617",
+      "relationship": "A fotografia documenta danos do ataque apresentado no cartão.",
+      "commonsPageId": 17368814,
+      "supportingSources": [
+        "https://catalog.archives.gov/id/195617"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

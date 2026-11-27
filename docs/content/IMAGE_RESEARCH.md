@@ -120,3 +120,7 @@ O cartão do New Deal recebeu a fotografia da assinatura da Lei de Seguridade So
 ## Capítulo 32
 
 Jesse Owens recebeu a fotografia do salto em distância em Berlim, sob licença CC BY-SA 3.0 DE. Os demais cartões seguem em pesquisa.
+
+## Capítulo 33
+
+O cartão de Pearl Harbor recebeu uma fotografia do USS Arizona em chamas, identificada no catálogo do NARA. A legenda situa o ataque em relação à declaração americana de guerra. Os demais cartões permanecem na fila iconográfica.

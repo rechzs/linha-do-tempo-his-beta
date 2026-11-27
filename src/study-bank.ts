@@ -8,12 +8,12 @@ interface QuestionBase {
   readonly explanation: string;
 }
 
-type Question = QuestionBase & (
+export type Question = QuestionBase & (
   | { readonly format: 'choice'; readonly answer: number }
   | { readonly format: 'chronology'; readonly answer: readonly number[] }
 );
 
-interface Objective {
+export interface Objective {
   readonly id: string;
   readonly eventIds: readonly string[];
   readonly difficulty: Difficulty;

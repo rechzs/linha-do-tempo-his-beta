@@ -327,7 +327,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **O Édipo Rei.** A releitura didática reúne episódios do mito tebano, como a consulta ao oráculo, o enigma da Esfinge e a descoberta da identidade dos pais de Édipo. A sequência ajuda a interpretar a tensão entre destino e ação humana. Ver **Pólis gregas**.
 
-### Exercícios complementares, pp. 176–179, questões 1–15
+### Exercícios complementares, pp. 176–180, questões 1–22
 
 1. **Fuvest-SP 2023, p. 176.** A alternância entre governar e obedecer expressa a participação isonômica dos cidadãos no modelo descrito por Vernant. Ver **Pólis gregas**.
 2. **UECE 2025, p. 176.** A Guerra do Peloponeso desgastou as pólis e contribuiu para o contexto em que avançou a Macedônia, décadas depois. Maratona e Termópilas pertencem às Guerras Médicas. A principal expansão colonial grega ocorreu no Arcaico.
@@ -344,3 +344,10 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 13. **UFPR 2020, p. 178.** Um legado político foi a formação dos reinos helenísticos pelos sucessores de Alexandre. Um legado cultural foi a circulação do grego comum em interação com línguas e tradições locais. Ver **Macedônia e Helenismo**.
 14. **Fuvest-SP, pp. 178–179.** A adaptação do alfabeto fenício exemplifica a apropriação cultural. Diferenças entre dialetos e entre formas de governo exemplificam a diversidade das comunidades gregas.
 15. **UFAM/PSI 2024, p. 179.** As pólis compartilhavam tradições religiosas, a língua grega com variações dialetais e festivais como os Jogos Olímpicos. Ver **Pólis gregas**.
+16. **Unesp 2025, p. 179.** A lenda de Rômulo e Remo e suas representações documentam a memória sobre a origem de Roma. A passagem de Mary Beard distingue a função identitária da narrativa da comprovação dos acontecimentos por vestígios. [Museus Capitolinos, Loba Capitolina](https://museicapitolini.org/it/opera/lupa-capitolina)
+17. **UFPR 2019, p. 179.** Conflitos entre patrícios e plebeus contribuíram para a publicação das normas costumeiras. As Doze Tábuas facilitaram o acesso às regras e constituíram um marco do direito romano. As diferenças de poder entre os grupos persistiram.
+18. **UEPA, p. 180.** Nas Catilinárias, Cícero emprega a oratória para agir politicamente no contexto da República. Ver **República Romana**.
+19. **UPE/SSA 2021, p. 180.** O diálogo entre Paulo e diferentes grupos em Atenas indica diversidade religiosa e filosófica e circulação de ideias. Ver **Império Romano do Ocidente**.
+20. **Enem, p. 180.** A passagem do costume oral à lei escrita, impulsionada pela pressão plebeia no relato citado, fortaleceu o acesso às normas e a possibilidade de contestar decisões. É esse avanço institucional que a alternativa associa à democratização.
+21. **Fuvest-SP, p. 180.** A escravização podia decorrer de nascimento, guerra ou condições previstas pelo direito civil. Suas formas e possibilidades de alforria variaram ao longo do tempo. Ver **República Romana**.
+22. **Unicamp-SP, p. 180.** O casamento reconhecido juridicamente garantia a filiação legítima e ajudava a perpetuar a comunidade de cidadãos. Pessoas escravizadas e estrangeiros sem concessão são exemplos de grupos excluídos. Ver **República Romana**.

@@ -478,7 +478,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 4
 
-### Exercícios propostos, pp. 25–31, questões 1–26
+### Exercícios propostos, pp. 25–32
 
 1. **ESPM-SP, p. 25.** Pombal acusava a Companhia de Jesus de exercer autoridade própria e resistir ao poder régio. A expulsão de 1759 inseriu-se na política de centralização.
 2. **Mackenzie-SP, p. 25.** Além do ensino, a disputa envolvia o controle das fronteiras, das populações missioneiras e dos recursos econômicos. Ver **Reformas pombalinas**.
@@ -506,3 +506,11 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 24. **IFPE 2019, pp. 30–31.** O incentivo à imigração europeia em Nova Friburgo e a referência parisiense das reformas de Pereira Passos exemplificam o prestígio de modelos europeus e brancos entre setores das elites, em contextos diferentes.
 25. **UEMG 2019, p. 31.** A abertura dos portos favoreceu o comércio britânico, e os tratados de 1810 concederam tarifa preferencial de 15% aos produtos britânicos. Ver **Governo Joanino no Brasil**.
 26. **Famerp-SP 2020, p. 31.** A ruptura foi a separação política de Portugal. A manutenção da escravidão foi uma continuidade. Ver **Independência do Brasil**.
+27. **Unisc-RS 2023, pp. 31–32.** O Brasil preservou a escravidão e consolidou uma monarquia após a ruptura com Portugal. As repúblicas predominaram na América espanhola, que também conheceu experiências monárquicas, como o Império Mexicano.
+28. **UECE 2023, p. 32.** O Tratado de Comércio e Navegação de 1810 concedeu tarifa de 15% aos produtos britânicos, diante das taxas de 16% para portugueses e 24% para os de outras origens na comparação didática.
+29. **Enem PPL, p. 32.** A unidade territorial foi construída sob uma monarquia constitucional que preservou a ordem escravista. A consolidação do novo Estado envolveu negociações e conflitos armados.
+30. **UEM-PR 2022, p. 32.** Corretos 01 e 08 na formulação da questão. As Cortes procuraram recentralizar o governo. A Constituição de 1824 previa garantias civis e instrução primária gratuita aos cidadãos, enquanto o voto era indireto e censitário. Houve combates após a declaração de independência. Soma 09.
+
+### Texto complementar, p. 33
+
+**2 de julho: a independência do Brasil na Bahia – a participação feminina.** A página destaca Maria Quitéria, Maria Graham e Maria Felipa. A extração do corpo do texto está corrompida e ainda requer conferência visual integral. A timeline distingue o combate de Quitéria, o testemunho de Graham e a memória da resistência de Felipa. [Fundação Joaquim Nabuco, Maria Quitéria](https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/maria-quiteria-primeira-mulher-do-exercito-brasileiro-e-heroina-da-independenci/)

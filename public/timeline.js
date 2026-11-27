@@ -154,7 +154,11 @@ async function initialize() {
     selectedMilestone.replaceChildren();
     const selectedEntry = steps[active];
     if (selectedEntry) {
-      document.querySelector('#world-link').href = '/world#' + encodeURIComponent(selectedEntry.id);
+      const worldUrl = new URL('/world', location.origin);
+      const regionContext = new URLSearchParams(location.search).get('regiao');
+      if (regionContext) worldUrl.searchParams.set('regiao', regionContext);
+      worldUrl.hash = encodeURIComponent(selectedEntry.id);
+      document.querySelector('#world-link').href = worldUrl.href;
       const stamp = make('p', selectedEntry.date.label);
       stamp.className = 'event-stamp';
       const title = make('h2', selectedEntry.title.slice(selectedEntry.date.label.length + 3));

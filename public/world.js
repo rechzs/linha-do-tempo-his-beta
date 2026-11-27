@@ -103,7 +103,11 @@ async function initialize() {
       - (chapters.clientWidth - currentChapter.clientWidth) / 2;
     earlier.disabled = !selection.earlier;
     later.disabled = !selection.later;
-    document.querySelector('#classic').href = '/#' + encodeURIComponent(entry.id);
+    const classicUrl = new URL('/', location.origin);
+    const regionContext = regionContextForHistory(entry.id, region);
+    if (regionContext) classicUrl.searchParams.set('regiao', regionContext);
+    classicUrl.hash = encodeURIComponent(entry.id);
+    document.querySelector('#classic').href = classicUrl.href;
     document.querySelector('#entry-title').textContent = entry.title;
     renderReading();
     preserveRegion();

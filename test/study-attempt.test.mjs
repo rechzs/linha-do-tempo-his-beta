@@ -78,3 +78,23 @@ test('chronology accepts interchange only within the same declared rank', () => 
   assert.equal(Object.hasOwn(projected, 'equivalentGroups'), false);
   assert.equal(Object.hasOwn(projected, 'answer'), false);
 });
+
+test('visual source metadata is available before answering and uses its own timing policy', () => {
+  const image = {
+    path: '/media/c1a5f2c0bea37b8e244026475f0fa834a3d5daba35c27ff79ec9da6ddd7317a9.jpg',
+    alt: 'Exterior de Santa Sofia, com uma cúpula central e quatro minaretes.',
+    width: 800, height: 534, caption: 'Santa Sofia, Istambul.',
+    credit: 'Arild Vågen', license: 'CC BY-SA 3.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg',
+  };
+  const question = { ...choice, image };
+  const projected = publicQuestion(question);
+  assert.deepEqual(projected.image, image);
+  assert.equal(Object.hasOwn(projected, 'answer'), false);
+  assert.equal(Object.hasOwn(projected, 'explanation'), false);
+  const score = gradeAttempt(question, question.answer, timing, false);
+  assert.equal(score.activeMillis, 50_000);
+  assert.equal(score.grade, 'good');
+  assert.equal(score.retake, null);
+});

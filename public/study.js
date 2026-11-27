@@ -1,4 +1,4 @@
-import { make } from './historical-content.js';
+import { drawFigure, make } from './historical-content.js';
 import { icon, styleStudyButton } from './study-ui.js';
 
 const route = '/api/study/';
@@ -316,7 +316,7 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
     const form = make('form');
     form.setAttribute('aria-labelledby', prompt.id);
     let answer = null;
-    let activeMillis = null;
+    let activeMillis;
     const list = make('ol');
     list.className = 'study-options';
     const submit = make('button', 'Responder');
@@ -421,15 +421,29 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
     const submissionId = crypto.randomUUID();
     form.addEventListener('submit', event => {
       event.preventDefault();
-      activeMillis ??= stopClock();
+      if (activeMillis === undefined) activeMillis = stopClock();
       void run(async () => {
         const outcome = await api('answer', { itemId: item.id, submissionId, answer, activeMillis });
         return () => feedback(outcome, quiz);
       }, submit);
     });
     form.append(list, submit);
-    frame.append(info, prompt, form);
-    stopClock = item.timingEligible ? timer() : () => null;
+    frame.append(info, prompt);
+    const source = quiz.image && drawFigure(quiz.image, 'eager');
+    stopClock = () => null;
+    if (source) {
+      source.className = 'study-source';
+      source.id = 'study-question-source';
+      form.setAttribute('aria-describedby', source.id);
+      frame.append(source);
+      const image = source.querySelector('img');
+      const startAfterImage = () => {
+        if (item.timingEligible && source.isConnected && activeMillis === undefined) stopClock = timer();
+      };
+      if (image.complete && image.naturalWidth) startAfterImage();
+      else image.addEventListener('load', startAfterImage, { once: true });
+    } else if (item.timingEligible) stopClock = timer();
+    frame.append(form);
   }
 
   function feedback(result, quiz) {

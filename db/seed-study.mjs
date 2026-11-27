@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises';
+import { access, readFile } from 'node:fs/promises';
 import pg from 'pg';
 import { studyBank } from '../dist/study-bank.js';
 
@@ -42,6 +42,16 @@ try {
       objectiveCount++;
 
       for (const question of objective.questions) {
+        if (question.image) {
+          const { path, alt, width, height, caption, credit, license, licenseUrl, sourceUrl } = question.image;
+          if (!/^\/media\/[a-f0-9]{64}\.(avif|webp|png|jpe?g)$/.test(path) ||
+              ![alt, caption, credit, license].every(value => typeof value === 'string' && value.trim()) ||
+              ![width, height].every(value => Number.isInteger(value) && value > 0) ||
+              ![licenseUrl, sourceUrl].every(value => URL.canParse(value) && new URL(value).protocol === 'https:')) {
+            throw new Error('Invalid study image metadata: ' + question.id);
+          }
+          await access(new URL('../public' + path, import.meta.url));
+        }
         const writtenQuestion = await client.query(`
           INSERT INTO study.question (id, version, objective_id, definition) VALUES ($1, $2, $3, $4)
           ON CONFLICT (id, version) DO UPDATE SET definition = EXCLUDED.definition

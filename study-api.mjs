@@ -167,6 +167,7 @@ async function submitAnswer(db, learnerId, data, scheduler) {
         JOIN study.question def ON (def.id, def.version) = (old.question_id, old.question_version)
         WHERE a.learner_id = $1 AND a.active_millis IS NOT NULL AND a.grade IS NOT NULL
           AND def.definition->>'format' = q.definition->>'format'
+          AND NOT (def.definition ? 'image')
         LIMIT 5
       ) valid) AS timing_history
     FROM study.session_item i JOIN study.question q ON (q.id, q.version) = (i.question_id, i.question_version)

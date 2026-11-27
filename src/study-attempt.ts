@@ -3,7 +3,7 @@ import type { Question } from './study-bank.js';
 export type ReviewGrade = 'again' | 'hard' | 'good';
 export type Retake = 'lesson-end' | 'spaced' | null;
 
-export const gradingPolicyVersion = 3;
+export const gradingPolicyVersion = 4;
 
 const slowAfter: Record<Question['format'], number> = {
   choice: 45_000,
@@ -16,7 +16,7 @@ const maximumActiveMillis = 15 * 60_000;
 
 export function publicQuestion(question: Question) {
   const { id, version, format, prompt } = question;
-  const publicFields = { id, version, format, prompt };
+  const publicFields = question.image ? { id, version, format, prompt, image: question.image } : { id, version, format, prompt };
   if (question.format === 'short') return publicFields;
   const options = { ...publicFields, options: question.options };
   return question.format === 'chronology' && question.equivalentGroups
@@ -78,7 +78,7 @@ export function gradeAttempt(
   const { activeMillis: reported, elapsedMillis, validObservations } = timing;
   const activeMillis = typeof reported === 'number' && Number.isSafeInteger(reported) &&
     reported > 0 && reported <= maximumActiveMillis && reported <= elapsedMillis ? reported : null;
-  const slow = activeMillis !== null && validObservations >= latencyHistoryRequired &&
+  const slow = !question.image && activeMillis !== null && validObservations >= latencyHistoryRequired &&
     activeMillis > slowAfter[question.format];
 
   return {

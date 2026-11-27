@@ -5,6 +5,30 @@ export const make = (tag, value) => {
   if (value) node.textContent = value;
   return node;
 };
+export function drawFigure(media, loading = 'lazy') {
+  if (!/^\/media\/[a-z0-9_-]+\.(avif|webp|png|jpe?g)$/.test(media.path)) return null;
+  const figure = make('figure');
+  const image = make('img');
+  image.src = media.path;
+  image.alt = media.alt;
+  image.loading = loading;
+  image.width = media.width;
+  image.height = media.height;
+  figure.append(image);
+  if (media.caption) {
+    const caption = make('figcaption', media.caption);
+    if (media.credit) caption.append(' · ' + media.credit);
+    for (const [label, url] of [['Imagem original', media.sourceUrl], [media.license, media.licenseUrl]]) {
+      if (!label || !/^https:\/\//i.test(url ?? '')) continue;
+      const link = make('a', label);
+      link.href = url;
+      caption.append(' · ', link);
+    }
+    figure.append(caption);
+  }
+  return figure;
+}
+
 export function drawBody(entry) {
   const article = make('article');
   const appendText = (node, value) => {
@@ -58,27 +82,8 @@ export function drawBody(entry) {
     article.append(appendText(make('p'), line));
   }
   for (const media of entry.media ?? []) {
-    if (!/^\/media\/[a-z0-9_-]+\.(avif|webp|png|jpe?g)$/.test(media.path)) continue;
-    const figure = make('figure');
-    const image = make('img');
-    image.src = media.path;
-    image.alt = media.alt;
-    image.loading = 'lazy';
-    image.width = media.width;
-    image.height = media.height;
-    figure.append(image);
-    if (media.caption) {
-      const caption = make('figcaption', media.caption);
-      if (media.credit) caption.append(' · ' + media.credit);
-      for (const [label, url] of [['Imagem original', media.sourceUrl], [media.license, media.licenseUrl]]) {
-        if (!label || !/^https:\/\//i.test(url ?? '')) continue;
-        const link = make('a', label);
-        link.href = url;
-        caption.append(' · ', link);
-      }
-      figure.append(caption);
-    }
-    article.append(figure);
+    const figure = drawFigure(media);
+    if (figure) article.append(figure);
   }
   if (entry.source) {
     const citation = make('a', entry.source.label);

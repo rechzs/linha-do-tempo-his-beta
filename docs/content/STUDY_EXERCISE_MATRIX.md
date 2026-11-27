@@ -49,3 +49,15 @@ As duas questões ficam fora da fila do piloto até a revisão dos resultados de
 - **Evidência.** [Império Bizantino](https://linha-do-tempo-production.up.railway.app/#4-330-1453-imperio-bizantino) e [Crise do feudalismo e transição](https://linha-do-tempo-production.up.railway.app/#4-seculos-xiv-xv-crise-do-feudalismo-e-transicao).
 
 Esta questão foi preparada a partir dos verbetes do piloto e aguarda revisão antes de entrar na fila.
+
+### Ler uma fotografia de Santa Sofia
+
+- **Objetivo.** Distinguir a construção bizantina das intervenções otomanas em uma fotografia atual.
+- **Fonte visual.** Exterior de Santa Sofia, Istambul. A descrição acessível registra a grande cúpula central e quatro minaretes. [Fotografia de Arild Vågen](https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Enunciado.** A fotografia mostra a cúpula central e quatro minaretes. Considerando a reconstrução de Santa Sofia sob Justiniano e a conquista de Constantinopla em 1453, o que a combinação dessas estruturas ajuda a reconhecer?
+- **Opções.** A. Uma única fase de construção, inteiramente bizantina. B. Um edifício bizantino que recebeu intervenções otomanas. C. Um edifício cuja construção começou após a conquista otomana.
+- **Gabarito.** B.
+- **Justificativa.** A construção do século VI foi reaproveitada após a conquista otomana. Os minaretes fazem parte das intervenções posteriores.
+- **Evidência.** [Império Bizantino](https://linha-do-tempo-production.up.railway.app/#4-330-1453-imperio-bizantino) · [Guia institucional de Santa Sofia](https://ayasofyacamii.gov.tr/Pdf/Ayasofya_Camii_EN.pdf)
+
+Questão preparada para revisão editorial antes de entrar na fila.

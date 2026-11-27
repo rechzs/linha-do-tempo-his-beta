@@ -1,10 +1,23 @@
 type Difficulty = 'easy' | 'medium' | 'hard';
 
+export interface QuestionImage {
+  readonly path: string;
+  readonly alt: string;
+  readonly width: number;
+  readonly height: number;
+  readonly caption: string;
+  readonly credit: string;
+  readonly license: string;
+  readonly licenseUrl: string;
+  readonly sourceUrl: string;
+}
+
 interface QuestionBase {
   readonly id: string;
   readonly version: number;
   readonly prompt: string;
   readonly explanation: string;
+  readonly image?: QuestionImage;
 }
 
 export type Question = QuestionBase & (

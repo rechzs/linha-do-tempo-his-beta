@@ -132,3 +132,16 @@ button.study-ui-button:hover:enabled { background: color-mix(in srgb, var(--prim
   font-size: .72rem;
   font-weight: 500;
 }
+
+#selected-milestone .study-source {
+  max-width: min(100%, 40rem);
+  margin-inline: auto;
+}
+#selected-milestone .study-source img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(52vh, 26rem);
+  object-fit: contain;
+  filter: none;
+}

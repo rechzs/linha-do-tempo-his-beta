@@ -1,15 +1,19 @@
 import { access, readFile } from 'node:fs/promises';
 import pg from 'pg';
+import { studyChapterByEvent } from '../public/catalog-events.js';
 import { studyBank } from '../dist/study-bank.js';
+import { cycleTwoBank } from '../dist/study-bank-cycle-two.js';
 
 const connectionString = process.env.DATABASE_URL_UNPOOLED;
 if (!connectionString || new URL(connectionString).hostname.includes('-pooler')) {
   throw new Error('DATABASE_URL_UNPOOLED must contain the direct database connection.');
 }
 
+const includeCycleTwo = process.argv.slice(2).includes('--include-cycle-two');
+const selectedBank = includeCycleTwo ? { ...studyBank, ...cycleTwoBank } : studyBank;
 const catalog = JSON.parse(await readFile(new URL('../public/events.json', import.meta.url), 'utf8'));
 const chapters = catalog.filter(entry => entry.level === 1 && /^\d+\./.test(entry.title));
-const byId = new Map(catalog.map(entry => [entry.id, entry]));
+const chapterByEvent = studyChapterByEvent(catalog, []);
 const sql = await readFile(new URL('./003_study.sql', import.meta.url), 'utf8');
 const client = new pg.Client({ connectionString, connectionTimeoutMillis: 10_000 });
 try {
@@ -28,8 +32,8 @@ try {
     `, [chapter.id, position]);
     if (writtenChapter.rowCount !== 1) throw new Error('Study chapter changed position: ' + chapter.id);
 
-    for (const objective of studyBank[chapter.id] ?? []) {
-      if (!objective.eventIds.every(id => byId.get(id)?.parent === chapter.id)) {
+    for (const objective of selectedBank[chapter.id] ?? []) {
+      if (!objective.eventIds.every(id => id !== chapter.id && chapterByEvent.get(id) === chapter.id)) {
         throw new Error('Study objective points outside its chapter: ' + objective.id);
       }
       const writtenObjective = await client.query(`

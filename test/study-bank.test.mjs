@@ -2,33 +2,42 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { studyBank } from '../dist/study-bank.js';
+import { cycleTwoBank } from '../dist/study-bank-cycle-two.js';
+import { gradeAttempt, publicQuestion } from '../dist/study-attempt.js';
+import { studyChapterByEvent } from '../public/catalog-events.js';
 
 const catalog = JSON.parse(readFileSync(new URL('../public/events.json', import.meta.url)));
 const chapters = catalog.filter(event => event.level === 1 && /^\d+\./.test(event.title));
 const eventsById = new Map(catalog.map(event => [event.id, event]));
+const chapterByEvent = studyChapterByEvent(catalog, []);
 
-test('the pilot covers the first five catalog chapters at all three levels', () => {
+test('both study banks cover their assigned chapters at all three levels', () => {
   assert.deepEqual(Object.keys(studyBank), chapters.slice(0, 5).map(chapter => chapter.id));
-  for (const [chapterId, objectives] of Object.entries(studyBank)) {
+  assert.deepEqual(Object.keys(cycleTwoBank), chapters.slice(5, 10).map(chapter => chapter.id));
+  for (const [chapterId, objectives] of Object.entries({ ...studyBank, ...cycleTwoBank })) {
     assert.deepEqual(new Set(objectives.map(objective => objective.difficulty)), new Set(['easy', 'medium', 'hard']));
     for (const objective of objectives) {
       assert.ok(objective.eventIds.length > 0, objective.id);
       for (const eventId of objective.eventIds) {
-        assert.equal(eventsById.get(eventId)?.parent, chapterId, eventId);
+        assert.notEqual(eventId, chapterId);
+        assert.equal(chapterByEvent.get(eventId), chapterId, eventId);
         assert.ok(eventsById.get(eventId).lines.some(line => line.trim()), eventId);
       }
     }
   }
 });
 
-test('pilot questions have unique identities and scoreable answers', () => {
-  const objectives = Object.values(studyBank).flat();
+test('study questions have unique identities and scoreable answers', () => {
+  const objectives = Object.values({ ...studyBank, ...cycleTwoBank }).flat();
   const questions = objectives.flatMap(objective => objective.questions);
   assert.equal(new Set(objectives.map(objective => objective.id)).size, objectives.length);
   assert.equal(new Set(questions.map(question => question.id)).size, questions.length);
+  const untimed = { activeMillis: null, elapsedMillis: 0, validObservations: 0 };
   for (const question of questions) {
     assert.ok(question.prompt && question.explanation, question.id);
     assert.ok(Number.isSafeInteger(question.version) && question.version > 0, question.id);
+    assert.equal(gradeAttempt(question, question.answer, untimed, false)?.correct, true, question.id);
+    assert.equal(Object.hasOwn(publicQuestion(question), 'answer'), false, question.id);
     if (question.format === 'short') {
       assert.equal(typeof question.answer, 'string', question.id);
       assert.ok(question.answer.trim() && question.alternatives.every(value => value.trim()), question.id);

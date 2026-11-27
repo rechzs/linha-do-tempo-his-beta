@@ -1,10 +1,11 @@
 import pg from 'pg';
 import { studyBank } from '../dist/study-bank.js';
+import { cycleTwoBank } from '../dist/study-bank-cycle-two.js';
 import { minimumProbeDelayHours } from '../study-queue.mjs';
 
 const connectionString = process.env.STUDY_REPORT_DATABASE_URL;
 if (!connectionString) throw new Error('Informe STUDY_REPORT_DATABASE_URL.');
-const skills = Object.fromEntries(Object.values(studyBank).flat().map(({ id, skill }) => [id, skill]));
+const skills = Object.fromEntries(Object.values({ ...studyBank, ...cycleTwoBank }).flat().map(({ id, skill }) => [id, skill]));
 const db = new pg.Client({ connectionString, connectionTimeoutMillis: 10_000, statement_timeout: 15_000 });
 try {
   await db.connect();

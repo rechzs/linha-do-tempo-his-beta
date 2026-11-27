@@ -1,0 +1,244 @@
+import type { Objective } from './study-bank.js';
+
+export const cycleTwoBank = {
+  '6-ouro-iluminismo-revolucao-industrial-e-revolucoes-atlanticas': [
+    {
+      id: 'ouro-derrama-termo', eventIds: ['6-1693-c-1760-ciclo-do-ouro-no-brasil'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'ouro-derrama-termo-01', version: 1, format: 'short',
+        prompt: 'Que nome se dava à cobrança forçada destinada a completar a meta de arrecadação de ouro em Minas Gerais?',
+        answer: 'derrama',
+        alternatives: [],
+        explanation: 'A derrama servia para completar a arrecadação quando a meta não era atingida. A ameaça da cobrança ajudou a mobilizar os inconfidentes.',
+      }],
+    },
+    {
+      id: 'independencia-americana-cronologia', eventIds: ['6-1775-1783-independencia-dos-estados-unidos'],
+      difficulty: 'medium', skill: 'chronology',
+      questions: [{
+        id: 'independencia-americana-cronologia-01', version: 1, format: 'chronology',
+        prompt: 'Ordene o protesto contra a política britânica do chá, a Declaração de Independência, o Tratado de Paris e a Constituição federal.',
+        options: [
+          'Constituição federal dos Estados Unidos',
+          'Festa do Chá de Boston',
+          'Tratado de Paris',
+          'Declaração de Independência',
+        ],
+        answer: [1, 3, 2, 0],
+        explanation: 'Festa do Chá de Boston (1773), Declaração de Independência (1776), Tratado de Paris (1783), Constituição (1787). A ruptura foi declarada durante a guerra e o reconhecimento britânico precedeu a Constituição federal.',
+      }],
+    },
+    {
+      id: 'haiti-organizacao-entre-plantacoes', eventIds: ['6-1791-1804-1825-revolucao-haitiana'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'haiti-organizacao-entre-plantacoes-01', version: 1, format: 'choice',
+        prompt: 'Que mecanismo ajuda a explicar a passagem de iniciativas locais à ação organizada?',
+        options: [
+          'Autoridades coloniais organizavam as reuniões em nome dos proprietários.',
+          'Os encontros criavam redes de comunicação capazes de coordenar ações.',
+          'A insurreição só pôde começar depois do reconhecimento francês da independência.',
+        ],
+        answer: 1,
+        excerpt: {
+          paragraphs: ['Durante a escravidão em Saint-Domingue, reuniões noturnas e encontros religiosos ajudavam a circular notícias entre plantações.'],
+          attribution: 'Adaptação de C. L. R. James · PV História L2, Frente 2, p. 195, exercício 13',
+        },
+        explanation: 'A circulação de informação criou oportunidades de organização entre pessoas separadas pelo sistema de plantações.',
+      }],
+    },
+  ],
+  '7-independencias-americanas-e-brasil-monarquico': [
+    {
+      id: 'joanino-portos-medida', eventIds: ['7-1808-1821-governo-joanino-no-brasil'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'joanino-portos-medida-01', version: 1, format: 'choice',
+        prompt: 'Que medida de 1808 permitiu a entrada de navios mercantes de nações amigas nos portos do Brasil?',
+        options: [
+          'Abertura dos Portos.',
+          'Lei de Terras.',
+          'Abolição do tráfico atlântico.',
+        ],
+        answer: 0,
+        explanation: 'O decreto de D. João encerrou a exclusividade comercial metropolitana nesse âmbito.',
+      }],
+    },
+    {
+      id: 'eusebio-queiros-efeito', eventIds: ['7-1850-fim-do-trafico-atlantico'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'eusebio-queiros-efeito-01', version: 1, format: 'choice',
+        prompt: 'Após a repressão ao tráfico atlântico para o Brasil, como os fazendeiros puderam continuar adquirindo pessoas escravizadas?',
+        options: [
+          'Pela reabertura do tráfico determinada pela própria lei.',
+          'Pela manutenção de um mercado interno de pessoas escravizadas.',
+          'Pela transformação imediata de todo o trabalho em assalariado.',
+        ],
+        answer: 1,
+        explanation: 'A lei de 1850 reprimiu o tráfico transatlântico para o país. A escravidão e o tráfico interno persistiram.',
+      }],
+    },
+    {
+      id: 'constituicao-1824-centralizacao', eventIds: ['7-1823-1824-constituinte-e-constituicao'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'constituicao-1824-centralizacao-01', version: 1, format: 'choice',
+        prompt: 'Um parlamentar argumenta que a existência de uma Câmara eleita bastava para impedir a concentração de poder no imperador. Qual característica constitucional enfraquece o argumento?',
+        options: [
+          'A previsão de mandato vitalício para todos os deputados.',
+          'A eleição popular direta do chefe do Executivo.',
+          'A atribuição exclusiva do Poder Moderador ao imperador, com capacidade de intervir nos demais poderes.',
+        ],
+        answer: 2,
+        explanation: 'O Poder Moderador permitia, entre outras atribuições, dissolver a Câmara dos Deputados e convocar outra.',
+      }],
+    },
+  ],
+  '8-republica-no-brasil-paz-armada-e-primeira-guerra': [
+    {
+      id: 'coronelismo-controle-eleitoral', eventIds: ['8-1894-1930-republica-oligarquica'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'coronelismo-controle-eleitoral-01', version: 1, format: 'short',
+        prompt: 'Que expressão designa o controle coercitivo do voto pelos chefes locais na Primeira República?',
+        answer: 'voto de cabresto',
+        alternatives: [],
+        explanation: 'O voto aberto facilitava o controle com base em dependência, pressão e fraude.',
+      }],
+    },
+    {
+      id: 'belgica-entrada-britanica', eventIds: ['8-1914-1918-primeira-guerra-mundial'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'belgica-entrada-britanica-01', version: 1, format: 'choice',
+        prompt: 'Que acontecimento de 1914 foi decisivo para a entrada da Grã-Bretanha na Primeira Guerra?',
+        options: [
+          'O início da revolução bolchevique.',
+          'A invasão da Bélgica neutra pela Alemanha.',
+          'A assinatura do armistício de novembro de 1918.',
+        ],
+        answer: 1,
+        explanation: 'A invasão violou a neutralidade belga e pesou diretamente na decisão britânica. O atentado de Sarajevo abriu a crise diplomática anterior.',
+      }],
+    },
+    {
+      id: 'mayer-continuidades-1914', eventIds: ['8-1870-1914-paz-armada'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'mayer-continuidades-1914-01', version: 1, format: 'choice',
+        prompt: 'Que leitura da Europa às vésperas da guerra se sustenta pelo trecho?',
+        options: [
+          'O crescimento capitalista eliminou o peso político das elites aristocráticas.',
+          'A permanência de antigas hierarquias tornou irrelevantes as rivalidades externas.',
+          'Mudanças econômicas coexistiam com continuidades sociais, e fatores internos também ajudam a interpretar as decisões de política externa.',
+        ],
+        answer: 2,
+        excerpt: {
+          paragraphs: ['O crescimento capitalista europeu conviveu com elites e hierarquias herdeiras do Antigo Regime, e dirigentes passaram também a buscar objetivos internos por meio de conflitos externos.'],
+          attribution: 'Adaptação de Arno J. Mayer · PV História L3, Frente 2, p. 141, texto complementar',
+        },
+        explanation: 'Mayer usa a permanência de estruturas sociais e os objetivos domésticos dos governos para ampliar a explicação das tensões.',
+      }],
+    },
+  ],
+  '9-revolucao-russa-entreguerras-e-era-vargas': [
+    {
+      id: 'estado-novo-plano-cohen', eventIds: ['9-1937-1945-estado-novo'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'estado-novo-plano-cohen-01', version: 1, format: 'short',
+        prompt: 'Qual era o nome do falso plano usado como pretexto para o golpe de 1937?',
+        answer: 'Plano Cohen',
+        alternatives: ['Cohen'],
+        explanation: 'Sua divulgação apresentou uma suposta ameaça comunista e favoreceu a instauração do Estado Novo.',
+      }],
+    },
+    {
+      id: 'russia-fevereiro-outubro-poder', eventIds: ['9-1917-revolucoes-de-fevereiro-e-outubro'],
+      difficulty: 'medium', skill: 'chronology',
+      questions: [{
+        id: 'russia-fevereiro-outubro-poder-01', version: 1, format: 'choice',
+        prompt: 'Como mudou o poder político russo entre Fevereiro e Outubro de 1917?',
+        options: [
+          'A abdicação do czar foi seguida pelo Governo Provisório, derrubado meses depois pelos bolcheviques.',
+          'Os bolcheviques restauraram o poder do czar.',
+          'O Governo Provisório tomou o poder dos bolcheviques e restaurou a monarquia.',
+        ],
+        answer: 0,
+        explanation: 'Fevereiro derrubou a monarquia, e Outubro encerrou o Governo Provisório.',
+      }],
+    },
+    {
+      id: 'fevereiro-tecelas-agencia', eventIds: ['9-1917-revolucoes-de-fevereiro-e-outubro'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'fevereiro-tecelas-agencia-01', version: 1, format: 'choice',
+        prompt: 'O que permite identificar a ação das tecelãs como parte da mobilização política contra o czarismo?',
+        options: [
+          'Elas concentraram a mobilização na negociação salarial com os patrões de cada fábrica.',
+          'Elas articularam a carestia e a oposição à guerra, buscando adesão de outros trabalhadores.',
+          'Elas convocaram a greve para defender a permanência da Rússia na guerra.',
+        ],
+        answer: 1,
+        excerpt: {
+          paragraphs: ['Em Petrogrado, tecelãs em greve percorreram fábricas para conquistar adesões. Os protestos reuniam reivindicações por pão e palavras de ordem pelo fim da guerra.'],
+          attribution: 'Adaptação de Megan Trudell · PV História L3, Frente 2, p. 158',
+        },
+        explanation: 'A circulação entre fábricas ampliou a greve. A reivindicação de pôr fim à guerra ligou as condições de vida a uma decisão do governo czarista.',
+      }],
+    },
+  ],
+  '10-segunda-guerra-mundial-e-criacao-da-ordem-do-pos-guerra': [
+    {
+      id: 'pearl-harbor-entrada-evento', eventIds: ['10-1939-1945-segunda-guerra-mundial'],
+      difficulty: 'easy', skill: 'causality',
+      questions: [{
+        id: 'pearl-harbor-entrada-evento-01', version: 1, format: 'choice',
+        prompt: 'Que acontecimento precipitou a entrada dos Estados Unidos na Segunda Guerra?',
+        options: [
+          'O desembarque aliado na Normandia.',
+          'A criação da ONU.',
+          'O ataque japonês a Pearl Harbor.',
+        ],
+        answer: 2,
+        explanation: 'O ataque de dezembro de 1941 foi seguido pela declaração de guerra americana ao Japão.',
+      }],
+    },
+    {
+      id: 'guerra-conselho-seguranca-veto', eventIds: ['10-1944-1948-nova-ordem-internacional'],
+      difficulty: 'medium', skill: 'interpretation',
+      questions: [{
+        id: 'guerra-conselho-seguranca-veto-01', version: 1, format: 'choice',
+        prompt: 'Como o Conselho de Segurança da ONU conciliou uma instituição multilateral com a posição privilegiada das principais potências aliadas?',
+        options: [
+          'Concedeu poder de veto aos cinco membros permanentes.',
+          'Deu o poder de veto a todos os membros da Assembleia Geral.',
+          'Impediu as potências vencedoras de integrar o Conselho.',
+        ],
+        answer: 0,
+        explanation: 'A estrutura deu a cinco países assento permanente e poder de veto sobre decisões substantivas.',
+      }],
+    },
+    {
+      id: 'guerra-direitos-universalidade', eventIds: ['10-1944-1948-nova-ordem-internacional'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'guerra-direitos-universalidade-01', version: 1, format: 'choice',
+        prompt: 'Que inferência pode ser feita sobre o alcance da declaração?',
+        options: [
+          'O texto só se aplicava a países com regimes idênticos.',
+          'O acordo formulou um padrão comum de direitos que se pretendia aplicável mesmo com diferenças entre os países.',
+          'O texto tornou dispensável a aplicação dos direitos pelos Estados.',
+        ],
+        answer: 1,
+        excerpt: {
+          paragraphs: ['Em 1948, Estados com tradições, sistemas políticos e religiões diferentes concordaram em aprovar um documento comum de direitos humanos.'],
+          attribution: 'Adaptação da apostila · PV História L4, Frente 2, pp. 112 e 134, exercício 5',
+        },
+        explanation: 'A formulação universal buscava afirmar direitos para todas as pessoas. A aprovação de um texto comum não garantia, por si só, seu cumprimento.',
+      }],
+    },
+  ],
+} satisfies Readonly<Record<string, readonly Objective[]>>;

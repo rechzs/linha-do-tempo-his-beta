@@ -290,10 +290,15 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 3
 
-### Exercícios propostos, p. 168, questões 1–5
+### Exercícios propostos, pp. 168–170, questões 1–10
 
 1. **Unesp 2020.** Hartog lê a Odisseia como elaboração mítica de um passado heroico acabado. Seu contraste é com o diálogo entre temporalidades que caracteriza a investigação histórica. Ver **Formação do mundo grego**.
 2. **UEA-AM 2024.** A reorganização territorial dos cidadãos atenienses por Clístenes enfraqueceu as redes políticas da aristocracia local. A participação era direta e a cidadania tinha limites. Ver **Pólis gregas**.
 3. **UECE 2023.** A tragédia e a comédia atenienses tiveram vínculos com festivais em honra a Dionísio. [Metropolitan Museum of Art](https://www.metmuseum.org/pt/essays/theater-in-ancient-greece)
 4. **Fuvest-SP 2023.** O helenismo corresponde à circulação da língua e de práticas gregas nos reinos formados após as conquistas de Alexandre, em interação com tradições locais. A reunião de manuscritos e a edição comentada de obras são dois exemplos da produção de memória em Alexandria. Entre os humanistas do Renascimento, a busca e tradução de manuscritos e a impressão ampliaram o acesso a obras clássicas. Ver **Macedônia e Helenismo** e **Renascimento e Humanismo**. [Library of Congress](https://www.loc.gov/exhibits/vatican/humanism.html)
 5. **UECE 2023.** A formação das pólis e a expansão colonial situam-se no período Arcaico. As Guerras Médicas e a disputa entre Atenas e Esparta que levou à Guerra do Peloponeso situam-se no Clássico. Ver **Pólis gregas**.
+6. **UEPG-PR 2024, pp. 168–169.** As reformas de Clístenes ampliaram a participação dos cidadãos e reduziram o peso das redes aristocráticas. Mulheres e metecos eram excluídos da participação política. A Bulé preparava propostas, e a Eclésia debatia e votava. [Constituição de Atenas, capítulos 42–43](https://classics.mit.edu/Aristotle/athenian_const.2.2.html)
+7. **Unesp 2018, p. 169.** A vida na pólis ofereceu questões à filosofia, como a justiça e a organização da vida coletiva. Ver **Pólis gregas**.
+8. **Famerp-SP 2018, p. 169.** O sorteio distribuía funções administrativas temporárias entre cidadãos elegíveis. A participação na assembleia seguia o direito de cidadania. Ver **Pólis gregas**.
+9. **UEA-AM 2025, p. 169.** O excerto de Henri-Irénée Marrou combina formação física, artística e cívica. A educação militar preservava um peso particular em Esparta. Ver **Pólis gregas**.
+10. **UFRGS 2017, pp. 169–170.** O orador escolhido para o elogio fúnebre mostra o prestígio da eloquência. A presença de estrangeiros e mulheres no rito não lhes conferia participação na assembleia. O sepultamento no campo de batalha foi excepcional no caso de Maratona. [Tucídides, História da Guerra do Peloponeso, 2.34](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-eng6/chapter%3A2.34/)

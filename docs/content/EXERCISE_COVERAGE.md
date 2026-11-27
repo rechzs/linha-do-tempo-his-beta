@@ -160,7 +160,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 
 ## L1, Frente 1, capítulo 3
 
-### Exercícios propostos, pp. 94–98
+### Exercícios propostos, pp. 94–99
 
 1. **Enem PPL 2021, p. 94.** O caso de Cachoeira mostra como critérios de ascendência restringiam a participação em instituições municipais. Ver **Governo-Geral**.
 2. **UECE 2020, p. 94.** A Insurreição Pernambucana retomou para Portugal as áreas ocupadas pelos neerlandeses no século XVII. Ver **Invasões neerlandesas no Brasil**.
@@ -177,3 +177,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 13. **Unesp 2025, p. 97.** A mineração intensificou o comércio atlântico pelo Rio de Janeiro e levou a mudanças administrativas, como a transferência da capital em 1763. Ver **Ciclo do ouro no Brasil**.
 14. **UEPG/PSS-PR 2023, p. 97.** Emboabas opôs paulistas a concorrentes na mineração. Mascates envolveu Olinda e Recife. Beckman contestou o monopólio comercial maranhense. Filipe dos Santos liderou a revolta de Vila Rica em 1720. Ver os cartões das quatro revoltas.
 15. **UPE 2022, pp. 97–98.** As dificuldades da elite agrária de Olinda e a ascensão comercial do Recife se somaram à disputa por autonomia municipal. Ver **Guerra dos Mascates**.
+16. **UEPG-PR 2017, p. 98.** A definição de 1740 expressa o olhar repressivo da Coroa. Quilombos existiram em diferentes regiões e constituíram comunidades de resistência. Domingos Jorge Velho combateu Palmares, e o domínio neerlandês preservou a escravidão. A data da abolição, por si só, não mede a capacidade dos quilombos de desafiar o sistema. Ver **Expansão territorial, bandeiras e quilombos**.
+17. **UEPG-PR 2018, p. 98.** A grande propriedade, o patriarcado e a escravidão foram estruturantes, e vilas exerceram também funções econômicas. A mineração ampliou a diversidade ocupacional, mantendo o trabalho escravizado. A presença de cultos protestantes foi localizada, e os intercâmbios culturais coexistiram com coerção. Ver **Montagem da colonização portuguesa**, **Ciclo do ouro no Brasil** e **Invasões neerlandesas no Brasil**.
+18. **UECE 2017, p. 98.** A mineração favoreceu núcleos urbanos no interior. A capital permaneceu litorânea e passou de Salvador para o Rio de Janeiro, enquanto o trabalho escravizado manteve sua importância. Ver **Ciclo do ouro no Brasil**.
+19. **UEPG-PR 2017, pp. 98–99.** O transporte em liteiras podia integrar serviços realizados por escravizados. A sociedade mineradora se distinguiu pela dinâmica urbana e pela diversidade de ofícios. A participação econômica ou política informal de mulheres não equivale a amplo acesso a cargos, e os povos indígenas enfrentaram coerção e exclusão. Ver **Montagem da colonização portuguesa** e **Ciclo do ouro no Brasil**.

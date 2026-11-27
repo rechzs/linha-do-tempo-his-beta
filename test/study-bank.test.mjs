@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { test } from 'node:test';
+import { studyBank } from '../dist/study-bank.js';
+
+const catalog = JSON.parse(readFileSync(new URL('../public/events.json', import.meta.url)));
+const chapters = catalog.filter(event => event.level === 1 && /^\d+\./.test(event.title));
+const eventsById = new Map(catalog.map(event => [event.id, event]));
+
+test('the pilot covers the first five catalog chapters at all three levels', () => {
+  assert.deepEqual(Object.keys(studyBank), chapters.slice(0, 5).map(chapter => chapter.id));
+  for (const [chapterId, objectives] of Object.entries(studyBank)) {
+    assert.deepEqual(new Set(objectives.map(objective => objective.difficulty)), new Set(['easy', 'medium', 'hard']));
+    for (const objective of objectives) {
+      assert.ok(objective.eventIds.length > 0, objective.id);
+      for (const eventId of objective.eventIds) {
+        assert.equal(eventsById.get(eventId)?.parent, chapterId, eventId);
+        assert.ok(eventsById.get(eventId).lines.some(line => line.trim()), eventId);
+      }
+    }
+  }
+});
+
+test('pilot questions have unique identities and scoreable answers', () => {
+  const objectives = Object.values(studyBank).flat();
+  const questions = objectives.flatMap(objective => objective.questions);
+  assert.equal(new Set(objectives.map(objective => objective.id)).size, objectives.length);
+  assert.equal(new Set(questions.map(question => question.id)).size, questions.length);
+  for (const question of questions) {
+    assert.ok(question.prompt && question.explanation, question.id);
+    assert.ok(Number.isSafeInteger(question.version) && question.version > 0, question.id);
+    assert.equal(new Set(question.options).size, question.options.length, question.id);
+    if (question.format === 'chronology') {
+      assert.deepEqual([...question.answer].sort((a, b) => a - b), question.options.map((_, index) => index), question.id);
+    } else {
+      assert.equal(question.format, 'choice', question.id);
+      assert.equal(typeof question.options[question.answer], 'string', question.id);
+    }
+  }
+});

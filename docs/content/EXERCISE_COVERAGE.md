@@ -568,3 +568,20 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 ### Texto complementar, p. 51
 
 **Como a independência foi consolidada, Isabela Cruz.** O trecho relaciona a soberania à luta militar, ao reconhecimento externo e às negociações mediadas pela Grã-Bretanha. O título pessoal reservado a D. João VI e o compromisso financeiro ilustram as concessões do acordo com Portugal. A pressão britânica contra o tráfico conviveu com a continuidade da escravização. [Itamaraty, Tratado do Rio de Janeiro](https://concordia.itamaraty.gov.br/ApiConcordia/Acordo/integra-acordo-html/11)
+
+### Exercícios complementares, pp. 52–54
+
+1. **UFPR 2023, p. 52.** O projeto conservador preservou a escravidão, a propriedade latifundiária e a participação política restrita.
+2. **UFJF-MG 2021, p. 52.** Frei Caneca critica a dissolução da Câmara e a posição do Senado. Em 1886, O Pharol também denuncia a concentração de poder e seus efeitos sobre a representação. São críticas formuladas em momentos distintos do Império.
+3. **UEPG/PSS-PR 2022, pp. 52–53.** A Guerra da Cisplatina desgastou o Império, e a Noite das Garrafadas integrou a crise da abdicação. Os Estados Unidos reconheceram a Independência em 1824. A Constituição não estendeu a participação eleitoral a pessoas escravizadas. Corretos 04 e 08. Soma 12.
+4. **Unesp 2021, p. 53.** O novo Estado adotou instituições representativas e princípios constitucionais liberais, com concentração de poderes e participação política restrita.
+5. **UEG-GO 2025, p. 53.** A imprensa participou intensamente dos debates sobre a organização política entre 1821 e 1823. A discussão das datas cívicas exemplifica a construção de uma memória nacional.
+6. **UECE 2025, p. 53.** A execução do padre Mororó em 1825 ocorreu no contexto da repressão à Confederação do Equador no Ceará.
+7. **PUC-RS 2021, pp. 53–54.** A centralização imperial e a perda de apoio de setores das elites brasileiras contribuíram para a abdicação de D. Pedro I.
+8. **Fuvest-SP 2020, p. 54.** A instalação da corte e a Independência deslocaram o centro administrativo para o Rio de Janeiro. Setores das elites buscaram assegurar seus interesses por meio de um poder central, enquanto outros defendiam maior autonomia regional e as Cortes buscavam recentralizar o Império em Lisboa. A ruptura política conviveu com a continuidade da escravidão e da concentração fundiária.
+
+### BNCC em foco, pp. 54–55
+
+1. **FGV-SP.** O mapa mostra províncias que permaneceram ligadas a Lisboa e zonas de conflito, indicando o caráter gradual e disputado da adesão ao novo governo.
+2. **FGV-RJ.** Dolhnikoff destaca a negociação dos interesses das elites regionais no Parlamento, ao lado da exclusão política e social de outros setores.
+3. **Fuvest-SP.** Em Til, a recusa de Jão Fera diante da enxada reflete o estigma que a escravidão projetava sobre o trabalho braçal. O mutirão é uma forma de auxílio coletivo.

@@ -604,3 +604,20 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 ### Texto complementar, p. 68
 
 **A participação da população negra na Revolução Farroupilha.** Daniela Vallandro de Carvalho e Vinicius Pereira de Oliveira examinam as formas de recrutamento, as expectativas de alforria e a atuação de negros livres, libertos e escravizados nas tropas e na economia de guerra. O depoimento de José, soldado negro que desertou, e a correspondência de Antônio de Souza Netto permitem estudar o recrutamento por perspectivas diferentes. A página foi conferida por OCR.
+
+### Exercícios complementares, pp. 69–70
+
+1. **PUC-Campinas 2023, p. 69.** Cabanagem e Farroupilha envolveram disputas pelo controle provincial e pela autonomia em meio à instabilidade regencial. Os projetos e as bases sociais de cada levante diferiam.
+2. **UFPR 2017, p. 69.** Na Salvador escravista de 1835, africanos escravizados e libertos, entre eles muçulmanos, articularam uma insurreição urbana. Sua relevância decorre da organização dos participantes e do enfrentamento das autoridades. O abolicionismo organizado ganhou força em décadas posteriores.
+3. **Unicamp-SP, p. 69.** Carvalho destaca a transformação da Cabanagem em rebelião popular e a direção dos estancieiros na Farroupilha. As revoltas expuseram disputas sobre autonomia e desafiaram a consolidação do poder imperial. Elites rurais reagiam a decisões fiscais, comerciais e administrativas da Corte.
+4. **Fuvest-SP 2022, p. 69.** Escravizados e libertos organizaram o levante dos Malês. A oposição à escravidão e as restrições à prática do islã ajudam a situar o conflito. As fontes deixam em aberto o alcance dos projetos dos insurgentes.
+5. **UPF-RS 2016, pp. 69–70.** A combinação compatível com as alternativas é I, III e IV. A Farroupilha não propunha abolição incondicional. A descrição da vitória legalista na Balaiada como fácil simplifica anos de combate e repressão.
+6. **Acafe-SC 2018, p. 70.** A concorrência do charque platino e a política fiscal foram fatores econômicos da Farroupilha.
+7. **UFRRJ, p. 70.** A dissolução da Constituinte de 1823 exemplifica uma decisão imperial criticada como autoritária. Nos últimos anos da Regência, liberais tendiam a defender maior autonomia provincial e conservadores, a recentralização. Ambos atuavam no quadro monárquico.
+8. **UERJ 2025, p. 70.** Centralização do poder e preservação da ordem escravista são características do projeto de setores dirigentes. Cabanagem e Balaiada exemplificam resistências com protagonismo popular.
+
+### BNCC em foco, p. 71
+
+1. **UEFS-BA 2016.** A charge caracteriza os exaltados pela demanda de mudança, os moderados pela defesa da ordem e os restauradores pela saudade de D. Pedro I. A alternativa compara essa caracterização à indefinição ideológica atribuída a partidos no contexto da prova.
+2. **Unesp.** Feijó critica os efeitos morais da escravidão, mas atribui a ela um efeito que considerava positivo sobre a percepção de igualdade entre homens livres. A afirmação registra a perspectiva do autor.
+3. **Enem PPL 2019.** A coexistência de propostas monárquicas, republicanas, centralizadoras e federativas revela a disputa pelas bases institucionais do novo Estado.

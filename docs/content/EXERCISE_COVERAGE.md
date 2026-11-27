@@ -406,7 +406,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 5
 
-### Exercícios propostos, pp. 228–235, questões 1–26
+### Exercícios propostos, pp. 228–237
 
 1. **UECE 2022, p. 228.** Deslocamentos e incursões também abriram contatos e oportunidades de comércio. As trajetórias de escandinavos, magiares e grupos muçulmanos foram distintas. A alternativa aborda os contatos, sem resumir todos os efeitos das incursões.
 2. **Enem 2022, pp. 228–229.** Na monarquia cristã, o socorro à fome fazia parte das responsabilidades de governo. A caridade individual ocupa primeiro plano no relato em razão do tipo de fonte. [Marcelo Cândido da Silva, Varia Historia](https://www.scielo.br/j/vh/a/bMF3gLD6NmmVJngcGBcBhRy/?format=html&lang=pt)
@@ -434,3 +434,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 24. **UFPR 2024, pp. 234–235.** O crescimento urbano e a ampliação das rotas comerciais fortaleceram Gênova e Veneza. A viagem da família Polo ilustra o alcance dessas redes.
 25. **UPF-RS 2021, p. 235.** Atividades artesanais e mercantis ampliavam oportunidades de mobilidade social nas cidades. Direito de residência, autonomia municipal e obrigações econômicas variavam.
 26. **Unesp 2021, p. 235.** A Pietà é uma obra devocional cuja representação do corpo exemplifica o interesse renascentista pela anatomia. [Basílica de São Pedro, Pietà de Michelangelo](https://www.basilicasanpietro.va/en/san-pietro/the-pieta-of-saint-peter-s)
+27. **Fuvest-SP 2022, p. 236.** Leonardo retomou os estudos clássicos de simetria e proporção humana. A figura inscrita em círculo e quadrado aproxima arte e geometria. Ver **Renascimento e Humanismo**.
+28. **Unicamp-SP, p. 236.** Órbitas elípticas e velocidades variáveis aprimoraram o modelo heliocêntrico ao substituir a hipótese de movimento circular uniforme. [NASA, leis de Kepler](https://science.nasa.gov/solar-system/orbits-and-keplers-laws/)
+29. **UFPR 2020, pp. 236–237.** Após a publicação do Diálogo, Galileu foi condenado em 1633 e obrigado a abjurar. [Sentença e abjuração de Galileu](https://sourcebooks.fordham.edu/mod/1630galileo.asp)
+30. **Fuvest-SP 2018, p. 237.** Corretas III e IV. Benjamin Franklin atuou em estudos sobre eletricidade e na independência americana. Os trabalhos de Lavoisier sobre oxigênio e conservação da matéria exemplificam a valorização iluminista da investigação racional. A questão atribui motivações confessionais ou antirreligiosas indevidas às teorias de Copérnico e Newton.

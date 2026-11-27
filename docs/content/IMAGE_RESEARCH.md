@@ -128,3 +128,7 @@ O cartão de Pearl Harbor recebeu uma fotografia do USS Arizona em chamas, ident
 ## Capítulo 34 — Conferências aliadas de 1945
 
 As fotografias de Yalta e Potsdam foram escolhidas como par para comparar as delegações em fevereiro e julho. As duas são registros contemporâneos em domínio público. A reprodução de Yalta foi redimensionada. O ato de rendição de Reims (NAID 1747981) permanece candidato para o cartão da capitulação alemã, com direitos da reprodução a conferir. [Yalta, NARA](https://catalog.archives.gov/id/531340) · [Potsdam, Truman Library](https://www.trumanlibrary.gov/photograph-records/58-1) · [Ato de Reims](https://www.archives.gov/milestone-documents/surrender-of-germany)
+
+## Capítulo 35 — Bloqueio de Berlim
+
+A fotografia dos aviões C-54 documenta a operação de abastecimento em 1948. O arquivo do Commons atribui a reprodução à Força Aérea dos EUA via National Archives e identifica o domínio público. O aeródromo não está identificado na ficha. [Ficha do arquivo](https://commons.wikimedia.org/wiki/File:60thtcg-c54-berlinairlift-1948.jpg) · [Contexto da ponte aérea](https://history.state.gov/milestones/1945-1952/berlin-airlift)

@@ -2798,5 +2798,28 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "11-1945-1991-guerra-fria-marco-5-1": [
+    {
+      "path": "/media/88eadb31e89921aee6d7a131e6963a91e8f1fd4a10d5be30a0ec9fdb93d9b8ba.jpg",
+      "width": 683,
+      "height": 531,
+      "alt": "Aviões de transporte e caminhões em um pátio coberto por neve.",
+      "caption": "Aviões C-54 do 60º Grupo de Transporte de Tropas dos EUA em 1948. A ponte aérea manteve o abastecimento dos setores ocidentais de Berlim durante o bloqueio soviético das rotas terrestres e fluviais.",
+      "credit": "United States Air Force, via National Archives",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:60thtcg-c54-berlinairlift-1948.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/60thtcg-c54-berlinairlift-1948.jpg",
+      "originalTitle": "60thtcg-c54-berlinairlift-1948.jpg",
+      "portugueseTitle": "Aviões de transporte durante a ponte aérea de Berlim",
+      "productionDate": "1948",
+      "depictedDate": "1948",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "National Archives and Records Administration, segundo a ficha do Commons",
+      "relationship": "Registro de aeronaves empregadas na operação de abastecimento descrita no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

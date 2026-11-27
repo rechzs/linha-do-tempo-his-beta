@@ -1,0 +1,360 @@
+import { createHash, randomBytes, randomUUID } from 'node:crypto';
+import pg from 'pg';
+import { gradeAttempt, publicQuestion } from './dist/study-attempt.js';
+import { studyProgress } from './dist/study-progress.js';
+import { createStudyScheduler } from './dist/study-scheduler.js';
+import { lessonLimit, planLesson } from './study-queue.mjs';
+
+const uuidPattern = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
+const day = 86_400_000;
+const cookieName = 'history_study';
+const tokenHash = token => createHash('sha256').update(token).digest();
+
+class StudyError extends Error {
+  constructor(status, message) {
+    super(message);
+    this.status = status;
+  }
+}
+
+function sessionCookie(token, secure) {
+  return `${cookieName}=${token}; Path=/api/study/; HttpOnly; SameSite=Strict; Max-Age=${token ? 31_536_000 : 0}${secure ? '; Secure' : ''}`;
+}
+
+async function body(request) {
+  if (request.headers['content-type']?.split(';', 1)[0] !== 'application/json') {
+    throw new StudyError(415, 'Envie o corpo em JSON.');
+  }
+  const chunks = [];
+  let size = 0;
+  for await (const chunk of request) {
+    size += chunk.length;
+    if (size > 4096) throw new StudyError(413, 'Resposta grande demais.');
+    chunks.push(chunk);
+  }
+  try {
+    const data = JSON.parse(Buffer.concat(chunks));
+    if (!data || Array.isArray(data) || typeof data !== 'object') throw new Error();
+    return data;
+  } catch {
+    throw new StudyError(400, 'Dados inválidos.');
+  }
+}
+
+async function progressFor(db, learnerId) {
+  const { rows } = await db.query(`
+    SELECT c.id, r.read_at, r.mastered_at, EXISTS (
+      SELECT 1 FROM study.objective o WHERE o.chapter_id = c.id
+    ) AS has_practice
+    FROM study.chapter c LEFT JOIN study.reading r ON r.chapter_id = c.id AND r.learner_id = $1
+    ORDER BY c.position
+  `, [learnerId]);
+  if (!rows.length) throw new StudyError(503, 'O catálogo de estudo está indisponível.');
+  const progress = studyProgress(rows, new Map(rows.map(row => [row.id, { read: !!row.read_at, mastered: !!row.mastered_at }])));
+  const available = new Map(rows.map(row => [row.id, row.has_practice]));
+  for (const chapter of progress.chapters) chapter.hasPractice = available.get(chapter.id);
+  progress.canStartLesson &&= progress.chapters.filter(chapter => chapter.cycle === progress.activeCycle)
+    .every(chapter => chapter.hasPractice);
+  return progress;
+}
+
+function readableChapter(progress, id) {
+  const chapter = progress.chapters.find(row => row.id === id);
+  if (!chapter) throw new StudyError(404, 'Capítulo indisponível.');
+  if (!chapter.accessible) throw new StudyError(403, 'Conclua o ciclo atual para abrir este capítulo.');
+  return chapter;
+}
+
+async function objectivesFor(db, learnerId) {
+  const { rows } = await db.query(`
+    SELECT o.id, o.chapter_id, m.due_at, m.last_review_at, m.slow_retake,
+      EXISTS (
+        SELECT 1 FROM study.session_item i JOIN study.attempt a ON a.item_id = i.id
+        JOIN study.session s ON s.id = i.session_id
+        JOIN study.chapter c ON c.id = o.chapter_id
+        WHERE i.learner_id = $1 AND i.objective_id = o.id AND a.correct
+          AND s.cycle = c.position / 5
+      ) AS covered
+    FROM study.objective o LEFT JOIN study.memory m ON m.objective_id = o.id AND m.learner_id = $1
+    JOIN study.chapter c ON c.id = o.chapter_id
+    ORDER BY c.position, o.id
+  `, [learnerId]);
+  return rows;
+}
+
+async function appendItem(db, sessionId, learnerId, objectiveId, reason, excluded = null) {
+  await db.query(`
+    INSERT INTO study.session_item (id, session_id, learner_id, position, objective_id, question_id, question_version, reason)
+    SELECT $1, $2, $3, COALESCE((SELECT max(position) + 1 FROM study.session_item WHERE session_id = $2), 0),
+      q.objective_id, q.id, q.version, $5
+    FROM study.question q WHERE q.objective_id = $4
+    ORDER BY q.id = $6, (
+      SELECT max(i.presented_at) FROM study.session_item i
+      WHERE i.learner_id = $3 AND i.objective_id = q.objective_id AND i.question_id = q.id
+    ) NULLS FIRST, q.id, q.version DESC LIMIT 1
+  `, [randomUUID(), sessionId, learnerId, objectiveId, reason, excluded]);
+}
+
+async function nextItem(db, learnerId) {
+  const { rows: [item] } = await db.query(`
+    SELECT i.id, i.session_id, i.reason, i.position, o.difficulty, q.definition,
+      (SELECT count(*)::int FROM study.session_item WHERE session_id = i.session_id) AS total
+    FROM study.session s JOIN study.session_item i ON i.session_id = s.id
+    JOIN study.question q ON (q.id, q.version) = (i.question_id, i.question_version)
+    JOIN study.objective o ON o.id = i.objective_id
+    LEFT JOIN study.attempt a ON a.item_id = i.id
+    WHERE s.learner_id = $1 AND s.finished_at IS NULL AND a.item_id IS NULL
+    ORDER BY i.position LIMIT 1
+  `, [learnerId]);
+  if (!item) return null;
+  await db.query('UPDATE study.session_item SET presented_at = clock_timestamp() WHERE id = $1 AND presented_at IS NULL', [item.id]);
+  return {
+    id: item.id, sessionId: item.session_id, reason: item.reason, position: item.position + 1,
+    total: item.total, difficulty: item.difficulty, question: publicQuestion(item.definition),
+  };
+}
+
+async function startLesson(db, learnerId, progress) {
+  const resumed = await nextItem(db, learnerId);
+  if (resumed) return resumed;
+  const seed = randomUUID();
+  const items = planLesson(await objectivesFor(db, learnerId), progress, seed, new Date());
+  if (!items.length) throw new StudyError(409, 'Leia o ciclo atual ou aguarde as próximas revisões.');
+  const id = randomUUID();
+  const cycle = progress.canStartLesson ? progress.activeCycle : null;
+  await db.query('INSERT INTO study.session (id, learner_id, cycle, seed) VALUES ($1, $2, $3, $4)', [id, learnerId, cycle, seed]);
+  for (const item of items) await appendItem(db, id, learnerId, item.id, item.reason);
+  return nextItem(db, learnerId);
+}
+
+async function submitAnswer(db, learnerId, data, scheduler) {
+  if (typeof data.itemId !== 'string' || typeof data.submissionId !== 'string' ||
+      !uuidPattern.test(data.itemId) || !uuidPattern.test(data.submissionId)) {
+    throw new StudyError(400, 'Identificador de resposta inválido.');
+  }
+  const previous = await db.query(`
+    SELECT item_id, result FROM study.attempt WHERE learner_id = $1 AND (item_id = $2 OR submission_id = $3)
+    ORDER BY (submission_id = $3) DESC LIMIT 1
+  `, [learnerId, data.itemId, data.submissionId]);
+  if (previous.rowCount) {
+    if (previous.rows[0].item_id !== data.itemId.toLowerCase()) throw new StudyError(409, 'Identificador já utilizado.');
+    return previous.rows[0].result;
+  }
+  const pending = await nextItem(db, learnerId);
+  if (pending?.id !== data.itemId.toLowerCase()) throw new StudyError(409, 'Esta questão não está em andamento.');
+  const { rows: [item] } = await db.query(`
+    SELECT i.*, q.definition, o.event_ids, m.card, m.last_review_at,
+      clock_timestamp() AS now,
+      (SELECT count(*)::int FROM (
+        SELECT 1 FROM study.attempt a JOIN study.session_item old ON old.id = a.item_id
+        JOIN study.question def ON (def.id, def.version) = (old.question_id, old.question_version)
+        WHERE a.learner_id = $1 AND a.active_millis IS NOT NULL AND a.grade IS NOT NULL
+          AND def.definition->>'format' = q.definition->>'format'
+        LIMIT 5
+      ) valid) AS timing_history
+    FROM study.session_item i JOIN study.question q ON (q.id, q.version) = (i.question_id, i.question_version)
+    JOIN study.objective o ON o.id = i.objective_id
+    LEFT JOIN study.memory m ON m.objective_id = o.id AND m.learner_id = $1
+    WHERE i.id = $2 AND i.learner_id = $1
+  `, [learnerId, pending.id]);
+  const exposed = item.reason === 'retry' || item.reason === 'continuation' && item.now - item.last_review_at < day;
+  const score = gradeAttempt(item.definition, data.answer, {
+    activeMillis: data.activeMillis,
+    elapsedMillis: item.now - item.presented_at,
+    validObservations: item.timing_history,
+  }, exposed);
+  if (!score) throw new StudyError(400, 'Formato de resposta inválido.');
+
+  if (score.grade) {
+    const stored = item.card && {
+      ...item.card, dueAt: new Date(item.card.dueAt), lastReviewAt: new Date(item.card.lastReviewAt),
+    };
+    const { card } = scheduler.review(stored, score.grade, item.now, item.objective_id);
+    // FSRS-7 can schedule Again in seconds. The in-lesson drill handles that
+    // exposure; only offer an independent graded recovery on the next day.
+    const due = score.grade === 'again' ? new Date(Math.max(+card.dueAt, +item.now + day)) : card.dueAt;
+    await db.query(`
+      INSERT INTO study.memory (learner_id, objective_id, due_at, last_review_at, scheduler_parameters, card, slow_retake)
+      VALUES ($1, $2, $3, $4, $5, $6, $7)
+      ON CONFLICT (learner_id, objective_id) DO UPDATE SET due_at = excluded.due_at,
+        last_review_at = excluded.last_review_at, scheduler_parameters = excluded.scheduler_parameters,
+        card = excluded.card, slow_retake = excluded.slow_retake
+    `, [learnerId, item.objective_id, due, card.lastReviewAt, scheduler.parameters, card, score.retake === 'spaced']);
+  }
+
+  let retryQueued = false;
+  if (!score.correct && item.reason !== 'retry') {
+    const { rows: [counts] } = await db.query(`
+      SELECT count(*)::int AS total, count(*) FILTER (WHERE objective_id = $2 AND reason = 'retry')::int AS retries
+      FROM study.session_item WHERE session_id = $1
+    `, [item.session_id, item.objective_id]);
+    if (counts.total < lessonLimit * 2 && counts.retries === 0) {
+      await appendItem(db, item.session_id, learnerId, item.objective_id, 'retry', item.question_id);
+      retryQueued = true;
+    }
+  }
+  const { rows: [remaining] } = await db.query(`
+    SELECT EXISTS (
+      SELECT 1 FROM study.session_item i LEFT JOIN study.attempt a ON a.item_id=i.id
+      WHERE i.session_id=$1 AND i.id<>$2 AND a.item_id IS NULL
+    ) AS pending
+  `, [item.session_id, item.id]);
+  const result = {
+    correct: score.correct, answer: item.definition.answer, explanation: item.definition.explanation,
+    eventIds: item.event_ids, retryQueued, spaced: score.grade === 'hard', finished: !remaining.pending,
+  };
+  await db.query(`
+    INSERT INTO study.attempt
+      (learner_id, submission_id, item_id, submitted_at, answer, correct, active_millis, grade, policy_version, scheduler_parameters, result)
+    VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)
+  `, [learnerId, data.submissionId, item.id, item.now, JSON.stringify(data.answer), score.correct, score.activeMillis,
+    score.grade, score.policyVersion, score.grade ? scheduler.parameters : null, result]);
+  if (result.finished) {
+    await db.query('UPDATE study.session SET finished_at = clock_timestamp() WHERE id = $1', [item.session_id]);
+    await db.query(`
+      UPDATE study.reading r SET mastered_at=clock_timestamp()
+      FROM study.chapter c JOIN study.session s ON c.position / 5 = s.cycle
+      WHERE s.id = $2 AND r.chapter_id=c.id AND r.learner_id=$1 AND r.mastered_at IS NULL
+        AND EXISTS (SELECT 1 FROM study.objective o WHERE o.chapter_id=c.id)
+        AND NOT EXISTS (
+          SELECT 1 FROM study.objective o WHERE o.chapter_id=c.id AND NOT EXISTS (
+            SELECT 1 FROM study.session_item i JOIN study.attempt a ON a.item_id=i.id
+            JOIN study.session prior ON prior.id=i.session_id
+            WHERE i.learner_id=$1 AND prior.cycle=s.cycle AND i.objective_id=o.id AND a.correct
+          )
+        )
+    `, [learnerId, item.session_id]);
+  }
+  return result;
+}
+
+async function overview(db, learnerId, scheduler) {
+  const { rows: [counts] } = await db.query(`
+    SELECT count(*) FILTER (WHERE reason = 'new')::int AS first_total,
+      count(*) FILTER (WHERE reason = 'new' AND a.correct)::int AS first_correct,
+      count(*) FILTER (WHERE reason = 'probe')::int AS probe_total,
+      count(*) FILTER (WHERE reason = 'probe' AND a.correct)::int AS probe_correct
+    FROM study.attempt a JOIN study.session_item i ON a.item_id = i.id
+    WHERE a.learner_id = $1
+  `, [learnerId]);
+  const { rows: memories } = await db.query('SELECT card, due_at FROM study.memory WHERE learner_id = $1 ORDER BY due_at', [learnerId]);
+  const { rows: [session] } = await db.query(`
+    SELECT EXISTS (SELECT 1 FROM study.session WHERE learner_id=$1 AND finished_at IS NULL) AS open
+  `, [learnerId]);
+  const now = new Date();
+  return {
+    ...await progressFor(db, learnerId),
+    hasOpenLesson: session.open,
+    metrics: {
+      firstAttempt: { correct: counts.first_correct, total: counts.first_total },
+      delayedProbe: { correct: counts.probe_correct, total: counts.probe_total },
+      reviewsDue: memories.filter(row => row.due_at <= now).length,
+      nextReview: memories.find(row => row.due_at > now)?.due_at ?? null,
+      cards: memories.map(({ card }) => ({ objectiveId: card.cardId, ...scheduler.memory({
+        ...card, lastReviewAt: new Date(card.lastReviewAt),
+      }, now) })),
+    },
+  };
+}
+
+async function exportProgress(db, learnerId) {
+  const exportData = {};
+  for (const table of ['reading', 'session', 'session_item', 'attempt', 'memory']) {
+    const { rows } = await db.query(`SELECT to_jsonb(t) - 'learner_id' AS entry FROM study.${table} t WHERE learner_id=$1`, [learnerId]);
+    exportData[table] = rows.map(row => row.entry);
+  }
+  return exportData;
+}
+
+const studyRoutes = new Set([
+  'POST /api/study/bootstrap', 'GET /api/study/progress', 'POST /api/study/read',
+  'GET /api/study/lesson', 'POST /api/study/lesson', 'POST /api/study/answer',
+  'GET /api/study/export', 'POST /api/study/delete',
+]);
+
+export async function createStudyApi({ connectionString, readChapter, desiredRetention }) {
+  const scheduler = await createStudyScheduler(desiredRetention);
+  const pool = new pg.Pool({ connectionString, max: 5, connectionTimeoutMillis: 5_000, statement_timeout: 7_000 });
+  pool.on('error', error => console.error('Study pool:', error.code ?? error.name));
+  return async function studyApi(request, response, path) {
+    const send = (status, data) => {
+      response.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'private, no-store' });
+      response.end(JSON.stringify(data));
+    };
+    let db;
+    try {
+      const route = request.method + ' ' + path;
+      const chapterRequest = request.method === 'GET' && path.startsWith('/api/study/chapter/');
+      if (!chapterRequest && !studyRoutes.has(route)) throw new StudyError(404, 'Ação indisponível.');
+      const fetchSite = request.headers['sec-fetch-site'];
+      if (fetchSite && fetchSite !== 'same-origin' && fetchSite !== 'none') {
+        throw new StudyError(403, 'Origem indisponível.');
+      }
+      const data = request.method === 'POST' ? await body(request) : {};
+      const secure = Boolean(request.socket.encrypted || request.headers['x-forwarded-proto'] === 'https');
+      if (!secure && !/^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/.test(request.headers.host ?? '')) {
+        throw new StudyError(403, 'Use HTTPS para abrir o estudo.');
+      }
+      const token = request.headers.cookie?.split(/;\s*/).find(cookie => cookie.startsWith(cookieName + '='))?.slice(cookieName.length + 1);
+      db = await pool.connect();
+      await db.query('BEGIN');
+      let id;
+      if (/^[A-Za-z0-9_-]{43}$/.test(token ?? '')) {
+        const { rows } = await db.query('SELECT id FROM study.learner WHERE session_token_hash=$1 FOR UPDATE', [tokenHash(token)]);
+        id = rows[0]?.id;
+      }
+      let newToken;
+      if (!id) {
+        if (route !== 'POST /api/study/bootstrap') throw new StudyError(401, 'Abra o estudo para continuar.');
+        id = randomUUID();
+        newToken = randomBytes(32).toString('base64url');
+        await db.query('INSERT INTO study.learner (id, session_token_hash) VALUES ($1,$2)', [id, tokenHash(newToken)]);
+      }
+      let result;
+      switch (route) {
+        case 'POST /api/study/bootstrap':
+        case 'GET /api/study/progress':
+          result = await overview(db, id, scheduler);
+          break;
+        case 'POST /api/study/read': {
+          readableChapter(await progressFor(db, id), data.chapterId);
+          await db.query('INSERT INTO study.reading (learner_id, chapter_id) VALUES ($1,$2) ON CONFLICT DO NOTHING', [id, data.chapterId]);
+          result = await overview(db, id, scheduler);
+          break;
+        }
+        case 'GET /api/study/lesson':
+          result = await nextItem(db, id);
+          break;
+        case 'POST /api/study/lesson':
+          result = await startLesson(db, id, await progressFor(db, id));
+          break;
+        case 'POST /api/study/answer':
+          result = await submitAnswer(db, id, data, scheduler);
+          break;
+        case 'GET /api/study/export':
+          result = await exportProgress(db, id);
+          break;
+        case 'POST /api/study/delete':
+          await db.query('DELETE FROM study.learner WHERE id=$1', [id]);
+          newToken = '';
+          result = { deleted: true };
+          break;
+        default: {
+          const { id: chapterId } = readableChapter(await progressFor(db, id), path.slice('/api/study/chapter/'.length));
+          result = readChapter(chapterId);
+          if (!result) throw new StudyError(404, 'Leitura indisponível.');
+        }
+      }
+      await db.query('COMMIT');
+      if (newToken !== undefined) response.setHeader('Set-Cookie', sessionCookie(newToken, secure));
+      send(200, result);
+    } catch (error) {
+      if (db) await db.query('ROLLBACK').catch(() => {});
+      if (error instanceof StudyError) return send(error.status, { error: error.message });
+      console.error('Study API:', error.code ?? error.name);
+      send(503, { error: 'Estudo temporariamente indisponível.' });
+    } finally {
+      db?.release();
+    }
+  };
+}

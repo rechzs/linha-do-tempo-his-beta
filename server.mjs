@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import { brotliCompressSync, gzipSync } from 'node:zlib';
 import pg from 'pg';
+import { createStudyApi } from './study-api.mjs';
 import { createRealtime, rawSql } from '@neon/realtime/server';
 
 const catalogQuery = `SELECT id, parent_id, title, level, source_line, lines
@@ -10,6 +11,7 @@ const catalogQuery = `SELECT id, parent_id, title, level, source_line, lines
 
 const mediaTypes = { avif: 'image/avif', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg' };
 const routes = new Map();
+let catalogEntries = [];
 const mediaByEntry = JSON.parse(await readFile(new URL('./public/media.json', import.meta.url), 'utf8').catch(error => {
   if (error.code === 'ENOENT') return '{}';
   throw error;
@@ -18,6 +20,7 @@ const mediaByEntry = JSON.parse(await readFile(new URL('./public/media.json', im
 function setCatalog(entries) {
   const catalog = entries.map(entry => Object.hasOwn(mediaByEntry, entry.id)
     ? { ...entry, media: mediaByEntry[entry.id] } : entry);
+  catalogEntries = catalog;
   const bytes = Buffer.from(JSON.stringify(catalog));
   if (!routes.get('/events.json')?.variants.get(null).bytes.equals(bytes)) {
     setRoute('/events.json', bytes, 'application/json; charset=utf-8');
@@ -124,6 +127,19 @@ for (const name of media) {
   if (match) await addRoute('/media/' + name, './public/media/' + name, mediaTypes[match[1]], false);
 }
 
+const studyApi = process.env.STUDY_ENABLED === 'true' && process.env.STUDY_DATABASE_URL
+  ? await createStudyApi({
+      connectionString: process.env.STUDY_DATABASE_URL,
+      desiredRetention: process.env.STUDY_RETENTION === undefined ? undefined : Number(process.env.STUDY_RETENTION),
+      readChapter(id) {
+        const start = catalogEntries.findIndex(entry => entry.id === id && entry.level === 1);
+        if (start === -1) return null;
+        const end = catalogEntries.findIndex((entry, index) => index > start && entry.level === 1);
+        return catalogEntries.slice(start, end === -1 ? undefined : end);
+      },
+    })
+  : null;
+
 const server = createServer((request, response) => {
   response.setHeader('Content-Security-Policy', [
     "default-src 'none'", "script-src 'self'", "style-src 'self'", "img-src 'self' data:",
@@ -140,11 +156,15 @@ const server = createServer((request, response) => {
     response.writeHead(status, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
     response.end(request.method === 'HEAD' ? undefined : body);
   };
+  const path = request.url.split('?', 1)[0];
+  if (path.startsWith('/api/study/')) {
+    if (studyApi) return void studyApi(request, response, path);
+    return finish(404, 'Estudo indisponível');
+  }
   if (request.method !== 'GET' && request.method !== 'HEAD') {
     response.setHeader('Allow', 'GET, HEAD');
     return finish(405, 'Método indisponível');
   }
-  const path = request.url.split('?', 1)[0];
   if (path === '/world' || path === '/world/') {
     response.writeHead(302, { Location: '/', 'Cache-Control': 'no-store' });
     return response.end();

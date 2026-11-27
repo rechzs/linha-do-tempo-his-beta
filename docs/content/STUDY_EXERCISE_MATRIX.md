@@ -1,4 +1,4 @@
-# Matriz de exercícios do piloto
+# Matriz de exercícios de História
 
 As páginas indicam a numeração impressa do PV História. Cada vínculo identifica o conteúdo compartilhado entre o exercício e a prática. As questões do aplicativo têm enunciados próprios.
 
@@ -13,7 +13,34 @@ As páginas indicam a numeração impressa do PV História. Cada vínculo identi
 - **Página 131, leitura sobre o Império Persa.** O texto descreve a organização em satrapias, a fiscalização imperial e o respeito a práticas religiosas locais. O objetivo `persia-governo` trabalha esses mecanismos em duas variantes. O verbete [Império Persa Aquemênida](https://linha-do-tempo-production.up.railway.app/#2-c-550-330-a-c-imperio-persa-aquemenida) inclui as satrapias, as comunicações e a tolerância relativa.
 - **Página 243, exercício 21, Uece 2022, afirmação I.** A afirmação associa a mortalidade da Peste Negra à escassez de mão de obra e ao aumento de reivindicações por melhores condições. A questão `peste-demografia-trabalho`, do objetivo `peste-negociacao`, pratica essa relação. O verbete [Crise do feudalismo e transição](https://linha-do-tempo-production.up.railway.app/#4-seculos-xiv-xv-crise-do-feudalismo-e-transicao) explica por que as consequências variaram entre regiões.
 
-A matriz cobre os itens acima. A conferência dos demais exercícios do L1, dos volumes L2–L4 e dos textos complementares das duas frentes continua pendente.
+## L2, Frente 1
+
+- **Página 26, exercício 6, PUC-Campinas 2018.** Explicar o fracasso da conspiração pela fragilidade da organização e pela falta de coesão. A denúncia e a heterogeneidade do projeto constam no verbete [Inconfidência Mineira](https://linha-do-tempo-production.up.railway.app/#6-1789-inconfidencia-mineira). O Markdown de estudo explicita a baixa coesão. Objetivo proposto `inconfidencia-fracasso`, de causalidade. A prática fica para a próxima revisão do banco.
+
+## L2, Frente 2
+
+- **Página 126, exercício 8, UFRGS.** Relacionar a Paz de Vestfália à afirmação da soberania nas relações entre os Estados europeus. O verbete [Guerra dos Trinta Anos](https://linha-do-tempo-production.up.railway.app/#5-1618-1648-guerra-dos-trinta-anos) registra o vínculo, o aumento da autonomia dos Estados imperiais e a transição gradual. Objetivo proposto `vestfalia-soberania`, de consequência.
+- **Página 193, exercícios 5 e 7, Uece 2023 e Unemat-MT.** Identificar o protesto do chá e a escalada da coerção britânica. Distinguir o apoio externo aos insurgentes e as datas da declaração, do tratado e da Constituição. O verbete [Independência dos Estados Unidos](https://linha-do-tempo-production.up.railway.app/#6-1775-1783-independencia-dos-estados-unidos) cobre a sequência. O Markdown detalha o protesto e a posição de França e Espanha. Objetivos propostos `boston-protesto`, `independencia-americana-aliancas` e `independencia-americana-cronologia`.
+
+## L3, Frente 1
+
+- **Página 25, exercício 4, Uece 2014.** Identificar o controle do voto como característica do coronelismo. O verbete [República Oligárquica](https://linha-do-tempo-production.up.railway.app/#8-1894-1930-republica-oligarquica) explica os mecanismos do voto de cabresto. Objetivo proposto `coronelismo-controle-eleitoral`, de termo e mecanismo.
+- **Página 79, texto complementar de Ângela de Castro Gomes.** Reconhecer os elementos do modelo historiográfico de populismo e atribuí-los à interpretação analisada. O verbete [Populismo na América Latina](https://linha-do-tempo-production.up.railway.app/#9-1930-1960-populismo-na-america-latina) contextualiza o caráter controverso da categoria. O Markdown detalha o modelo. Objetivo proposto `populismo-modelo-historiografico`, de interpretação de fonte.
+
+## L3, Frente 2
+
+- **Página 121, exercício 6, UFPR.** Explicar o contexto de formação da Comuna de Paris e seu desfecho. O verbete [Comuna de Paris](https://linha-do-tempo-production.up.railway.app/#7-1871-comuna-de-paris) relaciona a derrota francesa, a organização popular e a Semana Sangrenta. O Markdown identifica o governo de Thiers como responsável pela ofensiva. Objetivos propostos `comuna-contexto` e `comuna-desfecho`.
+- **Página 158, texto complementar de Megan Trudell.** Identificar como a greve das tecelãs de Vyborg combinou reivindicações sociais e ação política. O verbete [Revoluções de Fevereiro e Outubro](https://linha-do-tempo-production.up.railway.app/#9-1917-revolucoes-de-fevereiro-e-outubro) situa a crise do czarismo. O Markdown descreve a ação das tecelãs e as duas datas do mesmo dia. Objetivo proposto `fevereiro-tecelas-agencia`, de interpretação de fonte.
+
+## L4, Frente 1
+
+- **Página 54, exercício 25, UFJF/Pism-MG 2023.** Identificar a reivindicação central da campanha suprapartidária. A [Abertura](https://linha-do-tempo-production.up.railway.app/#12-1974-1985-abertura) distingue a reivindicação por eleição presidencial direta, a derrota da emenda e a eleição indireta de 1985. Objetivo proposto `diretas-ja-pauta`, de identificação.
+
+## L4, Frente 2
+
+- **Página 132, exercício 6, Fempar/Mackenzie-PR 2023.** Identificar a Crise dos Mísseis como episódio de risco imediato de confronto entre as superpotências. O verbete [Revolução Cubana](https://linha-do-tempo-production.up.railway.app/#11-1959-revolucao-cubana) explica a instalação dos mísseis soviéticos em Cuba e o acordo de retirada. Objetivo proposto `cuba-misseis-risco`, de associação entre evento e consequência.
+
+A matriz registra os itens conferidos acima. Os objetivos propostos precisam de revisão antes de entrar no banco. A conferência integral dos exercícios e dos complementares continua pendente.
 
 ## Questões preparadas para a próxima versão do banco
 
@@ -61,3 +88,23 @@ Esta questão foi preparada a partir dos verbetes do piloto e aguarda revisão a
 - **Evidência.** [Império Bizantino](https://linha-do-tempo-production.up.railway.app/#4-330-1453-imperio-bizantino) · [Guia institucional de Santa Sofia](https://ayasofyacamii.gov.tr/Pdf/Ayasofya_Camii_EN.pdf)
 
 Questão preparada para revisão editorial antes de entrar na fila.
+
+### Greve das tecelãs de Vyborg
+
+- **Referência.** L3, Frente 2, p. 158, texto complementar de Megan Trudell.
+- **Objetivo.** `fevereiro-tecelas-agencia`. Inferir o papel político das trabalhadoras no início da Revolução de Fevereiro.
+- **Trecho adaptado para a questão.** Em Petrogrado, tecelãs em greve percorreram fábricas para conquistar adesões. Os protestos reuniam reivindicações por pão e palavras de ordem pelo fim da guerra.
+- **Enunciado.** O que permite identificar a ação das tecelãs como parte da mobilização política contra o czarismo?
+- **Opções.** A. Elas concentraram a mobilização na negociação salarial com os patrões de cada fábrica. B. Elas articularam a carestia e a oposição à guerra, buscando adesão de outros trabalhadores. C. Elas convocaram a greve para defender a permanência da Rússia na guerra.
+- **Gabarito.** B.
+- **Justificativa.** A circulação entre fábricas ampliou a greve. A reivindicação de pôr fim à guerra ligou as condições de vida a uma decisão do governo czarista.
+- **Dificuldade editorial.** Difícil, pela inferência a partir da fonte.
+
+### A campanha Diretas Já
+
+- **Referência.** L4, Frente 1, p. 54, exercício 25.
+- **Objetivo.** `diretas-ja-pauta`. Recuperar a reivindicação central da campanha.
+- **Enunciado.** Qual mudança a campanha Diretas Já reivindicava para a escolha do presidente da República?
+- **Gabarito de resposta curta.** Retorno das eleições presidenciais diretas. Aceitar variantes como “voto direto para presidente” e “eleição direta para presidente”.
+- **Justificativa.** A campanha pressionou o Congresso a aprovar a Emenda Dante de Oliveira. A proposta ficou abaixo do quórum exigido e a eleição presidencial de 1985 foi indireta.
+- **Dificuldade editorial.** Fácil, por cobrar a identificação da reivindicação.

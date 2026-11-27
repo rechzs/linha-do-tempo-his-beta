@@ -722,7 +722,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 
 ## L2, Frente 2, capítulo 6
 
-### Exercícios propostos, pp. 126–133, questões 1–26
+### Exercícios propostos, pp. 126–134, questões 1–30
 
 1. **Unesp 2022, p. 126.** A justificação pela fé é central no luteranismo. A expansão missionária e educativa, com a atuação dos jesuítas, integra a Reforma Católica.
 2. **Fuvest-SP 2025, pp. 126–127.** Weber investiga afinidades entre trabalho disciplinado, austeridade religiosa e condutas adequadas ao capitalismo. A relação estudada é específica e admite influências recíprocas entre religião e economia.
@@ -750,3 +750,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 24. **UFJF-MG 2017, p. 132.** A. Coroas ampliaram sua capacidade militar com exércitos permanentes e centralizados. A pintura de Mignard constrói a imagem régia de comando.
 25. **UEL-PR 2020, p. 133.** B. O retrato de Rigaud mobiliza símbolos visuais para construir a imagem pública de Luís XIV e da autoridade monárquica.
 26. **Enem 2021, p. 133.** A. Hill evidencia a pluralidade de demandas sociais, com agentes e motivações diferentes no mesmo processo revolucionário.
+27. **UFU-MG 2019, p. 134.** B. As reivindicações dos Levellers não triunfaram. As campanhas na Irlanda e na Escócia e o Ato de Navegação de 1651 pertencem ao período republicano.
+28. **Fuvest-SP 2020, p. 134.** B. A consolidação parlamentar no século XVIII favoreceu a negociação entre grupos dominantes após os conflitos do século XVII.
+29. **Fuvest-SP 2023, p. 134.** C. O Bill of Rights subordinou ações da Coroa, como a manutenção de tropas em tempo de paz, ao consentimento parlamentar.
+30. **Unesp 2021, p. 134.** B. A ampliação da atuação política e comercial dos comerciantes fundamenta a interpretação das revoluções como burguesas.

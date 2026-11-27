@@ -624,7 +624,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 7
 
-### Exercícios propostos, pp. 89–94, questões 1–20
+### Exercícios propostos, pp. 89–95, questões 1–26
 
 1. **UEFS-BA 2018.** A expressão “ficção parlamentar” destaca que a formação e a queda dos gabinetes dependiam do imperador e do Poder Moderador, enquanto a maioria parlamentar tinha um papel diferente daquele observado no modelo britânico. [Senado Federal, parlamentarismo no Império](https://www12.senado.leg.br/noticias/materias/2007/02/09/parlamentarismo-no-brasil-vigorou-no-imperio-e-apos-renuncia-de-janio-quadros)
 2. **UEM-PR 2021.** A obra de Machado de Assis ilumina a sociedade oitocentista. A intervenção no Uruguai favoreceu Venâncio Flores e agravou as tensões que levaram à Guerra do Paraguai. Iluminação a gás, bondes de tração animal e redes de esgoto transformaram o Rio. O trabalho escravizado permaneceu central na expansão inicial do café, e a guerra gerou gastos e endividamento.
@@ -646,3 +646,9 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 18. **Unesp 2016, p. 94.** Davatz descreve colonos submetidos a dívidas e à autoridade dos fazendeiros no sistema de parceria. A comparação feita por ele com a escravidão denuncia a coerção vivida pelos colonos. Os dois regimes eram juridicamente distintos e coexistiam.
 19. **Fuvest-SP, p. 94.** A expansão cafeeira do Sudeste aumentou a demanda por mão de obra imigrante. A série de 1881 a 1930 atravessa o fim do Império e a Primeira República, com oscilações no número de entradas.
 20. **Unesp 2022, p. 94.** A mortalidade elevada e a baixa natalidade produziam crescimento natural negativo nas populações escravizadas descritas no trecho. Enquanto o tráfico atlântico abasteceu a economia escravista, os proprietários recorriam à compra de africanos escravizados para recompor e ampliar a mão de obra.
+21. **UPF-RS 2022, pp. 94–95.** Corretas I, II e III. A escravização atingiu africanos e indígenas. O Brasil aboliu a escravidão em 1888, e a Lei Eusébio de Queirós reprimiu o tráfico em 1850. O Ventre Livre impunha condições à liberdade dos filhos de mulheres escravizadas, e pessoas escravizadas participaram da luta pela abolição.
+22. **UFRGS, p. 95.** A questão combina o desgaste em torno de privilégios comerciais britânicos com o naufrágio do Prince of Wales. A controvérsia imediata também envolveu a prisão de oficiais britânicos no Rio. [Correspondência de 1863, Hemeroteca Digital](https://hemeroteca-pdf.bn.gov.br/830330/per830330_1863_00081.pdf)
+23. **Unesp, p. 95.** Na interpretação de Doratioto, preservar a independência de Paraguai e Uruguai ajudava o Império a limitar a influência argentina na região platina.
+24. **UECE 2019, p. 95.** A ofensiva paraguaia contra Brasil e Argentina abriu o conflito. As hostilidades contra o Brasil começaram em 1864, antes do tratado da Tríplice Aliança.
+25. **FCMSCSP 2021, p. 95.** A navegação até Mato Grosso e as disputas de influência refletem a geopolítica da formação dos Estados na bacia do Prata.
+26. **Cefet-MG, p. 95.** Divergências sobre comércio, gado e influência regional explicam as tensões que antecederam a guerra.

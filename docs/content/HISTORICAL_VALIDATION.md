@@ -136,3 +136,7 @@ A revisão diferencia renegociação da dívida e valorização cafeeira, separa
 ## Capítulo 27
 
 A revisão separa a Campanha Civilista da Sedição de Juazeiro, distingue o conflito fundiário da questão de limites no Contestado e explica as diferentes formas de ingresso dos Estados Unidos e do Brasil na guerra. A marcha de 1913 foi situada em relação à 19ª Emenda e à permanência de barreiras ao sufrágio. Restam a validação individual de afirmações, as imagens e a auditoria dos exercícios. [National Archives, documentos do sufrágio](https://www.archives.gov/education/lessons/woman-suffrage) · [Pesquisa sobre o Contestado, CPDOC](https://cpdoc.fgv.br/sites/default/files/imagens/dossies/contestado/trabalhos/CARVALHOTarcisioMottade.pdf)
+
+## Capítulo 28
+
+O lote distingue os acordos de Brest-Litovsk e Versalhes, a requisição de grãos e o imposto da NEP, e o crescimento eleitoral nazista da nomeação e da consolidação da ditadura. A verificação integral das questões e a iconografia seguem abertas. [Brest-Litovsk](https://avalon.law.yale.edu/20th_century/brest.asp) · [Versalhes, reparações](https://avalon.law.yale.edu/imt/partviii.asp) · [Imposto em espécie](https://www.marxists.org/archive/lenin/works/1921/apr/21.htm) · [Ascensão nazista, USHMM](https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power)

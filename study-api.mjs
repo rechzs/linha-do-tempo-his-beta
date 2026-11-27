@@ -187,10 +187,14 @@ async function submitAnswer(db, learnerId, data, scheduler) {
   }, exposed);
   if (!score) throw new StudyError(400, 'Formato de resposta inválido.');
 
+  const stored = item.card && {
+    ...item.card, dueAt: new Date(item.card.dueAt), lastReviewAt: new Date(item.card.lastReviewAt),
+  };
+  const predictedRecall = score.grade
+    ? scheduler.memory(stored, item.presented_at)?.recallProbability ?? null
+    : null;
+
   if (score.grade) {
-    const stored = item.card && {
-      ...item.card, dueAt: new Date(item.card.dueAt), lastReviewAt: new Date(item.card.lastReviewAt),
-    };
     const { card } = scheduler.review(stored, score.grade, item.now, item.objective_id);
     // FSRS-7 can schedule Again in seconds. The in-lesson drill handles that
     // exposure; only offer an independent graded recovery on the next day.
@@ -231,10 +235,11 @@ async function submitAnswer(db, learnerId, data, scheduler) {
   };
   await db.query(`
     INSERT INTO study.attempt
-      (learner_id, submission_id, item_id, submitted_at, answer, correct, active_millis, grade, policy_version, scheduler_parameters, result)
-    VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)
+      (learner_id, submission_id, item_id, submitted_at, answer, correct, active_millis, grade,
+        policy_version, scheduler_parameters, result, predicted_recall)
+    VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)
   `, [learnerId, data.submissionId, item.id, item.now, JSON.stringify(data.answer), score.correct, score.activeMillis,
-    score.grade, score.policyVersion, score.grade ? scheduler.parameters : null, result]);
+    score.grade, score.policyVersion, score.grade ? scheduler.parameters : null, result, predictedRecall]);
   if (result.finished) {
     await db.query('UPDATE study.session SET finished_at = clock_timestamp() WHERE id = $1', [item.session_id]);
     await db.query(`

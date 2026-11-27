@@ -25,11 +25,13 @@ const catalog = JSON.parse(await readFile(new URL('../public/events.json', impor
 const chapters = catalog.filter(entry => entry.level === 1 && /^\d+\./.test(entry.title));
 const chapterByEvent = studyChapterByEvent(catalog, []);
 const readableIds = new Set(catalog.filter(entry => entry.lines.some(line => line.trim())).map(entry => entry.id));
-const sql = await readFile(new URL('./003_study.sql', import.meta.url), 'utf8');
+const migrations = ['./003_study.sql', './008_study_recall_prediction.sql'];
 const client = new pg.Client({ connectionString, connectionTimeoutMillis: 10_000 });
 try {
   await client.connect();
-  await client.query(sql);
+  for (const migration of migrations) {
+    await client.query(await readFile(new URL(migration, import.meta.url), 'utf8'));
+  }
   await client.query('BEGIN');
   await client.query("SELECT pg_advisory_xact_lock(hashtext('history-timeline.study.seed'))");
   let objectiveCount = 0;

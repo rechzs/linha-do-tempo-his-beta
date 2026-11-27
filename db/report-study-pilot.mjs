@@ -35,7 +35,7 @@ try {
       SELECT i.reason, COALESCE($1::jsonb ->> i.objective_id, 'unclassified') AS skill,
         o.difficulty, q.definition->>'format' AS format, q.definition ? 'image' AS has_image,
         q.definition ? 'excerpt' AS has_excerpt,
-        i.learner_id, a.correct, a.active_millis,
+        i.learner_id, a.correct, a.active_millis, a.predicted_recall,
         a.grade IS NOT NULL AND i.presented_at - history.last_answer >= make_interval(hours => $2) AS delayed
       FROM study.attempt a
       JOIN study.session_item i ON i.id = a.item_id
@@ -55,6 +55,10 @@ try {
       count(*)::int AS attempts, count(*) FILTER (WHERE correct)::int AS correct,
       count(*) FILTER (WHERE delayed)::int AS delayed_attempts,
       count(*) FILTER (WHERE delayed AND correct)::int AS delayed_correct,
+      count(predicted_recall) FILTER (WHERE delayed)::int AS predictions,
+      count(*) FILTER (WHERE delayed AND predicted_recall IS NOT NULL AND correct)::int AS correct_with_prediction,
+      avg(predicted_recall) FILTER (WHERE delayed) AS mean_predicted_recall,
+      avg(power(predicted_recall - correct::int, 2)) FILTER (WHERE delayed) AS brier_score,
       count(active_millis)::int AS timed_attempts,
       round(percentile_cont(0.5) WITHIN GROUP (ORDER BY active_millis)::numeric)::int AS median_active_millis
     FROM observations

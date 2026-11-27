@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
-import { spawn } from 'node:child_process';
+import { execFileSync, spawn } from 'node:child_process';
 import { setTimeout } from 'node:timers/promises';
 import { test } from 'node:test';
 import pg from 'pg';
@@ -132,6 +132,7 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
       assert.ok(items.filter(item => item.reason !== 'retry').length <= limit);
     }
     assert.equal(exported.attempt.filter(row => row.grade === null).length, 1);
+    assert.ok(exported.attempt.every(row => row.predicted_recall === null));
     assert.equal(exported.attempt.some(row => row.active_millis === 1), true);
     const missedMemory = exported.memory.find(row => row.card.reps === 1 &&
       row.card.dueAt !== new Date(row.due_at).toISOString());
@@ -153,6 +154,10 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
         assert.ok(rowCount > 1);
         assert.equal((await success('progress')).probeAvailable, false);
         await fixture.query(`
+          UPDATE study.session_item i SET presented_at = i.presented_at - interval '4 days'
+          FROM study.session s WHERE s.id = $1 AND s.learner_id = i.learner_id
+        `, [sessionId]);
+        await fixture.query(`
           UPDATE study.attempt a SET submitted_at = a.submitted_at - interval '4 days'
           FROM study.session s WHERE s.id = $1 AND s.learner_id = a.learner_id
         `, [sessionId]);
@@ -169,6 +174,16 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
       const afterProbe = await success('progress');
       assert.deepEqual(afterProbe.metrics.delayedProbe, { correct: 1, total: 1 });
       assert.equal(afterProbe.probeAvailable, false);
+      const loggedProbe = (await success('export')).attempt.find(row => row.item_id === probe.id);
+      assert.equal(typeof loggedProbe.predicted_recall, 'number');
+      assert.ok(loggedProbe.predicted_recall > 0 && loggedProbe.predicted_recall < 1);
+      assert.equal(Object.hasOwn(loggedProbe.result, 'predicted_recall'), false);
+      const report = JSON.parse(execFileSync(process.execPath, ['db/report-study-pilot.mjs'], {
+        env: { ...process.env, STUDY_REPORT_DATABASE_URL: process.env.STUDY_TEST_FIXTURE_DATABASE_URL },
+        encoding: 'utf8',
+      }));
+      assert.ok(report.results.some(row => row.reason === 'probe' && row.predictions >= 1
+        && row.correct_with_prediction >= 1 && row.brier_score >= 0 && row.brier_score <= 1));
       assert.equal((await request('lesson', {})).status, 409);
     }
     assert.equal((await success('delete', {})).deleted, true);

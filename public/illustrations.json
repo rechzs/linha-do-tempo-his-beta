@@ -2821,5 +2821,31 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "11-1950-1953-guerra-da-coreia": [
+    {
+      "path": "/media/26f789c12ce2694ed46c9bcff2a5973be43a58a5e4db2472fe4316485187c7b7.jpg",
+      "width": 1600,
+      "height": 718,
+      "alt": "Representantes militares sentados em mesas separadas durante a cerimônia de Panmunjom.",
+      "caption": "William K. Harrison Jr., à esquerda, e Nam Il, à direita, na assinatura do armistício em Panmunjom, em 27 de julho de 1953. O acordo suspendeu os combates e estabeleceu uma zona desmilitarizada.",
+      "credit": "Departamento da Marinha dos EUA / National Archives",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_War_armistice_agreement_1953.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Korean_War_armistice_agreement_1953.jpg",
+      "originalTitle": "Korean War armistice agreement 1953.jpg",
+      "portugueseTitle": "Assinatura do armistício da Guerra da Coreia",
+      "productionDate": "27 de julho de 1953",
+      "depictedDate": "27 de julho de 1953",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "National Archives and Records Administration",
+      "supportingSources": [
+        "https://docsteach.org/document/signing-korean-armistice/"
+      ],
+      "relationship": "Registro direto da assinatura do acordo militar explicado no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

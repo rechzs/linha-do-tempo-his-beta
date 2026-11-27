@@ -132,3 +132,7 @@ As fotografias de Yalta e Potsdam foram escolhidas como par para comparar as del
 ## Capítulo 35 — Bloqueio de Berlim
 
 A fotografia dos aviões C-54 documenta a operação de abastecimento em 1948. O arquivo do Commons atribui a reprodução à Força Aérea dos EUA via National Archives e identifica o domínio público. O aeródromo não está identificado na ficha. [Ficha do arquivo](https://commons.wikimedia.org/wiki/File:60thtcg-c54-berlinairlift-1948.jpg) · [Contexto da ponte aérea](https://history.state.gov/milestones/1945-1952/berlin-airlift)
+
+## Capítulo 36 — Guerra da Coreia
+
+A fotografia de Panmunjom permite identificar as duas delegações na assinatura de 27 de julho de 1953. A ficha do Commons declara domínio público nos EUA. A identificação de Harrison e Nam Il e o contexto da cerimônia foram conferidos com a ficha educacional dos National Archives. [Reprodução](https://commons.wikimedia.org/wiki/File:Korean_War_armistice_agreement_1953.jpg) · [National Archives](https://docsteach.org/document/signing-korean-armistice/)

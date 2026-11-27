@@ -181,3 +181,15 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 17. **UEPG-PR 2018, p. 98.** A grande propriedade, o patriarcado e a escravidão foram estruturantes, e vilas exerceram também funções econômicas. A mineração ampliou a diversidade ocupacional, mantendo o trabalho escravizado. A presença de cultos protestantes foi localizada, e os intercâmbios culturais coexistiram com coerção. Ver **Montagem da colonização portuguesa**, **Ciclo do ouro no Brasil** e **Invasões neerlandesas no Brasil**.
 18. **UECE 2017, p. 98.** A mineração favoreceu núcleos urbanos no interior. A capital permaneceu litorânea e passou de Salvador para o Rio de Janeiro, enquanto o trabalho escravizado manteve sua importância. Ver **Ciclo do ouro no Brasil**.
 19. **UEPG-PR 2017, pp. 98–99.** O transporte em liteiras podia integrar serviços realizados por escravizados. A sociedade mineradora se distinguiu pela dinâmica urbana e pela diversidade de ofícios. A participação econômica ou política informal de mulheres não equivale a amplo acesso a cargos, e os povos indígenas enfrentaram coerção e exclusão. Ver **Montagem da colonização portuguesa** e **Ciclo do ouro no Brasil**.
+20. **UFSM-RS, p. 99.** O ciclo minerador e a diversificação de atividades urbanas favoreceram encomendas de arte sacra, como a igreja de São Francisco de Assis em Ouro Preto. Ver **Ciclo do ouro no Brasil**.
+
+### Texto complementar, p. 99
+
+O **toque dos sinos** articula comunicação comunitária, liturgia e saberes transmitidos pelos sineiros. O texto destaca a presença de matrizes africanas nessa tradição. Ver **Ciclo do ouro no Brasil**. [Registro do Iphan](https://bcr.iphan.gov.br/bens-culturais/oficio-de-sineiro/)
+
+### Exercícios complementares, p. 100
+
+1. **Unicamp-SP 2021.** As câmaras aplicavam práticas administrativas comuns em diferentes territórios portugueses. Quilombos desafiaram a escravidão por meio da fuga e criaram formas de organização fora do controle direto da Coroa. Ver **Governo-Geral** e **Expansão territorial, bandeiras e quilombos**.
+2. **UECE 2021.** A quarteação remunerava o vaqueiro com parte das crias, na proporção indicada no exercício. Ver **Expansão territorial, bandeiras e quilombos**.
+3. **UECE 2018.** Financiamentos aos engenhos e tolerância religiosa relativa caracterizam a administração de Nassau durante a ocupação neerlandesa. Ver **Invasões neerlandesas no Brasil**.
+4. **Unesp 2021.** A extração aurífera levou à criação de órgãos específicos de administração, como as intendências. Ver **Ciclo do ouro no Brasil**.

@@ -882,7 +882,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 
 ## L2 · Frente 2 · Capítulo 8 · Revoluções Atlânticas
 
-### Revisão da exposição, pp. 167–187
+### Revisão da exposição, pp. 167–189
 
 - **Página 167.** Mudança no sentido político de revolução. Hobsbawm enfatiza a transformação da ordem social e econômica. Palmer destaca a ruptura com privilégios de nascimento.
 - **Páginas 168–169.** Companhia de Londres, Jamestown, servidão por contrato, Maryland e comunidades puritanas da Nova Inglaterra. Expansão colonial e resistência indígena.
@@ -905,3 +905,5 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 - **Página 185.** Ferrovias, corridas do ouro, resistências indígenas e disputas nas Black Hills. O Homestead Act previa 160 acres, cerca de 65 hectares. Little Bighorn e Wounded Knee são episódios distintos. [National Archives, Homestead Act](https://www.archives.gov/milestone-documents/homestead-act).
 - **Página 186.** Economias regionais, expansão da escravidão, abolicionismo, secessão e Reconstrução. Distinguem-se o anúncio preliminar de 1862, a Proclamação em vigor em 1863 e a abolição constitucional em 1865.
 - **Página 187.** Black Codes, Jim Crow e violência supremacista. Corolário Roosevelt de 1904 e Big Stick. Em Cuba, expansão do açúcar, Guerra dos Dez Anos, Pacto de Zanjón, Guerra Chiquita, José Martí e reconcentração de civis sob Weyler.
+- **Página 188.** Guerra Hispano-Americana, Tratado de Paris, ocupação de Cuba e Emenda Platt. Filipinas, Canal do Panamá e ocupações de Haiti e República Dominicana. Para o Havaí, a revisão distingue deposição (1893), anexação (1898), organização como território (1900) e admissão como estado (1959). [Tratado de Paris, documentação diplomática](https://history.state.gov/historicaldocuments/frus1898/d863) · [National Archives, anexação do Havaí](https://www.archives.gov/milestone-documents/joint-resolution-for-annexing-the-hawaiian-islands) · [National Archives, admissão do Havaí](https://www.archives.gov/legislative/features/hawaii).
+- **Página 189.** Rivalidade por rotas de canal na Nicarágua, governo de William Walker, Tratado Bryan–Chamorro, resistência de Sandino e ascensão da Guarda Nacional. O assassinato de Sandino ocorreu em 1934, antes de Somoza assumir a presidência.

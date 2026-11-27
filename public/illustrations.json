@@ -109,20 +109,51 @@
       "alt": "Buzz Aldrin na superfície lunar. Neil Armstrong e parte do módulo lunar aparecem refletidos no visor.",
       "width": 839,
       "height": 850,
-      "caption": "Apollo 11, julho de 1969. Fotografia de Neil Armstrong. Acervo NASA, AS11-40-5903.",
+      "caption": "Buzz Aldrin na superfície da Lua durante a Apollo 11, em julho de 1969. No visor, aparece o reflexo de Neil Armstrong, que registrou a caminhada, e do módulo lunar Eagle.",
       "sourceUrl": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=5903&mission=AS11&roll=40",
-      "credit": "Neil Armstrong / NASA"
+      "credit": "Neil Armstrong / NASA",
+      "originalTitle": "AS11-40-5903",
+      "portugueseTitle": "Buzz Aldrin na superfície lunar",
+      "productionDate": "Julho de 1969",
+      "depictedDate": "Julho de 1969",
+      "representation": "Fotografia documental",
+      "holdingInstitution": "NASA, Johnson Space Center",
+      "originalFileUrl": "https://eol.jsc.nasa.gov/DatabaseImages/ISD/highres/AS11/AS11-40-5903.JPG",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "relationship": "Registro direto da atividade extraveicular da Apollo 11 após a alunissagem.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated",
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg"
+      ]
     }
   ],
   "marcha-sufragio-washington-1913": [
     {
-      "path": "/media/414324c37074742f5206a1c848fb62ea6bf9cbcb8bb6c7811be95729f63710ee.jpg",
-      "alt": "Multidão e marcha pelo sufrágio feminino na Avenida Pensilvânia, na direção do Capitólio.",
-      "width": 850,
-      "height": 595,
-      "caption": "Washington, D.C., 1913. Fotografia de George V. Buck. Library of Congress, LC-USZ62-34031.",
-      "sourceUrl": "https://www.loc.gov/item/2013648100/",
-      "credit": "George V. Buck / Library of Congress"
+      "path": "/media/b35b6e123e47ec01b155069879e60f08d23f11522e1143f7c81a61621da5bf78.jpg",
+      "width": 960,
+      "height": 672,
+      "alt": "Multidão acompanha a marcha em Washington. À direita, uma faixa pede uma emenda constitucional pelo voto feminino.",
+      "caption": "Fotografia de G. V. Buck da marcha sufragista de 1913 em Washington. A faixa pede uma emenda à Constituição dos Estados Unidos que garanta o voto às mulheres.",
+      "credit": "G. V. Buck; Library of Congress",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_suffrage_parade,_Wash.,_D.C._LCCN2013648100.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Woman_suffrage_parade%2C_Wash.%2C_D.C._LCCN2013648100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Woman suffrage parade, Wash., D.C.",
+      "portugueseTitle": "Marcha sufragista em Washington",
+      "productionDate": "1913",
+      "depictedDate": "1913",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "Library of Congress, LCCN 2013648100",
+      "relationship": "A faixa documenta o objetivo político da marcha.",
+      "commonsPageId": 67990105,
+      "supportingSources": [
+        "https://lccn.loc.gov/2013648100"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
     }
   ],
   "2-c-3-500-a-c-em-diante-mesopotamia": [
@@ -342,6 +373,2543 @@
       "caption": "Composição tipográfica moderna com as palavras iniciais do Édito de Tessalônica (380), preservado em Codex Theodosianus XVI, 1, 2.",
       "credit": "Composição da Linha do Tempo; texto latino do Código Teodosiano",
       "sourceUrl": "https://droitromain.univ-grenoble-alpes.fr/Constitutiones/Thessalonique.htm"
+    }
+  ],
+  "5-1415-1522-grandes-navegacoes": [
+    {
+      "path": "/media/3e22662722606278500a386a85a991505f5f17fb0abffdfbd36c3395866fec91.jpg",
+      "width": 960,
+      "height": 451,
+      "alt": "Mapa-múndi com costas africanas, asiáticas e americanas.",
+      "caption": "Planisfério de Cantino, de 1502. O mapa registra como navegadores europeus reuniam informações sobre as costas atlânticas e a rota pelo sul da África.",
+      "credit": "Cartógrafo português não identificado",
+      "license": "Domínio público",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Cantino_planisphere_%281502%29.jpg",
+      "originalTitle": "Cantino planisphere (1502).jpg",
+      "portugueseTitle": "Planisfério de Cantino",
+      "productionDate": "1502",
+      "depictedDate": "1415-1522",
+      "commonsPageId": 26117950,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "18-l1-frente-2-capitulo-5-europa-medieval-e-primeira-modernidade-referencia-7-15": [
+    {
+      "path": "/media/7fc63687764c0ebe4bb479627d39b00b8026c0069b2b83893b59c29340c9a147.jpg",
+      "width": 960,
+      "height": 1370,
+      "alt": "Iluminura com navios, tropas e muralhas de Constantinopla.",
+      "caption": "Iluminura produzida em Lille em 1455, dois anos após a tomada de Constantinopla. A aparência da cidade reflete convenções do artista. BnF, Français 9087, f. 207v.",
+      "credit": "Jean Le Tavernier",
+      "license": "Domínio público",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siege_of_Constantinople_BnF_MS_Fr_9087.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Siege_of_Constantinople_BnF_MS_Fr_9087.jpg",
+      "originalTitle": "Siege of Constantinople BnF MS Fr 9087.jpg",
+      "portugueseTitle": "Cerco de Constantinopla",
+      "productionDate": "1455 (iluminura); 1453 (evento)",
+      "depictedDate": "1453",
+      "commonsPageId": 1277120,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/File:Siege_of_Constantinople_BnF_MS_Fr_9087.jpg"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-711-1492-presenca-islamica-e-reconquista-iberica-referencia-5-44": [
+    {
+      "path": "/media/ffdf88da74f3c49e4ac1c48d618ccf84fa8c0516dc1ee9969256e6f658083d67.jpg",
+      "width": 960,
+      "height": 620,
+      "alt": "Pintura de Boabdil diante de Isabel e Fernando.",
+      "caption": "Francisco Pradilla representou em 1882 a rendição de Granada em 1492. A pintura interpreta o episódio quase quatro séculos depois.",
+      "credit": "Francisco Pradilla y Ortiz",
+      "license": "Domínio público",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Rendici%C3%B3n_de_Granada_(Francisco_Pradilla).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/La_Rendici%C3%B3n_de_Granada_%28Francisco_Pradilla%29.jpg",
+      "originalTitle": "La Rendición de Granada (Francisco Pradilla).jpg",
+      "portugueseTitle": "A Rendição de Granada",
+      "productionDate": "1882 (pintura); 1492 (evento)",
+      "depictedDate": "1492",
+      "commonsPageId": 17423612,
+      "supportingSources": [
+        "https://www.senado.es/web/conocersenado/arteypatrimonio/obrapictorica/detalle/index.html?id=SENPRE_014124&lang=es_ES"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1415-1522-grandes-navegacoes-referencia-6-16": [
+    {
+      "path": "/media/559cc1b4ee8dded2df56ca069992f7c99fe44dc9b368302f911b83128252f032.jpg",
+      "width": 556,
+      "height": 808,
+      "alt": "Xilogravura com navio e uma ilha identificada como Hispaniola.",
+      "caption": "Xilogravura da edição de Basileia de 1493 da carta de Colombo. Mostra Hispaniola, visitada durante a primeira viagem, e ajuda a entender como a notícia circulou pela Europa. Guanahani foi o primeiro desembarque.",
+      "credit": "Xilógrafo não identificado",
+      "license": "Domínio público",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Columbus_Letter_(Basel_1493)_Illustration_1.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Columbus_Letter_%28Basel_1493%29_Illustration_1.jpg",
+      "originalTitle": "Columbus Letter (Basel 1493) Illustration 1.jpg",
+      "portugueseTitle": "Xilogravura da carta de Colombo",
+      "productionDate": "1493 (edição impressa)",
+      "depictedDate": "1492",
+      "commonsPageId": 14713318,
+      "supportingSources": [
+        "https://www.loc.gov/exhibits/exploring-the-early-americas/columbus-and-the-taino"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1492-em-diante-conquista-da-america-e-encontro-de-mundos": [
+    {
+      "path": "/media/febe50de94c141c720f78e17b0e9ececed56bb0c474ec2406ef3a7b3654745cd.jpg",
+      "width": 960,
+      "height": 1293,
+      "alt": "Folha de abertura do livro em espanhol, com uma ilustração abaixo do título.",
+      "caption": "Abertura do livro XII do Códice Florentino, dedicado à conquista do México. O manuscrito foi compilado décadas depois dos acontecimentos com a participação de colaboradores nahuas.",
+      "credit": "Bernardino de Sahagún e colaboradores indígenas",
+      "license": "Domínio público",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_History_of_the_Things_of_New_Spain_by_Fray_Bernardino_de_Sahag%C3%BAn-_The_Florentine_Codex._Book_XII-_The_Conquest_of_Mexico_WDL10623.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/General_History_of_the_Things_of_New_Spain_by_Fray_Bernardino_de_Sahag%C3%BAn-_The_Florentine_Codex._Book_XII-_The_Conquest_of_Mexico_WDL10623.jpg",
+      "originalTitle": "General History of the Things of New Spain by Fray Bernardino de Sahagún- The Florentine Codex. Book XII- The Conquest of Mexico WDL10623.jpg",
+      "portugueseTitle": "Abertura do livro XII do Códice Florentino",
+      "productionDate": "1577 (manuscrito)",
+      "depictedDate": "1492 em diante",
+      "commonsPageId": 31566766,
+      "supportingSources": [
+        "https://florentinecodex.getty.edu/en/book/12/folio/1r"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1415-1522-grandes-navegacoes-marco-7-1": [
+    {
+      "path": "/media/a12aeeb40882680943ad4ad974a423978dc75504034cce83d5306bc5c6b66869.jpg",
+      "width": 960,
+      "height": 1293,
+      "alt": "Pergaminho com texto em português e inicial ornamentada.",
+      "caption": "Documento português associado ao acordo de Tordesilhas de 1494. O texto registra a partilha negociada entre as duas coroas.",
+      "credit": "Chancelaria portuguesa",
+      "license": "Domínio público",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tordesillas_portuguese_version.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tordesillas_portuguese_version.jpg",
+      "originalTitle": "Tordesillas portuguese version.jpg",
+      "portugueseTitle": "Documento português do Tratado de Tordesilhas",
+      "productionDate": "1494 (documento)",
+      "depictedDate": "1494",
+      "commonsPageId": 80879683,
+      "supportingSources": [
+        "https://www.unesco.org/en/memory-world/lac/tordesillas-treaty-1494"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-2-1": [
+    {
+      "path": "/media/a12aeeb40882680943ad4ad974a423978dc75504034cce83d5306bc5c6b66869.jpg",
+      "width": 960,
+      "height": 1293,
+      "alt": "Pergaminho com texto em português e inicial ornamentada.",
+      "caption": "Documento português associado ao acordo de Tordesilhas de 1494. O texto registra a partilha negociada entre as duas coroas.",
+      "credit": "Chancelaria portuguesa",
+      "license": "Domínio público",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tordesillas_portuguese_version.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tordesillas_portuguese_version.jpg",
+      "originalTitle": "Tordesillas portuguese version.jpg",
+      "portugueseTitle": "Documento português do Tratado de Tordesilhas",
+      "productionDate": "1494 (documento)",
+      "depictedDate": "1494",
+      "commonsPageId": 80879683,
+      "supportingSources": [
+        "https://www.unesco.org/en/memory-world/lac/tordesillas-treaty-1494"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1500-1530-periodo-pre-colonial-no-brasil": [
+    {
+      "path": "/media/a514e32cb0f0963089f366cf4d800eddc62a018e7687158db96cc9cece65890d.jpg",
+      "width": 960,
+      "height": 480,
+      "alt": "Detalhe de mapa com indígenas cortando e transportando madeira.",
+      "caption": "Detalhe da Terra Brasilis no Atlas Miller, de cerca de 1519. A cartografia portuguesa representa o corte e transporte do pau-brasil conforme o olhar europeu da época.",
+      "credit": "Atribuído a Lopo Homem, Pedro e Jorge Reinel e António de Holanda; recorte de Hispalois",
+      "license": "Domínio público",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AtlasMiller_BNF_Brasilis_paubrasil.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/AtlasMiller_BNF_Brasilis_paubrasil.jpg",
+      "originalTitle": "AtlasMiller BNF Brasilis paubrasil.jpg",
+      "portugueseTitle": "Extração de pau-brasil no Atlas Miller",
+      "productionDate": "c. 1519 (mapa)",
+      "depictedDate": "1500-1530",
+      "commonsPageId": 20595950,
+      "supportingSources": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b5901138r/f7.item"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-seculos-xvi-xviii-monarquias-absolutas-e-compositas": [
+    {
+      "path": "/media/d90f1ae4ab5dd58e7781cfbd5cda956260e108e50105a601be87e6edb1c46980.jpg",
+      "width": 960,
+      "height": 1364,
+      "alt": "Luís XIV em traje de coroação, com manto ornado por flores-de-lis.",
+      "caption": "O retrato de Luís XIV pintado por Hyacinthe Rigaud em 1701 apresenta os símbolos públicos da autoridade régia na França.",
+      "credit": "Hyacinthe Rigaud",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Louis_XIV_of_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Louis XIV of France.jpg",
+      "portugueseTitle": "Retrato de Luís XIV",
+      "productionDate": "1701",
+      "depictedDate": "1701",
+      "representation": "Retrato oficial",
+      "holdingInstitution": "Museu do Louvre",
+      "relationship": "Exemplifica a representação pública da soberania régia na França.",
+      "commonsPageId": 482613,
+      "supportingSources": [
+        "https://collections.louvre.fr/ark:/53355/cl010066115"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-seculos-xvi-xvii-revolucao-cientifica": [
+    {
+      "path": "/media/8416319f0a06f862eb44f59e5ec36f328c4d740cac184fa09cac2f1352af778a.jpg",
+      "width": 960,
+      "height": 707,
+      "alt": "Exemplar aberto com anotações à esquerda e título impresso à direita.",
+      "caption": "Folha de rosto da edição de 1543 da obra em que Copérnico apresentou seu modelo heliocêntrico.",
+      "credit": "Nicolau Copérnico (texto); University of Edinburgh (reprodução)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0056786c.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/0056786c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "0056786c.jpg",
+      "portugueseTitle": "Folha de rosto de De revolutionibus",
+      "productionDate": "1543 (edição)",
+      "depictedDate": "1543",
+      "representation": "Documento impresso",
+      "holdingInstitution": "University of Edinburgh",
+      "relationship": "Evidência material da publicação do modelo astronômico.",
+      "commonsPageId": 124036068,
+      "supportingSources": [
+        "https://plato.stanford.edu/entries/copernicus/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1517-1648-reformas-religiosas-e-conflitos-confessionais": [
+    {
+      "path": "/media/dbb97d5e24c816e9a2dd5e0c57728190919056699fdb281f1c738b52d0a72bca.jpg",
+      "width": 960,
+      "height": 1440,
+      "alt": "Folha de rosto em alemão com letras góticas e data de 1555.",
+      "caption": "Folha de rosto da edição impressa em Mainz em 1555 das decisões da Dieta de Augsburgo. O acordo regulamentou a coexistência entre católicos e luteranos no Sacro Império.",
+      "credit": "Franciscus Behem (impressor)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Druck_Augsburger_Reichsfrieden.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Druck_Augsburger_Reichsfrieden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Druck Augsburger Reichsfrieden.jpg",
+      "portugueseTitle": "Impressão das decisões da Dieta de Augsburgo",
+      "productionDate": "1555",
+      "depictedDate": "1555",
+      "representation": "Documento impresso",
+      "holdingInstitution": null,
+      "relationship": "Documenta um acordo confessional abordado no cartão.",
+      "commonsPageId": 533576,
+      "supportingSources": [
+        "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-religious-peace-of-augsburg-september-25-1555.pdf"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1517-reforma-luterana": [
+    {
+      "path": "/media/f0fbf2246e1126314beea34693451f85b98d3184eecc3440f964bb0698c86c39.png",
+      "width": 960,
+      "height": 1371,
+      "alt": "Folha impressa em latim com teses distribuídas em duas colunas.",
+      "caption": "Impressão das 95 teses de Martinho Lutero, de 1517. A folha permite observar como um texto em latim, proposto para debate, circulava pela imprensa.",
+      "credit": "Martinho Lutero",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ninety-Five_Theses_WDL7497.png",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ninety-Five_Theses_WDL7497.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Ninety-Five Theses WDL7497.png",
+      "portugueseTitle": "As 95 teses de Lutero",
+      "productionDate": "1517",
+      "depictedDate": "1517",
+      "representation": "Documento impresso",
+      "holdingInstitution": "Staatsbibliothek zu Berlin",
+      "relationship": "Reprodução de edição antiga do documento discutido no cartão.",
+      "commonsPageId": 31602986,
+      "supportingSources": [
+        "https://www.loc.gov/item/2021667736/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1415-1522-grandes-navegacoes-referencia-6-17": [
+    {
+      "path": "/media/a56e10185b956ead4fa0fd39549f0788c2017434143a44254cc9840d28ece253.jpg",
+      "width": 960,
+      "height": 669,
+      "alt": "Mapa-múndi oval com linhas de rota e figuras dos ventos ao redor.",
+      "caption": "Neste atlas de cerca de 1544, a rota da circum-navegação segue pelo sul da América, cruza o Pacífico e retorna contornando a África. Outra linha liga a Espanha ao Peru, via istmo do Panamá.",
+      "credit": "Battista Agnese",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portolan_atlas_of_9_charts_and_a_world_map,_etc._Dedicated_to_Hieronymus_Ruffault,_Abbot_of_St._Vaast._LOC_98687206-14.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Portolan_atlas_of_9_charts_and_a_world_map%2C_etc._Dedicated_to_Hieronymus_Ruffault%2C_Abbot_of_St._Vaast._LOC_98687206-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Portolan atlas of 9 charts and a world map, etc. Dedicated to Hieronymus Ruffault, Abbot of St. Vaast. LOC 98687206-14.jpg",
+      "portugueseTitle": "Mapa-múndi de Battista Agnese com a rota da circum-navegação",
+      "productionDate": "c. 1544",
+      "depictedDate": "1519–1522 (circum-navegação)",
+      "representation": "Mapa histórico",
+      "holdingInstitution": "Library of Congress",
+      "relationship": "Versão do mapa oval de Agnese diretamente pertinente à leitura cartográfica da questão da Fuvest.",
+      "commonsPageId": 69221852,
+      "supportingSources": [
+        "https://www.loc.gov/item/98687206/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1520-1560-outras-reformas": [
+    {
+      "path": "/media/c3a5bb7e5da15b4e8c4e4683ab18899df6dc20ea94a7f5a43f27b3653f462308.jpg",
+      "width": 943,
+      "height": 1162,
+      "alt": "Homem de barba com gorro escuro, visto em três quartos.",
+      "caption": "Retrato de João Calvino atribuído à escola flamenga, do século XVI. Calvino participou da organização da Igreja reformada em Genebra.",
+      "credit": "Autor desconhecido, escola flamenga",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Calvin_-_Young.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/John_Calvin_-_Young.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "John Calvin - Young.jpg",
+      "portugueseTitle": "Retrato de João Calvino jovem",
+      "productionDate": "Século XVI",
+      "depictedDate": "Século XVI",
+      "representation": "Retrato histórico",
+      "holdingInstitution": "Bibliothèque de Genève",
+      "relationship": "Representa um dos reformadores abordados no cartão.",
+      "commonsPageId": 12027076,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/File:John_Calvin_-_Young.jpg"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1517-reforma-luterana-marco-3-1": [
+    {
+      "path": "/media/dd3a9e5fc7fc24a6f08be5e4f5925fa205c4bbbebc0d9930613ee57bebc4d306.jpg",
+      "width": 960,
+      "height": 507,
+      "alt": "Lutero de pé diante de uma assembleia, em pintura histórica.",
+      "caption": "Em 1877, Anton von Werner imaginou a defesa de Lutero diante da Dieta de Worms de 1521. A composição apresenta a leitura oitocentista do confronto.",
+      "credit": "Anton von Werner",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luther_at_the_Diet_of_Worms.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Luther_at_the_Diet_of_Worms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Luther at the Diet of Worms.jpg",
+      "portugueseTitle": "Lutero na Dieta de Worms",
+      "productionDate": "1877",
+      "depictedDate": "1521",
+      "representation": "Representação artística posterior",
+      "holdingInstitution": "Staatsgalerie Stuttgart",
+      "relationship": "Reconstitui em pintura oitocentista o episódio tratado no cartão.",
+      "commonsPageId": 62481320,
+      "supportingSources": [
+        "https://www.staatsgalerie.de/de/print/pdf/node/48651"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1530-1580-montagem-da-colonizacao-portuguesa": [
+    {
+      "path": "/media/27ab6672611f2f8f1423d5f862280014349ed1b80117895656648b6ed885b1ac.jpg",
+      "width": 960,
+      "height": 1302,
+      "alt": "Mapa da costa da América portuguesa com nomes das capitanias e linha de demarcação.",
+      "caption": "Mapa atribuído a Luís Teixeira, do século XVI, com capitanias da América portuguesa. A carta registra uma configuração posterior às concessões iniciais da década de 1530.",
+      "credit": "Luís Teixeira",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitanias.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Capitanias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Capitanias.jpg",
+      "portugueseTitle": "Capitanias no mapa de Luís Teixeira",
+      "productionDate": "Século XVI (datação discutida)",
+      "depictedDate": "Século XVI",
+      "representation": "Mapa histórico",
+      "holdingInstitution": null,
+      "relationship": "Mostra como um cartógrafo português representou a divisão administrativa colonial.",
+      "commonsPageId": 1265681,
+      "supportingSources": [
+        "https://www.scielo.br/j/anaismp/a/yqDLJyFkyhhRWGyVTwrVG4J/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1530-1580-montagem-da-colonizacao-portuguesa-marco-3-1": [
+    {
+      "path": "/media/27ab6672611f2f8f1423d5f862280014349ed1b80117895656648b6ed885b1ac.jpg",
+      "width": 960,
+      "height": 1302,
+      "alt": "Mapa da costa da América portuguesa com nomes das capitanias e linha de demarcação.",
+      "caption": "Mapa atribuído a Luís Teixeira, do século XVI, com capitanias da América portuguesa. A carta registra uma configuração posterior às concessões iniciais da década de 1530.",
+      "credit": "Luís Teixeira",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capitanias.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Capitanias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Capitanias.jpg",
+      "portugueseTitle": "Capitanias no mapa de Luís Teixeira",
+      "productionDate": "Século XVI (datação discutida)",
+      "depictedDate": "Século XVI",
+      "representation": "Mapa histórico",
+      "holdingInstitution": null,
+      "relationship": "Mostra como um cartógrafo português representou a divisão administrativa colonial.",
+      "commonsPageId": 1265681,
+      "supportingSources": [
+        "https://www.scielo.br/j/anaismp/a/yqDLJyFkyhhRWGyVTwrVG4J/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1517-reforma-luterana-marco-3-2": [
+    {
+      "path": "/media/dbb97d5e24c816e9a2dd5e0c57728190919056699fdb281f1c738b52d0a72bca.jpg",
+      "width": 960,
+      "height": 1440,
+      "alt": "Folha de rosto em alemão com letras góticas e data de 1555.",
+      "caption": "Folha de rosto da edição impressa em Mainz em 1555 das decisões da Dieta de Augsburgo. O acordo regulamentou a coexistência entre católicos e luteranos no Sacro Império.",
+      "credit": "Franciscus Behem (impressor)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Druck_Augsburger_Reichsfrieden.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Druck_Augsburger_Reichsfrieden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Druck Augsburger Reichsfrieden.jpg",
+      "portugueseTitle": "Impressão das decisões da Dieta de Augsburgo",
+      "productionDate": "1555",
+      "depictedDate": "1555",
+      "representation": "Documento impresso",
+      "holdingInstitution": null,
+      "relationship": "Documenta um acordo confessional abordado no cartão.",
+      "commonsPageId": 533576,
+      "supportingSources": [
+        "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-religious-peace-of-augsburg-september-25-1555.pdf"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-3-1": [
+    {
+      "path": "/media/dbb97d5e24c816e9a2dd5e0c57728190919056699fdb281f1c738b52d0a72bca.jpg",
+      "width": 960,
+      "height": 1440,
+      "alt": "Folha de rosto em alemão com letras góticas e data de 1555.",
+      "caption": "Folha de rosto da edição impressa em Mainz em 1555 das decisões da Dieta de Augsburgo. O acordo regulamentou a coexistência entre católicos e luteranos no Sacro Império.",
+      "credit": "Franciscus Behem (impressor)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Druck_Augsburger_Reichsfrieden.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Druck_Augsburger_Reichsfrieden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Druck Augsburger Reichsfrieden.jpg",
+      "portugueseTitle": "Impressão das decisões da Dieta de Augsburgo",
+      "productionDate": "1555",
+      "depictedDate": "1555",
+      "representation": "Documento impresso",
+      "holdingInstitution": null,
+      "relationship": "Documenta um acordo confessional abordado no cartão.",
+      "commonsPageId": 533576,
+      "supportingSources": [
+        "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-religious-peace-of-augsburg-september-25-1555.pdf"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1545-1563-reforma-catolica-contrarreforma": [
+    {
+      "path": "/media/1b985009487bd2212d1b26d0f6b0707b2912b9124b8a05a79eeb47c65c19f189.jpg",
+      "width": 960,
+      "height": 791,
+      "alt": "Assembleia eclesiástica em semicírculo dentro de uma igreja.",
+      "caption": "A pintura representa uma sessão do Concílio de Trento (1545–1563).",
+      "credit": "Pintor não identificado; fotografia de Laurom",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Concilio_Trento_Museo_Buonconsiglio.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Concilio_Trento_Museo_Buonconsiglio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Concilio Trento Museo Buonconsiglio.jpg",
+      "portugueseTitle": "Concílio de Trento",
+      "productionDate": "Pintura sem data confirmada; fotografia de 2009",
+      "depictedDate": "1545–1563",
+      "representation": "Pintura histórica",
+      "holdingInstitution": "Castello del Buonconsiglio",
+      "relationship": "A pintura representa uma sessão do Concílio de Trento (1545–1563).",
+      "commonsPageId": 8465486,
+      "supportingSources": [
+        "https://www.buonconsiglio.it/il-concilio-di-trento/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1530-1580-montagem-da-colonizacao-portuguesa-marco-4-1": [
+    {
+      "path": "/media/830b2ed0f28f25e57e3c556af270d1db357cbd0606aab76b17474523cf3dd07b.jpg",
+      "width": 960,
+      "height": 728,
+      "alt": "Vista de Salvador e dos navios na baía.",
+      "caption": "Publicada em 1625 na Jornada dos Vassalos da Coroa de Portugal, a gravura mostra Salvador fortificada e portuária, décadas após a instalação do Governo-Geral.",
+      "credit": "Benedictus Mealius Lusitanus",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benedictus_Mealius_Lusitanus_Salvador_Bahia_1625.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Benedictus_Mealius_Lusitanus_Salvador_Bahia_1625.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Benedictus Mealius Lusitanus Salvador Bahia 1625.jpg",
+      "portugueseTitle": "Vista de Salvador em 1625",
+      "productionDate": "1625",
+      "depictedDate": "1625",
+      "representation": "Gravura histórica",
+      "holdingInstitution": null,
+      "relationship": "Publicada em 1625 na Jornada dos Vassalos da Coroa de Portugal, a gravura mostra Salvador fortificada e portuária, décadas após a instalação do Governo-Geral.",
+      "commonsPageId": 6006167,
+      "supportingSources": [
+        "https://historialuso.an.gov.br/glossario/index.php/verbetes-glossario/27-verbetes-inicados-em-r/512-regimento-do-governo-geral"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "15-revoltas-guerras-e-movimentos-do-brasil-quadro-de-diferenciacao-quadro-4": [
+    {
+      "path": "/media/5a03119d22b72657ba9c8fa7c2d6c4086580d49daa49b75f3917380a4c0f4875.jpg",
+      "width": 960,
+      "height": 876,
+      "alt": "Carta da baía de Guanabara com ilhas e povoações.",
+      "caption": "A carta de 1586 ajuda a localizar a área onde a presença francesa e as alianças indígenas se cruzaram nas décadas anteriores.",
+      "credit": "André Thevet",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gouffre_de_la_rivi%C3%A8re_de_Ganabara_ou_Janaire_-_(Andr%C3%A9_Thevet)_-_btv1b8596691j.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Gouffre_de_la_rivi%C3%A8re_de_Ganabara_ou_Janaire_-_%28Andr%C3%A9_Thevet%29_-_btv1b8596691j.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Gouffre de la rivière de Ganabara ou Janaire - (André Thevet) - btv1b8596691j.jpg",
+      "portugueseTitle": "Carta da Guanabara de André Thevet",
+      "productionDate": "1586",
+      "depictedDate": "1586",
+      "representation": "Mapa histórico",
+      "holdingInstitution": "Bibliothèque nationale de France",
+      "relationship": "A carta de 1586 ajuda a localizar a área onde a presença francesa e as alianças indígenas se cruzaram nas décadas anteriores.",
+      "commonsPageId": 120114425,
+      "supportingSources": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b8596691j"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1562-1598-guerras-de-religiao-na-franca": [
+    {
+      "path": "/media/6f4d63ceb1d18ae87500d7bcda867b0755047026cce258a9f98fa87f5efaa44d.jpg",
+      "width": 960,
+      "height": 582,
+      "alt": "Pintura de episódios do massacre nas ruas de Paris.",
+      "caption": "François Dubois reuniu episódios do massacre de 1572 numa única vista de Paris, pintada entre cerca de 1572 e 1584.",
+      "credit": "François Dubois",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Dubois_-_Le_massacre_de_la_Saint-Barth%C3%A9lemy_-_729_-DUBOIS_num4000_nr.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Fran%C3%A7ois_Dubois_-_Le_massacre_de_la_Saint-Barth%C3%A9lemy_-_729_-DUBOIS_num4000_nr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "François Dubois - Le massacre de la Saint-Barthélemy - 729 -DUBOIS num4000 nr.jpg",
+      "portugueseTitle": "Massacre da Noite de São Bartolomeu",
+      "productionDate": "c. 1572–1584",
+      "depictedDate": "1572",
+      "representation": "Pintura histórica",
+      "holdingInstitution": "Musée cantonal des Beaux-Arts de Lausanne",
+      "relationship": "François Dubois reuniu episódios do massacre de 1572 numa única vista de Paris, pintada entre cerca de 1572 e 1584.",
+      "commonsPageId": 187097268,
+      "supportingSources": [
+        "https://www.mcba.ch/collection/le-massacre-de-la-saint-barthelemy-vers-1572-1584/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1578-1640-uniao-iberica-e-expansao-colonial": [
+    {
+      "path": "/media/0e6074aa8190ac0d476ef5aca0808945aa9daa57dd80be0864224f99bc1b5fdc.jpg",
+      "width": 960,
+      "height": 1154,
+      "alt": "Filipe II de traje preto, gola branca e rosário.",
+      "caption": "O retrato de Sofonisba Anguissola antecede a sucessão de 1580, quando Filipe II de Espanha assumiu a Coroa portuguesa como Filipe I.",
+      "credit": "Sofonisba Anguissola",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felipe_II_por_Sofonisba_Anguissola,_1573.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Felipe_II_por_Sofonisba_Anguissola%2C_1573.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Felipe II por Sofonisba Anguissola, 1573.jpg",
+      "portugueseTitle": "Retrato de Filipe II de Espanha",
+      "productionDate": "c. 1573",
+      "depictedDate": "Século XVI",
+      "representation": "Retrato histórico",
+      "holdingInstitution": "Museo del Prado",
+      "relationship": "O retrato de Sofonisba Anguissola antecede a sucessão de 1580, quando Filipe II de Espanha assumiu a Coroa portuguesa como Filipe I.",
+      "commonsPageId": 53877262,
+      "supportingSources": [
+        "https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_10/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1578-1640-uniao-iberica-e-expansao-colonial-marco-3-1": [
+    {
+      "path": "/media/0e6074aa8190ac0d476ef5aca0808945aa9daa57dd80be0864224f99bc1b5fdc.jpg",
+      "width": 960,
+      "height": 1154,
+      "alt": "Filipe II de traje preto, gola branca e rosário.",
+      "caption": "O retrato de Sofonisba Anguissola antecede a sucessão de 1580, quando Filipe II de Espanha assumiu a Coroa portuguesa como Filipe I.",
+      "credit": "Sofonisba Anguissola",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felipe_II_por_Sofonisba_Anguissola,_1573.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Felipe_II_por_Sofonisba_Anguissola%2C_1573.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Felipe II por Sofonisba Anguissola, 1573.jpg",
+      "portugueseTitle": "Retrato de Filipe II de Espanha",
+      "productionDate": "c. 1573",
+      "depictedDate": "Século XVI",
+      "representation": "Retrato histórico",
+      "holdingInstitution": "Museo del Prado",
+      "relationship": "O retrato de Sofonisba Anguissola antecede a sucessão de 1580, quando Filipe II de Espanha assumiu a Coroa portuguesa como Filipe I.",
+      "commonsPageId": 53877262,
+      "supportingSources": [
+        "https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_10/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1578-1640-uniao-iberica-e-expansao-colonial-referencia-2-23": [
+    {
+      "path": "/media/f90aa0600ce70cbbf758828eeff2fc114ffc2392f894c22f5fe41ac8cd80c59d.jpg",
+      "width": 960,
+      "height": 1136,
+      "alt": "D. Sebastião de armadura, ao lado de um cão.",
+      "caption": "Retrato anterior à campanha de Alcácer-Quibir, na qual o rei português morreu em 1578.",
+      "credit": "Cristóvão de Morais",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sebasti%C3%A3o_de_Portugal,_c._1571-1574_-_Crist%C3%B3v%C3%A3o_de_Morais_(Google_Art_Project).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sebasti%C3%A3o_de_Portugal%2C_c._1571-1574_-_Crist%C3%B3v%C3%A3o_de_Morais_%28Google_Art_Project%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Sebastião de Portugal, c. 1571-1574 - Cristóvão de Morais (Google Art Project).jpg",
+      "portugueseTitle": "Retrato de D. Sebastião",
+      "productionDate": "c. 1571–1574",
+      "depictedDate": "Século XVI",
+      "representation": "Retrato histórico",
+      "holdingInstitution": "Museu Nacional de Arte Antiga",
+      "relationship": "Retrato anterior à campanha de Alcácer-Quibir, na qual o rei português morreu em 1578.",
+      "commonsPageId": 115228168,
+      "supportingSources": [
+        "https://artsandculture.google.com/asset/retrato-do-rei-d-sebasti%C3%A3o-crist%C3%B3v%C3%A3o-de-morais/GwFQZqAiSAWJig"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1562-1598-guerras-de-religiao-na-franca-marco-3-1": [
+    {
+      "path": "/media/20a1c9ac903255aae42988764753a208db74673a0540b10af4b0f922e08fee9e.jpg",
+      "width": 960,
+      "height": 1186,
+      "alt": "Primeira folha manuscrita da cópia registrada no Parlamento de Paris.",
+      "caption": "Primeira página da versão do Édito de Nantes enviada ao Parlamento de Paris para registro. O texto de 1598 fixava garantias para os reformados franceses.",
+      "credit": "Chancelaria de Henrique IV",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89dit_de_Nantes._Page_24_-_Archives_Nationales_-_AE-II-763.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/%C3%89dit_de_Nantes._Page_24_-_Archives_Nationales_-_AE-II-763.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Édit de Nantes. Page 24 - Archives Nationales - AE-II-763.jpg",
+      "portugueseTitle": "Édito de Nantes",
+      "productionDate": "1598",
+      "depictedDate": "1598",
+      "representation": "Documento histórico",
+      "holdingInstitution": "Archives nationales de France",
+      "relationship": "Primeira página da versão do Édito de Nantes enviada ao Parlamento de Paris para registro. O texto de 1598 fixava garantias para os reformados franceses.",
+      "commonsPageId": 28427460,
+      "supportingSources": [
+        "https://fr.wikisource.org/wiki/Livre:%C3%89dit_de_Nantes_-_Archives_Nationales_-_AE-II-763"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-c-1600-1750-expansao-territorial-bandeiras-e-quilombos": [
+    {
+      "path": "/media/a4ab25a8d0f5989c43d23125f90064d9322035cc25bcae8de3c01c6dd26e69ef.jpg",
+      "width": 960,
+      "height": 586,
+      "alt": "Grupo numeroso com cargas e embarcações às margens de um rio.",
+      "caption": "Em 1897, Almeida Júnior representou uma partida de monção. A cena foi pintada posteriormente e ajuda a visualizar os comboios fluviais do período colonial.",
+      "credit": "José Ferraz de Almeida Júnior",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Partida_da_Mon%C3%A7%C3%A3o,_1897.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Almeida_J%C3%BAnior_-_Partida_da_Mon%C3%A7%C3%A3o%2C_1897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Almeida Júnior - Partida da Monção, 1897.jpg",
+      "portugueseTitle": "Partida da Monção",
+      "productionDate": "1897",
+      "depictedDate": "Século XVIII (tema)",
+      "representation": "Representação artística posterior",
+      "holdingInstitution": "Museu Paulista da USP",
+      "relationship": "Em 1897, Almeida Júnior representou uma partida de monção. A cena foi pintada posteriormente e ajuda a visualizar os comboios fluviais do período colonial.",
+      "commonsPageId": 3450344,
+      "supportingSources": [
+        "https://revistas.usp.br/anaismp/es/article/view/151954"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1618-1648-guerra-dos-trinta-anos": [
+    {
+      "path": "/media/941e64d258c0306eec63a9b41a80c9691826a3009ba2b55cd80ab4967b58939c.jpg",
+      "width": 960,
+      "height": 698,
+      "alt": "Gravura de homens sendo lançados por uma janela.",
+      "caption": "A gravura representa a Defenestração de Praga de 1618, episódio que abriu a revolta dos estados da Boêmia.",
+      "credit": "Atribuída a Johann Philipp Abelinus no catálogo do arquivo digital",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prager.Fenstersturz.1618.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Prager.Fenstersturz.1618.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Prager.Fenstersturz.1618.jpg",
+      "portugueseTitle": "Defenestração de Praga",
+      "productionDate": "Século XVII; ano não indicado",
+      "depictedDate": "1618",
+      "representation": "Gravura histórica",
+      "holdingInstitution": null,
+      "relationship": "A gravura representa a Defenestração de Praga de 1618, episódio que abriu a revolta dos estados da Boêmia.",
+      "commonsPageId": 1431443,
+      "supportingSources": [
+        "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi%3Adocument-4394"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1624-1654-invasoes-neerlandesas-no-brasil": [
+    {
+      "path": "/media/6e643722104f8e5eb42d5fe35b7229c5e46a81d437bc8b394ab75285f8c60874.jpg",
+      "width": 960,
+      "height": 666,
+      "alt": "Paisagem de Itamaracá vista do continente, com pessoas e animais no primeiro plano.",
+      "caption": "Frans Post pintou Itamaracá em 1637, durante a ocupação neerlandesa. A obra registra um lugar sob controle da companhia e o olhar de um artista ligado à sua administração.",
+      "credit": "Frans Post",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frans_Post_002.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Frans_Post_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Frans Post - Vista da Ilha de Itamaracá , 1637.jpg",
+      "portugueseTitle": "Vista da ilha de Itamaracá",
+      "productionDate": "1637",
+      "depictedDate": "1637",
+      "representation": "Pintura histórica",
+      "holdingInstitution": "Rijksmuseum; em empréstimo ao Mauritshuis",
+      "relationship": "Frans Post pintou Itamaracá em 1637, durante a ocupação neerlandesa. A obra registra um lugar sob controle da companhia e o olhar de um artista ligado à sua administração.",
+      "commonsPageId": 173297466,
+      "supportingSources": [
+        "https://www.mauritshuis.nl/en/our-collection/artworks/915-view-of-itamaraca-island-in-brazil/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1624-1654-invasoes-neerlandesas-no-brasil-referencia-3-45": [
+    {
+      "path": "/media/2c23fb2606834e681bde5da6fadace41530e7a60d3af07e010fd4332fdb3246f.jpg",
+      "width": 960,
+      "height": 192,
+      "alt": "Vista panorâmica com navios e povoações no litoral.",
+      "caption": "Estampa publicada em 1630 representa Olinda e seu entorno na ofensiva neerlandesa. Os navios em primeiro plano situam a dimensão marítima da ocupação.",
+      "credit": "Claes Jansz Visscher",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olinda_de_Phernambuco_-_(Nicolaus_Ioannis_Piscator)_-_btv1b531968564_(2_of_3).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Olinda_de_Phernambuco_-_%28Nicolaus_Ioannis_Piscator%29_-_btv1b531968564_%282_of_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Olinda de Phernambuco - (Nicolaus Ioannis Piscator) - btv1b531968564 (2 of 3).jpg",
+      "portugueseTitle": "Olinda e o litoral pernambucano em 1630",
+      "productionDate": "1630",
+      "depictedDate": "1630",
+      "representation": "Estampa histórica",
+      "holdingInstitution": "Bibliothèque nationale de France",
+      "relationship": "Estampa publicada em 1630 representa Olinda e seu entorno na ofensiva neerlandesa. Os navios em primeiro plano situam a dimensão marítima da ocupação.",
+      "commonsPageId": 120840930,
+      "supportingSources": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b531968564"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1624-1654-invasoes-neerlandesas-no-brasil-marco-4-1": [
+    {
+      "path": "/media/3a3e38d011f434b3d4fd154febf251a5b4345b85fc2c4cab03bbd4c32d9060a0.jpg",
+      "width": 960,
+      "height": 1314,
+      "alt": "Maurício de Nassau em armadura, com faixa azul.",
+      "caption": "O retrato de Jan de Baen foi produzido décadas após o governo de Nassau no Brasil (1637–1644).",
+      "credit": "Jan de Baen",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Johan_Maurits_(1604-1679),_Count_of_Nassau-Siegen.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Portrait_of_Johan_Maurits_%281604-1679%29%2C_Count_of_Nassau-Siegen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Portrait of Johan Maurits (1604-1679), Count of Nassau-Siegen.jpg",
+      "portugueseTitle": "Retrato de Maurício de Nassau",
+      "productionDate": "c. 1668–1670",
+      "depictedDate": "Século XVII (retrato posterior ao governo no Brasil)",
+      "representation": "Retrato histórico",
+      "holdingInstitution": "Rijksmuseum",
+      "relationship": "O retrato de Jan de Baen foi produzido décadas após o governo de Nassau no Brasil (1637–1644).",
+      "commonsPageId": 6442603,
+      "supportingSources": [
+        "https://mapa.an.gov.br/index.php/mapa/centrais-de-conteudo/producao/biografias/428-johann-moritz-von-nassau-siegen-mauricio-de-nassau"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1640-1703-restauracao-portuguesa-e-reorganizacao-colonial": [
+    {
+      "path": "/media/8aaa254564c41b69829f65ce6522cae8108a1aaf02ae99edf1e6d6401849995c.jpg",
+      "width": 535,
+      "height": 987,
+      "alt": "Rei em traje de cerimônia acima de inscrição em espanhol.",
+      "caption": "Gravura publicada em 1730 na história de Portugal de Manuel de Faria e Sousa. Representa D. João IV, primeiro rei da dinastia de Bragança, a partir de uma perspectiva posterior à Restauração.",
+      "credit": "Segundo Jacobus Harrewijn",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_IV_of_Portugal_-_engraving.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/John_IV_of_Portugal_-_engraving.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "John IV of Portugal - engraving.jpg",
+      "portugueseTitle": "D. João IV em gravura de 1730",
+      "productionDate": "1730 (publicação)",
+      "depictedDate": "Século XVII (monarca representado)",
+      "representation": "Gravura posterior",
+      "holdingInstitution": null,
+      "relationship": "Gravura publicada em 1730 na história de Portugal de Manuel de Faria e Sousa. Representa D. João IV, primeiro rei da dinastia de Bragança, a partir de uma perspectiva posterior à Restauração.",
+      "commonsPageId": 50091712,
+      "supportingSources": [
+        "https://mapa.arquivonacional.gov.br/index.php/assuntos/79-producao/80-cronologia/506-periodo-colonial-1600-a-1699"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1640-1703-restauracao-portuguesa-e-reorganizacao-colonial-referencia-2-46": [
+    {
+      "path": "/media/e8967aeaf82429bb3dde5caedf864a93c83a73cf00e1c2c171b88e5e68441903.jpg",
+      "width": 960,
+      "height": 1256,
+      "alt": "D. João IV em traje escuro junto às armas de Portugal.",
+      "caption": "Retrato da década de 1640 atribuído a José de Avelar Rebelo. D. João IV foi aclamado após a deposição do governo filipino.",
+      "credit": "Atribuído a José de Avelar Rebelo",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JoaoIV_Google_Arts_Project.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/JoaoIV_Google_Arts_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "JoaoIV Google Arts Project.jpg",
+      "portugueseTitle": "Retrato de D. João IV",
+      "productionDate": "Década de 1640",
+      "depictedDate": "Década de 1640",
+      "representation": "Retrato histórico",
+      "holdingInstitution": "Museu Nacional dos Coches",
+      "relationship": "Retrato da década de 1640 atribuído a José de Avelar Rebelo. D. João IV foi aclamado após a deposição do governo filipino.",
+      "commonsPageId": 130891098,
+      "supportingSources": [
+        "https://artsandculture.google.com/asset/retrato-de-d-jo%C3%A3o-iv-jos%C3%A9-de-avelar-rebelo-atrib/9wFcUIdiHIJe7w"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1640-1689-revolucoes-inglesas": [
+    {
+      "path": "/media/845a6947c0933ef9208df4b49d5a1a1225510935567e2254475945a61e232227.jpg",
+      "width": 384,
+      "height": 804,
+      "alt": "Trecho manuscrito em inglês do Bill of Rights.",
+      "caption": "Detalhe da Declaração de Direitos de 1689, que formalizou limites ao poder da Coroa e prerrogativas parlamentares.",
+      "credit": "Parlamento inglês",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689_(middle).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/English_Bill_of_Rights_of_1689_%28middle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "English Bill of Rights of 1689 (middle).jpg",
+      "portugueseTitle": "Detalhe do Bill of Rights",
+      "productionDate": "1689",
+      "depictedDate": "1689",
+      "representation": "Documento histórico",
+      "holdingInstitution": "Parliamentary Archives",
+      "relationship": "Detalhe da Declaração de Direitos de 1689, que formalizou limites ao poder da Coroa e prerrogativas parlamentares.",
+      "commonsPageId": 444157,
+      "supportingSources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-c-1600-1750-expansao-territorial-bandeiras-e-quilombos-marco-7-1": [
+    {
+      "path": "/media/36af8ab4686d77024cefba67e379c6f6ea9cf95f386b147bf9a3764977dba27d.jpg",
+      "width": 960,
+      "height": 723,
+      "alt": "Pintura com uma multidão na praça diante de uma igreja.",
+      "caption": "Oscar Pereira da Silva pintou em 1931 a narrativa da recusa de Amador Bueno. A tela registra a memória construída em torno do episódio atribuído a 1641.",
+      "credit": "Oscar Pereira da Silva",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oscar_Pereira_da_Silva_-_Aclama%C3%A7%C3%A3o_de_Amador_Bueno.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Oscar_Pereira_da_Silva_-_Aclama%C3%A7%C3%A3o_de_Amador_Bueno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Oscar Pereira da Silva - Aclamação de Amador Bueno.jpg",
+      "portugueseTitle": "A renúncia de ser rei – aclamação de Amador Bueno",
+      "productionDate": "1931",
+      "depictedDate": "1641 (episódio tradicional)",
+      "representation": "Representação artística posterior",
+      "holdingInstitution": "Museu de Arte de São Paulo",
+      "relationship": "Oscar Pereira da Silva pintou em 1931 a narrativa da recusa de Amador Bueno. A tela registra a memória construída em torno do episódio atribuído a 1641.",
+      "commonsPageId": 22537362,
+      "supportingSources": [
+        "https://masp.org.br/acervo/obra/a-renuncia-de-ser-rei-aclamacao-de-amador-bueno"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1640-1689-revolucoes-inglesas-marco-3-1": [
+    {
+      "path": "/media/34d25f3262a64aae900c0e8314b1efe1c0f1a7bfaea84a5748261b1308ef803d.jpg",
+      "width": 960,
+      "height": 1181,
+      "alt": "Thomas Fairfax com bastão militar e espada.",
+      "caption": "Thomas Fairfax comandou o New Model Army, criado em 1645 pelo Parlamento durante a Guerra Civil. Edward Bower pintou o retrato em 1646.",
+      "credit": "Edward Bower",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Fairfax,_3rd_Lord_Fairfax_of_Cameron,_by_Edward_Bower.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Thomas_Fairfax%2C_3rd_Lord_Fairfax_of_Cameron%2C_by_Edward_Bower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Thomas Fairfax, 3rd Lord Fairfax of Cameron, by Edward Bower.jpg",
+      "portugueseTitle": "Retrato de Thomas Fairfax",
+      "productionDate": "1646",
+      "depictedDate": "1646",
+      "representation": "Retrato histórico",
+      "holdingInstitution": null,
+      "relationship": "Thomas Fairfax comandou o New Model Army, criado em 1645 pelo Parlamento durante a Guerra Civil. Edward Bower pintou o retrato em 1646.",
+      "commonsPageId": 64083811,
+      "supportingSources": [
+        "https://www.nam.ac.uk/explore/battle-naseby"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1618-1648-guerra-dos-trinta-anos-marco-4-1": [
+    {
+      "path": "/media/81d367c3a21310e0e2e96e58d68aa3f7210d37b9a821985d8f2440d5cd13c1b7.jpg",
+      "width": 960,
+      "height": 981,
+      "alt": "Documento manuscrito com selo vermelho pendente.",
+      "caption": "Documento ligado ao acordo de Osnabrück em 1648. Ao lado do acordo de Münster, integra a Paz de Vestfália que encerrou a Guerra dos Trinta Anos no Sacro Império.",
+      "credit": "Autor individual não indicado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fredsf%C3%B6rdraget_i_Osnabr%C3%BCck_24_oktober_1648_-_Westfaliska_freden.tif",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Fredsf%C3%B6rdraget_i_Osnabr%C3%BCck_24_oktober_1648_-_Westfaliska_freden.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Fredsfördraget i Osnabrück 24 oktober 1648 - Westfaliska freden.tif",
+      "portugueseTitle": "Documento da Paz de Osnabrück",
+      "productionDate": "1648",
+      "depictedDate": "1648",
+      "representation": "Documento histórico",
+      "holdingInstitution": "Riksarkivet (Arquivo Nacional da Suécia)",
+      "relationship": "Documento ligado ao acordo de Osnabrück em 1648. Ao lado do acordo de Münster, integra a Paz de Vestfália que encerrou a Guerra dos Trinta Anos no Sacro Império.",
+      "commonsPageId": 152498569,
+      "supportingSources": [
+        "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/peace-treaties-of-westphalia-october-14-24-1648"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1640-1689-revolucoes-inglesas-referencia-3-25": [
+    {
+      "path": "/media/17e87d56b1523747107b216665c706115dca8cfae6a55ecc2b763c98efe793ef.jpg",
+      "width": 960,
+      "height": 512,
+      "alt": "Mandado em pergaminho com assinaturas e selos vermelhos.",
+      "caption": "Mandado que autorizou a execução de Carlos I. A data de janeiro de 1648 no documento segue a convenção inglesa da época e corresponde a janeiro de 1649 na contagem moderna do ano.",
+      "credit": "Tribunal constituído para julgar Carlos I",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Death_warrant_of_Charles_I.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Death_warrant_of_Charles_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Death warrant of Charles I.jpg",
+      "portugueseTitle": "Mandado de execução de Carlos I",
+      "productionDate": "Janeiro de 1649 (contagem moderna)",
+      "depictedDate": "1649",
+      "representation": "Documento histórico",
+      "holdingInstitution": "Parliamentary Archives",
+      "relationship": "Mandado que autorizou a execução de Carlos I. A data de janeiro de 1648 no documento segue a convenção inglesa da época e corresponde a janeiro de 1649 na contagem moderna do ano.",
+      "commonsPageId": 813316,
+      "supportingSources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/civilwar/collections/deathwarrant/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-4-1": [
+    {
+      "path": "/media/81d367c3a21310e0e2e96e58d68aa3f7210d37b9a821985d8f2440d5cd13c1b7.jpg",
+      "width": 960,
+      "height": 981,
+      "alt": "Documento manuscrito com selo vermelho pendente.",
+      "caption": "Documento ligado ao acordo de Osnabrück em 1648. Ao lado do acordo de Münster, integra a Paz de Vestfália que encerrou a Guerra dos Trinta Anos no Sacro Império.",
+      "credit": "Autor individual não indicado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fredsf%C3%B6rdraget_i_Osnabr%C3%BCck_24_oktober_1648_-_Westfaliska_freden.tif",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Fredsf%C3%B6rdraget_i_Osnabr%C3%BCck_24_oktober_1648_-_Westfaliska_freden.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Fredsfördraget i Osnabrück 24 oktober 1648 - Westfaliska freden.tif",
+      "portugueseTitle": "Documento da Paz de Osnabrück",
+      "productionDate": "1648",
+      "depictedDate": "1648",
+      "representation": "Documento histórico",
+      "holdingInstitution": "Riksarkivet (Arquivo Nacional da Suécia)",
+      "relationship": "Documento ligado ao acordo de Osnabrück em 1648. Ao lado do acordo de Münster, integra a Paz de Vestfália que encerrou a Guerra dos Trinta Anos no Sacro Império.",
+      "commonsPageId": 152498569,
+      "supportingSources": [
+        "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/peace-treaties-of-westphalia-october-14-24-1648"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "18-l2-frente-2-capitulo-6-religiao-e-monarquia-na-epoca-moderna-marco-11-2": [
+    {
+      "path": "/media/845a6947c0933ef9208df4b49d5a1a1225510935567e2254475945a61e232227.jpg",
+      "width": 384,
+      "height": 804,
+      "alt": "Trecho manuscrito em inglês do Bill of Rights.",
+      "caption": "Detalhe da Declaração de Direitos de 1689, que formalizou limites ao poder da Coroa e prerrogativas parlamentares.",
+      "credit": "Parlamento inglês",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689_(middle).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/English_Bill_of_Rights_of_1689_%28middle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "English Bill of Rights of 1689 (middle).jpg",
+      "portugueseTitle": "Detalhe do Bill of Rights",
+      "productionDate": "1689",
+      "depictedDate": "1689",
+      "representation": "Documento histórico",
+      "holdingInstitution": "Parliamentary Archives",
+      "relationship": "Detalhe da Declaração de Direitos de 1689, que formalizou limites ao poder da Coroa e prerrogativas parlamentares.",
+      "commonsPageId": 444157,
+      "supportingSources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/billofrights/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1640-1689-revolucoes-inglesas-marco-5-1": [
+    {
+      "path": "/media/e70c075051525f86a110e76d18573475040575632709a096c799fd46383a9214.jpg",
+      "width": 960,
+      "height": 960,
+      "alt": "Carlos II coroado, sentado com cetro e orbe.",
+      "caption": "O retrato de John Michael Wright apresenta Carlos II com os símbolos da monarquia restaurada em 1660.",
+      "credit": "John Michael Wright",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_II_of_England_in_Coronation_robes.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Charles_II_of_England_in_Coronation_robes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Charles II of England in Coronation robes.jpg",
+      "portugueseTitle": "Carlos II em traje de coroação",
+      "productionDate": "c. 1661–1662",
+      "depictedDate": "c. 1661–1662 (retrato)",
+      "representation": "Retrato oficial",
+      "holdingInstitution": "Royal Collection",
+      "relationship": "O retrato de John Michael Wright apresenta Carlos II com os símbolos da monarquia restaurada em 1660.",
+      "commonsPageId": 3862413,
+      "supportingSources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/overview/restoration/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-c-1680-1800-iluminismo": [
+    {
+      "path": "/media/a27359e81d0baff3d045e946f24d88facd80a0d1fce1b4f5fc9e58da6a0a0955.jpg",
+      "width": 960,
+      "height": 1479,
+      "alt": "Estampa alegórica com figuras humanas e feixes de luz.",
+      "caption": "O frontispício de 1772 apresenta os saberes reunidos na Enciclopédia por meio de alegorias. A imagem ajuda a ler a obra como projeto intelectual das Luzes.",
+      "credit": "Benoît-Louis Prévost, segundo Charles-Nicolas Cochin",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontispice_de_l%27encyclop%C3%A9die_-_estampe_-_btv1b8409673t.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Frontispice_de_l%27encyclop%C3%A9die_-_estampe_-_btv1b8409673t.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Frontispice de l'encyclopédie - estampe - btv1b8409673t.jpg",
+      "portugueseTitle": "Frontispício da Enciclopédia",
+      "productionDate": "1772",
+      "depictedDate": "1772 (alegoria)",
+      "representation": "Estampa alegórica",
+      "holdingInstitution": "Bibliothèque nationale de France",
+      "relationship": "O frontispício de 1772 apresenta os saberes reunidos na Enciclopédia por meio de alegorias. A imagem ajuda a ler a obra como projeto intelectual das Luzes.",
+      "commonsPageId": 162723089,
+      "supportingSources": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b8409673t"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1562-1598-guerras-de-religiao-na-franca-referencia-3-47": [
+    {
+      "path": "/media/b2d6ea73aaef087f8d87012b027aaaf2aee50b2e30cb31074f3c7e74ce90b78d.jpg",
+      "width": 960,
+      "height": 477,
+      "alt": "Duas faces de uma medalha, com um perfil e duas colunas.",
+      "caption": "Medalha de 1685 ligada à revogação do Édito de Nantes. O busto e a coluna caída mostram como a medida foi representada em um objeto comemorativo da época.",
+      "credit": "Medalhista conforme ficha do Rijksmuseum; reprodução do Rijksmuseum",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herroeping_van_het_edict_van_Nantes,_NG-VG-1-1329.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Herroeping_van_het_edict_van_Nantes%2C_NG-VG-1-1329.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Herroeping van het edict van Nantes, NG-VG-1-1329.jpg",
+      "portugueseTitle": "Medalha sobre a revogação do Édito de Nantes",
+      "productionDate": "1685",
+      "depictedDate": "1685",
+      "representation": "Medalha histórica",
+      "holdingInstitution": "Rijksmuseum",
+      "relationship": "Medalha de 1685 ligada à revogação do Édito de Nantes. O busto e a coluna caída mostram como a medida foi representada em um objeto comemorativo da época.",
+      "commonsPageId": 84816864,
+      "supportingSources": [
+        "https://hdl.handle.net/10934/RM0001.COLLECT.58508"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-1640-1689-revolucoes-inglesas-marco-6-1": [
+    {
+      "path": "/media/d786327a4d478a1c44a0a764ee6633b45663933537a2df49d3457c565be185c7.jpg",
+      "width": 960,
+      "height": 485,
+      "alt": "Navios a vela numa baía e tropas em terra.",
+      "caption": "Pintura atribuída à escola inglesa do século XVII que representa a chegada de Guilherme de Orange a Torbay em 1688.",
+      "credit": "Autor desconhecido, escola inglesa",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_(English)_School_-_Landing_of_William_III_at_Torbay,_5_November_1688_-_BHC0326_-_Royal_Museums_Greenwich.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/British_%28English%29_School_-_Landing_of_William_III_at_Torbay%2C_5_November_1688_-_BHC0326_-_Royal_Museums_Greenwich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "British (English) School - Landing of William III at Torbay, 5 November 1688 - BHC0326 - Royal Museums Greenwich.jpg",
+      "portugueseTitle": "Desembarque de Guilherme de Orange em Torbay",
+      "productionDate": "Século XVII",
+      "depictedDate": "1688",
+      "representation": "Pintura histórica",
+      "holdingInstitution": "Royal Museums Greenwich",
+      "relationship": "Pintura atribuída à escola inglesa do século XVII que representa a chegada de Guilherme de Orange a Torbay em 1688.",
+      "commonsPageId": 100421612,
+      "supportingSources": [
+        "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1693-c-1760-ciclo-do-ouro-no-brasil": [
+    {
+      "path": "/media/2a9f3904aa8487a9e1d9af664f119da5321f43284d9d4d1d234ddf72f65505a4.jpg",
+      "width": 510,
+      "height": 752,
+      "alt": "Trabalhadores lavam minério junto a um curso d’água.",
+      "caption": "Rugendas representou a lavagem de minério perto do Itacolomi no século XIX. A imagem ajuda a compreender a técnica e o trabalho envolvidos, em época posterior ao auge do ouro colonial.",
+      "credit": "Johann Moritz Rugendas",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rugendas_-_Lavage_du_Mineral_d%27Or_-_pres_de_la_Montagne_Itacolumi.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Rugendas_-_Lavage_du_Mineral_d%27Or_-_pres_de_la_Montagne_Itacolumi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Rugendas - Lavage du Mineral d'Or - pres de la Montagne Itacolumi.jpg",
+      "portugueseTitle": "Lavagem de minério de ouro perto do Itacolomi",
+      "productionDate": "c. 1820–1825 (obra reproduzida)",
+      "depictedDate": "Século XIX (técnica de lavagem)",
+      "representation": "Representação posterior",
+      "holdingInstitution": "Centro de Documentação D. João VI",
+      "relationship": "Rugendas representou a lavagem de minério perto do Itacolomi no século XIX. A imagem ajuda a compreender a técnica e o trabalho envolvidos, em época posterior ao auge do ouro colonial.",
+      "commonsPageId": 5299260,
+      "supportingSources": [
+        "https://atlas.fgv.br/marcos/o-ouro-das-minas/midias/pintura-de-johann-moritz-rugendas-de-1820-1825-retratando-mineracao"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "5-c-1600-1750-expansao-territorial-bandeiras-e-quilombos-referencia-6-48": [
+    {
+      "path": "/media/8a472041593ccb93b2784d202c650acc63a168d2c7a08bd67c4521926284723f.jpg",
+      "width": 960,
+      "height": 783,
+      "alt": "Mapa da parte sul da capitania, com uma cena de povoamento junto a uma torre.",
+      "caption": "Publicado em 1647, o mapa representa Palmares décadas antes da tomada do Macaco. A posição da vinheta ajuda a situar a presença de comunidades palmarinas na parte sul de Pernambuco.",
+      "credit": "Frans Post (atribuição da ficha)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapa_da_Capitania_de_Pernambuco,_com_representa%C3%A7%C3%A3o_do_Quilombo_dos_Palmares_(1647).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Mapa_da_Capitania_de_Pernambuco%2C_com_representa%C3%A7%C3%A3o_do_Quilombo_dos_Palmares_%281647%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Mapa da Capitania de Pernambuco, com representação do Quilombo dos Palmares (1647).jpg",
+      "portugueseTitle": "Palmares em mapa da Capitania de Pernambuco",
+      "productionDate": "1647",
+      "depictedDate": "1647",
+      "representation": "Mapa histórico",
+      "holdingInstitution": null,
+      "relationship": "Publicado em 1647, o mapa representa Palmares décadas antes da tomada do Macaco. A posição da vinheta ajuda a situar a presença de comunidades palmarinas na parte sul de Pernambuco.",
+      "commonsPageId": 91474838,
+      "supportingSources": [
+        "https://www.brasilianaiconografica.art.br/obras/18303/praefecturae-paranambucae-pars-meridionalis"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-6-1": [
+    {
+      "path": "/media/0b8713a5b1312b8b37528d3ced26526e806e1329b4d3e4a90d9058f11780670f.jpg",
+      "width": 960,
+      "height": 900,
+      "alt": "Vista de Utrecht com cenas de negociação e uma alegoria central da paz.",
+      "caption": "Estampa sobre a paz de 1713 entre a França e os aliados. A edição reaproveitou uma matriz feita para a Paz de Rijswijk de 1697. As cenas apresentam a celebração europeia da paz.",
+      "credit": "Laurens Scherm (gravura), Abraham Allard e Pieter van der Aa (edição)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vrede_van_Utrecht,_1713,_RP-P-OB-83.037-49.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Vrede_van_Utrecht%2C_1713%2C_RP-P-OB-83.037-49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Vrede van Utrecht, 1713, RP-P-OB-83.037-49.jpg",
+      "portugueseTitle": "A Paz de Utrecht em estampa neerlandesa",
+      "productionDate": "1697 e/ou 1713, segundo o acervo",
+      "depictedDate": "1713 (paz representada)",
+      "representation": "Estampa histórica",
+      "holdingInstitution": "Rijksmuseum",
+      "relationship": "Estampa sobre a paz de 1713 entre a França e os aliados. A edição reaproveitou uma matriz feita para a Paz de Rijswijk de 1697. As cenas apresentam a celebração europeia da paz.",
+      "commonsPageId": 147960042,
+      "supportingSources": [
+        "https://hdl.handle.net/10934/RM0001.COLLECT.469289"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1750-1777-reformas-pombalinas": [
+    {
+      "path": "/media/4756e80dcebca0a48df5e66ea9e367a20d76e1f6d82d3f9f74bff3ddc7ee980b.jpg",
+      "width": 947,
+      "height": 724,
+      "alt": "Pombal sentado, com vista marítima e papéis ao fundo.",
+      "caption": "O retrato de 1766 apresenta Sebastião José de Carvalho e Melo durante seu período no governo de D. José I.",
+      "credit": "Louis-Michel van Loo e Joseph Vernet",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Louis-Michel_van_Loo_003.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Louis-Michel_van_Loo_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Louis-Michel van Loo 003.jpg",
+      "portugueseTitle": "Retrato do marquês de Pombal",
+      "productionDate": "1766",
+      "depictedDate": "1766",
+      "representation": "Retrato histórico",
+      "holdingInstitution": null,
+      "relationship": "O retrato de 1766 apresenta Sebastião José de Carvalho e Melo durante seu período no governo de D. José I.",
+      "commonsPageId": 3916755,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/page/3916755"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1750-1777-reformas-pombalinas-marco-7-1": [
+    {
+      "path": "/media/c88c1e33168ade48cb5298a64dacdb5e94ce4129609127b3e55d60e110fd2278.jpg",
+      "width": 960,
+      "height": 1170,
+      "alt": "Carta da América meridional com áreas coloridas, rios e anotações.",
+      "caption": "Reprodução impressa derivada de uma cópia certificada em 1893 do Mapa das Cortes. O mapa de 1749 serviu às negociações territoriais entre Portugal e Espanha que antecederam o Tratado de Madri.",
+      "credit": "Cartógrafo não identificado; mapa original preparado sob a supervisão de Alexandre de Gusmão",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapa_dos_Confins_do_Brasil_1749.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Mapa_dos_Confins_do_Brasil_1749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Mapa dos Confins do Brasil 1749.jpg",
+      "portugueseTitle": "Mapa das Cortes",
+      "productionDate": "1749 (mapa de referência); cópia certificada em 1893",
+      "depictedDate": "1749–1750 (negociações)",
+      "representation": "Mapa histórico em reprodução posterior",
+      "holdingInstitution": null,
+      "relationship": "Reprodução impressa derivada de uma cópia certificada em 1893 do Mapa das Cortes. O mapa de 1749 serviu às negociações territoriais entre Portugal e Espanha que antecederam o Tratado de Madri.",
+      "commonsPageId": 76275274,
+      "supportingSources": [
+        "https://bd.camara.leg.br/bd/items/0f8a637d-1af2-4f77-9fca-5c2e5f2c188a"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-c-1750-1850-primeira-revolucao-industrial": [
+    {
+      "path": "/media/711e56cb9c1c81e1d06fbb225cf030e7f3647d7e1c375760fa77fb5176c3d47c.jpg",
+      "width": 960,
+      "height": 752,
+      "alt": "Gravura de uma máquina de fiar com vários fusos e uma roda.",
+      "caption": "A gravura de 1811 mostra vários fusos movidos por uma roda. A multiplicação dos fusos aumentou a quantidade de fios que uma pessoa podia produzir ao operar a máquina.",
+      "credit": "W. Lowry (gravura); Wellcome Collection (reprodução)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Textiles;_a_spinning_jenny._Engraving_by_W._Lowry,_1811._Wellcome_V0024143.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Textiles%3B_a_spinning_jenny._Engraving_by_W._Lowry%2C_1811._Wellcome_V0024143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Textiles; a spinning jenny. Engraving by W. Lowry, 1811. Wellcome V0024143.jpg",
+      "portugueseTitle": "Máquina de fiar spinning jenny",
+      "productionDate": "1811",
+      "depictedDate": "Início do século XIX (máquina representada)",
+      "representation": "Gravura técnica",
+      "holdingInstitution": "Wellcome Collection",
+      "relationship": "A gravura de 1811 mostra vários fusos movidos por uma roda. A multiplicação dos fusos aumentou a quantidade de fios que uma pessoa podia produzir ao operar a máquina.",
+      "commonsPageId": 36566319,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/page/36566319"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1750-1777-reformas-pombalinas-referencia-5-50": [
+    {
+      "path": "/media/3c097c89f106c020f8320838c1d39d4ffd0dae12b422c17f9a7f748bc7f042c7.jpg",
+      "width": 960,
+      "height": 669,
+      "alt": "Vista da entrada da baía, ladeada por morros.",
+      "caption": "Vista da entrada da baía em 1760. O desenho situa o acesso marítimo ao Rio três anos antes de a cidade se tornar sede do Estado do Brasil.",
+      "credit": "Autor não indicado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vues_de_l%27entr%C3%A9e_de_Rio_de_Janeiro_-_btv1b531216712.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Vues_de_l%27entr%C3%A9e_de_Rio_de_Janeiro_-_btv1b531216712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Vues de l'entrée de Rio de Janeiro - btv1b531216712.jpg",
+      "portugueseTitle": "Vista da entrada do Rio de Janeiro",
+      "productionDate": "1760",
+      "depictedDate": "1760",
+      "representation": "Vista histórica",
+      "holdingInstitution": "Bibliothèque nationale de France",
+      "relationship": "Vista da entrada da baía em 1760. O desenho situa o acesso marítimo ao Rio três anos antes de a cidade se tornar sede do Estado do Brasil.",
+      "commonsPageId": 121762137,
+      "supportingSources": [
+        "https://gallica.bnf.fr/ark:/12148/btv1b531216712"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-7-1": [
+    {
+      "path": "/media/c88c1e33168ade48cb5298a64dacdb5e94ce4129609127b3e55d60e110fd2278.jpg",
+      "width": 960,
+      "height": 1170,
+      "alt": "Carta da América meridional com áreas coloridas, rios e anotações.",
+      "caption": "Reprodução impressa derivada de uma cópia certificada em 1893 do Mapa das Cortes. O mapa de 1749 serviu às negociações territoriais entre Portugal e Espanha que antecederam o Tratado de Madri.",
+      "credit": "Cartógrafo não identificado; mapa original preparado sob a supervisão de Alexandre de Gusmão",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mapa_dos_Confins_do_Brasil_1749.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Mapa_dos_Confins_do_Brasil_1749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Mapa dos Confins do Brasil 1749.jpg",
+      "portugueseTitle": "Mapa das Cortes",
+      "productionDate": "1749 (mapa de referência); cópia certificada em 1893",
+      "depictedDate": "1749–1750 (negociações)",
+      "representation": "Mapa histórico em reprodução posterior",
+      "holdingInstitution": null,
+      "relationship": "Reprodução impressa derivada de uma cópia certificada em 1893 do Mapa das Cortes. O mapa de 1749 serviu às negociações territoriais entre Portugal e Espanha que antecederam o Tratado de Madri.",
+      "commonsPageId": 76275274,
+      "supportingSources": [
+        "https://bd.camara.leg.br/bd/items/0f8a637d-1af2-4f77-9fca-5c2e5f2c188a"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1775-1783-independencia-dos-estados-unidos": [
+    {
+      "path": "/media/7cbdd0a4d5afd192639a8cbd9e642400b23c1331d8a72ff9cfbda5227ceb6b86.jpg",
+      "width": 960,
+      "height": 633,
+      "alt": "Oficiais britânicos diante das forças francesas e americanas.",
+      "caption": "John Trumbull pintou posteriormente a rendição britânica em Yorktown (1781). A composição distingue os contingentes francês e americano.",
+      "credit": "John Trumbull",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Surrender_of_Lord_Cornwallis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Surrender of Lord Cornwallis.jpg",
+      "portugueseTitle": "Rendição em Yorktown",
+      "productionDate": "1820 (conclusão)",
+      "depictedDate": "1781",
+      "representation": "Pintura histórica posterior",
+      "holdingInstitution": "Capitólio dos Estados Unidos",
+      "relationship": "John Trumbull pintou posteriormente a rendição britânica em Yorktown (1781). A composição distingue os contingentes francês e americano.",
+      "commonsPageId": 1379717,
+      "supportingSources": [
+        "https://www.aoc.gov/explore-capitol-campus/art/surrender-lord-cornwallis"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1775-1783-independencia-dos-estados-unidos-marco-4-1": [
+    {
+      "path": "/media/4f77b59754ae73e6ecf2eef97d74cbdc04aae5ef590615b172f70e74a30fdb60.jpg",
+      "width": 960,
+      "height": 1139,
+      "alt": "Declaração em inglês com assinaturas na metade inferior.",
+      "caption": "Fac-símile produzido por William J. Stone em 1823 da declaração aprovada em 1776. A reprodução conserva a disposição do texto e das assinaturas.",
+      "credit": "Segundo Congresso Continental (documento); William J. Stone (fac-símile)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_Declaration_of_Independence.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/United_States_Declaration_of_Independence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "United States Declaration of Independence.jpg",
+      "portugueseTitle": "Declaração de Independência dos Estados Unidos",
+      "productionDate": "1823 (fac-símile)",
+      "depictedDate": "1776",
+      "representation": "Documento em fac-símile",
+      "holdingInstitution": "National Archives (original)",
+      "relationship": "Fac-símile produzido por William J. Stone em 1823 da declaração aprovada em 1776. A reprodução conserva a disposição do texto e das assinaturas.",
+      "commonsPageId": 621811,
+      "supportingSources": [
+        "https://www.archives.gov/founding-docs/declaration"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1775-1783-independencia-dos-estados-unidos-marco-6-1": [
+    {
+      "path": "/media/51ceaf0e8e172981a709492c47f40591331e8d94213ab8b0adb67b387ed0ff1b.jpg",
+      "width": 960,
+      "height": 1464,
+      "alt": "Página manuscrita assinada, com quatro selos vermelhos.",
+      "caption": "Folha final do Tratado de Paris de 1783, com assinaturas e selos. O reconhecimento da independência consta no primeiro artigo do acordo.",
+      "credit": "Representantes da Grã-Bretanha e dos Estados Unidos",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treaty_of_Paris_1783_-_last_page_(hi-res).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Treaty_of_Paris_1783_-_last_page_%28hi-res%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Treaty of Paris 1783 - last page (hi-res).jpg",
+      "portugueseTitle": "Última folha do Tratado de Paris de 1783",
+      "productionDate": "1783",
+      "depictedDate": "1783",
+      "representation": "Documento histórico",
+      "holdingInstitution": "National Archives",
+      "relationship": "Folha final do Tratado de Paris de 1783, com assinaturas e selos. O reconhecimento da independência consta no primeiro artigo do acordo.",
+      "commonsPageId": 3813255,
+      "supportingSources": [
+        "https://www.archives.gov/milestone-documents/treaty-of-paris"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1775-1783-independencia-dos-estados-unidos-referencia-7-51": [
+    {
+      "path": "/media/c69a73726596b80b9a7cc0bca918002196cfa5c0242c2c2ef5acaebbc96cbec6.jpg",
+      "width": 960,
+      "height": 1162,
+      "alt": "Manuscrito com a expressão We the People em destaque.",
+      "caption": "A primeira página abre com o preâmbulo e passa ao Artigo I, que atribui ao Congresso o poder legislativo federal.",
+      "credit": "Convenção Constitucional",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_(page_1).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Constitution of the United States, page 1.jpg",
+      "portugueseTitle": "Primeira página da Constituição dos Estados Unidos",
+      "productionDate": "1787",
+      "depictedDate": "1787",
+      "representation": "Documento histórico",
+      "holdingInstitution": "National Archives",
+      "relationship": "A primeira página abre com o preâmbulo e passa ao Artigo I, que atribui ao Congresso o poder legislativo federal.",
+      "commonsPageId": 195035925,
+      "supportingSources": [
+        "https://www.archives.gov/founding-docs/constitution"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1789-1799-revolucao-francesa": [
+    {
+      "path": "/media/f54ba16ee6ae25ac266811b147b61263ffdb28893c9e25e99fcfea16e1b602d9.jpg",
+      "width": 960,
+      "height": 730,
+      "alt": "Fortaleza e multidão com fumaça ao fundo.",
+      "caption": "A aquarela de Jean-Pierre Houël representa a tomada da Bastilha de 14 de julho de 1789. No centro aparece a prisão do governador da fortaleza.",
+      "credit": "Jean-Pierre Houël",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Prise_de_la_Bastille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Prise de la Bastille.jpg",
+      "portugueseTitle": "A tomada da Bastilha",
+      "productionDate": "1789",
+      "depictedDate": "1789",
+      "representation": "Aquarela histórica",
+      "holdingInstitution": "Bibliothèque nationale de France",
+      "relationship": "A aquarela de Jean-Pierre Houël representa a tomada da Bastilha de 14 de julho de 1789. No centro aparece a prisão do governador da fortaleza.",
+      "commonsPageId": 106405,
+      "supportingSources": [
+        "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-9-1": [
+    {
+      "path": "/media/51ceaf0e8e172981a709492c47f40591331e8d94213ab8b0adb67b387ed0ff1b.jpg",
+      "width": 960,
+      "height": 1464,
+      "alt": "Página manuscrita assinada, com quatro selos vermelhos.",
+      "caption": "Folha final do Tratado de Paris de 1783, com assinaturas e selos. O reconhecimento da independência consta no primeiro artigo do acordo.",
+      "credit": "Representantes da Grã-Bretanha e dos Estados Unidos",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Treaty_of_Paris_1783_-_last_page_(hi-res).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Treaty_of_Paris_1783_-_last_page_%28hi-res%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Treaty of Paris 1783 - last page (hi-res).jpg",
+      "portugueseTitle": "Última folha do Tratado de Paris de 1783",
+      "productionDate": "1783",
+      "depictedDate": "1783",
+      "representation": "Documento histórico",
+      "holdingInstitution": "National Archives",
+      "relationship": "Folha final do Tratado de Paris de 1783, com assinaturas e selos. O reconhecimento da independência consta no primeiro artigo do acordo.",
+      "commonsPageId": 3813255,
+      "supportingSources": [
+        "https://www.archives.gov/milestone-documents/treaty-of-paris"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1789-1799-revolucao-francesa-referencia-4-52": [
+    {
+      "path": "/media/f54ba16ee6ae25ac266811b147b61263ffdb28893c9e25e99fcfea16e1b602d9.jpg",
+      "width": 960,
+      "height": 730,
+      "alt": "Fortaleza e multidão com fumaça ao fundo.",
+      "caption": "A aquarela de Jean-Pierre Houël representa a tomada da Bastilha de 14 de julho de 1789. No centro aparece a prisão do governador da fortaleza.",
+      "credit": "Jean-Pierre Houël",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Prise_de_la_Bastille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Prise de la Bastille.jpg",
+      "portugueseTitle": "A tomada da Bastilha",
+      "productionDate": "1789",
+      "depictedDate": "1789",
+      "representation": "Aquarela histórica",
+      "holdingInstitution": "Bibliothèque nationale de France",
+      "relationship": "A aquarela de Jean-Pierre Houël representa a tomada da Bastilha de 14 de julho de 1789. No centro aparece a prisão do governador da fortaleza.",
+      "commonsPageId": 106405,
+      "supportingSources": [
+        "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1789-1799-revolucao-francesa-referencia-6-53": [
+    {
+      "path": "/media/239fe5f24ba3f0df66c8fb6c7e22812804d61dad162dcdd684ebb5d499361995.jpg",
+      "width": 671,
+      "height": 1100,
+      "alt": "Folha de rosto do impresso de Dijon, com título e data.",
+      "caption": "A edição de 1791 identifica a Constituição apresentada ao rei pela Assembleia Nacional. O documento estabeleceu uma monarquia constitucional.",
+      "credit": "Assembleia Nacional francesa; impressão de P. Causse",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Constitution_fran%C3%A7aise_(1791).pdf",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Constitution_fran%C3%A7aise_%281791%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Constitution française (1791).pdf",
+      "portugueseTitle": "Edição da Constituição francesa de 1791",
+      "productionDate": "1791",
+      "depictedDate": "1791",
+      "representation": "Documento impresso",
+      "holdingInstitution": null,
+      "relationship": "A edição de 1791 identifica a Constituição apresentada ao rei pela Assembleia Nacional. O documento estabeleceu uma monarquia constitucional.",
+      "commonsPageId": 95013747,
+      "supportingSources": [
+        "https://www.elysee.fr/la-presidence/la-constitution-du-3-septembre-1791"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1791-1804-1825-revolucao-haitiana": [
+    {
+      "path": "/media/de4dd850561af68780e299910fba6598652ed4279d5c213237772870e8b7611d.jpg",
+      "width": 960,
+      "height": 1290,
+      "alt": "Impresso em francês com o título Liberté ou la mort e três colunas de texto.",
+      "caption": "Exemplar impresso de 1804 da declaração que formalizou a ruptura com a França. A imagem documenta a proclamação haitiana, anterior ao reconhecimento francês de 1825.",
+      "credit": "Autor individual não indicado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deklarasyon_Endepandans_Ayiti,_1804.djvu",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Deklarasyon_Endepandans_Ayiti%2C_1804.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Deklarasyon Endepandans Ayiti, 1804.djvu",
+      "portugueseTitle": "Declaração de Independência do Haiti",
+      "productionDate": "1804",
+      "depictedDate": "1804",
+      "representation": "Documento impresso",
+      "holdingInstitution": "The National Archives (Reino Unido), MFQ 1/184",
+      "relationship": "Exemplar impresso de 1804 da declaração que formalizou a ruptura com a França. A imagem documenta a proclamação haitiana, anterior ao reconhecimento francês de 1825.",
+      "commonsPageId": 132402039,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/page/132402039"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1789-inconfidencia-mineira-referencia-4-27": [
+    {
+      "path": "/media/e31c83c8b5c478efc7f5face3f20d4f7395faa493ea3821b6d126f1e13baa08b.jpg",
+      "width": 635,
+      "height": 923,
+      "alt": "Pintura da cabeça e dos restos mortais de Tiradentes expostos sobre madeira.",
+      "caption": "Tela de Pedro Américo de 1893. A composição com a cruz ajuda a interpretar a construção da imagem republicana de Tiradentes como mártir, um século após a execução.",
+      "credit": "Pedro Américo",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Tiradentes_Esquartejado.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Pedro_Am%C3%A9rico_-_Tiradentes_Esquartejado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Pedro Américo - Tiradentes Esquartejado.jpg",
+      "portugueseTitle": "Tiradentes esquartejado",
+      "productionDate": "1893",
+      "depictedDate": "1792 (tema)",
+      "representation": "Representação artística posterior",
+      "holdingInstitution": "Museu Mariano Procópio",
+      "relationship": "Tela de Pedro Américo de 1893. A composição com a cruz ajuda a interpretar a construção da imagem republicana de Tiradentes como mártir, um século após a execução.",
+      "commonsPageId": 35350380,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/page/35350380"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1789-1799-revolucao-francesa-referencia-7-26": [
+    {
+      "path": "/media/3415c3335beb1862ab3fe333b762e49bae6f5da65189c6ec2f7a260dd1e5111d.jpg",
+      "width": 960,
+      "height": 719,
+      "alt": "Luís XVI em camisa branca, cercado por figuras junto ao cadafalso.",
+      "caption": "A pintura de Charles Benazech representa Luís XVI antes da execução em 21 de janeiro de 1793.",
+      "credit": "Charles Benazech",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ex%C3%A9cution_de_Louis_XVI,_le_21_janvier_1793.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ex%C3%A9cution_de_Louis_XVI%2C_le_21_janvier_1793.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Exécution de Louis XVI, le 21 janvier 1793.jpg",
+      "portugueseTitle": "Luís XVI ao pé do cadafalso",
+      "productionDate": "1793",
+      "depictedDate": "1793",
+      "representation": "Pintura histórica",
+      "holdingInstitution": "Musée Carnavalet",
+      "relationship": "A pintura de Charles Benazech representa Luís XVI antes da execução em 21 de janeiro de 1793.",
+      "commonsPageId": 104620513,
+      "supportingSources": [
+        "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/execution-de-louis-xvi-le-21-janvier-1793"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1791-1804-1825-revolucao-haitiana-referencia-3-55": [
+    {
+      "path": "/media/de4dd850561af68780e299910fba6598652ed4279d5c213237772870e8b7611d.jpg",
+      "width": 960,
+      "height": 1290,
+      "alt": "Impresso em francês com o título Liberté ou la mort e três colunas de texto.",
+      "caption": "Exemplar impresso de 1804 da declaração que formalizou a ruptura com a França. A imagem documenta a proclamação haitiana, anterior ao reconhecimento francês de 1825.",
+      "credit": "Autor individual não indicado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deklarasyon_Endepandans_Ayiti,_1804.djvu",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Deklarasyon_Endepandans_Ayiti%2C_1804.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Deklarasyon Endepandans Ayiti, 1804.djvu",
+      "portugueseTitle": "Declaração de Independência do Haiti",
+      "productionDate": "1804",
+      "depictedDate": "1804",
+      "representation": "Documento impresso",
+      "holdingInstitution": "The National Archives (Reino Unido), MFQ 1/184",
+      "relationship": "Exemplar impresso de 1804 da declaração que formalizou a ruptura com a França. A imagem documenta a proclamação haitiana, anterior ao reconhecimento francês de 1825.",
+      "commonsPageId": 132402039,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/page/132402039"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "6-1799-1815-era-napoleonica": [
+    {
+      "path": "/media/9e6f41b64407a80a5bd21f28336d58e65939719d6577df36243b0d9e1522893b.jpg",
+      "width": 960,
+      "height": 1296,
+      "alt": "Folha de rosto do Código Civil francês com título e emblema da República.",
+      "caption": "Folha de rosto da edição oficial de 1804 do Código Civil francês, impressa em Paris. O código reuniu normas sobre propriedade, contratos e família durante o Consulado.",
+      "credit": "Imprimerie de la République (edição); Yale Law Library (fotografia)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Code_civil_des_Fran%C3%A7ais_(1804).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Code_civil_des_Fran%C3%A7ais_%281804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Code civil des Français (1804)",
+      "portugueseTitle": "Código Civil francês de 1804",
+      "productionDate": "1804 (edição)",
+      "depictedDate": "1804",
+      "representation": "Documento impresso",
+      "holdingInstitution": "Yale Law Library (fonte da reprodução)",
+      "relationship": "A edição oficial documenta a codificação jurídica no período napoleônico.",
+      "commonsPageId": 94711330,
+      "supportingSources": [
+        "https://www.flickr.com/photos/yalelawlibrary/35085394610/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1808-1821-governo-joanino-no-brasil-marco-2-1": [
+    {
+      "path": "/media/2b53232ff09d75bd3cd235b98ec3919f539b45174a0318c7e3242647552c93c7.jpg",
+      "width": 960,
+      "height": 507,
+      "alt": "Carta manuscrita em português com assinatura do príncipe regente, carimbos e anotações.",
+      "caption": "Carta régia de 28 de janeiro de 1808, dirigida ao conde da Ponte. D. João autorizou o comércio direto com nações amigas e ressalvou produtos reservados ao monopólio régio.",
+      "credit": "Chancelaria do príncipe regente D. João; reprodução da Biblioteca Nacional",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abertura_dos_portos.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Abertura_dos_portos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Carta de Abertura dos Portos, 1808",
+      "portugueseTitle": "Carta de Abertura dos Portos",
+      "productionDate": "28 de janeiro de 1808",
+      "depictedDate": "1808",
+      "representation": "Documento manuscrito",
+      "holdingInstitution": "Fundação Biblioteca Nacional",
+      "relationship": "Documento que formaliza a medida descrita no cartão.",
+      "commonsPageId": 2765170,
+      "supportingSources": [
+        "https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/31633"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1822-independencia-do-brasil": [
+    {
+      "path": "/media/8307ddb186232d084956c72b4044bfb4b0d237e1fec0c54cdc400db6815dd17e.jpg",
+      "width": 960,
+      "height": 513,
+      "alt": "Pintura com D. Pedro e cavaleiros de espada erguida, observados por um carreiro.",
+      "caption": "Pedro Américo pintou a cena do Ipiranga em 1888, 66 anos após a independência. A composição ajuda a estudar a memória do 7 de Setembro construída no fim do Império.",
+      "credit": "Pedro Américo",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Pedro Américo - Independência ou Morte - Google Art Project.jpg",
+      "portugueseTitle": "Independência ou Morte",
+      "productionDate": "1888",
+      "depictedDate": "7 de setembro de 1822",
+      "representation": "Representação artística posterior",
+      "holdingInstitution": "Museu Paulista da USP",
+      "relationship": "Pedro Américo pintou a cena do Ipiranga em 1888, 66 anos após a independência. A composição ajuda a estudar a memória do 7 de Setembro construída no fim do Império.",
+      "commonsPageId": 74128260,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/page/74128260"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1823-1824-constituinte-e-constituicao": [
+    {
+      "path": "/media/156428d0e86d335f852b9b64fca9ebc6ac1fb7373633035929e96d8d481eddf5.jpg",
+      "width": 632,
+      "height": 960,
+      "alt": "Capa verde com ornamentos dourados e armas imperiais.",
+      "caption": "Capa do exemplar da Constituição de 1824 conservado no Arquivo Nacional. A Carta outorgada organizou os quatro poderes do Império, entre eles o Poder Moderador.",
+      "credit": "Arquivo Nacional do Brasil (reprodução)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Constitui%C3%A7%C3%A3o_de_1824.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Constitui%C3%A7%C3%A3o_de_1824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Constituição de 1824.jpg",
+      "portugueseTitle": "Capa da Constituição do Império do Brasil",
+      "productionDate": "1824 (documento)",
+      "depictedDate": "1824",
+      "representation": "Documento histórico",
+      "holdingInstitution": "Arquivo Nacional, BR_RJANRIO_DK_C24",
+      "relationship": "Capa do exemplar da Constituição de 1824 conservado no Arquivo Nacional. A Carta outorgada organizou os quatro poderes do Império, entre eles o Poder Moderador.",
+      "commonsPageId": 63413042,
+      "supportingSources": [
+        "https://www2.camara.leg.br/legin/fed/consti/1824-1899/constituicao-35041-25-marco-1824-532540-publicacaooriginal-14770-pl.html"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1820-1830-e-1848-ondas-revolucionarias-referencia-5-3": [
+    {
+      "path": "/media/b0d923830722412e2a5fe256321bc8a5c578a929d1b6b09f07ab6613b0bc0089.jpg",
+      "width": 960,
+      "height": 760,
+      "alt": "Figura alegórica da Liberdade ergue a bandeira tricolor sobre uma barricada parisiense.",
+      "caption": "Eugène Delacroix pintou em 1830 uma alegoria das Três Gloriosas, a insurreição de julho que derrubou Carlos X. A bandeira tricolor e a barricada articulam a interpretação do pintor.",
+      "credit": "Eugène Delacroix",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Eugène Delacroix - La liberté guidant le peuple.jpg",
+      "portugueseTitle": "A Liberdade guiando o povo",
+      "productionDate": "1830",
+      "depictedDate": "1830",
+      "representation": "Pintura alegórica contemporânea",
+      "holdingInstitution": "Musée du Louvre, RF 129",
+      "relationship": "Eugène Delacroix pintou em 1830 uma alegoria das Três Gloriosas, a insurreição de julho que derrubou Carlos X. A bandeira tricolor e a barricada articulam a interpretação do pintor.",
+      "commonsPageId": 38989,
+      "supportingSources": [
+        "https://collections.louvre.fr/ark:/53355/cl010065872"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1831-abdicacao": [
+    {
+      "path": "/media/baa2b77cc067714f478f882a8ed9362755e865cb598a27a65149900f7d5bf0d2.jpg",
+      "width": 737,
+      "height": 594,
+      "alt": "Carta manuscrita em português assinada Pedro, com carimbo do Museu Imperial.",
+      "caption": "Na carta de 7 de abril de 1831, D. Pedro I declara sua abdicação em favor do filho Pedro de Alcântara. A menoridade do sucessor abriu o Período Regencial.",
+      "credit": "D. Pedro I",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carta_de_abdicagem_de_Pedro_I_1831.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Carta_de_abdicagem_de_Pedro_I_1831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Carta de abdicagem de Pedro I 1831.jpg",
+      "portugueseTitle": "Carta de abdicação de D. Pedro I",
+      "productionDate": "7 de abril de 1831",
+      "depictedDate": "7 de abril de 1831",
+      "representation": "Documento manuscrito",
+      "holdingInstitution": "Museu Imperial",
+      "relationship": "Na carta de 7 de abril de 1831, D. Pedro I declara sua abdicação em favor do filho Pedro de Alcântara. A menoridade do sucessor abriu o Período Regencial.",
+      "commonsPageId": 93528246,
+      "supportingSources": [
+        "https://museuimperial.museus.gov.br/wp-content/uploads/2020/06/Anuario_MIMP_Ed_2020.pdf"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "15-revoltas-guerras-e-movimentos-do-brasil-quadro-de-diferenciacao-quadro-14": [
+    {
+      "path": "/media/4d6e97826375ffaa29099c8f88547abf55177f642af6ae9d0c988821b75ab452.jpg",
+      "width": 960,
+      "height": 1401,
+      "alt": "Página impressa com a proclamação dirigida aos paraenses e assinada por Francisco Pedro Vinagre.",
+      "caption": "Transcrição impressa de uma proclamação de Francisco Pedro Vinagre de maio de 1835. O texto registra uma intervenção pública de Vinagre enquanto ocupava a presidência do Pará.",
+      "credit": "Francisco Pedro Vinagre (texto)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Documento_da_Cabanagem_de_1_de_maio_de_1835.pdf",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Documento_da_Cabanagem_de_1_de_maio_de_1835.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Documento da Cabanagem de 1 de maio de 1835.pdf",
+      "portugueseTitle": "Proclamação de Francisco Pedro Vinagre",
+      "productionDate": "Edição da coletânea não confirmada",
+      "depictedDate": "1 de maio de 1835",
+      "representation": "Documento em transcrição impressa",
+      "holdingInstitution": "Biblioteca Estadual do Espírito Santo (fonte da reprodução)",
+      "relationship": "Transcrição impressa de uma proclamação de Francisco Pedro Vinagre de maio de 1835. O texto registra uma intervenção pública de Vinagre enquanto ocupava a presidência do Pará.",
+      "commonsPageId": 148407427,
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/Special:Redirect/page/148407427"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-revoltas-regenciais-marco-7-1": [
+    {
+      "path": "/media/6e39195b25b0896308a6e5f0bd8cac4b2820964fd63c957011d907cf4ae2121f.jpg",
+      "width": 960,
+      "height": 1378,
+      "alt": "Proclamação impressa com armas imperiais e texto da Assembleia Geral Legislativa.",
+      "caption": "A proclamação de 23 de julho de 1840 declara D. Pedro II maior. O cabeçalho identifica a Assembleia Geral Legislativa como a autoridade que anunciou a decisão.",
+      "credit": "Assembleia Geral Legislativa do Brasil",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Documento_maioridade_de_D._Pedro_II.png",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Documento_maioridade_de_D._Pedro_II.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Documento maioridade de D. Pedro II.png",
+      "portugueseTitle": "Proclamação da maioridade de D. Pedro II",
+      "productionDate": "1840",
+      "depictedDate": "23 de julho de 1840",
+      "representation": "Documento impresso",
+      "holdingInstitution": null,
+      "relationship": "A proclamação de 23 de julho de 1840 declara D. Pedro II maior. O cabeçalho identifica a Assembleia Geral Legislativa como a autoridade que anunciou a decisão.",
+      "commonsPageId": 117976872,
+      "supportingSources": [
+        "https://www2.senado.leg.br/jspui/handle/id/242439?mode=full"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1840-1889-segundo-reinado-no-brasil": [
+    {
+      "path": "/media/63469a1176da0c3230d3b9c1201c01d405c9d48bf05cf433c0c480933b41cdb7.jpg",
+      "width": 960,
+      "height": 1288,
+      "alt": "Retrato fotográfico de D. Pedro II, de barba branca e traje escuro.",
+      "caption": "Retrato de D. Pedro II identificado pela Library of Congress como de 1876, durante o Segundo Reinado.",
+      "credit": "Coleção Brady-Handy",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_II_of_Brazil_-_Brady-Handy.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Pedro_II_of_Brazil_-_Brady-Handy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Pedro II of Brazil - Brady-Handy.jpg",
+      "portugueseTitle": "Retrato de D. Pedro II em 1876",
+      "productionDate": "1876",
+      "depictedDate": "1876",
+      "representation": "Retrato fotográfico",
+      "holdingInstitution": "Library of Congress",
+      "relationship": "Retrato de D. Pedro II identificado pela Library of Congress como de 1876, durante o Segundo Reinado.",
+      "commonsPageId": 1485268,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1820-1830-e-1848-ondas-revolucionarias-marco-6-1": [
+    {
+      "path": "/media/190661694a19a358c78ebe01b7a0edcebaf39bebefbd6076376bce4571b72536.jpg",
+      "width": 960,
+      "height": 791,
+      "alt": "Vista elevada de uma rua de Paris bloqueada por barricadas.",
+      "caption": "Registro de Charles François Thibault na manhã de 25 de junho de 1848. A barricada situa a resistência urbana das Jornadas de Junho após o fechamento dos Ateliês Nacionais.",
+      "credit": "Charles François Thibault",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barricades_dans_le_Faub.g_du_Temple_le_25_juin_1848,_%C3%A0_7h12_du_matin,_PH2861(1).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Barricades_dans_le_Faub.g_du_Temple_le_25_juin_1848%2C_%C3%A0_7h12_du_matin%2C_PH2861%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Barricades dans le Faub.g du Temple le 25 juin 1848, à 7h12 du matin, PH2861(1).jpg",
+      "portugueseTitle": "Barricadas do Faubourg du Temple",
+      "productionDate": "25 de junho de 1848",
+      "depictedDate": "25 de junho de 1848",
+      "representation": "Daguerreótipo",
+      "holdingInstitution": "Musée Carnavalet, PH2861(1)",
+      "relationship": "Registro de Charles François Thibault na manhã de 25 de junho de 1848. A barricada situa a resistência urbana das Jornadas de Junho após o fechamento dos Ateliês Nacionais.",
+      "commonsPageId": 136218434,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1848-em-diante-socialismos-e-critica-ao-capitalismo": [
+    {
+      "path": "/media/c385cb65d534e06ff2dcb788aab50dccdcfc6346c9b1adbfd5b55775f067ae6e.jpg",
+      "width": 960,
+      "height": 1628,
+      "alt": "Página de rosto em alemão, com moldura decorativa e a data de fevereiro de 1848.",
+      "caption": "A folha de rosto da edição londrina em alemão registra a publicação do Manifesto Comunista em 1848 e seu apelo à união dos trabalhadores de diferentes países.",
+      "credit": "Karl Marx e Friedrich Engels",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manifest_der_kommunistischen_Partei_(Marx)_p_001.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Manifest_der_kommunistischen_Partei_%28Marx%29_p_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Manifest der kommunistischen Partei (Marx) p 001.jpg",
+      "portugueseTitle": "Folha de rosto do Manifesto Comunista",
+      "productionDate": "Fevereiro de 1848",
+      "depictedDate": "Fevereiro de 1848",
+      "representation": "Documento impresso",
+      "holdingInstitution": null,
+      "relationship": "A folha de rosto da edição londrina em alemão registra a publicação do Manifesto Comunista em 1848 e seu apelo à união dos trabalhadores de diferentes países.",
+      "commonsPageId": 4819280,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1861-1865-guerra-civil-dos-estados-unidos": [
+    {
+      "path": "/media/7fc2a39ed6d878a71e1ae84521592b9792057e746389e25b00c9bfebcfa9a6ee.jpg",
+      "width": 960,
+      "height": 1501,
+      "alt": "Primeira página manuscrita em inglês da proclamação presidencial.",
+      "caption": "A primeira página da proclamação de 1863 retoma o anúncio preliminar de 1862 e delimita a medida às áreas em rebelião. A abolição constitucional veio com a 13ª Emenda.",
+      "credit": "Abraham Lincoln",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EmancipationProclamationPage1.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/EmancipationProclamationPage1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "EmancipationProclamationPage1.jpg",
+      "portugueseTitle": "Proclamação de Emancipação",
+      "productionDate": "1863",
+      "depictedDate": "1863",
+      "representation": "Documento manuscrito",
+      "holdingInstitution": "National Archives and Records Administration",
+      "relationship": "A primeira página da proclamação de 1863 retoma o anúncio preliminar de 1862 e delimita a medida às áreas em rebelião. A abolição constitucional veio com a 13ª Emenda.",
+      "commonsPageId": 5567167,
+      "supportingSources": [
+        "https://www.archives.gov/milestone-documents/emancipation-proclamation"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1861-1865-guerra-civil-dos-estados-unidos-marco-7-1": [
+    {
+      "path": "/media/1c920958385c3f20cfe177423ad6724e6ed2dd4eb3da52f418d9bcf558a3e8dd.jpg",
+      "width": 960,
+      "height": 1312,
+      "alt": "Página manuscrita com cabeçalho ornamentado do Congresso dos Estados Unidos.",
+      "caption": "O Homestead Act de 1862 abriu terras federais a requerentes que cumprissem as condições legais. A primeira página registra os critérios de elegibilidade.",
+      "credit": "37º Congresso dos Estados Unidos",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homestead_Act_(1862)_-_first_page.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Homestead_Act_%281862%29_-_first_page.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Homestead Act (1862) - first page.jpg",
+      "portugueseTitle": "Primeira página do Homestead Act",
+      "productionDate": "1862",
+      "depictedDate": "1862",
+      "representation": "Documento manuscrito",
+      "holdingInstitution": "National Archives and Records Administration",
+      "relationship": "O Homestead Act de 1862 abriu terras federais a requerentes que cumprissem as condições legais. A primeira página registra os critérios de elegibilidade.",
+      "commonsPageId": 3817507,
+      "supportingSources": [
+        "https://www.archives.gov/milestone-documents/homestead-act"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-1871-comuna-de-paris": [
+    {
+      "path": "/media/9ef3c6275e5cdc69e076099fc3b752ae0252e35ce4dc70cd476f651f9bc12674.jpg",
+      "width": 960,
+      "height": 1020,
+      "alt": "Barricada de paralelepípedos e carroças na esquina da Rue de Rivoli.",
+      "caption": "Fotografia de abril de 1871, na esquina da Rue de Rivoli com a praça do Hôtel de Ville. A barricada próxima à sede municipal documenta a presença da Comuna no centro de Paris.",
+      "credit": "Pierre-Ambroise Richebourg",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Barricade Paris 1871 by Pierre-Ambrose Richebourg.jpg",
+      "portugueseTitle": "Barricada da Comuna de Paris",
+      "productionDate": "Abril de 1871",
+      "depictedDate": "Abril de 1871",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "Fotografia de abril de 1871, na esquina da Rue de Rivoli com a praça do Hôtel de Ville. A barricada próxima à sede municipal documenta a presença da Comuna no centro de Paris.",
+      "commonsPageId": 5855217,
+      "supportingSources": [
+        "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-commune-de-paris"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-c-1870-1914-segunda-revolucao-industrial-e-imperialismo-marco-5-1": [
+    {
+      "path": "/media/70c05a89f71ad9bbe08649842a51b0537aea83ce0b4f58c23e27f43877cdaa7f.jpg",
+      "width": 960,
+      "height": 738,
+      "alt": "Ilustração de delegados reunidos em torno de uma mesa diante de um mapa da África.",
+      "caption": "Adalbert von Roessler representou os delegados da Conferência de Berlim de 1884–1885. A reunião definiu regras entre potências para comércio, navegação e novas ocupações coloniais.",
+      "credit": "Adalbert von Roessler",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Kongokonferenz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Kongokonferenz.jpg",
+      "portugueseTitle": "Delegados na Conferência de Berlim",
+      "productionDate": null,
+      "depictedDate": "1884–1885 (conferência representada)",
+      "representation": "Ilustração de imprensa",
+      "holdingInstitution": null,
+      "relationship": "Adalbert von Roessler representou os delegados da Conferência de Berlim de 1884–1885. A reunião definiu regras entre potências para comércio, navegação e novas ocupações coloniais.",
+      "commonsPageId": 4259336,
+      "supportingSources": [
+        "https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-leis-e-documentos-do-brasil-marco-10-1": [
+    {
+      "path": "/media/c2323de09df791cf209a348ef8e20d62add180e651a97f5cd74f8befe30ac1b2.jpg",
+      "width": 960,
+      "height": 1273,
+      "alt": "Carta de lei com as armas do Império, dois artigos manuscritos e a assinatura da princesa regente.",
+      "caption": "Carta da Lei Áurea, sancionada em 13 de maio de 1888. O primeiro artigo declara extinta a escravidão no Brasil e o segundo revoga as disposições em contrário.",
+      "credit": "Arquivo Nacional do Brasil (reprodução)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lei_%C3%81urea_arquivo_nacional.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Lei_%C3%81urea_arquivo_nacional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Lei Áurea arquivo nacional.jpg",
+      "portugueseTitle": "Carta da Lei Áurea",
+      "productionDate": "13 de maio de 1888",
+      "depictedDate": "1888",
+      "representation": "Documento manuscrito",
+      "holdingInstitution": "Arquivo Nacional do Brasil",
+      "relationship": "Reprodução da carta de lei que formalizou a abolição.",
+      "commonsPageId": 63413715,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "15-revoltas-guerras-e-movimentos-do-brasil-quadro-de-diferenciacao-quadro-20": [
+    {
+      "path": "/media/f44053a3399458de940ef0e6f70f671656ddb23cf06307a5baf177219613577c.jpg",
+      "width": 960,
+      "height": 1309,
+      "alt": "Paredes de pedra e vigas entre os escombros da igreja.",
+      "caption": "Flávio de Barros fotografou as ruínas da igreja do Bom Jesus em 1897. A imagem registra a destruição material do arraial durante a campanha militar.",
+      "credit": "Flávio de Barros",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruins_church_in_canudos_1897.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ruins_church_in_canudos_1897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Ruins church in canudos 1897.jpg",
+      "portugueseTitle": "Ruínas da igreja do Bom Jesus em Canudos",
+      "productionDate": "1897",
+      "depictedDate": "1897",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "Flávio de Barros fotografou as ruínas da igreja do Bom Jesus em 1897. A imagem registra a destruição material do arraial durante a campanha militar.",
+      "commonsPageId": 10197567,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "8-revoltas-urbanas-e-militares-marco-3-1": [
+    {
+      "path": "/media/1a483095af1f049f51d32f17abc6b73acb1bfc994e4c0393172d2f7be9c7cce6.jpg",
+      "width": 378,
+      "height": 460,
+      "alt": "Retrato de João Cândido com uniforme de marinheiro.",
+      "caption": "Publicado em A Illustração Brazileira em 1º de dezembro de 1910, o retrato registra João Cândido logo após a revolta contra os castigos corporais.",
+      "credit": "Fotógrafo não identificado; A Illustração Brazileira",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_C%C3%A2ndido,_1910.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Jo%C3%A3o_C%C3%A2ndido%2C_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "João Cândido, 1910.jpg",
+      "portugueseTitle": "João Cândido em 1910",
+      "productionDate": "1910",
+      "depictedDate": "1910",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "Arquivo Público do Estado de São Paulo",
+      "relationship": "Publicado em A Illustração Brazileira em 1º de dezembro de 1910, o retrato registra João Cândido logo após a revolta contra os castigos corporais.",
+      "commonsPageId": 149664111,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "8-1919-tratado-de-versalhes": [
+    {
+      "path": "/media/8163f12a0b13a2009f802f42b6ffd9cdfa5ccbba14b4fdf1a9a6c230ccb09f34.jpg",
+      "width": 960,
+      "height": 1150,
+      "alt": "Delegados reunidos à mesa sob os espelhos da galeria de Versalhes.",
+      "caption": "William Orpen representou a assinatura da paz em 28 de junho de 1919 na Galeria dos Espelhos. O delegado alemão Johannes Bell aparece assinando diante das delegações aliadas.",
+      "credit": "William Orpen",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors,_Versailles.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors%2C_Versailles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "The Signing of Peace in the Hall of Mirrors, Versailles, 28th June 1919",
+      "portugueseTitle": "Assinatura da paz na Galeria dos Espelhos",
+      "productionDate": "1919",
+      "depictedDate": "28 de junho de 1919",
+      "representation": "Pintura histórica",
+      "holdingInstitution": "Imperial War Museums",
+      "relationship": "A pintura representa a assinatura do tratado abordado no cartão.",
+      "commonsPageId": 2212540,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-13-1": [
+    {
+      "path": "/media/8163f12a0b13a2009f802f42b6ffd9cdfa5ccbba14b4fdf1a9a6c230ccb09f34.jpg",
+      "width": 960,
+      "height": 1150,
+      "alt": "Delegados reunidos à mesa sob os espelhos da galeria de Versalhes.",
+      "caption": "William Orpen representou a assinatura da paz em 28 de junho de 1919 na Galeria dos Espelhos. O delegado alemão Johannes Bell aparece assinando diante das delegações aliadas.",
+      "credit": "William Orpen",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors,_Versailles.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors%2C_Versailles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "The Signing of Peace in the Hall of Mirrors, Versailles, 28th June 1919",
+      "portugueseTitle": "Assinatura da paz na Galeria dos Espelhos",
+      "productionDate": "1919",
+      "depictedDate": "28 de junho de 1919",
+      "representation": "Pintura histórica",
+      "holdingInstitution": "Imperial War Museums",
+      "relationship": "A pintura representa a assinatura do tratado abordado no cartão.",
+      "commonsPageId": 2212540,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "8-revoltas-urbanas-e-militares-referencia-4-4": [
+    {
+      "path": "/media/6d5bba2c996bc19d1f70f9eec68221688d1a6546bfa83d114758918f27f1f4f0.jpg",
+      "width": 897,
+      "height": 406,
+      "alt": "Militares e um civil caminham pela Avenida Atlântica.",
+      "caption": "A fotografia de 1922 registra parte do grupo que deixou o Forte de Copacabana e marchou pela Avenida Atlântica.",
+      "credit": "Atribuição a Zenóbio Couto no Commons",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Os_18_do_Forte.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Os_18_do_Forte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Os 18 do Forte.jpg",
+      "portugueseTitle": "Marcha dos revoltosos de Copacabana",
+      "productionDate": "1922",
+      "depictedDate": "1922",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "A fotografia de 1922 registra parte do grupo que deixou o Forte de Copacabana e marchou pela Avenida Atlântica.",
+      "commonsPageId": 4375047,
+      "supportingSources": [
+        "https://cpdoc.fgv.br/artigos/revoltas-julho"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "8-economia-sociedade-e-cultura-marco-7-1": [
+    {
+      "path": "/media/4929d2ed16fbc57911c240762ad9f649536360c88f220794e70d1eca35f9d51e.jpg",
+      "width": 620,
+      "height": 758,
+      "alt": "Grupo de artistas posa diante de quadros em São Paulo.",
+      "caption": "Retrato de grupo em São Paulo, em 1922, com Mário de Andrade, Anita Malfatti e Zina Aita, participantes da Semana. A fotografia situa os artistas no ambiente modernista daquele ano.",
+      "credit": "Fotógrafo não identificado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arte-moderna-1922.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Arte-moderna-1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Arte-moderna-1922.jpg",
+      "portugueseTitle": "Artistas do modernismo em São Paulo",
+      "productionDate": "1922",
+      "depictedDate": "1922",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "Retrato de grupo em São Paulo, em 1922, com Mário de Andrade, Anita Malfatti e Zina Aita, participantes da Semana. A fotografia situa os artistas no ambiente modernista daquele ano.",
+      "commonsPageId": 4444564,
+      "supportingSources": [
+        "https://bndigital.bn.gov.br/artigos/centenario-semana-de-arte-moderna-uma-jovem-centenaria/"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "9-1929-grande-depressao": [
+    {
+      "path": "/media/a91d9b80514f3ca1f8d1ebf06164709c42bae1ebb54eb5d0c4fa863466b2d321.jpg",
+      "width": 718,
+      "height": 1024,
+      "alt": "Multidão reunida na rua em frente à Bolsa de Nova York.",
+      "caption": "Multidão diante da Bolsa de Nova York após a quebra de 1929. A fotografia registra a reação imediata ao colapso financeiro. A depressão se aprofundou nos anos seguintes, com falências bancárias e contração do crédito e do emprego.",
+      "credit": "Fotógrafo não identificado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crowd_outside_nyse.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Crowd_outside_nyse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Crowd outside NYSE",
+      "portugueseTitle": "Multidão diante da Bolsa de Nova York",
+      "productionDate": "1929",
+      "depictedDate": "1929",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "Registro de uma reação ao colapso da Bolsa, marco inicial estudado no cartão.",
+      "commonsPageId": 374410,
+      "supportingSources": [
+        "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "9-1929-grande-depressao-referencia-4-63": [
+    {
+      "path": "/media/49f058f05a86a854ea55c82ed8ea0e9d76c1a4a464be4e866756f9f7abac0b14.jpg",
+      "width": 960,
+      "height": 753,
+      "alt": "Franklin Roosevelt assina um documento à mesa, cercado por autoridades.",
+      "caption": "Franklin D. Roosevelt assina a Lei de Seguridade Social em 14 de agosto de 1935. A medida instituiu mecanismos federais de proteção social durante o New Deal.",
+      "credit": "Social Security Administration (fonte da reprodução)",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Signing_Of_The_Social_Security_Act.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Signing Of The Social Security Act",
+      "portugueseTitle": "Assinatura da Lei de Seguridade Social",
+      "productionDate": "14 de agosto de 1935",
+      "depictedDate": "14 de agosto de 1935",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "A assinatura registra uma medida específica do New Deal.",
+      "commonsPageId": 6626611,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "18-l4-frente-2-capitulo-12-periodo-entreguerras-marco-6-1": [
+    {
+      "path": "/media/f836c769f4b21bf87fe54b5ab2ec9d3e2fbe613a9c38b9b25cd7d55401a28795.jpg",
+      "width": 568,
+      "height": 800,
+      "alt": "Jesse Owens no ar durante o salto em distância.",
+      "caption": "Jesse Owens no salto em distância nos Jogos de Berlim de 1936, uma das quatro provas em que conquistou ouro.",
+      "credit": "Bundesarchiv, Bild 183-R96374 / CC BY-SA 3.0 DE",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R96374,_Berlin,_Olympiade,_Jesse_Owens_beim_Weitsprung.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bundesarchiv_Bild_183-R96374%2C_Berlin%2C_Olympiade%2C_Jesse_Owens_beim_Weitsprung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Berlin, Olympiade, Jesse Owens beim Weitsprung",
+      "portugueseTitle": "Jesse Owens no salto em distância em Berlim",
+      "productionDate": "Agosto de 1936",
+      "depictedDate": "1936",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "Bundesarchiv",
+      "relationship": "Registro de uma das provas disputadas nos Jogos abordados no cartão.",
+      "commonsPageId": 5368787,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "10-1939-1945-segunda-guerra-mundial-referencia-4-68": [
+    {
+      "path": "/media/56c76acb8788a632de012b0f52318be529755ee420ad0a2e70c6ac7c0920b963.jpg",
+      "width": 960,
+      "height": 762,
+      "alt": "O encouraçado USS Arizona aparece inclinado entre nuvens de fumaça em Pearl Harbor.",
+      "caption": "O encouraçado USS Arizona arde após o ataque japonês a Pearl Harbor, em 7 de dezembro de 1941. Os Estados Unidos declararam guerra ao Japão no dia seguinte.",
+      "credit": "National Archives and Records Administration; fotógrafo não identificado",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_USS_Arizona_(BB-39)_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_-_195617.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/The_USS_Arizona_%28BB-39%29_burning_after_the_Japanese_attack_on_Pearl_Harbor_-_NARA_-_195617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "The USS Arizona (BB-39) burning after the Japanese attack on Pearl Harbor - NARA - 195617.jpg",
+      "portugueseTitle": "USS Arizona em chamas em Pearl Harbor",
+      "productionDate": "1941",
+      "depictedDate": "7 de dezembro de 1941",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "National Archives and Records Administration, 195617",
+      "relationship": "A fotografia documenta danos do ataque apresentado no cartão.",
+      "commonsPageId": 17368814,
+      "supportingSources": [
+        "https://catalog.archives.gov/id/195617"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "14-tratados-e-acordos-territoriais-marco-17-1": [
+    {
+      "path": "/media/bcf1b192e11b03163585bfc1db84766fc70ac77f152814f463eb72b82880f08c.jpg",
+      "width": 1200,
+      "height": 987,
+      "alt": "Churchill, Roosevelt e Stálin sentados lado a lado em Yalta.",
+      "caption": "Churchill, Roosevelt e Stálin em Yalta, em fevereiro de 1945, quando os Aliados negociavam a ocupação da Alemanha antes da capitulação.",
+      "credit": "U.S. Army Signal Corps / National Archives and Records Administration, 531340",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Yalta_Conference_%28Churchill%2C_Roosevelt%2C_Stalin%29_%28B%26W%29.jpg",
+      "originalTitle": "“Big Three” met at Yalta",
+      "portugueseTitle": "Líderes aliados em Yalta",
+      "productionDate": "Fevereiro de 1945",
+      "depictedDate": "Fevereiro de 1945",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "National Archives and Records Administration, 531340",
+      "relationship": "Registro direto de uma das duas conferências apresentadas no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    },
+    {
+      "path": "/media/e58802146979344a423dfbe90c77e082e52a98c1bf85bba2996ab0814ffd7440.jpg",
+      "width": 800,
+      "height": 574,
+      "alt": "Churchill, Truman e Stálin sentados lado a lado em Potsdam.",
+      "caption": "Churchill, Truman e Stálin em Potsdam, em julho de 1945. Truman sucedera Roosevelt, e Churchill seria substituído por Clement Attlee durante a conferência.",
+      "credit": "U.S. Army Signal Corps / Harry S. Truman Library & Museum, 58-1",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://www.trumanlibrary.gov/photograph-records/58-1",
+      "originalFileUrl": "https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/58/58-1.jpg",
+      "originalTitle": "Churchill, Truman, and Stalin at Potsdam",
+      "portugueseTitle": "Líderes aliados em Potsdam",
+      "productionDate": "Julho de 1945",
+      "depictedDate": "Julho de 1945",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "Harry S. Truman Library & Museum, 58-1",
+      "relationship": "Registro direto de uma das duas conferências apresentadas no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "11-1945-1991-guerra-fria-marco-5-1": [
+    {
+      "path": "/media/88eadb31e89921aee6d7a131e6963a91e8f1fd4a10d5be30a0ec9fdb93d9b8ba.jpg",
+      "width": 683,
+      "height": 531,
+      "alt": "Aviões de transporte e caminhões em um pátio coberto por neve.",
+      "caption": "Aviões C-54 do 60º Grupo de Transporte de Tropas dos EUA em 1948. A ponte aérea manteve o abastecimento dos setores ocidentais de Berlim durante o bloqueio soviético das rotas terrestres e fluviais.",
+      "credit": "United States Air Force, via National Archives",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:60thtcg-c54-berlinairlift-1948.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/60thtcg-c54-berlinairlift-1948.jpg",
+      "originalTitle": "60thtcg-c54-berlinairlift-1948.jpg",
+      "portugueseTitle": "Aviões de transporte durante a ponte aérea de Berlim",
+      "productionDate": "1948",
+      "depictedDate": "1948",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "National Archives and Records Administration, segundo a ficha do Commons",
+      "relationship": "Registro de aeronaves empregadas na operação de abastecimento descrita no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "11-1950-1953-guerra-da-coreia": [
+    {
+      "path": "/media/26f789c12ce2694ed46c9bcff2a5973be43a58a5e4db2472fe4316485187c7b7.jpg",
+      "width": 1600,
+      "height": 718,
+      "alt": "Representantes militares sentados em mesas separadas durante a cerimônia de Panmunjom.",
+      "caption": "William K. Harrison Jr., à esquerda, e Nam Il, à direita, na assinatura do armistício em Panmunjom, em 27 de julho de 1953. O acordo suspendeu os combates e estabeleceu uma zona desmilitarizada.",
+      "credit": "Departamento da Marinha dos EUA / National Archives",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_War_armistice_agreement_1953.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Korean_War_armistice_agreement_1953.jpg",
+      "originalTitle": "Korean War armistice agreement 1953.jpg",
+      "portugueseTitle": "Assinatura do armistício da Guerra da Coreia",
+      "productionDate": "27 de julho de 1953",
+      "depictedDate": "27 de julho de 1953",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "National Archives and Records Administration",
+      "supportingSources": [
+        "https://docsteach.org/document/signing-korean-armistice/"
+      ],
+      "relationship": "Registro direto da assinatura do acordo militar explicado no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "11-1945-1991-guerra-fria-referencia-8-7": [
+    {
+      "path": "/media/180df67ea2336459a2512d50d160a58041732b996a3ba3573785ee513ca77349.jpg",
+      "width": 1094,
+      "height": 896,
+      "alt": "Réplica esférica metálica do Sputnik 1, com quatro antenas longas.",
+      "caption": "Réplica museológica do Sputnik 1. As antenas do satélite transmitiam sinais de rádio captados na Terra após o lançamento soviético de 4 de outubro de 1957.",
+      "credit": "NASA / National Space Science Data Center",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sputnik_asm.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sputnik_asm.jpg",
+      "originalTitle": "Sputnik asm.jpg",
+      "portugueseTitle": "Réplica do Sputnik 1",
+      "productionDate": "Data da fotografia não identificada",
+      "depictedDate": "1957 (satélite representado)",
+      "representation": "Fotografia de réplica museológica",
+      "holdingInstitution": "National Air and Space Museum (réplica)",
+      "supportingSources": [
+        "https://apod.nasa.gov/apod/ap071004.html"
+      ],
+      "relationship": "A réplica mostra a forma e as antenas do satélite descrito no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "11-1945-1991-guerra-fria-referencia-5-6": [
+    {
+      "path": "/media/3148306c0ff58865fcc51e2107e6ac5e463c7c9891d95e0334a7a993f027f5a6.jpg",
+      "width": 797,
+      "height": 541,
+      "alt": "Trabalhadores guiam um bloco de concreto suspenso por um guindaste atrás do arame farpado.",
+      "caption": "Em agosto de 1961, trabalhadores instalam blocos de concreto atrás do arame farpado em Berlim. A foto mostra a passagem das barreiras provisórias para uma estrutura permanente na fronteira fechada pela Alemanha Oriental.",
+      "credit": "Bundesarchiv, Bild 173-1321 / Helmut J. Wolf / CC BY-SA 3.0 DE",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_173-1321,_Berlin,_Mauerbau.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Bundesarchiv_Bild_173-1321%2C_Berlin%2C_Mauerbau.jpg",
+      "originalTitle": "Berlin, Mauerbau",
+      "portugueseTitle": "Construção do Muro de Berlim",
+      "productionDate": "Agosto de 1961",
+      "depictedDate": "Agosto de 1961",
+      "representation": "Fotografia documental",
+      "holdingInstitution": "Bundesarchiv, Nachlass Helmut J. Wolf",
+      "relationship": "Registro direto da instalação das barreiras descritas no cartão.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
     }
   ]
 }

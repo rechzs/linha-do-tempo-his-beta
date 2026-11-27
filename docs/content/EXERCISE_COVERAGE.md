@@ -214,7 +214,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 1
 
-### Exercícios propostos, pp. 116–118
+### Exercícios propostos, pp. 116–119
 
 1. **Enem PPL 2019, p. 116.** As crônicas acrescentam perspectivas etnográficas e permitem relativizar os registros oficiais pela comparação entre fontes. Ver **História, memória e fontes**.
 2. **UEL-PR 2023, p. 116.** A canção contrapõe o tempo da fábrica a outros ritmos de vida. A historicidade do cotidiano engloba experiências passadas e expectativas que orientam o presente. Ver **História, memória e fontes**.
@@ -224,3 +224,9 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 6. **UEPG/PSS-PR 2023, p. 118.** Os itens 02 e 08 reconhecem concepções cíclicas e lineares e o papel dos ciclos naturais na organização da vida coletiva. Diferentes sociedades mediram o tempo antes dos relógios modernos e usaram calendários diversos. Ver **História, memória e fontes**.
 7. **Fatec-SP 2023, p. 118.** A domesticação de plantas e o desenvolvimento da agricultura integram a Revolução Neolítica. Foi uma transformação gradual, com ritmos e trajetórias regionais diferentes. Ver **Revolução Neolítica**.
 8. **UPE 2018, p. 118.** Os grafismos têm valor artístico e histórico. A identificação de formas humanas, animais e marcas de mãos oferece evidências sobre a produção cultural dos grupos estudados. Ver **História, memória e fontes**.
+9. **UERN, p. 119.** Monumentos megalíticos incluem menires e dólmens. A datação e a função variam por sítio. Ver **Revolução Neolítica**.
+10. **Unesp 2022, p. 119.** A questão destaca a combinação de arqueologia, fósseis e genética para investigar a coexistência e o cruzamento de populações humanas. Ver **Hominização e origem africana**.
+
+### Texto complementar, p. 120
+
+**Marc Bloch, Apologia da História.** O trecho relaciona a investigação das sociedades humanas à duração, à leitura de vestígios e ao diálogo com outras disciplinas. Ver **História, memória e fontes**.

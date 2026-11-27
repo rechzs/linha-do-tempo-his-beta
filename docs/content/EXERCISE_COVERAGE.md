@@ -478,7 +478,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 4
 
-### Exercícios propostos, pp. 25–28, questões 1–15
+### Exercícios propostos, pp. 25–30, questões 1–20
 
 1. **ESPM-SP, p. 25.** Pombal acusava a Companhia de Jesus de exercer autoridade própria e resistir ao poder régio. A expulsão de 1759 inseriu-se na política de centralização.
 2. **Mackenzie-SP, p. 25.** Além do ensino, a disputa envolvia o controle das fronteiras, das populações missioneiras e dos recursos econômicos. Ver **Reformas pombalinas**.
@@ -495,3 +495,8 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 13. **Acafe-SC 2017, p. 28.** A exceção confunde os chapetones, nascidos na Espanha, com os criollos, nascidos na América. Cabildos e juntas atuaram na crise de legitimidade. A Doutrina Monroe, anunciada em 1823, expressou oposição à recolonização europeia.
 14. **Acafe-SC 2019, p. 28.** A exceção atribui a ruptura aos chapetones e supõe um governo unitário de todas as juntas. O Congresso do Panamá (1826) foi uma tentativa posterior de coordenação entre Estados independentes.
 15. **FICSAE-SP 2021, p. 28.** Desmontar a ordem colonial envolvia contestar o monopólio e as restrições de comércio e produção. O trabalho compulsório e os privilégios sociais tiveram trajetórias distintas após as independências.
+16. **Unesp 2024, p. 29.** A continuidade das sociedades indígenas coexistiu com a imposição de novos limites territoriais. Fronteiras nacionais dividiram alguns povos e dificultaram deslocamentos e contatos. Ver **Independências da América espanhola**.
+17. **Fatec-SP 2019, p. 29.** O projeto de integração defendido por Bolívar encontrou resistências e teve alcance limitado. O Congresso do Panamá foi uma tentativa de coordenação entre Estados. A Grã-Colômbia foi uma união política distinta e acabou se desintegrando.
+18. **Acafe-SC 2022, p. 29.** A transferência da corte e as medidas do Período Joanino mudaram o lugar do Brasil na monarquia portuguesa. As Cortes reunidas após a Revolução do Porto buscaram recentralizar o governo em Lisboa, provocando resistência de setores das elites no Brasil. A alternativa sobre uma monarquia exclusivamente brasileira ignora o Primeiro Império Mexicano.
+19. **UFRGS 2025, p. 29.** A independência haitiana resultou de uma revolução iniciada por pessoas escravizadas na colônia francesa de Saint-Domingue, com participação de libertos. Ver **Revolução Haitiana**.
+20. **FCMSCSP 2023, pp. 29–30.** Maria Ligia Coelho Prado propõe comparar experiências latino-americanas sob relações internacionais marcadas pela influência britânica e depois estadunidense. O paralelo permite investigar semelhanças entre trajetórias nacionais distintas.

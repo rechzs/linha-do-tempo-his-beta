@@ -50,7 +50,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 ## L1, Frente 1, capítulo 2
 
-### Exercícios propostos, pp. 53–61
+### Exercícios propostos, pp. 53–62
 
 1. **UECE 2020, p. 53.** Tordesilhas dividiu pretensões de exploração entre as coroas ibéricas, incluindo terras ainda por encontrar. O exclusivo comercial metropolitano é outro mecanismo. Ver **Tratado de Tordesilhas**.
 2. **Fuvest-SP 2020, pp. 53–54.** O portulano registra a rota com base em informações náuticas. A questão pede relacionar evidência cartográfica, relatos de viagem e representação plana da esfera terrestre. Ver **Grandes navegações**. [Atlas de Agnese, Library of Congress](https://www.loc.gov/item/2021668747/)
@@ -81,3 +81,9 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 27. **Fuvest-SP 2023, p. 60.** O soberano em posição de destaque e a disposição dos acompanhantes expressam hierarquia. Coroa e cetro remetem a convenções europeias de realeza. A audiência representa relações diplomáticas entre agentes portugueses e autoridades africanas. Ver **Fim do tráfico atlântico**. [Abordagens esperadas da Fuvest, questão H03](https://www.fuvest.br/wp-content/uploads/fuvest2023_abordagens_esperadas_2fase.pdf)
 28. **UECE 2019, p. 60.** Banto é uma categoria linguística que abrange muitos povos, entre eles populações do Congo, de Angola e de Moçambique. Ver **Fim do tráfico atlântico**.
 29. **FGV-SP 2017, p. 61.** Tributos, justiça e proteção mostram a hierarquia política do Reino do Congo. A mediação com espíritos e ancestrais indica a articulação entre autoridade política e religiosa. Ver **Fim do tráfico atlântico**.
+30. **UPE/SSA 2025, p. 61.** A concentração de atribuições em cada sede real mostra complexidade social. A coexistência de reinos mostra pluralidade de centros de poder. Ver **Fim do tráfico atlântico**, no contexto das sociedades africanas.
+31. **Famerp-SP 2018, p. 61.** Os engenhos no entorno de Salvador ligavam produção local e mercado internacional. Os alimentos citados também revelam circuitos de abastecimento. Ver **Governo-Geral**.
+32. **Unesp 2021, p. 62.** Grande propriedade, tráfico de africanos escravizados e demanda europeia são elementos conectados do complexo açucareiro. Ver **Montagem da colonização portuguesa**.
+33. **Fuvest-SP 2024, p. 62.** A estrutura açucareira concentrou privilégios entre senhores de engenho e reproduziu hierarquias entre proprietários, livres pobres e pessoas escravizadas. Ver **Montagem da colonização portuguesa**.
+34. **PUC-Campinas 2022, p. 62.** As capitanias adaptaram uma experiência ultramarina portuguesa. Donatários distribuíam sesmarias e exerciam poderes previstos na concessão. Ver **Capitanias hereditárias**.
+35. **Unesp 2022, p. 62.** O cronista descreve o parcelamento do território pela Coroa e a distribuição de terras pelos donatários, com limites para sua jurisdição. Ver **Capitanias hereditárias**.

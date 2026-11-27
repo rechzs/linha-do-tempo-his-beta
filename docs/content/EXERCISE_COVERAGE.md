@@ -253,10 +253,20 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 2
 
-### Exercícios propostos, pp. 139–141
+### Exercícios propostos, pp. 139–142
 
 1. **Enem PPL 2020, pp. 139–140.** O controle estatal das trocas e da distribuição de recursos dependia de um aparato burocrático. Ver **Egito Antigo**.
 2. **UFPR 2023, p. 140.** Os monumentos de Gizé mobilizaram uma economia capaz de sustentar equipes de trabalhadores. A alternativa sobre contratação é a compatível com o excerto. A vila de Gizé documenta a organização e o abastecimento da mão de obra, e as formas de remuneração antigas devem ser entendidas em seu contexto. [Ministério do Turismo e Antiguidades do Egito](https://egymonuments.gov.eg/monuments/workers-town-and-cemetery/)
 3. **PUC-GO 2019, p. 140.** A reforma religiosa de Amenófis IV centralizou o culto oficial em Aton e associou o soberano à mediação com a divindade. A classificação dessa reforma como monoteísmo exige distinguir o programa régio das práticas da população. [Metropolitan Museum of Art](https://www.metmuseum.org/essays/art-architecture-and-the-city-in-the-reign-of-amenhotep-iv-akhenaten-ca-13531336-b-c)
 4. **Famerp-SP 2018, p. 140.** O trecho contrapõe a importância do comércio marítimo cretense ao trabalho coletivo associado às economias agrícolas dos vales do Nilo e do Eufrates. A comparação destaca atividades predominantes e é compatível com a existência de trocas nos dois vales.
 5. **UFRGS 2023, pp. 140–141.** Mulheres também foram mumificadas. A arqueologia amplia o conhecimento sobre sociedades antigas, o imperialismo ajuda a explicar a dispersão de acervos, e a planta do papiro fornecia matéria-prima para a escrita. Sequência F, V, V, V. O museu egípcio data o cortejo citado no enunciado em 3 de abril de 2021. [Museu Nacional da Civilização Egípcia](https://nmec.gov.eg/event/the-pharaohs-golden-parade-of-22-royal-mummies/)
+6. **UECE 2022, p. 141.** A alternativa destaca Amon dentro do politeísmo egípcio. A primazia de seu culto depende do período. Ver **Egito antigo**.
+7. **UFRR 2023, p. 141.** A estela reúne disposições de uma tradição jurídica anterior ao reinado de Hamurábi. O prólogo associa a justiça à autoridade conferida pelos deuses. Ver **Mesopotâmia**. [Museu do Louvre](https://www.louvre.fr/en/the-code-of-hammurabi)
+8. **IFSul-RS 2016, p. 141.** Conquistas, aparato militar, punições exemplares e intimidação são os indícios que identificam os assírios. Ver **Mesopotâmia**.
+9. **Acafe-SC 2023, p. 141.** A conquista kushita no século VIII a.C. levou ao governo dos faraós da 25ª dinastia sobre o Egito. A alternativa usa 730 a.C. como referência aproximada. Ver **Núbia, Kush e outros mundos africanos**.
+10. **UPF-RS 2018, p. 142.** O modelo didático de servidão coletiva relaciona o trabalho comunitário, o tributo e a mobilização para obras hidráulicas. A formulação da alternativa simplifica os regimes de propriedade e trabalho das duas regiões. Ver **Egito antigo** e **Mesopotâmia**.
+
+### Textos complementares, p. 142
+
+- **Trecho do Código de Hamurábi.** As disposições reproduzidas discutem acusação, testemunho e prova. O julgamento pelo rio exemplifica a atribuição de um veredito à intervenção divina. Ver **Mesopotâmia**.
+- **Emanuel Bouzon, A vida palacial.** O excerto descreve o papel da escrita na administração e a diferenciação entre as funções do templo e do palácio na Baixa Mesopotâmia pré-sargônica. Ver **Mesopotâmia**.

@@ -107,7 +107,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes condições de dependência e cativeiro. Ver **Fim do tráfico atlântico**.
 
-### Exercícios complementares, pp. 68–77
+### Exercícios complementares, pp. 68–78
 
 1. **Unicamp-SP 2020, p. 68.** Os autores criticam cobiça, pilhagem e violência, assim como os efeitos da expansão sobre a sociedade portuguesa. A diplomacia de Nzinga diante do avanço português oferece um exemplo de resistência. Ver **Grandes navegações** e **Fim do tráfico atlântico**.
 2. **Unicamp-SP 2019, p. 68.** A passagem de viajantes do Japão ao México e o interesse do cronista pelas roupas e armas exemplificam contatos culturais. O diário registra uma perspectiva indígena sobre as conexões que atravessavam a sociedade colonial. Ver **Conquista da América e encontro de mundos**.
@@ -141,3 +141,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 30. **Unicamp-SP 2018, p. 77.** Mulheres brancas de famílias proprietárias podiam organizar a vida doméstica e a educação religiosa. Mulheres africanas escravizadas desempenhavam papéis produtivos distintos, como o trabalho doméstico e a venda ambulante. Ver **Montagem da colonização portuguesa**.
 31. **UFU-MG 2016, p. 77.** Participantes de confrarias podiam recriar práticas e associar símbolos de tradições distintas. Autoridades religiosas combateram certos cativeiros e práticas coercitivas, enquanto instituições ligadas à Igreja também utilizaram trabalho escravizado. Ver **Montagem da colonização portuguesa**.
 32. **UEL-PR, p. 77.** Antonil considera o trabalho escravizado essencial ao funcionamento do engenho. Critica o excesso de castigos diante da escassez de comida e roupa, sem propor o fim do cativeiro. Ver **Montagem da colonização portuguesa**.
+33. **Famema-SP 2018, p. 78.** Riqueza e classificação racial operavam juntas no acesso ao crédito e à lavoura de cana. O excerto registra também a participação de viúvas. Ver **Montagem da colonização portuguesa**.
+34. **UEPG-PR 2020, p. 78.** O trabalho escravizado sustentava engenhos e mineração, onde algumas pessoas compraram a alforria. O capitão do mato perseguia fugitivos, e as tarefas domésticas e agrícolas não se dividiam de forma exclusiva por gênero. Ver **Montagem da colonização portuguesa** e **Ciclo do ouro no Brasil**.
+35. **Unesp 2017, p. 78.** Os versos mostram divisão do trabalho entre ofícios especializados de reparo naval. As rotas oceânicas desviaram parte do comércio que passava por centros italianos. Ver **Grandes navegações**.
+36. **ACAFE-SC 2016, p. 78.** A União Ibérica decorreu da crise sucessória portuguesa, seguida pela ascensão de Filipe II de Espanha ao trono português. O item que a atribui a uma tentativa de anexação francesa está incorreto. Ver **União Ibérica e expansão colonial**.

@@ -478,7 +478,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 4
 
-### Exercícios propostos, pp. 25–30, questões 1–20
+### Exercícios propostos, pp. 25–31, questões 1–26
 
 1. **ESPM-SP, p. 25.** Pombal acusava a Companhia de Jesus de exercer autoridade própria e resistir ao poder régio. A expulsão de 1759 inseriu-se na política de centralização.
 2. **Mackenzie-SP, p. 25.** Além do ensino, a disputa envolvia o controle das fronteiras, das populações missioneiras e dos recursos econômicos. Ver **Reformas pombalinas**.
@@ -500,3 +500,9 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 18. **Acafe-SC 2022, p. 29.** A transferência da corte e as medidas do Período Joanino mudaram o lugar do Brasil na monarquia portuguesa. As Cortes reunidas após a Revolução do Porto buscaram recentralizar o governo em Lisboa, provocando resistência de setores das elites no Brasil. A alternativa sobre uma monarquia exclusivamente brasileira ignora o Primeiro Império Mexicano.
 19. **UFRGS 2025, p. 29.** A independência haitiana resultou de uma revolução iniciada por pessoas escravizadas na colônia francesa de Saint-Domingue, com participação de libertos. Ver **Revolução Haitiana**.
 20. **FCMSCSP 2023, pp. 29–30.** Maria Ligia Coelho Prado propõe comparar experiências latino-americanas sob relações internacionais marcadas pela influência britânica e depois estadunidense. O paralelo permite investigar semelhanças entre trajetórias nacionais distintas.
+21. **FGV-SP 2020, p. 30.** A revogação da proibição de manufaturas e os incentivos posteriores integraram a reorganização da antiga colônia como sede do Império português. [Alvará de 1º de abril de 1808](https://planalto.gov.br/ccivil_03/atos/alv/1808/alv-1-4-1808.html)
+22. **USCS-SP 2022, p. 30.** O paralelo proposto por Villalta combina a instalação da sede do Império no Brasil, objetivo de alguns inconfidentes mineiros, e o fim do exclusivo metropolitano, desdobramento da abertura dos portos.
+23. **Famerp-SP 2019, p. 30.** A abertura dos portos em 1808 e a elevação do Brasil a reino em 1815 foram mudanças conduzidas pelo governo português instalado no Rio de Janeiro. Ver **Governo Joanino no Brasil**.
+24. **IFPE 2019, pp. 30–31.** O incentivo à imigração europeia em Nova Friburgo e a referência parisiense das reformas de Pereira Passos exemplificam o prestígio de modelos europeus e brancos entre setores das elites, em contextos diferentes.
+25. **UEMG 2019, p. 31.** A abertura dos portos favoreceu o comércio britânico, e os tratados de 1810 concederam tarifa preferencial de 15% aos produtos britânicos. Ver **Governo Joanino no Brasil**.
+26. **Famerp-SP 2020, p. 31.** A ruptura foi a separação política de Portugal. A manutenção da escravidão foi uma continuidade. Ver **Independência do Brasil**.

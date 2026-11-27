@@ -144,3 +144,7 @@ O lote distingue os acordos de Brest-Litovsk e Versalhes, a requisição de grã
 ## Capítulo 29
 
 A revisão distingue a NEP da revolta de Kronstadt, a fundação da URSS das revoluções de 1917 e a chegada de Mussolini ao governo da consolidação da ditadura. Os cartões sobre 1922 e 1924 separam as revoltas tenentistas. A verificação questão por questão e as imagens seguem abertas. [NEP e imposto em espécie](https://www.marxists.org/archive/lenin/works/1921/apr/21.htm) · [Revoltas de julho, CPDOC](https://cpdoc.fgv.br/artigos/revoltas-julho) · [Semana de Arte Moderna, Biblioteca Nacional](https://bndigital.bn.gov.br/artigos/centenario-semana-de-arte-moderna-uma-jovem-centenaria/)
+
+## Capítulo 30
+
+O lote distingue a quebra da Bolsa da depressão econômica, a continuidade da NEP da consolidação de Stálin e a deposição de Washington Luís das etapas do Governo Provisório. O cruzamento integral com exercícios e a cobertura de imagens permanecem pendentes. [Coluna Prestes, CPDOC](https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/COLUNA%20PRESTES.pdf) · [Arquivos soviéticos](https://wwws.loc.gov/exhibits/archives/intn.html) · [Grande Depressão](https://www.federalreservehistory.org/essays/great-depression/) · [Revolução de 1930](https://cpdoc.fgv.br/artigos/revolucao-30)

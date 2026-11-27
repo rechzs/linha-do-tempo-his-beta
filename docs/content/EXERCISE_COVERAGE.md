@@ -157,3 +157,12 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 1. **EM13CHS201, p. 80.** Conquista abrange a imposição do domínio político e militar. Colonização envolve a estruturação e manutenção da ordem colonial, inclusive seus regimes de trabalho. Las Casas denuncia violência e servidão. Ver **Conquista da América e encontro de mundos**.
 2. **UFSM-RS 2019, pp. 80–81.** As falas discutem recortes distintos: ocupação anterior a 1500, conquista e colonização, formação do Estado e protagonismo indígena e africano. A adequação do marco depende da pergunta histórica. Ver **História, memória e fontes** e **Conquista da América e encontro de mundos**.
 3. **UFSC 2019, p. 81.** A carta contrapõe a percepção do bispo à memória heroica posterior dos bandeirantes. Compare a origem de povoações no Sul, as expedições particulares e oficiais e as modalidades de apresamento, prospecção e sertanismo de contrato. A localização sugerida no item 32 exige cotejo com o gabarito oficial, pois o apresamento paulista alcançou também áreas como o Guairá. Ver **Expansão territorial, bandeiras e quilombos**.
+
+## L1, Frente 1, capítulo 3
+
+### Exercícios propostos, pp. 94–95
+
+1. **Enem PPL 2021, p. 94.** O caso de Cachoeira mostra como critérios de ascendência restringiam a participação em instituições municipais. Ver **Governo-Geral**.
+2. **UECE 2020, p. 94.** A Insurreição Pernambucana retomou para Portugal as áreas ocupadas pelos neerlandeses no século XVII. Ver **Invasões neerlandesas no Brasil**.
+3. **ESPM-SP 2019, p. 94.** Poti, conhecido como Filipe Camarão, liderou forças indígenas aliadas aos portugueses na luta contra a ocupação neerlandesa. As honras régias mostram como a Coroa recompensava serviços militares. Ver **Invasões neerlandesas no Brasil**.
+4. **Fuvest-SP 2021, pp. 94–95.** A concorrência antilhana pressionou o açúcar após meados do XVII. A diferença entre o total e a soma das duas curvas por volta de 1760 indica outros produtos exportados, como tabaco e couros. A vantagem do açúcar sobre o ouro por volta de 1810 é compatível com o declínio da mineração e a continuidade da produção açucareira. Ver **Ciclo do ouro no Brasil**.

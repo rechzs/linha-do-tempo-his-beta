@@ -140,3 +140,7 @@ A revisão separa a Campanha Civilista da Sedição de Juazeiro, distingue o con
 ## Capítulo 28
 
 O lote distingue os acordos de Brest-Litovsk e Versalhes, a requisição de grãos e o imposto da NEP, e o crescimento eleitoral nazista da nomeação e da consolidação da ditadura. A verificação integral das questões e a iconografia seguem abertas. [Brest-Litovsk](https://avalon.law.yale.edu/20th_century/brest.asp) · [Versalhes, reparações](https://avalon.law.yale.edu/imt/partviii.asp) · [Imposto em espécie](https://www.marxists.org/archive/lenin/works/1921/apr/21.htm) · [Ascensão nazista, USHMM](https://encyclopedia.ushmm.org/content/en/article/the-nazi-rise-to-power)
+
+## Capítulo 29
+
+A revisão distingue a NEP da revolta de Kronstadt, a fundação da URSS das revoluções de 1917 e a chegada de Mussolini ao governo da consolidação da ditadura. Os cartões sobre 1922 e 1924 separam as revoltas tenentistas. A verificação questão por questão e as imagens seguem abertas. [NEP e imposto em espécie](https://www.marxists.org/archive/lenin/works/1921/apr/21.htm) · [Revoltas de julho, CPDOC](https://cpdoc.fgv.br/artigos/revoltas-julho) · [Semana de Arte Moderna, Biblioteca Nacional](https://bndigital.bn.gov.br/artigos/centenario-semana-de-arte-moderna-uma-jovem-centenaria/)

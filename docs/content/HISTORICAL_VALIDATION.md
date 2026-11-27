@@ -212,3 +212,7 @@ Oito cartões revisados. O lote diferencia vassalagem e servidão, situa Verdun 
 ## Capítulo 6
 
 Oito cartões revisados. O lote diferencia a Grande Fome da Peste Negra, explica as obediências rivais no Cisma do Ocidente e separa a aclamação de D. João I da vitória militar em Aljubarrota. Os 338 cartões da interface agora têm reescrita cadastrada. A cobertura de exercícios, as seções sem cartão e a validação iconográfica ainda exigem conferência. [Pesquisa sobre a Grande Fome](https://www.nature.com/articles/s43247-020-00016-3) · [DNA antigo e Peste Negra](https://pmc.ncbi.nlm.nih.gov/articles/PMC3179067/) · [Documentos do Concílio de Constança](https://sourcebooks.fordham.edu/source/constance1.asp) · [Arquivo Histórico Militar, Aljubarrota](https://ahm-exercito.defesa.gov.pt/details?id=37453)
+
+## Seções sem cartão
+
+- **História, memória e fontes** (linha 15 da cronologia de origem). Revisão pedagógica da crítica de fontes, dos testemunhos orais e da periodização. Os exemplos diferenciam o que uma lei prescreve, o que outros registros demonstram sobre sua aplicação e o que uma entrevista retrospectiva permite interpretar. A correspondência questão por questão ainda está pendente.

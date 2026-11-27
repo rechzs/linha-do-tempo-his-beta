@@ -882,7 +882,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 
 ## L2 · Frente 2 · Capítulo 8 · Revoluções Atlânticas
 
-### Revisão da exposição, pp. 167–180
+### Revisão da exposição, pp. 167–183
 
 - **Página 167.** Mudança no sentido político de revolução. Hobsbawm enfatiza a transformação da ordem social e econômica. Palmer destaca a ruptura com privilégios de nascimento.
 - **Páginas 168–169.** Companhia de Londres, Jamestown, servidão por contrato, Maryland e comunidades puritanas da Nova Inglaterra. Expansão colonial e resistência indígena.
@@ -898,3 +898,6 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 - **Página 178.** Fuga de Varennes, cidadania ativa e passiva, sufrágio censitário, debate Burke–Paine e escalada entre a Declaração de Pillnitz, a guerra de 1792, o Manifesto de Brunswick e a insurreição de 10 de agosto.
 - **Página 179.** Convenção, facções, execução de Luís XVI, Vendeia, Constituição do Ano I, Comitê de Salvação Pública, mobilização militar, Lei do Máximo e Lei dos Suspeitos.
 - **Página 180.** Reação termidoriana, Constituição do Ano III, Diretório, Conjura dos Iguais e 18 Brumário. Constituição do Ano VIII, Banco da França, Concordata e Código Civil no Consulado.
+- **Páginas 181–182.** Bonapartismo, Trafalgar e Austerlitz, Confederação do Reno, Bloqueio Continental, resistência ibérica e campanha da Rússia. Da derrota em Leipzig ao retorno dos Cem Dias e a Waterloo.
+- **Páginas 182–183.** Congresso de Viena, restauração dinástica, legitimidade, equilíbrio territorial e Santa Aliança. O mapa permite distinguir os ganhos territoriais da Prússia, Rússia e Áustria e identificar a Confederação Germânica.
+- **Página 183.** Partidos da primeira república estadunidense, admissão de Vermont, Kentucky e Ohio depois de 1776 e compra da Louisiana em 1803. A expressão ‘América para os americanos’ é uma síntese posterior da mensagem de Monroe de 1823.

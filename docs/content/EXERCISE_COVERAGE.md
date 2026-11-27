@@ -290,7 +290,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 3
 
-### Exercícios propostos, pp. 168–173, questões 1–26
+### Exercícios propostos, pp. 168–174
 
 1. **Unesp 2020.** Hartog lê a Odisseia como elaboração mítica de um passado heroico acabado. Seu contraste é com o diálogo entre temporalidades que caracteriza a investigação histórica. Ver **Formação do mundo grego**.
 2. **UEA-AM 2024.** A reorganização territorial dos cidadãos atenienses por Clístenes enfraqueceu as redes políticas da aristocracia local. A participação era direta e a cidadania tinha limites. Ver **Pólis gregas**.
@@ -318,3 +318,11 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 24. **Mackenzie-SP 2019, p. 173.** A concentração de poderes sob Augusto e a promessa de estabilidade ajudam a explicar o apoio de setores das elites. A alternativa generaliza esse apoio, que variava entre famílias e grupos.
 25. **UFPR 2020, p. 173.** Acampamentos, postos de fronteira e abastecimento mostram funções militares, administrativas e econômicas do exército. Ver **Império Romano do Ocidente**.
 26. **Unioeste-PR 2018, p. 173.** O item incorreto trata os chamados bárbaros como um único povo. A expressão abrangia grupos diversos, ligados a processos de deslocamento, guerra e negociação em épocas diferentes.
+27. **Enem 2017, pp. 173–174.** Plínio descreve a punição a pessoas que persistiam na fé cristã. O Édito de Tessalônica prescreve uma doutrina cristã e ameaça dissidentes. Os textos mostram limites à liberdade de culto em dois contextos. [Correspondência de Plínio e Trajano](https://sourcebooks.web.fordham.edu/source/pliny1.asp) e [Código Teodosiano, livro XVI](https://sourcebooks.web.fordham.edu/source/theodcodeXVI.asp)
+28. **Unicamp-SP 2020, p. 174.** O relato sobre Adriano mostra que a corte podia exercer funções de governo nas províncias, com o imperador no centro das decisões. Ver **Império Romano do Ocidente**.
+29. **Fuvest-SP 2018, p. 174.** A região oriental ganhou peso nas reorganizações do Império Romano a partir do século III. A alternativa vincula esse deslocamento à crise da economia escravista ocidental. Essa relação corresponde à interpretação mobilizada pela questão e integra um processo que também envolveu fatores militares e fiscais. Ver **Império Romano do Ocidente**.
+30. **Famerp-SP 2023, p. 174.** A integração de elites locais por meio da cidadania e a capacidade de acomodar cultos diversos eram formas de governar populações e territórios distintos. Ver **Império Romano do Ocidente**.
+
+### Texto complementar, p. 175
+
+**O Édipo Rei.** A releitura didática reúne episódios do mito tebano, como a consulta ao oráculo, o enigma da Esfinge e a descoberta da identidade dos pais de Édipo. A sequência ajuda a interpretar a tensão entre destino e ação humana. Ver **Pólis gregas**.

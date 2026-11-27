@@ -624,7 +624,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 7
 
-### Exercícios propostos, pp. 89–95, questões 1–26
+### Exercícios propostos, pp. 89–96, questões 1–30
 
 1. **UEFS-BA 2018.** A expressão “ficção parlamentar” destaca que a formação e a queda dos gabinetes dependiam do imperador e do Poder Moderador, enquanto a maioria parlamentar tinha um papel diferente daquele observado no modelo britânico. [Senado Federal, parlamentarismo no Império](https://www12.senado.leg.br/noticias/materias/2007/02/09/parlamentarismo-no-brasil-vigorou-no-imperio-e-apos-renuncia-de-janio-quadros)
 2. **UEM-PR 2021.** A obra de Machado de Assis ilumina a sociedade oitocentista. A intervenção no Uruguai favoreceu Venâncio Flores e agravou as tensões que levaram à Guerra do Paraguai. Iluminação a gás, bondes de tração animal e redes de esgoto transformaram o Rio. O trabalho escravizado permaneceu central na expansão inicial do café, e a guerra gerou gastos e endividamento.
@@ -652,3 +652,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 24. **UECE 2019, p. 95.** A ofensiva paraguaia contra Brasil e Argentina abriu o conflito. As hostilidades contra o Brasil começaram em 1864, antes do tratado da Tríplice Aliança.
 25. **FCMSCSP 2021, p. 95.** A navegação até Mato Grosso e as disputas de influência refletem a geopolítica da formação dos Estados na bacia do Prata.
 26. **Cefet-MG, p. 95.** Divergências sobre comércio, gado e influência regional explicam as tensões que antecederam a guerra.
+27. **UFPR 2024, p. 96.** A Guerra do Paraguai fortaleceu o Exército e ampliou sua projeção política nas décadas seguintes.
+28. **UEG-GO 2017, p. 96.** Oliveira Lima contrasta a percepção interna das guerras externas com a mobilização efetiva. Sua observação sobre o voluntariado põe em questão a imagem de apoio popular espontâneo à guerra.
+29. **Fuvest-SP 2019, p. 96.** Agostini compara López a Nero para responsabilizá-lo pela mortandade paraguaia. Na segunda charge, a persistência dos castigos escravistas diante do soldado que retorna da guerra estimula a crítica à escravidão no Brasil.
+30. **FGV-SP 2018, p. 96.** Doratioto destaca a formação dos Estados nacionais e as disputas entre Brasil, Paraguai, Argentina e Uruguai. Atribuir a guerra à direção britânica é uma interpretação historiográfica contestada.

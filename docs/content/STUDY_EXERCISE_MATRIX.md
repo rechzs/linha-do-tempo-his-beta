@@ -162,7 +162,7 @@ As 15 propostas abaixo cobrem cinco capítulos da Home com um objetivo por níve
 
 ## Terceiro bloco — capítulos 11 a 15
 
-O bloco reúne três capítulos cronológicos e duas seções de síntese da Home. Nos capítulos 14 e 15, as questões pedem distinções ou relações entre fatos, instituições e movimentos já apresentados. Os cartões abaixo aguardam revisão editorial e integração ao banco de teste.
+O bloco reúne três capítulos cronológicos e duas seções de síntese da Home. Nos capítulos 14 e 15, as questões pedem distinções ou relações entre fatos, instituições e movimentos já apresentados. Os cartões abaixo aguardam revisão editorial para produção. A prévia local pode carregar os três primeiros blocos com `npm run db:study -- --include-cycle-three`.
 
 ### Capítulo 11 — Guerra Fria, descolonização e América Latina
 

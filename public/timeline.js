@@ -91,7 +91,7 @@ async function initialize() {
   }
 
   const practice = createInlineStudy(selectedMilestone, {
-    eventTitles: new Map(dated.map(entry => [entry.id, entry.title])),
+    eventTitles: new Map([...events].map(([id, { entry }]) => [id, entry.title])),
     canReport: () => Boolean(user),
     onProgress(next) { progress = next; drawDock(); },
     onExit(nextId) {

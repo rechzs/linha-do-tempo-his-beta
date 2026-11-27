@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { studyBank } from '../dist/study-bank.js';
 import { cycleTwoBank } from '../dist/study-bank-cycle-two.js';
+import { cycleThreeBank } from '../dist/study-bank-cycle-three.js';
 import { gradeAttempt, publicQuestion } from '../dist/study-attempt.js';
 import { studyChapterByEvent } from '../public/catalog-events.js';
 
@@ -11,15 +12,15 @@ const chapters = catalog.filter(event => event.level === 1 && /^\d+\./.test(even
 const eventsById = new Map(catalog.map(event => [event.id, event]));
 const chapterByEvent = studyChapterByEvent(catalog, []);
 
-test('both study banks cover their assigned chapters at all three levels', () => {
+test('the study banks cover their assigned chapters at all three levels', () => {
   assert.deepEqual(Object.keys(studyBank), chapters.slice(0, 5).map(chapter => chapter.id));
   assert.deepEqual(Object.keys(cycleTwoBank), chapters.slice(5, 10).map(chapter => chapter.id));
-  for (const [chapterId, objectives] of Object.entries({ ...studyBank, ...cycleTwoBank })) {
+  assert.deepEqual(Object.keys(cycleThreeBank), chapters.slice(10, 15).map(chapter => chapter.id));
+  for (const [chapterId, objectives] of Object.entries({ ...studyBank, ...cycleTwoBank, ...cycleThreeBank })) {
     assert.deepEqual(new Set(objectives.map(objective => objective.difficulty)), new Set(['easy', 'medium', 'hard']));
     for (const objective of objectives) {
       assert.ok(objective.eventIds.length > 0, objective.id);
       for (const eventId of objective.eventIds) {
-        assert.notEqual(eventId, chapterId);
         assert.equal(chapterByEvent.get(eventId), chapterId, eventId);
         assert.ok(eventsById.get(eventId).lines.some(line => line.trim()), eventId);
       }
@@ -28,7 +29,7 @@ test('both study banks cover their assigned chapters at all three levels', () =>
 });
 
 test('study questions have unique identities and scoreable answers', () => {
-  const objectives = Object.values({ ...studyBank, ...cycleTwoBank }).flat();
+  const objectives = Object.values({ ...studyBank, ...cycleTwoBank, ...cycleThreeBank }).flat();
   const questions = objectives.flatMap(objective => objective.questions);
   assert.equal(new Set(objectives.map(objective => objective.id)).size, objectives.length);
   assert.equal(new Set(questions.map(question => question.id)).size, questions.length);

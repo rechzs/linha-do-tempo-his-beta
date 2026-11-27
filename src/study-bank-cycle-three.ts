@@ -1,0 +1,235 @@
+import type { Objective } from './study-bank.js';
+
+export const cycleThreeBank = {
+  '11-guerra-fria-descolonizacao-e-america-latina': [
+    {
+      id: 'guerra-fria-marshall-identificar', eventIds: ['11-1945-1991-guerra-fria'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'guerra-fria-marshall-identificar-01', version: 1, format: 'short',
+        prompt: 'Que programa dos Estados Unidos destinou ajuda econômica à reconstrução da Europa Ocidental no pós-guerra?',
+        answer: 'Plano Marshall',
+        alternatives: [],
+        explanation: 'O auxílio favoreceu a recuperação dos países participantes e reforçou a influência dos Estados Unidos no contexto da contenção ao comunismo.',
+      }],
+    },
+    {
+      id: 'cuba-misseis-risco', eventIds: ['11-1959-revolucao-cubana'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'cuba-misseis-risco-01', version: 1, format: 'choice',
+        prompt: 'Por que a instalação de mísseis soviéticos em Cuba provocou uma crise entre Estados Unidos e União Soviética em 1962?',
+        options: [
+          'Encerrou a competição nuclear entre os dois países.',
+          'Transformou a disputa sobre armamentos em risco de confronto direto entre as duas potências.',
+          'Impediu ambos de negociar a retirada de armamentos.',
+        ],
+        answer: 1,
+        explanation: 'A reação dos Estados Unidos à instalação dos mísseis elevou a tensão nuclear. A crise foi encerrada por negociação.',
+      }],
+    },
+    {
+      id: 'bandung-autonomia', eventIds: ['11-1950-1975-descolonizacao-afro-asiatica'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'bandung-autonomia-01', version: 1, format: 'choice',
+        prompt: 'que relação entre descolonização e Guerra Fria essa posição permite inferir?',
+        options: [
+          'Todas as antigas colônias adotaram uma política exterior idêntica.',
+          'A independência transferiu imediatamente a política externa afro-asiática às superpotências.',
+          'Governos afro-asiáticos procuraram preservar margem de decisão em um mundo dividido em blocos.',
+        ],
+        answer: 2,
+        excerpt: {
+          paragraphs: ['países asiáticos e africanos reunidos em Bandung em 1955 buscaram caminhos próprios em meio à rivalidade entre as superpotências.'],
+          attribution: 'Adaptação da apostila · PV História L4, Frente 2, p. 125',
+        },
+        explanation: 'Bandung articulou interesses de Estados afro-asiáticos e marcou a busca de autonomia internacional.',
+      }],
+    },
+  ],
+  '12-brasil-de-1945-a-ditadura-militar': [
+    {
+      id: 'legalidade-posse-jango', eventIds: ['12-1961-1964-joao-goulart'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'legalidade-posse-jango-01', version: 1, format: 'short',
+        prompt: 'Que campanha liderada por Leonel Brizola defendeu a posse de João Goulart após a renúncia de Jânio Quadros?',
+        answer: 'Campanha da Legalidade',
+        alternatives: ['Movimento da Legalidade'],
+        explanation: 'A campanha mobilizou apoio ao direito do vice-presidente de assumir. A posse ocorreu sob o parlamentarismo.',
+      }],
+    },
+    {
+      id: 'diretas-ja-emenda-efeito', eventIds: ['12-1974-1985-abertura'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'diretas-ja-emenda-efeito-01', version: 1, format: 'choice',
+        prompt: 'Que efeito a derrota da Emenda Dante de Oliveira teve sobre a eleição presidencial seguinte?',
+        options: [
+          'Manteve a eleição de 1985 indireta, pelo Colégio Eleitoral.',
+          'Aboliu o Colégio Eleitoral antes da escolha de Tancredo.',
+          'Adiou a escolha de um presidente até 1989.',
+        ],
+        answer: 0,
+        explanation: 'A campanha defendia o voto direto, mas a emenda ficou abaixo do quórum. Tancredo foi eleito indiretamente em 1985.',
+      }],
+    },
+    {
+      id: 'transicao-1985-comparar-vias', eventIds: ['12-1974-1985-abertura'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'transicao-1985-comparar-vias-01', version: 1, format: 'choice',
+        prompt: 'o que essa sequência revela sobre a transição brasileira?',
+        options: [
+          'A campanha popular substituiu todas as regras eleitorais ainda em 1984.',
+          'A pressão popular e a negociação institucional coexistiram, com a sucessão ainda indireta em 1985.',
+          'A eleição indireta impediu qualquer participação de opositores na sucessão.',
+        ],
+        answer: 1,
+        excerpt: {
+          paragraphs: ['a mobilização de rua pressionou o Congresso pelo voto direto, e o fracasso da emenda foi seguido por negociações políticas no Colégio Eleitoral.'],
+          attribution: 'Adaptação da apostila · PV História L4, Frente 1, pp. 44, 54 e 60',
+        },
+        explanation: 'A campanha ampliou a mobilização pela democracia, e o desfecho imediato passou por uma instituição do regime.',
+      }],
+    },
+  ],
+  '13-nova-republica-fim-da-guerra-fria-e-mundo-contemporaneo': [
+    {
+      id: 'urss-perestroika-termo', eventIds: ['13-1985-1991-reformas-sovieticas-e-fim-da-guerra-fria'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'urss-perestroika-termo-01', version: 1, format: 'short',
+        prompt: 'Como se chamou a reestruturação econômica iniciada sob Mikhail Gorbachev na União Soviética?',
+        answer: 'perestroika',
+        alternatives: ['perestróica'],
+        explanation: 'A perestroika se referia à reestruturação econômica. A glasnost tinha como eixo a abertura e a transparência.',
+      }],
+    },
+    {
+      id: 'sarney-plano-real-sequencia', eventIds: ['13-1985-1990-governo-jose-sarney', '13-1992-1994-itamar-franco-e-plano-real'],
+      difficulty: 'medium', skill: 'chronology',
+      questions: [{
+        id: 'sarney-plano-real-sequencia-01', version: 1, format: 'chronology',
+        prompt: 'Ordene a posse de José Sarney, a promulgação da Constituição Cidadã e a entrada em circulação do real.',
+        options: [
+          'Entrada em circulação do real',
+          'Posse de José Sarney',
+          'Promulgação da Constituição Cidadã',
+        ],
+        answer: [1, 2, 0],
+        explanation: 'Posse de Sarney (1985), Constituição (1988), entrada em circulação do real (1994). A transição e a nova Constituição ocorreram no governo Sarney. O Plano Real foi implementado no governo Itamar Franco.',
+      }],
+    },
+    {
+      id: 'democracia-apoio-satisfacao', eventIds: ['13-1985-1990-governo-jose-sarney'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'democracia-apoio-satisfacao-01', version: 1, format: 'choice',
+        prompt: 'como interpretar as duas respostas?',
+        options: [
+          'A avaliação negativa demonstra que a pessoa prefere uma ditadura.',
+          'A preferência pela democracia demonstra satisfação com as instituições atuais.',
+          'A preferência pelo regime e a satisfação com seu funcionamento são dimensões distintas.',
+        ],
+        answer: 2,
+        excerpt: {
+          paragraphs: ['numa pesquisa, uma pessoa declara preferir a democracia e avalia negativamente a atuação das instituições.'],
+          attribution: 'Situação baseada no texto complementar · PV História L4, Frente 1, pp. 78–79',
+        },
+        explanation: 'É possível apoiar a democracia e reivindicar melhorias no funcionamento do regime e na garantia de direitos.',
+      }],
+    },
+  ],
+  '14-tratados-leis-doutrinas-e-instituicoes-indice-explicativo': [
+    {
+      id: 'vestfalia-tratados-encerramento', eventIds: ['14-tratados-e-acordos-territoriais'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'vestfalia-tratados-encerramento-01', version: 1, format: 'short',
+        prompt: 'Que conjunto de tratados de 1648 encerrou a Guerra dos Trinta Anos?',
+        answer: 'Paz de Vestfália',
+        alternatives: ['Tratados de Vestfália'],
+        explanation: 'Os acordos encerraram a guerra e reorganizaram o equilíbrio político do Sacro Império e da Europa.',
+      }],
+    },
+    {
+      id: 'leis-1850-comparar-alcance', eventIds: ['14-leis-e-documentos-do-brasil'],
+      difficulty: 'medium', skill: 'comparison',
+      questions: [{
+        id: 'leis-1850-comparar-alcance-01', version: 1, format: 'choice',
+        prompt: 'Qual par indica corretamente os objetos das duas leis brasileiras de 1850?',
+        options: [
+          'Lei de Terras: repressão ao tráfico atlântico. Lei Eusébio de Queirós: acesso a terras devolutas.',
+          'Lei de Terras: acesso a terras devolutas. Lei Eusébio de Queirós: repressão ao tráfico atlântico.',
+          'Lei de Terras: alforria por idade. Lei Eusébio de Queirós: regulação do voto.',
+        ],
+        answer: 1,
+        explanation: 'A Lei de Terras regulou o acesso às terras devolutas. A Lei Eusébio de Queirós reprimiu o tráfico transatlântico.',
+      }],
+    },
+    {
+      id: 'regencia-comparar-descentralizacao', eventIds: ['14-leis-e-documentos-do-brasil'],
+      difficulty: 'hard', skill: 'comparison',
+      questions: [{
+        id: 'regencia-comparar-descentralizacao-01', version: 1, format: 'choice',
+        prompt: 'Um argumento apresenta a autonomia das províncias como crescente em todas as reformas da Regência. Que evidência histórica permite contestá-lo?',
+        options: [
+          'O Ato Adicional de 1834 ampliou a autonomia provincial, e a Lei Interpretativa de 1840 limitou parte dessa autonomia.',
+          'As duas medidas instituíram a Constituição de 1891.',
+          'A Lei Interpretativa aumentou a autonomia sem rever o Ato Adicional.',
+        ],
+        answer: 0,
+        explanation: 'As assembleias provinciais ganharam atribuições em 1834, e o movimento de recentralização limitou o alcance da reforma em 1840.',
+      }],
+    },
+  ],
+  '15-revoltas-guerras-e-movimentos-do-brasil-quadro-de-diferenciacao': [
+    {
+      id: 'chibata-pauta-marinheiros', eventIds: ['15-revoltas-guerras-e-movimentos-do-brasil-quadro-de-diferenciacao'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'chibata-pauta-marinheiros-01', version: 1, format: 'choice',
+        prompt: 'Que movimento de 1910 teve marinheiros mobilizados pelo fim das punições corporais na Marinha?',
+        options: [
+          'Revolta da Vacina.',
+          'Guerra do Contestado.',
+          'Revolta da Chibata.',
+        ],
+        answer: 2,
+        explanation: 'Os revoltosos reivindicaram o fim de castigos corporais, entre eles as chibatadas.',
+      }],
+    },
+    {
+      id: 'canudos-contestado-territorio', eventIds: ['15-revoltas-guerras-e-movimentos-do-brasil-quadro-de-diferenciacao'],
+      difficulty: 'medium', skill: 'comparison',
+      questions: [{
+        id: 'canudos-contestado-territorio-01', version: 1, format: 'choice',
+        prompt: 'Qual par identifica corretamente a região de cada conflito?',
+        options: [
+          'Canudos: sertão da Bahia. Contestado: área disputada entre Paraná e Santa Catarina.',
+          'Canudos: fronteira do Paraná com Santa Catarina. Contestado: sertão da Bahia.',
+          'Canudos: capital federal. Contestado: litoral pernambucano.',
+        ],
+        answer: 0,
+        explanation: 'Os movimentos ocorreram em regiões distintas, em conjunturas locais diferentes da Primeira República.',
+      }],
+    },
+    {
+      id: 'canudos-contestado-comparar-conflitos', eventIds: ['15-revoltas-guerras-e-movimentos-do-brasil-quadro-de-diferenciacao'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'canudos-contestado-comparar-conflitos-01', version: 1, format: 'choice',
+        prompt: 'Um texto atribui Canudos e Contestado a uma causa exclusivamente religiosa. Qual interpretação é mais consistente com a comparação?',
+        options: [
+          'A religião cumpriu o mesmo papel em todos os conflitos rurais do período.',
+          'A mobilização religiosa teve importância, e as condições sociais e os conflitos pela terra também precisam ser considerados.',
+          'Os conflitos foram exclusivamente disputas eleitorais entre partidos.',
+        ],
+        answer: 1,
+        explanation: 'A religiosidade ajuda a entender a organização dos movimentos. Pobreza, exclusão e, no Contestado, disputas de terra e expulsão de posseiros ajudam a explicar sua base social.',
+      }],
+    },
+  ],
+} satisfies Readonly<Record<string, readonly Objective[]>>;

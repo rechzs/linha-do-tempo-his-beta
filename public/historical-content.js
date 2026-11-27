@@ -114,13 +114,13 @@ export async function loadHistory() {
   }
   const grouped = new Map(numbered.map(entry => [entry.id, { id: entry.id, label: entry.title.replace(/^\d+\.\s*/, ''), events: [] }]));
   for (const entry of dated) grouped.get(entry.studyChapterId)?.events.push(entry);
-  for (const chapter of grouped.values()) {
-    if (chapter.events.length) continue;
-    const start = entries.findIndex(entry => entry.id === chapter.id);
-    const end = entries.findIndex((entry, index) => index > start && entry.level === 1);
-    chapter.events = entries.slice(start, end < 0 ? undefined : end)
-      .filter(entry => entry.hasReading || entry.lines.some(line => line.trim()))
-      .map(entry => ({ ...entry, title: entry.title.replace(/^\d+\.\s*/, '') }));
+  const datedIds = new Set(dated.map(entry => entry.id));
+  for (const entry of entries) {
+    if (datedIds.has(entry.id) || !(entry.hasReading || entry.lines.some(line => line.trim()))) continue;
+    grouped.get(chapterIds.get(entry.id))?.events.push({
+      ...entry,
+      title: entry.title.replace(/^\d+\.\s*/, ''),
+    });
   }
   return { dated, studyChapters: [...grouped.values()] };
 }

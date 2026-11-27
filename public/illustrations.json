@@ -109,9 +109,24 @@
       "alt": "Buzz Aldrin na superfície lunar. Neil Armstrong e parte do módulo lunar aparecem refletidos no visor.",
       "width": 839,
       "height": 850,
-      "caption": "Apollo 11, julho de 1969. Fotografia de Neil Armstrong. Acervo NASA, AS11-40-5903.",
+      "caption": "Buzz Aldrin na superfície da Lua durante a Apollo 11, em julho de 1969. No visor, aparece o reflexo de Neil Armstrong, que registrou a caminhada, e do módulo lunar Eagle.",
       "sourceUrl": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=5903&mission=AS11&roll=40",
-      "credit": "Neil Armstrong / NASA"
+      "credit": "Neil Armstrong / NASA",
+      "originalTitle": "AS11-40-5903",
+      "portugueseTitle": "Buzz Aldrin na superfície lunar",
+      "productionDate": "Julho de 1969",
+      "depictedDate": "Julho de 1969",
+      "representation": "Fotografia documental",
+      "holdingInstitution": "NASA, Johnson Space Center",
+      "originalFileUrl": "https://eol.jsc.nasa.gov/DatabaseImages/ISD/highres/AS11/AS11-40-5903.JPG",
+      "license": "Domínio público nos EUA",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "relationship": "Registro direto da atividade extraveicular da Apollo 11 após a alunissagem.",
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated",
+      "supportingSources": [
+        "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg"
+      ]
     }
   ],
   "marcha-sufragio-washington-1913": [

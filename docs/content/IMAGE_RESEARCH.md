@@ -144,3 +144,7 @@ A fotografia da NASA mostra uma réplica museológica. A legenda vincula as ante
 ## Capítulo 38 — Construção do Muro de Berlim
 
 A fotografia de Helmut J. Wolf mostra a colocação de blocos de concreto atrás do arame farpado em agosto de 1961. A reprodução foi incorporada sem alterar o arquivo baixado, com crédito do Bundesarchiv e licença CC BY-SA 3.0 DE. [Ficha do arquivo](https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_173-1321,_Berlin,_Mauerbau.jpg)
+
+## Capítulo 39 — Apollo 11
+
+A imagem existente foi conferida visualmente e identificada pelo quadro AS11-40-5903 do Johnson Space Center. Foram acrescentados a licença, a referência ao arquivo em alta resolução e o contexto da atividade extraveicular. A reprodução local foi preservada. [Ficha da NASA](https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=5903&mission=AS11&roll=40) · [Direitos da fotografia](https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg)

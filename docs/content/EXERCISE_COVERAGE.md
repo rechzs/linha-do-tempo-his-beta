@@ -187,7 +187,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 
 O **toque dos sinos** articula comunicação comunitária, liturgia e saberes transmitidos pelos sineiros. O texto destaca a presença de matrizes africanas nessa tradição. Ver **Ciclo do ouro no Brasil**. [Registro do Iphan](https://bcr.iphan.gov.br/bens-culturais/oficio-de-sineiro/)
 
-### Exercícios complementares, pp. 100–102
+### Exercícios complementares, pp. 100–103
 
 1. **Unicamp-SP 2021.** As câmaras aplicavam práticas administrativas comuns em diferentes territórios portugueses. Quilombos desafiaram a escravidão por meio da fuga e criaram formas de organização fora do controle direto da Coroa. Ver **Governo-Geral** e **Expansão territorial, bandeiras e quilombos**.
 2. **UECE 2021.** A quarteação remunerava o vaqueiro com parte das crias, na proporção indicada no exercício. Ver **Expansão territorial, bandeiras e quilombos**.
@@ -197,3 +197,8 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 6. **Famerp-SP 2021, p. 101.** Os protestos citados discutem homenagens públicas a figuras ligadas à escravidão. No Brasil, a crítica ao monumento bandeirante recupera o apresamento indígena e a repressão aos quilombos. Ver **Expansão territorial, bandeiras e quilombos**.
 7. **Unicamp-SP 2023, p. 101.** A crônica descreve uma rede de povoações fortificadas e articuladas politicamente, com Macaco em posição destacada. Ver **Expansão territorial, bandeiras e quilombos**.
 8. **UECE 2021, pp. 101–102.** Derrama e capitação eram mecanismos fiscais ligados à mineração. A primeira cobrava o valor necessário para completar a quota, e a segunda incidia sobretudo por pessoa escravizada registrada. Ver **Ciclo do ouro no Brasil**.
+9. **Unicamp-SP 2025, p. 102.** O Nordeste concentra a maior parcela de quilombolas no gráfico. O trabalho escravizado na economia açucareira e a formação de comunidades de resistência e ocupação da terra ajudam a interpretar essa concentração. Demora na titulação e conflitos com ocupantes externos são desafios territoriais distintos. Ver **Expansão territorial, bandeiras e quilombos**. [Censo de 2022, IBGE](https://educa.ibge.gov.br/jovens/conheca-o-brasil/populacao/22327-quilombolas.html)
+10. **Enem PPL 2020, p. 102.** O tráfico atlântico forneceu mão de obra escravizada à agromanufatura açucareira. Ver **Montagem da colonização portuguesa**.
+11. **Unesp 2022, p. 102.** A pecuária avançou pelo sertão e a mineração atraiu população para zonas de extração no interior. Ver **Expansão territorial, bandeiras e quilombos**.
+12. **UFPR 2025, pp. 102–103.** A disputa sobre a estátua de Borba Gato põe em questão a homenagem aos bandeirantes e a omissão da violência contra povos indígenas na narrativa heroica. Ver **Expansão territorial, bandeiras e quilombos**.
+13. **Enem 2020, p. 103.** A roupa dos acompanhantes e seu trabalho compulsório compunham a ostentação senhorial e tornavam visível a hierarquia social. Ver **Montagem da colonização portuguesa**.

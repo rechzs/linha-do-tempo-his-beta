@@ -515,7 +515,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **2 de julho: a independência do Brasil na Bahia – a participação feminina.** A leitura da página renderizada por OCR recuperou as três seções. O texto apresenta o alistamento de Quitéria, o diário de Graham como testemunho da Independência e a memória da resistência de Felipa em Itaparica. A carta de Cochrane chega ao leitor mediada pelo diário de Graham. O relato sobre o incêndio de embarcações é apresentado em linguagem de hipótese no próprio material. [Fundação Joaquim Nabuco, Maria Quitéria](https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/maria-quiteria-primeira-mulher-do-exercito-brasileiro-e-heroina-da-independenci/)
 
-### Exercícios complementares, pp. 34–35, questões 1–12
+### Exercícios complementares, pp. 34–36, questões 1–16
 
 1. **UFV-MG.** A imposição do português favorecia o controle administrativo das povoações e integrava o projeto colonial de assimilação. Outra medida foi a administração por diretores leigos, com regulamentação do trabalho indígena. Ver **Reformas pombalinas**.
 2. **FMABC-SP 2021.** O ponto comum era a possibilidade de romper com a dominação metropolitana. As conjurações tinham bases sociais e propostas distintas. Ver **Inconfidência Mineira** e **Conjuração Baiana**.
@@ -529,3 +529,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 10. **Unicamp-SP, p. 35.** Na Carta da Jamaica, Bolívar reflete sobre a desagregação do domínio espanhol e a situação dos criollos entre os indígenas e os peninsulares. Setores das elites criollas lideraram movimentos de independência.
 11. **Unicamp-SP, p. 35.** O discurso defende emancipação e cidadania. Outros exemplos da atuação de Bolívar são a campanha pela independência da Nova Granada e a organização da Grã-Colômbia. Liberdade e igualdade jurídica orientam o argumento.
 12. **UFG-GO, p. 35.** Em Octavio Paz, a Conquista pode ser interpretada como ruptura violenta de instituições e referências indígenas. A Independência rompeu o vínculo colonial e abriu disputas sobre a identidade nacional, enquanto hierarquias herdadas da colonização persistiram.
+13. **FGV-SP 2021, p. 36.** A ruptura com as metrópoles conviveu com a permanência de hierarquias coloniais. Isso é compatível com a participação popular e as particularidades de cada independência.
+14. **Unicamp-SP 2020, p. 36.** A ruptura com a Espanha e as disputas entre projetos regionais marcaram as independências. O pessimismo da carta de 1830 evidencia os limites do projeto integrador de Bolívar.
+15. **Unicamp-SP 2022, p. 36.** No relato de C. L. R. James, reuniões coletivas e redes em torno do vodu permitiram trocar notícias e planejar a insurreição. A vitória criou um precedente de emancipação e independência e intensificou o medo de revoltas entre proprietários escravistas no Atlântico.
+16. **UFRGS 2024, p. 36.** Apenas II. As Luzes e a independência dos Estados Unidos influenciaram setores criollos. A Revolução Haitiana teve efeitos variados e despertou temor entre elites escravistas, o que impede generalizar seu papel como inspiração dessas elites.

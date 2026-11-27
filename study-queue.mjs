@@ -67,19 +67,29 @@ export function planLesson(objectives, progress, seed, now, {
   };
   const dueReason = item => item.slow_retake ? 'slow' : 'due';
   const currentReason = item => item.last_review_at ? 'continuation' : 'new';
-  const reserve = Math.min(current.length, Math.ceil(limit / 2));
-  const dueBudget = Math.min(due.length, limit - reserve);
+  // Keep the first current objective and the oldest due review ahead of the probe
+  // when all three fit. Reserve one slot for the probe before filling the lesson.
+  const priority = [current[0], due[0]].filter(Boolean);
+  if (priority.length === 2 && priority[0].id === priority[1].id) priority.pop();
+  const prioritySeconds = priority.reduce((total, item) => total + cost(item), 0);
+  const probe = limit > priority.length
+    ? probes.find(item => prioritySeconds + cost(item) <= seconds)
+    : undefined;
+  const regularLimit = limit - Number(Boolean(probe));
+  const regularSeconds = seconds - (probe ? cost(probe) : 0);
+  const reserve = Math.min(current.length, Math.ceil(regularLimit / 2));
+  const dueBudget = Math.min(due.length, regularLimit - reserve);
   // Hold a time slot for the next current objective while interleaving due reviews.
   for (let index = 0; index < Math.max(reserve, dueBudget); index++) {
     if (index < dueBudget) {
       const nextCurrent = current[index];
       const reserved = nextCurrent && !selected.has(nextCurrent.id) && due[index].id !== nextCurrent.id
         ? cost(nextCurrent) : 0;
-      take(due[index], dueReason(due[index]), seconds - reserved);
+      take(due[index], dueReason(due[index]), regularSeconds - reserved);
     }
-    if (index < reserve) take(current[index], currentReason(current[index]));
+    if (index < reserve) take(current[index], currentReason(current[index]), regularSeconds);
   }
-  take(probes[0], 'probe');
+  take(probe ?? probes.find(item => spent + cost(item) <= seconds), 'probe');
   for (const item of due) take(item, dueReason(item));
   for (const item of current) take(item, currentReason(item));
   return items;

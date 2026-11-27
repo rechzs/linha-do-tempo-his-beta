@@ -93,3 +93,22 @@ test('next probe respects the last exposure, cooldown and next scheduled review'
   assert.deepEqual(probeSchedule([{ ...objective, due_at: cooldown }], progress, now, +cooldown),
     { available: false, next: null });
 });
+
+test('leaves room for a probe when overdue reviews would fill the lesson', () => {
+  const pendingReviews = Array.from({ length: 6 }, (_, index) => ({
+    id: 'due-' + index, chapter_id: 'previous', difficulty: 'hard',
+    last_review_at: earlier, due_at: new Date(+earlier + index),
+  }));
+  const current = { id: 'new', chapter_id: 'present', difficulty: 'hard' };
+  const probe = { id: 'probe', chapter_id: 'previous', difficulty: 'medium', last_review_at: earlier, due_at: later };
+  const objectives = [...pendingReviews, current, probe];
+  assert.deepEqual(planLesson(objectives, progress, 'fixed', now, { limit: 3, seconds: 150 }), [
+    { id: 'due-0', reason: 'due' }, { id: 'new', reason: 'new' }, { id: 'probe', reason: 'probe' },
+  ]);
+  assert.deepEqual(planLesson(objectives, progress, 'fixed', now, { limit: 3, seconds: 149 }), [
+    { id: 'due-0', reason: 'due' }, { id: 'new', reason: 'new' },
+  ]);
+  assert.deepEqual(planLesson(objectives, { ...progress, canStartLesson: false }, 'fixed', now, { limit: 2 }), [
+    { id: 'due-0', reason: 'due' }, { id: 'probe', reason: 'probe' },
+  ]);
+});

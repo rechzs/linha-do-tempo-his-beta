@@ -14,3 +14,28 @@ As páginas indicam a numeração impressa do PV História. Cada vínculo identi
 - **Página 243, exercício 21, Uece 2022, afirmação I.** A afirmação associa a mortalidade da Peste Negra à escassez de mão de obra e ao aumento de reivindicações por melhores condições. A questão `peste-demografia-trabalho`, do objetivo `peste-negociacao`, pratica essa relação. O verbete [Crise do feudalismo e transição](https://linha-do-tempo-production.up.railway.app/#4-seculos-xiv-xv-crise-do-feudalismo-e-transicao) explica por que as consequências variaram entre regiões.
 
 A matriz cobre os itens acima. A conferência dos demais exercícios do L1, dos volumes L2–L4 e dos textos complementares das duas frentes continua pendente.
+
+## Questões preparadas para a próxima versão do banco
+
+Estas questões têm redação própria e estão preparadas para revisão editorial. Cada uma mede uma lembrança diferente daquelas que já estão agendadas pelo FSRS.
+
+### Revolução Neolítica
+
+- **Referência.** L1, Frente 2, página 118, Fatec-SP 2023, exercício 7.
+- **Objetivo.** Identificar a Revolução Neolítica pela passagem gradual ao cultivo e à domesticação de animais.
+- **Enunciado.** Como se chama a transformação que levou diferentes comunidades a cultivar alimentos, criar animais e se fixar em aldeias com maior frequência?
+- **Gabarito de resposta curta.** Revolução Neolítica. Aceitar também Revolução Agrícola e Revolução Agrícola do Neolítico.
+- **Justificativa.** A agricultura e a domesticação permitiram a expansão de formas de vida sedentárias. A mudança ocorreu em ritmos diferentes conforme a região.
+- **Evidência.** [Revolução Neolítica](https://linha-do-tempo-production.up.railway.app/#1-c-10-000-4-000-a-c-revolucao-neolitica).
+
+### Revolução de Avis
+
+- **Referência.** L1, Frente 1, página 14, exercício 4.
+- **Objetivo.** Identificar o efeito da Revolução de Avis na organização do poder em Portugal.
+- **Enunciado.** Que mudança no poder político português foi favorecida pela consolidação da dinastia de Avis?
+- **Opções.** A. Dissolução da Coroa em senhorios independentes. B. Fortalecimento do poder central da monarquia. C. Incorporação do trono português à Coroa de Castela.
+- **Gabarito.** B.
+- **Justificativa.** A vitória do grupo de Avis preservou a autonomia da Coroa portuguesa diante de Castela e fortaleceu a monarquia, que contou com o apoio de setores mercantis.
+- **Evidência.** [Revolução de Avis](https://linha-do-tempo-production.up.railway.app/#5-1383-1385-revolucao-de-avis).
+
+As duas questões ficam fora da fila do piloto até a revisão dos resultados de retenção e carga de estudo.

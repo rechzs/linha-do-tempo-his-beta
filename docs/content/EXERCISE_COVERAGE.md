@@ -326,3 +326,14 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 ### Texto complementar, p. 175
 
 **O Édipo Rei.** A releitura didática reúne episódios do mito tebano, como a consulta ao oráculo, o enigma da Esfinge e a descoberta da identidade dos pais de Édipo. A sequência ajuda a interpretar a tensão entre destino e ação humana. Ver **Pólis gregas**.
+
+### Exercícios complementares, pp. 176–178, questões 1–8
+
+1. **Fuvest-SP 2023, p. 176.** A alternância entre governar e obedecer expressa a participação isonômica dos cidadãos no modelo descrito por Vernant. Ver **Pólis gregas**.
+2. **UECE 2025, p. 176.** A Guerra do Peloponeso desgastou as pólis e contribuiu para o contexto em que avançou a Macedônia, décadas depois. Maratona e Termópilas pertencem às Guerras Médicas. A principal expansão colonial grega ocorreu no Arcaico.
+3. **Unicamp-SP 2025, p. 176.** Pesquisas recentes identificam formas de pertencimento e atuação cívica das mulheres atenienses, que estavam excluídas da assembleia e das magistraturas. O debate depende do sentido atribuído a cidadania e política. [Violaine Sebillotte Cuchet, Hélade, pp. 143–158](https://www.helade.uff.br/helade_v4_n1_edicaocompleta.pdf)
+4. **Unesp 2019, pp. 176–177.** Em A República, o governo dos filósofos é proposto como forma de organizar a pólis segundo a justiça e a sabedoria. Ver **Pólis gregas**.
+5. **Unesp 2019, p. 177.** Helenas e sereias remetem, respectivamente, a Helena de Troia e aos seres míticos do episódio de Ulisses. A canção representa a expectativa de dedicação ao marido e à geração de filhos, além de expor a violência conjugal. A composição moderna é uma releitura das desigualdades de gênero.
+6. **UEG-GO 2019, p. 177.** A tradição atribui a Ilíada e a Odisseia a Homero, cuja biografia é incerta. Ver **Formação do mundo grego**.
+7. **Enem 2019, p. 177.** O controle da terra sustentava a concentração de poder em regimes aristocráticos ou oligárquicos. Em democracias, um grupo mais amplo de cidadãos livres podia participar. Ver **Pólis gregas**.
+8. **FGV-SP 2017, pp. 177–178.** As coalizões gregas repeliram as invasões persas. Organizada na sequência das grandes invasões, a Liga de Delos reuniu pólis sob a liderança ateniense para continuar a luta contra a Pérsia. Ver **Pólis gregas**.

@@ -2408,5 +2408,59 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "7-1871-comuna-de-paris": [
+    {
+      "path": "/media/9ef3c6275e5cdc69e076099fc3b752ae0252e35ce4dc70cd476f651f9bc12674.jpg",
+      "width": 960,
+      "height": 1020,
+      "alt": "Barricada de paralelepípedos e carroças na esquina da Rue de Rivoli.",
+      "caption": "Fotografia de abril de 1871, na esquina da Rue de Rivoli com a praça do Hôtel de Ville. A barricada próxima à sede municipal documenta a presença da Comuna no centro de Paris.",
+      "credit": "Pierre-Ambroise Richebourg",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Barricade_Paris_1871_by_Pierre-Ambrose_Richebourg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Barricade Paris 1871 by Pierre-Ambrose Richebourg.jpg",
+      "portugueseTitle": "Barricada da Comuna de Paris",
+      "productionDate": "Abril de 1871",
+      "depictedDate": "Abril de 1871",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": null,
+      "relationship": "Fotografia de abril de 1871, na esquina da Rue de Rivoli com a praça do Hôtel de Ville. A barricada próxima à sede municipal documenta a presença da Comuna no centro de Paris.",
+      "commonsPageId": 5855217,
+      "supportingSources": [
+        "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/la-commune-de-paris"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
+  ],
+  "7-c-1870-1914-segunda-revolucao-industrial-e-imperialismo-marco-5-1": [
+    {
+      "path": "/media/70c05a89f71ad9bbe08649842a51b0537aea83ce0b4f58c23e27f43877cdaa7f.jpg",
+      "width": 960,
+      "height": 738,
+      "alt": "Ilustração de delegados reunidos em torno de uma mesa diante de um mapa da África.",
+      "caption": "Adalbert von Roessler representou os delegados da Conferência de Berlim de 1884–1885. A reunião definiu regras entre potências para comércio, navegação e novas ocupações coloniais.",
+      "credit": "Adalbert von Roessler",
+      "license": "Domínio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Kongokonferenz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Kongokonferenz.jpg",
+      "portugueseTitle": "Delegados na Conferência de Berlim",
+      "productionDate": null,
+      "depictedDate": "1884–1885 (conferência representada)",
+      "representation": "Ilustração de imprensa",
+      "holdingInstitution": null,
+      "relationship": "Adalbert von Roessler representou os delegados da Conferência de Berlim de 1884–1885. A reunião definiu regras entre potências para comércio, navegação e novas ocupações coloniais.",
+      "commonsPageId": 4259336,
+      "supportingSources": [
+        "https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414"
+      ],
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

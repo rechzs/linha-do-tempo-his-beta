@@ -84,3 +84,7 @@ Três cartões receberam reproduções conferidas visualmente: o retrato de D. P
 ## Capítulo 23
 
 Foram conferidas visualmente as primeiras páginas do Homestead Act e da Proclamação de Emancipação. As legendas apontam as condições de acesso às terras federais e o alcance territorial da proclamação. Os seis demais cartões permanecem na fila de pesquisa.
+
+## Capítulo 24
+
+Foram conferidas e incorporadas a fotografia de uma barricada da Comuna de Paris e a ilustração de Adalbert von Roessler sobre a Conferência de Berlim. Ainda faltam a data de publicação da ilustração e a confirmação dos acervos dos exemplares. Os outros seis cartões permanecem em pesquisa.

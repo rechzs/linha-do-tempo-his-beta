@@ -202,3 +202,12 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 11. **Unesp 2022, p. 102.** A pecuária avançou pelo sertão e a mineração atraiu população para zonas de extração no interior. Ver **Expansão territorial, bandeiras e quilombos**.
 12. **UFPR 2025, pp. 102–103.** A disputa sobre a estátua de Borba Gato põe em questão a homenagem aos bandeirantes e a omissão da violência contra povos indígenas na narrativa heroica. Ver **Expansão territorial, bandeiras e quilombos**.
 13. **Enem 2020, p. 103.** A roupa dos acompanhantes e seu trabalho compulsório compunham a ostentação senhorial e tornavam visível a hierarquia social. Ver **Montagem da colonização portuguesa**.
+14. **FCMSCSP 2024, p. 103.** A passagem de depósitos fluviais para encostas e galerias mostra o esgotamento gradual de áreas mais acessíveis e a necessidade de novas técnicas. Ver **Ciclo do ouro no Brasil**.
+15. **Fuvest-SP 2020, p. 103.** O texto abrange a transferência da Corte e o processo de independência. As Cortes buscavam centralizar o governo em Lisboa, enquanto grupos ligados a D. Pedro defendiam um centro no Brasil. A ruptura com Portugal preservou a escravidão e outras desigualdades. Ver **Independência do Brasil**.
+16. **Unesp 2023, p. 103.** A questão relaciona a arte sacra barroca e a hipótese de uso do compartimento da imagem para ocultar riquezas. Ver **Ciclo do ouro no Brasil**.
+
+### BNCC em foco, p. 104
+
+1. **Enem PPL.** O uso de materiais locais e a adaptação de modelos europeus caracterizam a produção artística mineira. O enunciado menciona o século XVII, mas Aleijadinho e Mestre Ataíde atuaram sobretudo entre o final do XVIII e o início do XIX. Ver **Ciclo do ouro no Brasil**.
+2. **Fatec-SP 2019.** Irmandades leigas organizavam festas e redes de auxílio e mantinham espaços de culto e sepultamento. Ver **Ciclo do ouro no Brasil**.
+3. **Enem Libras 2017.** A atração exercida pelas minas e o deslocamento de pessoas de diferentes origens exemplificam a alteração dos fluxos populacionais. Ver **Ciclo do ouro no Brasil**.

@@ -621,3 +621,12 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 1. **UEFS-BA 2016.** A charge caracteriza os exaltados pela demanda de mudança, os moderados pela defesa da ordem e os restauradores pela saudade de D. Pedro I. A alternativa compara essa caracterização à indefinição ideológica atribuída a partidos no contexto da prova.
 2. **Unesp.** Feijó critica os efeitos morais da escravidão, mas atribui a ela um efeito que considerava positivo sobre a percepção de igualdade entre homens livres. A afirmação registra a perspectiva do autor.
 3. **Enem PPL 2019.** A coexistência de propostas monárquicas, republicanas, centralizadoras e federativas revela a disputa pelas bases institucionais do novo Estado.
+
+## L2, Frente 1, capítulo 7
+
+### Exercícios propostos, p. 89, questões 1–4
+
+1. **UEFS-BA 2018.** A expressão “ficção parlamentar” destaca que a formação e a queda dos gabinetes dependiam do imperador e do Poder Moderador, enquanto a maioria parlamentar tinha um papel diferente daquele observado no modelo britânico. [Senado Federal, parlamentarismo no Império](https://www12.senado.leg.br/noticias/materias/2007/02/09/parlamentarismo-no-brasil-vigorou-no-imperio-e-apos-renuncia-de-janio-quadros)
+2. **UEM-PR 2021.** A obra de Machado de Assis ilumina a sociedade oitocentista. A intervenção no Uruguai favoreceu Venâncio Flores e agravou as tensões que levaram à Guerra do Paraguai. Iluminação a gás, bondes de tração animal e redes de esgoto transformaram o Rio. O trabalho escravizado permaneceu central na expansão inicial do café, e a guerra gerou gastos e endividamento.
+3. **UECE 2019.** O voto censitário condicionava a participação eleitoral à renda. O sistema indireto diferenciava votantes de primeiro grau e eleitores, com exigências distintas.
+4. **UFMG.** A centralização imperial esteve em disputa ao longo do século XIX. A Praieira, em Pernambuco, envolveu a oposição de liberais locais à perda de controle político provincial, além de reivindicações mais amplas.

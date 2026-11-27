@@ -514,3 +514,11 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 ### Texto complementar, p. 33
 
 **2 de julho: a independência do Brasil na Bahia – a participação feminina.** A leitura da página renderizada por OCR recuperou as três seções. O texto apresenta o alistamento de Quitéria, o diário de Graham como testemunho da Independência e a memória da resistência de Felipa em Itaparica. A carta de Cochrane chega ao leitor mediada pelo diário de Graham. O relato sobre o incêndio de embarcações é apresentado em linguagem de hipótese no próprio material. [Fundação Joaquim Nabuco, Maria Quitéria](https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/maria-quiteria-primeira-mulher-do-exercito-brasileiro-e-heroina-da-independenci/)
+
+### Exercícios complementares, p. 34, questões 1–5
+
+1. **UFV-MG.** A imposição do português favorecia o controle administrativo das povoações e integrava o projeto colonial de assimilação. Outra medida foi a administração por diretores leigos, com regulamentação do trabalho indígena. Ver **Reformas pombalinas**.
+2. **FMABC-SP 2021.** O ponto comum era a possibilidade de romper com a dominação metropolitana. As conjurações tinham bases sociais e propostas distintas. Ver **Inconfidência Mineira** e **Conjuração Baiana**.
+3. **FMABC-SP 2021.** Ideias iluministas circularam entre participantes dos dois movimentos. A Independência do Haiti ocorreu em 1804, depois das duas conjurações.
+4. **UEA-AM 2022.** Oliveira Lima atribuiu conflitos das repúblicas hispano-americanas ao poder personalista dos caudilhos. O trecho apresenta a avaliação do autor. Ver **Independências da América espanhola**.
+5. **UEPG-PR 2021.** As pressões fiscais, a participação de letrados e os projetos de ruptura com Portugal sustentam os itens 01, 02 e 04. A conspiração foi denunciada antes do levante previsto. Soma 07.

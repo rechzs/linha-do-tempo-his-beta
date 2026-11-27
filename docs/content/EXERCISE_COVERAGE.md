@@ -368,10 +368,15 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L1, Frente 2, capítulo 4
 
-### Exercícios propostos, pp. 197–198, questões 1–5
+### Exercícios propostos, pp. 197–199
 
 1. **UCS-RS, p. 197.** Distinguir a difusão da língua e da cultura árabes da conversão ao islã. Comunidades submetidas podiam preservar seus cultos sob condições fiscais e jurídicas. Ver **Origem e expansão do islã**.
 2. **UFPR, p. 197.** A jizia era um tributo pessoal aplicado a certas categorias de não muçulmanos. A conservação dos cultos sob esse regime ajudava a administrar populações diversas. Ver **Origem e expansão do islã**.
 3. **UFJF/Pism-MG 2022, p. 198.** Os centros intelectuais dos califados traduziram obras e produziram conhecimento original. Observações astronômicas e novos instrumentos exemplificam esse processo. [Metropolitan Museum of Art, Ciência e arte no mundo islâmico](https://www.metmuseum.org/-/media/files/learn/for%20educators/publications%20for%20educators/islamic%20teacher%20resource/unit4.pdf)
 4. **ESPM-SP 2023, p. 198.** A condição dos adversários contribuiu para o êxito das conquistas. A guerra entre bizantinos e sassânidas e a derrota visigoda na Península Ibérica pertencem a contextos distintos. Ver **Origem e expansão do islã** e **Presença islâmica e Reconquista ibérica**.
 5. **UFRGS 2023, p. 198.** A convocação papal da Primeira Cruzada ocorreu em 1095, séculos depois de Maomé. A questão identifica a representação cristã do islã como heresia ou paganismo como argumento de legitimação. As Cruzadas recorreram à linguagem de recuperação de terras e lugares santos, que também apareceu em campanhas ibéricas. A distinção entre cruzada e reconquista depende do sentido dado aos termos. Ver **Cruzadas** e **Presença islâmica e Reconquista ibérica**.
+6. **UPE 2018, pp. 198–199.** O Saltério de Chludov ilustra a disputa sobre a veneração dos ícones e a destruição de imagens religiosas. Ver **Império Bizantino**.
+7. **UECE 2023, p. 199.** A alternativa destaca a dimensão sagrada da autoridade do imperador bizantino. O alcance dessa autoridade variou, e patriarcas e outros eclesiásticos também exerciam poder. Ver **Império Bizantino**.
+8. **IFSul-RS 2017, p. 199.** O Cisma do Oriente é associado à separação entre a Igreja Católica Romana e a Igreja Ortodoxa. O ano de 1054 marca um episódio de um afastamento gradual. Ver **Império Bizantino**.
+9. **UFPR 2023, p. 199.** O pedido bizantino de ajuda diante do avanço seljúcida antecedeu a Primeira Cruzada. A queda de Constantinopla diante dos otomanos pertence a outro momento. Ver **Império Bizantino** e **Cruzadas**.
+10. **Unesp, p. 199.** A alternativa recupera a oposição cristã à idolatria como antecedente da controvérsia. Para o conflito bizantino em particular, importavam o sentido da veneração e o papel do poder imperial. [Metropolitan Museum of Art, Icons and Iconoclasm in Byzantium](https://www.metmuseum.org/essays/icons-and-iconoclasm-in-byzantium)

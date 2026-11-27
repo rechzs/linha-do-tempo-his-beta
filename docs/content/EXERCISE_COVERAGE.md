@@ -244,3 +244,9 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 8. **UEL-PR 2018, p. 123.** A questão associa pigmentos e possíveis significados mágicos à arte rupestre. A técnica e o significado devem ser avaliados para cada conjunto de pinturas. Ver **Paleolítico**.
 9. **UPE 2017, p. 123.** Mastodontes e preguiças-gigantes eram mamíferos da megafauna pleistocênica. A investigação do vale do São Francisco situa a história da ocupação humana muito antes da chegada portuguesa. Ver **Paleolítico**.
 10. **UFSM-RS, p. 123.** A Revolução Agrícola, ou Neolítica, envolve domesticação, cultivo e mudanças de subsistência que favoreceram a formação de aldeias. Ver **Revolução Neolítica**.
+
+### BNCC em foco, p. 124
+
+1. **UFSM-RS.** O estudo histórico das relações entre sociedades e ecossistemas pode combinar dados da Biologia e da Geografia com a investigação das formas de trabalho, ocupação e cultivo. A capacidade de dialogar com outras disciplinas caracteriza a **interdisciplinaridade**. Ver **História, memória e fontes**.
+2. **UFBA.** A comparação entre as gerações mobiliza duas dimensões centrais do conhecimento histórico: o **tempo**, no qual se observam mudanças e permanências, e a **ação humana em sociedade**, que produz essas transformações. As tecnologias de comunicação, os transportes e os hábitos de vestir são exemplos usados no texto. Ver **História, memória e fontes**.
+3. **UEA-AM 2019.** A investigação usa fontes variadas produzidas por seres humanos em sociedade. Um **artefato** é um objeto produzido ou modificado pela ação humana. A semelhança de uma pedra com um instrumento pode motivar uma hipótese. Marcas de fabricação, contexto e outras evidências ajudam a distinguir uma peça trabalhada de uma pedra fraturada por causas naturais. Ver **História, memória e fontes** e **Paleolítico**.

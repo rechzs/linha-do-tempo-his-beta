@@ -673,7 +673,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 A conclusão do texto registra resistências de chefias locais à convocação da Guarda Nacional e de proprietários à alforria para recrutamento, inclusive com indenização imperial.
 
-### Exercícios complementares, pp. 100–106, questões 1–26
+### Exercícios complementares, pp. 100–108, questões 1–33
 
 1. **Fuvest-SP, p. 100.** A antecipação da maioridade em 1840 encerrou a Regência e favoreceu a volta dos liberais ao governo. A primeira quadrinha celebra a união em torno de D. Pedro II. A segunda desconfia da continuidade dos mesmos dirigentes.
 2. **UFJF/Pism-MG 2022, p. 100.** Um fator da crise monárquica foi o atrito entre oficiais e governo durante a Questão Militar. Como atributo republicano, a chefia do Estado deixou de ser hereditária.
@@ -701,3 +701,10 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 24. **UFJF/Pism-MG 2023, p. 106.** O gráfico sinaliza o peso das perdas civis paraguaias. Os números são estimativas, e a comparação entre mortes totais e combatentes mobilizados não estabelece sozinha a causa das mortes.
 25. **UPF-RS 2020, p. 106.** A guerra onerou as finanças brasileiras, ampliou a projeção do Exército e deixou o Paraguai ocupado e sujeito a perdas territoriais e obrigações de guerra. López morreu em Cerro Corá em 1870. Corretas I, III e IV.
 26. **Unesp 2017, p. 106.** A cláusula de livre navegação do Alto Paraná e do rio Paraguai mostra o interesse imperial em preservar o trânsito fluvial até Mato Grosso.
+27. **Enem PPL 2020, p. 107.** Os protestos nas ocorrências policiais partiram dos proprietários, que reclamavam da perda do trabalho que exploravam. As prisões e remessas à Corte mostram a coerção sofrida pelos recrutados.
+28. **UPE/SSA 2022, p. 107.** A modernização e o desenvolvimento do país faziam parte do discurso de defensores da República. O federalismo era uma reivindicação importante de grupos republicanos.
+29. **UEPG-PR 2020, pp. 107–108.** Corretos 01, 02, 04 e 16. A guerra fortaleceu o Exército, o café liderou as exportações, e abolicionismo, republicanismo e imigração transformaram o Império. A população permaneceu predominantemente rural. A descrição de terras sulinas como ociosas reproduz a perspectiva de políticas colonizadoras. Soma 23.
+30. **Fuvest-SP 2018, p. 108.** Arlt se espanta com os 42 anos entre a abolição e sua visita. A emancipação jurídica ocorreu em etapas e a abolição resultou de mobilização abolicionista e resistência de pessoas escravizadas. O cálculo do diálogo serve à crônica e não prova a condição individual das pessoas nascidas antes de 1888.
+31. **Fuvest-SP, p. 108.** Castro Alves criticou a violência da escravização e do tráfico atlântico. A poesia fortaleceu a denúncia pública da escravidão. A abolição e a crise da monarquia decorreram de processos políticos e sociais mais amplos.
+32. **Fuvest-SP 2021, p. 108.** A compra tornou-se regra nas terras devolutas, favorecendo quem possuía capital. A barreira ao lote próprio ajudava a manter trabalhadores livres disponíveis para os cafezais e favorecia sua contratação nas propriedades. A lei também autorizou medidas de colonização.
+33. **Fuvest-SP, p. 108.** Caxias refere-se à Guerra do Paraguai, travada contra Brasil, Argentina e Uruguai. Para o Brasil, o conflito gerou despesas e endividamento e fortaleceu a projeção do Exército.

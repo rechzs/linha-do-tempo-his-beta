@@ -624,7 +624,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 7
 
-### Exercícios propostos, pp. 89–91, questões 1–11
+### Exercícios propostos, pp. 89–92, questões 1–14
 
 1. **UEFS-BA 2018.** A expressão “ficção parlamentar” destaca que a formação e a queda dos gabinetes dependiam do imperador e do Poder Moderador, enquanto a maioria parlamentar tinha um papel diferente daquele observado no modelo britânico. [Senado Federal, parlamentarismo no Império](https://www12.senado.leg.br/noticias/materias/2007/02/09/parlamentarismo-no-brasil-vigorou-no-imperio-e-apos-renuncia-de-janio-quadros)
 2. **UEM-PR 2021.** A obra de Machado de Assis ilumina a sociedade oitocentista. A intervenção no Uruguai favoreceu Venâncio Flores e agravou as tensões que levaram à Guerra do Paraguai. Iluminação a gás, bondes de tração animal e redes de esgoto transformaram o Rio. O trabalho escravizado permaneceu central na expansão inicial do café, e a guerra gerou gastos e endividamento.
@@ -637,3 +637,6 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 9. **Unesp 2024, p. 91.** O Poder Moderador permitia ao imperador intervir na formação dos gabinetes e dissolver a Câmara. Após 1889, a distribuição de poder entre União e estados e a estabilidade do novo regime ficaram em disputa, como mostram os conflitos entre Executivo e Congresso e as revoltas da década de 1890.
 10. **UECE 2017, p. 91.** Os requisitos escalonados de renda e o limite de eleitores por paróquia mostram que a participação era restrita. A população recenseada servia de base de cálculo, independentemente de quem podia votar.
 11. **UFJF/Pism-MG 2022, p. 91.** Os sambas destacam protagonistas diferentes na memória da abolição. Um enfatiza a resistência negra ligada a Zumbi e Palmares, e o outro celebra a assinatura da Lei Áurea por Isabel.
+12. **UERJ 2024, p. 92.** A exposição tratava indígenas como representantes de uma etapa que os naturalistas chamavam de primitiva. Essa hierarquia associa sua representação à ideia de barbárie.
+13. **Famema-SP 2019, p. 92.** No Oeste paulista, o recrutamento de imigrantes e os investimentos em ferrovias fizeram parte da reorganização da cafeicultura. O trabalho escravizado e o livre coexistiram durante a transição.
+14. **Unioeste-PR 2022, p. 92.** A afirmação incorreta apresenta a lei como favorável, na prática, aos pequenos posseiros. A compra como regra dizia respeito às terras devolutas, e a lei também previa condições para legitimar certas posses anteriores. O dispositivo sobre compra está no artigo 1º. [Lei de Terras, 1850](https://planalto.gov.br/ccivil_03/leis/l0601-1850.htm)

@@ -96,3 +96,7 @@ O cartão da Lei Áurea recebeu a reprodução do Arquivo Nacional, disponibiliz
 ## Capítulo 26
 
 A fotografia de Flávio de Barros documenta as ruínas da igreja de Canudos em 1897. Seu exemplar digital foi localizado em reprodução bibliográfica e o acervo físico segue por confirmar. O retrato de João Cândido foi publicado em dezembro de 1910 e está identificado no acervo do Arquivo Público do Estado de São Paulo. Os seis demais cartões permanecem em pesquisa. [Canudos](https://commons.wikimedia.org/wiki/Special:Redirect/page/10197567) · [João Cândido](https://commons.wikimedia.org/wiki/Special:Redirect/page/149664111)
+
+## Capítulo 27
+
+O cartão da marcha sufragista recebeu a fotografia de G. V. Buck. A cópia foi obtida pelo Commons após o CDN da Library of Congress retornar HTTP 403. Os demais cartões seguem em pesquisa.

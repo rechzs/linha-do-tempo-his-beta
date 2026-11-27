@@ -116,3 +116,7 @@ O cartão da Grande Depressão recebeu a fotografia da multidão diante da Bolsa
 ## Capítulo 31
 
 O cartão do New Deal recebeu a fotografia da assinatura da Lei de Seguridade Social em 1935. A custódia do exemplar e as imagens dos demais cartões seguem em pesquisa.
+
+## Capítulo 32
+
+Jesse Owens recebeu a fotografia do salto em distância em Berlim, sob licença CC BY-SA 3.0 DE. Os demais cartões seguem em pesquisa.

@@ -2703,5 +2703,29 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "18-l4-frente-2-capitulo-12-periodo-entreguerras-marco-6-1": [
+    {
+      "path": "/media/f836c769f4b21bf87fe54b5ab2ec9d3e2fbe613a9c38b9b25cd7d55401a28795.jpg",
+      "width": 568,
+      "height": 800,
+      "alt": "Jesse Owens no ar durante o salto em distância.",
+      "caption": "Jesse Owens no salto em distância nos Jogos de Berlim de 1936, uma das quatro provas em que conquistou ouro.",
+      "credit": "Bundesarchiv, Bild 183-R96374 / CC BY-SA 3.0 DE",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R96374,_Berlin,_Olympiade,_Jesse_Owens_beim_Weitsprung.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bundesarchiv_Bild_183-R96374%2C_Berlin%2C_Olympiade%2C_Jesse_Owens_beim_Weitsprung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Berlin, Olympiade, Jesse Owens beim Weitsprung",
+      "portugueseTitle": "Jesse Owens no salto em distância em Berlim",
+      "productionDate": "Agosto de 1936",
+      "depictedDate": "1936",
+      "representation": "Fotografia histórica",
+      "holdingInstitution": "Bundesarchiv",
+      "relationship": "Registro de uma das provas disputadas nos Jogos abordados no cartão.",
+      "commonsPageId": 5368787,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

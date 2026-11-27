@@ -478,7 +478,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 ## L2, Frente 1, capítulo 4
 
-### Exercícios propostos, pp. 25–27, questões 1–10
+### Exercícios propostos, pp. 25–28, questões 1–15
 
 1. **ESPM-SP, p. 25.** Pombal acusava a Companhia de Jesus de exercer autoridade própria e resistir ao poder régio. A expulsão de 1759 inseriu-se na política de centralização.
 2. **Mackenzie-SP, p. 25.** Além do ensino, a disputa envolvia o controle das fronteiras, das populações missioneiras e dos recursos econômicos. Ver **Reformas pombalinas**.
@@ -490,3 +490,8 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 8. **PUC-Campinas 2018, p. 27.** A alternativa relaciona o desgaste do exclusivo colonial às transformações econômicas do século XVIII. As reformas da Coroa procuravam reforçar o controle, enquanto a expansão comercial e industrial ampliava as pressões sobre os monopólios.
 9. **Mackenzie-SP 2023, p. 27.** Os panfletos afixados em Salvador em 1798 remetem à Conjuração Baiana, também chamada Revolta dos Alfaiates. O movimento articulou propostas de república, igualdade e abolição.
 10. **Enem 2021, p. 27.** O ponto de divergência é o peso das instituições de ensino na formação de identidades. José Murilo de Carvalho destaca a formação burocrática das elites, enquanto Alfredo Ávila Rueda atribui maior peso à circulação de impressos na construção de regionalismos hispano-americanos.
+11. **Mackenzie-SP 2020, pp. 27–28.** A repressão retratada por Goya exemplifica a ocupação francesa. A crise da monarquia espanhola abriu espaço para disputas de governo na América. A alternativa identifica os criollos, mas chama José Bonaparte de imperador. Seu título era rei da Espanha.
+12. **UFRGS 2020, p. 28.** Os chefes personalistas apoiados em redes locais e contingentes armados aparecem como caudilhos. Ver **Independências da América espanhola**.
+13. **Acafe-SC 2017, p. 28.** A exceção confunde os chapetones, nascidos na Espanha, com os criollos, nascidos na América. Cabildos e juntas atuaram na crise de legitimidade. A Doutrina Monroe, anunciada em 1823, expressou oposição à recolonização europeia.
+14. **Acafe-SC 2019, p. 28.** A exceção atribui a ruptura aos chapetones e supõe um governo unitário de todas as juntas. O Congresso do Panamá (1826) foi uma tentativa posterior de coordenação entre Estados independentes.
+15. **FICSAE-SP 2021, p. 28.** Desmontar a ordem colonial envolvia contestar o monopólio e as restrições de comércio e produção. O trabalho compulsório e os privilégios sociais tiveram trajetórias distintas após as independências.

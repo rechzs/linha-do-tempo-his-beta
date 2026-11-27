@@ -879,3 +879,11 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 1. **Fuvest-SP.** O setor têxtil gerava receitas aduaneiras para a Coroa, rendas para proprietários ligados à produção de lã e trabalho para fiandeiros, tecelões e outros ofícios. Essa base de mercados e conhecimentos produtivos favoreceu a industrialização posterior, liderada pela mecanização do algodão.
 2. **Unicamp-SP.** No texto, o trabalho aparece como castigo após a queda na leitura bíblica mobilizada pelo autor, dever moral para ideólogos burgueses e atividade desvalorizada entre aristocratas. A burguesia industrial organizou a disciplina por horários, fiscalização, divisão de tarefas e sanções.
 3. **UFU-MG.** A Enciclopédia de Diderot e d’Alembert sistematizou e divulgou conhecimentos de ciências, artes e ofícios. Reforçou a crítica intelectual, valorizou o conhecimento técnico e ampliou a circulação de ideias em meio à censura.
+
+## L2 · Frente 2 · Capítulo 8 · Revoluções Atlânticas
+
+### Revisão da exposição, pp. 167–169
+
+- **Página 167.** Mudança no sentido político de revolução. Hobsbawm enfatiza a transformação da ordem social e econômica. Palmer destaca a ruptura com privilégios de nascimento.
+- **Páginas 168–169.** Companhia de Londres, Jamestown, servidão por contrato, Maryland e comunidades puritanas da Nova Inglaterra. Expansão colonial e resistência indígena.
+- **Página 169.** Plantation, escravidão e circuitos atlânticos. Diferenças regionais e espaços de autogoverno ajudam a explicar a reação posterior ao maior controle britânico.

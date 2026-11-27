@@ -107,7 +107,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes condições de dependência e cativeiro. Ver **Fim do tráfico atlântico**.
 
-### Exercícios complementares, pp. 68–72
+### Exercícios complementares, pp. 68–73
 
 1. **Unicamp-SP 2020, p. 68.** Os autores criticam cobiça, pilhagem e violência, assim como os efeitos da expansão sobre a sociedade portuguesa. A diplomacia de Nzinga diante do avanço português oferece um exemplo de resistência. Ver **Grandes navegações** e **Fim do tráfico atlântico**.
 2. **Unicamp-SP 2019, p. 68.** A passagem de viajantes do Japão ao México e o interesse do cronista pelas roupas e armas exemplificam contatos culturais. O diário registra uma perspectiva indígena sobre as conexões que atravessavam a sociedade colonial. Ver **Conquista da América e encontro de mundos**.
@@ -121,3 +121,9 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 10. **Unesp 2022, p. 71.** A moldura católica das irmandades coexistia com o uso ativo desses espaços por pessoas negras para recriar vínculos e práticas culturais. Ver **Montagem da colonização portuguesa**.
 11. **Unesp 2022, p. 71.** Coleta e agricultura integravam modos de subsistência diversos. O termo “rudimentar” da alternativa simplifica o conhecimento agrícola indígena. Ver **Período pré-colonial no Brasil**.
 12. **UFU-MG 2016, pp. 71–72.** As trocas internas sustentaram grupos mercantis e permitiram acumulação dentro da própria colônia, coexistindo com os circuitos de exportação. Ver **Montagem da colonização portuguesa**.
+13. **Fuvest-SP 2020, p. 72.** Guamán Poma critica a exploração indígena no Peru colonial sob domínio espanhol. Os animais alegorizam autoridades que lucravam com a dominação. O cacique entre eles revela conflitos e intermediação dentro do próprio mundo indígena. Ver **Conquista da América e encontro de mundos**.
+14. **UFPR 2024, p. 72.** A participação tlaxcalteca e cempoalteca mostra divisões entre povos indígenas. Epidemias contribuíram para o avanço espanhol. Ver **Conquista da América e encontro de mundos**.
+15. **Fuvest-SP 2018, pp. 72–73.** A disputa entre Huáscar e Atahualpa favoreceu Pizarro. O quadro contrapõe a movimentação das mulheres indígenas à solenidade dos espanhóis e reelabora a conquista no contexto nacional peruano do século XIX. A mineração, especialmente de prata, ocupou lugar central na economia do vice-reinado. Ver **Conquista da América e encontro de mundos**. [Arquivo do Museu de Arte de Lima](https://archivo.mali.pe/index.php/Detail/objects/4714)
+16. **Unicamp-SP 2019, p. 73.** A petição de Juan Garrido documenta um homem negro livre reivindicando reconhecimento pela participação na conquista. Ver **Conquista da América e encontro de mundos**.
+17. **Unicamp-SP 2023, p. 73.** O tráfico deslocou pessoas que conheciam o cultivo e o beneficiamento do arroz africano. O milho é americano, e a transmissão de saberes sobre seu cultivo envolveu o contato entre indígenas, africanos e colonos. Ver **Fim do tráfico atlântico**. [Pesquisa de Carney e Watkins](https://www.scielo.br/j/bgoeldi/a/98kfjyqXfS97XsStHJwQg5K/)
+18. **UECE 2025, p. 73.** Fugas e formação de quilombos somaram-se a estratégias de resistência e recriação cultural. Ver **Fim do tráfico atlântico**.

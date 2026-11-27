@@ -100,3 +100,7 @@ A fotografia de Flávio de Barros documenta as ruínas da igreja de Canudos em 1
 ## Capítulo 27
 
 O cartão da marcha sufragista recebeu a fotografia de G. V. Buck. A cópia foi obtida pelo Commons após o CDN da Library of Congress retornar HTTP 403. Os demais cartões seguem em pesquisa.
+
+## Capítulo 28
+
+Os dois cartões de Versalhes compartilham a pintura de William Orpen. A legenda identifica a delegação alemã no ato da assinatura. Os seis demais cartões seguem na fila iconográfica.

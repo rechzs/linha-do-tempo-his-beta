@@ -1,11 +1,18 @@
+import { icon, mountSound } from './study-ui.js';
+
 const tracks = {
   turn: 'button1', chapter: 'button2', start: 'start',
   victory: 'sf6', miss: 'error', seal: 'missioncomplete',
 };
 
 export function startGame() {
-  const toggle = document.querySelector('#sound');
-  const settings = toggle.closest('details');
+  const settings = document.querySelector('.settings');
+  settings.querySelector('summary').append(icon('settings'));
+  const renderSound = mountSound(document.querySelector('#sound-control'), enabled => {
+    setSound(enabled);
+    if (enabled) play('turn');
+    soundChanged(enabled);
+  });
   settings.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || !settings.open) return;
     event.preventDefault();
@@ -18,6 +25,15 @@ export function startGame() {
   const audio = document.querySelector('#game-audio');
   audio.volume = .45;
   let muted = true;
+  let soundChanged = () => {};
+  function setSound(enabled) {
+    muted = !enabled;
+    renderSound(enabled);
+    if (muted) audio.pause();
+  }
+  let localSound = false;
+  try { localSound = localStorage.getItem('history-timeline-sound') === 'on'; } catch {}
+  setSound(localSound);
   let scene;
   let engine;
 
@@ -28,13 +44,6 @@ export function startGame() {
     else audio.currentTime = 0;
     audio.play().catch(() => {});
   }
-
-  toggle.addEventListener('click', () => {
-    muted = !muted;
-    toggle.setAttribute('aria-checked', String(!muted));
-    if (muted) audio.pause();
-    else play('turn');
-  });
 
   function animate(action) {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -73,8 +82,17 @@ export function startGame() {
     });
   }
 
-  return { signal(action) {
-    play(action);
-    if (action !== 'miss') animate(action);
-  }};
+  return {
+    setSound,
+    get localSound() { return localSound; },
+    setLocalSound(enabled) {
+      localSound = enabled;
+      try { localStorage.setItem('history-timeline-sound', enabled ? 'on' : 'off'); } catch {}
+    },
+    onSoundChange(callback) { soundChanged = callback; },
+    signal(action) {
+      play(action);
+      if (action !== 'miss') animate(action);
+    },
+  };
 }

@@ -1,5 +1,6 @@
 import { createHash, randomBytes, randomUUID } from 'node:crypto';
 import pg from 'pg';
+import { accountFields, authError, createStudyIdentity, validPassword } from './study-auth.mjs';
 import { gradeAttempt, publicQuestion } from './dist/study-attempt.js';
 import { studyProgress } from './dist/study-progress.js';
 import { createStudyScheduler } from './dist/study-scheduler.js';
@@ -240,7 +241,7 @@ async function submitAnswer(db, learnerId, data, scheduler) {
   return result;
 }
 
-async function overview(db, learnerId, scheduler) {
+async function overview(db, learnerId, scheduler, user) {
   const { rows: [counts] } = await db.query(`
     SELECT count(*) FILTER (WHERE reason = 'new')::int AS first_total,
       count(*) FILTER (WHERE reason = 'new' AND a.correct)::int AS first_correct,
@@ -257,8 +258,15 @@ async function overview(db, learnerId, scheduler) {
   const progress = await progressFor(db, learnerId);
   const probeAvailable = await probeAllowed(db, learnerId, now) &&
     eligibleProbes(await objectivesFor(db, learnerId), progress, now).length > 0;
+  const visits = user ? (await db.query(`
+    SELECT event_id FROM study.visit WHERE learner_id=$1 ORDER BY last_viewed_at DESC, event_id
+  `, [learnerId])).rows : [];
+  const preferences = user ? (await db.query('SELECT sound_enabled FROM study.learner WHERE id=$1', [learnerId])).rows[0] : null;
   return {
     ...progress,
+    soundEnabled: preferences?.sound_enabled ?? false,
+    lastVisitedEventId: visits[0]?.event_id ?? null,
+    visitedEventIds: visits.map(entry => entry.event_id),
     hasOpenLesson: session.open,
     probeAvailable,
     metrics: {
@@ -273,9 +281,16 @@ async function overview(db, learnerId, scheduler) {
   };
 }
 
-async function exportProgress(db, learnerId) {
+async function exportProgress(db, learnerId, user) {
   const exportData = {};
-  for (const table of ['reading', 'session', 'session_item', 'attempt', 'memory']) {
+  const tables = ['reading', 'session', 'session_item', 'attempt', 'memory'];
+  if (user) {
+    tables.push('visit');
+    exportData.account = { name: user.name, email: user.email };
+    const { rows: [prefs] } = await db.query('SELECT sound_enabled FROM study.learner WHERE id=$1', [learnerId]);
+    exportData.preferences = { soundEnabled: prefs.sound_enabled };
+  }
+  for (const table of tables) {
     const { rows } = await db.query(`SELECT to_jsonb(t) - 'learner_id' AS entry FROM study.${table} t WHERE learner_id=$1`, [learnerId]);
     exportData[table] = rows.map(row => row.entry);
   }
@@ -285,12 +300,41 @@ async function exportProgress(db, learnerId) {
 const studyRoutes = new Set([
   'POST /api/study/bootstrap', 'GET /api/study/progress', 'POST /api/study/read',
   'GET /api/study/lesson', 'POST /api/study/lesson', 'POST /api/study/answer',
-  'GET /api/study/export', 'POST /api/study/delete',
+  'GET /api/study/export', 'POST /api/study/delete', 'POST /api/study/visit',
 ]);
 
-export async function createStudyApi({ connectionString, readChapter, desiredRetention }) {
+const accountRoutes = new Set([
+  'GET /api/study/account', 'POST /api/study/sign-up', 'POST /api/study/sign-in',
+  'POST /api/study/sign-out', 'POST /api/study/password', 'POST /api/study/delete-account',
+  'POST /api/study/preferences',
+]);
+
+function checkAuth(result) {
+  if (!result.error) return result.data;
+  const failure = authError(result.error);
+  throw new StudyError(failure.status, failure.message);
+}
+
+async function learnerForSubject(db, subject, guestToken) {
+  await db.query('SELECT pg_advisory_xact_lock(hashtext($1))', ['study-account:' + subject]);
+  const existing = await db.query('SELECT id FROM study.learner WHERE auth_subject=$1 FOR UPDATE', [subject]);
+  if (existing.rowCount) return existing.rows[0].id;
+  if (/^[A-Za-z0-9_-]{43}$/.test(guestToken ?? '')) {
+    const claimed = await db.query(`
+      UPDATE study.learner SET auth_subject=$1, session_token_hash=NULL
+      WHERE session_token_hash=$2 AND auth_subject IS NULL RETURNING id
+    `, [subject, tokenHash(guestToken)]);
+    if (claimed.rowCount) return claimed.rows[0].id;
+  }
+  const id = randomUUID();
+  await db.query('INSERT INTO study.learner (id, auth_subject) VALUES ($1,$2)', [id, subject]);
+  return id;
+}
+
+export async function createStudyApi({ connectionString, readChapter, desiredRetention, identity, chapterForEvent }) {
   const scheduler = await createStudyScheduler(desiredRetention);
   const pool = new pg.Pool({ connectionString, max: 5, connectionTimeoutMillis: 5_000, statement_timeout: 7_000 });
+  const identify = identity && createStudyIdentity({ ...identity, database: pool });
   pool.on('error', error => console.error('Study pool:', error.code ?? error.name));
   return async function studyApi(request, response, path) {
     const send = (status, data) => {
@@ -301,7 +345,7 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
     try {
       const route = request.method + ' ' + path;
       const chapterRequest = request.method === 'GET' && path.startsWith('/api/study/chapter/');
-      if (!chapterRequest && !studyRoutes.has(route)) throw new StudyError(404, 'Ação indisponível.');
+      if (!chapterRequest && !studyRoutes.has(route) && !(identity && accountRoutes.has(route))) throw new StudyError(404, 'Ação indisponível.');
       const fetchSite = request.headers['sec-fetch-site'];
       if (fetchSite && fetchSite !== 'same-origin' && fetchSite !== 'none') {
         throw new StudyError(403, 'Origem indisponível.');
@@ -311,15 +355,62 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
       if (!secure && !/^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/.test(request.headers.host ?? '')) {
         throw new StudyError(403, 'Use HTTPS para abrir o estudo.');
       }
+      const origin = (secure ? 'https://' : 'http://') + request.headers.host;
+      if (request.headers.origin && request.headers.origin !== origin) throw new StudyError(403, 'Origem indisponível.');
       const token = request.headers.cookie?.split(/;\s*/).find(cookie => cookie.startsWith(cookieName + '='))?.slice(cookieName.length + 1);
+      let user;
+      let auth;
+      if (identity) {
+        const context = identify(request, response);
+        auth = context.auth;
+        if (route === 'POST /api/study/sign-out') {
+          checkAuth(await auth.signOut());
+          return send(200, { signedOut: true });
+        }
+        const signup = route === 'POST /api/study/sign-up';
+        const signin = route === 'POST /api/study/sign-in';
+        if (signup || signin) {
+          const fields = accountFields(data, signup);
+          if (!fields) throw new StudyError(400, 'Informe nome, e-mail válido e senha de pelo menos 8 caracteres.');
+          const result = checkAuth(await (signup ? auth.signUp.email(fields) : auth.signIn.email(fields)));
+          user = result?.user;
+          if (!user || !result.token) throw new StudyError(403, 'Confirme o e-mail para entrar.');
+        } else if (context.hasSession) {
+          const result = await auth.getSession();
+          if (result.error?.status >= 500) checkAuth(result);
+          user = result.data?.user;
+        }
+        if (route === 'GET /api/study/account') {
+          return send(200, { user: user ? { name: user.name, email: user.email } : null });
+        }
+        if (!user) throw new StudyError(401, 'Entre na sua conta para salvar seu estudo.');
+        // Better Auth deletes its user and the Postgres trigger cascades the learner
+        // in the same transaction, without taking a separate learner lock first.
+        if (route === 'POST /api/study/delete-account') {
+          if (!validPassword(data.password)) throw new StudyError(400, 'Confirme a senha da conta.');
+          if (!checkAuth(await auth.deleteUser({ password: data.password }))?.success) {
+            throw new StudyError(503, 'A exclusão da conta não foi confirmada.');
+          }
+          return send(200, { deleted: true });
+        }
+        if (route === 'POST /api/study/password') {
+          if (!validPassword(data.currentPassword) || !validPassword(data.newPassword)) {
+            throw new StudyError(400, 'Informe as senhas com pelo menos 8 caracteres.');
+          }
+          checkAuth(await auth.changePassword({
+            currentPassword: data.currentPassword, newPassword: data.newPassword, revokeOtherSessions: true,
+          }));
+          return send(200, { changed: true });
+        }
+      }
       db = await pool.connect();
       await db.query('BEGIN');
-      let id;
-      if (/^[A-Za-z0-9_-]{43}$/.test(token ?? '')) {
+      let id = user ? await learnerForSubject(db, user.id, token) : undefined;
+      if (!identity && /^[A-Za-z0-9_-]{43}$/.test(token ?? '')) {
         const { rows } = await db.query('SELECT id FROM study.learner WHERE session_token_hash=$1 FOR UPDATE', [tokenHash(token)]);
         id = rows[0]?.id;
       }
-      let newToken;
+      let newToken = identity && token ? '' : undefined;
       if (!id) {
         if (route !== 'POST /api/study/bootstrap') throw new StudyError(401, 'Abra o estudo para continuar.');
         id = randomUUID();
@@ -328,14 +419,34 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
       }
       let result;
       switch (route) {
+        case 'POST /api/study/sign-up':
+        case 'POST /api/study/sign-in':
+          result = { user: { name: user.name, email: user.email }, progress: await overview(db, id, scheduler, user) };
+          break;
+        case 'POST /api/study/preferences':
+          if (typeof data.soundEnabled !== 'boolean') throw new StudyError(400, 'Preferência inválida.');
+          await db.query('UPDATE study.learner SET sound_enabled=$2 WHERE id=$1', [id, data.soundEnabled]);
+          result = { soundEnabled: data.soundEnabled };
+          break;
         case 'POST /api/study/bootstrap':
         case 'GET /api/study/progress':
-          result = await overview(db, id, scheduler);
+          result = await overview(db, id, scheduler, user);
           break;
         case 'POST /api/study/read': {
           readableChapter(await progressFor(db, id), data.chapterId);
           await db.query('INSERT INTO study.reading (learner_id, chapter_id) VALUES ($1,$2) ON CONFLICT DO NOTHING', [id, data.chapterId]);
-          result = await overview(db, id, scheduler);
+          result = await overview(db, id, scheduler, user);
+          break;
+        }
+        case 'POST /api/study/visit': {
+          if (!user) throw new StudyError(404, 'Visitas indisponíveis.');
+          const chapterId = chapterForEvent(data.eventId);
+          readableChapter(await progressFor(db, id), chapterId);
+          await db.query(`
+            INSERT INTO study.visit (learner_id, event_id) VALUES ($1,$2)
+            ON CONFLICT (learner_id,event_id) DO UPDATE SET last_viewed_at=clock_timestamp()
+          `, [id, data.eventId]);
+          result = { saved: true };
           break;
         }
         case 'GET /api/study/lesson':
@@ -348,7 +459,7 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
           result = await submitAnswer(db, id, data, scheduler);
           break;
         case 'GET /api/study/export':
-          result = await exportProgress(db, id);
+          result = await exportProgress(db, id, user);
           break;
         case 'POST /api/study/delete':
           await db.query('DELETE FROM study.learner WHERE id=$1', [id]);
@@ -362,7 +473,7 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
         }
       }
       await db.query('COMMIT');
-      if (newToken !== undefined) response.setHeader('Set-Cookie', sessionCookie(newToken, secure));
+      if (newToken !== undefined) response.appendHeader('Set-Cookie', sessionCookie(newToken, secure));
       send(200, result);
     } catch (error) {
       if (db) await db.query('ROLLBACK').catch(() => {});

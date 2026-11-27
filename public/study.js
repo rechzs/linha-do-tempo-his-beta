@@ -1,4 +1,5 @@
 import { make } from './historical-content.js';
+import { icon, styleStudyButton } from './study-ui.js';
 
 const route = '/api/study/';
 const labels = { easy: 'Fácil', medium: 'Médio', hard: 'Difícil' };
@@ -20,17 +21,23 @@ function button(text, action, className = '') {
   const control = make('button', text);
   control.type = 'button';
   control.className = className;
+  styleStudyButton(control, className === 'study-secondary' ? 'outline' : 'default');
   control.addEventListener('click', action);
   return control;
 }
 
 export async function loadStudyProgress() {
-  try {
-    return { enabled: true, progress: await api('progress') };
-  } catch (error) {
-    return { enabled: error.status !== 404, progress: null };
-  }
+  const [account, progress] = await Promise.allSettled([api('account'), api('progress')]);
+  return {
+    enabled: progress.status !== 'rejected' || progress.reason.status !== 404,
+    accounts: account.status === 'fulfilled',
+    user: account.status === 'fulfilled' ? account.value.user : null,
+    progress: progress.status === 'fulfilled' ? progress.value : null,
+  };
 }
+
+export const saveStudyVisit = eventId => api('visit', { eventId });
+export const saveStudySound = soundEnabled => api('preferences', { soundEnabled });
 
 export async function confirmStudyReading(id, progress) {
   const save = async () => {
@@ -40,7 +47,96 @@ export async function confirmStudyReading(id, progress) {
   return navigator.locks ? navigator.locks.request('history-timeline-reading', save) : save();
 }
 
-export function studyPrivacy(onDelete) {
+function field(name, text, type, autocomplete) {
+  const label = make('label', text);
+  const input = make('input');
+  input.name = name;
+  input.type = type;
+  input.autocomplete = autocomplete;
+  input.required = true;
+  input.maxLength = type === 'email' ? 254 : type === 'password' ? 128 : 100;
+  if (type === 'password') input.minLength = 8;
+  label.append(input);
+  return label;
+}
+
+export function showStudyAccount(panel, user, onChange, onExit, initialMode = 'sign-in') {
+  const heading = make('h2');
+  const header = make('header');
+  const frame = make('div');
+  const notice = make('p');
+  heading.tabIndex = -1;
+  header.className = 'study-header';
+  frame.className = 'study-frame';
+  notice.setAttribute('role', 'status');
+  header.append(heading, button('Voltar à leitura', onExit, 'study-secondary'));
+  panel.classList.add('study-inline', 'shadcn-surface');
+  panel.replaceChildren(header, frame);
+  panel.scrollIntoView({ block: 'start' });
+
+  async function submit(control, route, payload) {
+    control.disabled = true;
+    notice.textContent = 'Carregando…';
+    try {
+      const result = await api(route, payload);
+      if (result.changed) {
+        control.form?.reset();
+        notice.textContent = 'Senha alterada.';
+      } else await onChange(result);
+    } catch (error) {
+      notice.textContent = error.message;
+    } finally {
+      control.disabled = false;
+    }
+  }
+
+  function show(mode) {
+    const creating = mode === 'sign-up';
+    const editing = mode === 'password';
+    const deleting = mode === 'delete-account';
+    const title = creating ? 'Criar conta' : editing ? 'Trocar senha' : deleting ? 'Excluir conta' : 'Entrar';
+    heading.textContent = user && !editing && !deleting ? 'Minha conta' : title;
+    frame.replaceChildren();
+    notice.textContent = '';
+    if (user && !editing && !deleting) {
+      frame.append(make('p', user.name), make('p', user.email),
+        button('Sair', event => submit(event.currentTarget, 'sign-out', {})), notice);
+      heading.focus({ preventScroll: true });
+      return;
+    }
+
+    const form = make('form');
+    form.className = 'study-account-form';
+    if (creating) form.append(field('name', 'Nome', 'text', 'name'));
+    if (!user) form.append(field('email', 'E-mail', 'email', 'email'));
+    if (editing) {
+      form.append(field('currentPassword', 'Senha atual', 'password', 'current-password'),
+        field('newPassword', 'Nova senha (pelo menos 8 caracteres)', 'password', 'new-password'));
+    } else {
+      form.append(field('password', deleting ? 'Confirme sua senha' : 'Senha (pelo menos 8 caracteres)',
+        'password', creating ? 'new-password' : 'current-password'));
+    }
+    const action = make('button', deleting ? 'Excluir conta definitivamente' : title);
+    action.type = 'submit';
+    styleStudyButton(action, deleting ? 'destructive' : 'default');
+    if (deleting) {
+      action.classList.add('study-destructive');
+      frame.append(make('p', 'Sua conta, leituras, tentativas e revisões serão apagadas permanentemente.'));
+    }
+    form.append(action);
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      void submit(action, mode, Object.fromEntries(new FormData(form)));
+    });
+    frame.append(form, notice);
+    if (!user) frame.append(button(creating ? 'Já tenho conta' : 'Criar uma conta',
+      () => show(creating ? 'sign-in' : 'sign-up'), 'study-secondary'));
+    heading.focus({ preventScroll: true });
+  }
+  show(initialMode);
+}
+
+export function studyPrivacy({ openAccount, onDelete }) {
   const details = make('details');
   details.className = 'study-privacy';
   details.hidden = true;
@@ -54,20 +150,31 @@ export function studyPrivacy(onDelete) {
     catch (error) { notice.textContent = error.message; }
     finally { control.disabled = false; }
   };
-  details.append(make('summary', 'Dados de estudo'), notice, button('Exportar progresso', manage(async () => {
+  const password = button('Trocar senha', () => openAccount('password'));
+  const account = button('Excluir conta', () => openAccount('delete-account'));
+  const progress = button('Excluir progresso', manage(async () => {
+    if (!window.confirm('Excluir permanentemente suas leituras, sessões e revisões?')) return;
+    await api('delete', {});
+    onDelete();
+  }));
+  details.append(make('summary', 'Dados e conta'), notice, button('Exportar dados em JSON', manage(async () => {
     const data = await api('export');
     const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
     const link = make('a');
     link.href = url;
-    link.download = 'history-timeline-progresso.json';
+    link.download = 'history-timeline-dados.json';
     link.click();
     setTimeout(() => URL.revokeObjectURL(url), 1_000);
-  })), button('Excluir progresso', manage(async () => {
-    if (!window.confirm('Excluir as leituras, sessões e revisões deste navegador?')) return;
-    await api('delete', {});
-    onDelete();
-  })));
-  return details;
+  })), password, account, progress);
+  return {
+    element: details,
+    update(user, savedProgress) {
+      details.hidden = !user && !savedProgress;
+      password.hidden = !user;
+      account.hidden = !user;
+      progress.hidden = Boolean(user);
+    },
+  };
 }
 
 export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
@@ -105,7 +212,7 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
     const header = make('header');
     header.className = 'study-header';
     header.append(heading, button('Voltar à leitura', exit, 'study-secondary'));
-    panel.classList.add('study-inline');
+    panel.classList.add('study-inline', 'shadcn-surface');
     panel.replaceChildren(header, notice, frame);
     heading.focus({ preventScroll: true });
     panel.scrollIntoView({ block: 'start' });
@@ -205,6 +312,7 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
     list.className = 'study-options';
     const submit = make('button', 'Responder');
     submit.type = 'submit';
+    styleStudyButton(submit);
     submit.disabled = true;
     if (quiz.format === 'chronology') {
       list.setAttribute('aria-label', 'Ordem do mais antigo ao mais recente');
@@ -238,8 +346,10 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles }) {
             [answer[next], answer[position]] = [answer[position], answer[next]];
             order({ index, offset });
           };
-          const up = button('↑', () => move(-1), 'study-secondary');
-          const down = button('↓', () => move(1), 'study-secondary');
+          const up = button('', () => move(-1), 'study-secondary');
+          const down = button('', () => move(1), 'study-secondary');
+          up.append(icon('up'));
+          down.append(icon('down'));
           up.setAttribute('aria-label', 'Subir: ' + label);
           down.setAttribute('aria-label', 'Descer: ' + label);
           up.disabled = position === 0;

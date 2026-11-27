@@ -1,6 +1,7 @@
 import { createHistoricalCatalog } from './historical-core.js';
 import { drawBody, loadHistory, make } from './historical-content.js';
-import { confirmStudyReading, createInlineStudy, loadStudyProgress, studyPrivacy } from './study.js';
+import { confirmStudyReading, createInlineStudy, loadStudyProgress, saveStudySound, saveStudyVisit, showStudyAccount, studyPrivacy } from './study.js';
+import { icon, mountAccountButton, styleStudyButton } from './study-ui.js';
 import { startGame } from './campaign.js';
 
 const status = document.querySelector('#status');
@@ -12,12 +13,12 @@ const journey = document.querySelector('#journey');
 const exploration = document.querySelector('#exploration');
 const explored = new Set();
 const marks = [
-  [/\bnascimento\b/i, '★', 'Nascimento'],
-  [/\b(morte|falecimento)\b/i, '†', 'Morte'],
-  [/\b(guerras?|batalhas?)\b/i, '⚔︎', 'Guerra'],
-  [/\b(tratados?|acordos?|pactos?|paz de)\b/i, '§', 'Tratado ou acordo'],
-  [/\b(revolu[cç](?:[aã]o|[oõ]es)|revoltas?|rebeli(?:[aã]o|[oõ]es))\b/i, '◇', 'Revolução ou revolta'],
-  [/(?:^|\s)(?:leis?\b|constitui[cç](?:[aã]o|[oõ]es)\b|[ée]ditos?\b|ato adicional\b|ai-5\b|magna carta\b|bill of rights\b|habeas corpus act\b|homestead act\b|clt\b)/i, '¶', 'Lei ou norma'],
+  [/\bnascimento\b/i, 'birth', 'Nascimento'],
+  [/\b(morte|falecimento)\b/i, 'death', 'Morte'],
+  [/\b(guerras?|batalhas?)\b/i, 'conflict', 'Guerra'],
+  [/\b(tratados?|acordos?|pactos?|paz de)\b/i, 'treaty', 'Tratado ou acordo'],
+  [/\b(revolu[cç](?:[aã]o|[oõ]es)|revoltas?|rebeli(?:[aã]o|[oõ]es))\b/i, 'conflict', 'Revolução ou revolta'],
+  [/(?:^|\s)(?:leis?\b|constitui[cç](?:[aã]o|[oõ]es)\b|[ée]ditos?\b|ato adicional\b|ai-5\b|magna carta\b|bill of rights\b|habeas corpus act\b|homestead act\b|clt\b)/i, 'law', 'Lei ou norma'],
 ];
 async function initialize() {
   const [{ dated, studyChapters }, study] = await Promise.all([loadHistory(), loadStudyProgress()]);
@@ -30,6 +31,28 @@ async function initialize() {
   const selectedMilestone = document.querySelector('#selected-milestone');
   const chapterIndex = document.querySelector('.chapter-index');
   let progress = study.progress;
+  let user = study.user;
+  let lastViewed;
+  let pending = Promise.resolve();
+  for (const id of progress?.visitedEventIds ?? []) explored.add(id);
+  if (user) game.setSound(progress?.soundEnabled ?? false);
+
+  function persistForUser(action, onError) {
+    const owner = user;
+    pending = pending.then(() => owner && owner === user ? action() : undefined).catch(onError);
+  }
+
+  game.onSoundChange(enabled => {
+    if (!user) return game.setLocalSound(enabled);
+    persistForUser(async () => {
+      await saveStudySound(enabled);
+      if (progress) progress.soundEnabled = enabled;
+    }, () => {
+      if (progress) game.setSound(progress.soundEnabled);
+      status.textContent = 'Não foi possível salvar a preferência de som.';
+      status.hidden = false;
+    });
+  });
   let current = campaign[0];
   const chaptersPerCycle = 5;
   const initial = new URL(location.href);
@@ -46,12 +69,21 @@ async function initialize() {
       { cycle: Math.floor(index / chaptersPerCycle), accessible: index < chaptersPerCycle };
   }
 
-  const privacy = studyPrivacy(() => {
+  const privacy = studyPrivacy({ openAccount, onDelete() {
     progress = null;
+    explored.clear();
     history.replaceState(history.state, '', '#' + campaign[0].id);
     render();
-  });
-  if (study.enabled) document.querySelector('.settings-panel').append(privacy);
+  } });
+  if (study.enabled) document.querySelector('.settings-panel').append(privacy.element);
+  const account = make('div');
+  let renderAccount = () => {};
+  if (study.accounts) {
+    account.className = 'timeline-account shadcn-surface';
+    document.querySelector('main').append(account);
+    renderAccount = mountAccountButton(account, () => openAccount());
+    renderAccount(Boolean(user));
+  }
 
   const practice = createInlineStudy(selectedMilestone, {
     eventTitles: new Map(dated.map(entry => [entry.id, entry.title])),
@@ -63,6 +95,26 @@ async function initialize() {
     },
   });
 
+  async function openAccount(mode) {
+    await pending;
+    document.querySelector('.settings').open = false;
+    practice.close();
+    chapterIndex.hidden = true;
+    showStudyAccount(selectedMilestone, user, result => {
+      user = result.user ?? null;
+      progress = result.progress ?? null;
+      explored.clear();
+      lastViewed = undefined;
+      for (const id of progress?.visitedEventIds ?? []) explored.add(id);
+      if (progress?.lastVisitedEventId || !user) {
+        history.replaceState(history.state, '', '#' + (progress?.lastVisitedEventId ?? campaign[0].id));
+      }
+      renderAccount(Boolean(user));
+      game.setSound(user ? progress.soundEnabled : game.localSound);
+      render();
+    }, render, mode);
+  }
+
   function select(id, sound) {
     game.signal(sound);
     if (location.hash.slice(1) !== id) history.pushState(null, '', '#' + id);
@@ -70,7 +122,7 @@ async function initialize() {
   }
 
   function drawDock(center = false) {
-    privacy.hidden = !progress;
+    privacy.update(user, progress);
     const tiles = [];
     const savedScroll = chapters.scrollLeft;
     const activeCycle = progress ? progress.activeCycle : 0;
@@ -99,7 +151,7 @@ async function initialize() {
       if (!study.enabled || ((index + 1) % chaptersPerCycle !== 0 && index !== campaign.length - 1)) continue;
 
       const gate = make('li');
-      gate.className = 'chapter-gate';
+      gate.className = 'chapter-gate shadcn-surface';
       const cycle = state.cycle;
       const done = activeCycle === null || cycle < activeCycle;
       const currentGate = cycle === activeCycle;
@@ -109,6 +161,7 @@ async function initialize() {
         const label = progress.hasOpenLesson ? 'Retomar estudo' : studyReady ? 'Estudar' : 'Revisar cartões';
         const action = make('button', label);
         action.type = 'button';
+        styleStudyButton(action);
         if (practice.active) action.setAttribute('aria-current', 'step');
         action.addEventListener('click', () => {
           chapterIndex.hidden = true;
@@ -124,9 +177,8 @@ async function initialize() {
           ? read < count ? `${read}/${count} capítulos lidos` : 'Prática em preparação'
           : 'Estudo bloqueado';
         if (!done) {
-          const lock = make('span', '🔒');
-          lock.className = 'chapter-lock-icon';
-          lock.setAttribute('aria-hidden', 'true');
+          const lock = icon('lock');
+          lock.classList.add('chapter-lock-icon');
           gate.append(lock);
         }
         gate.append(make('small', caption));
@@ -196,14 +248,25 @@ async function initialize() {
     title.tabIndex = -1;
     selectedMilestone.append(title, drawBody(entry));
     explored.add(entry.id);
+    if (user && lastViewed !== entry.id) {
+      lastViewed = entry.id;
+      persistForUser(() => saveStudyVisit(entry.id), () => {
+        if (lastViewed === entry.id) lastViewed = undefined;
+      });
+    }
     const visited = current.events.filter(event => explored.has(event.id)).length;
     exploration.textContent = visited + ' de ' + current.events.length + ' marcos explorados';
     rail.append(...current.events.map(event => {
       const item = make('li');
       const link = make('a');
       link.href = '#' + event.id;
-      const icon = marks[event.markIndex]?.[1] ?? '●';
-      if (event.date) link.append(make('small', icon + '  ' + event.date.label));
+      const marker = marks[event.markIndex]?.[1] ?? 'milestone';
+      if (event.date) {
+        const date = make('small');
+        date.className = 'event-icon-label';
+        date.append(icon(marker), event.date.label);
+        link.append(date);
+      }
       link.append(make('span', event.date ? event.title.slice(event.date.label.length + 3) : event.title));
       if (event === entry) link.setAttribute('aria-current', 'step');
       if (explored.has(event.id)) link.append(make('small', 'Explorado'));
@@ -222,10 +285,13 @@ async function initialize() {
 
     if (study.enabled && !state.read) {
       const chapterId = current.id;
-      const readButton = make('button', 'Marcar capítulo como lido');
+      const mustSignIn = study.accounts && !user;
+      const readButton = make('button', mustSignIn ? 'Entrar para salvar leitura' : 'Marcar capítulo como lido');
       readButton.type = 'button';
-      readButton.className = 'chapter-read';
+      readButton.className = 'chapter-read shadcn-surface';
+      styleStudyButton(readButton);
       readButton.addEventListener('click', async () => {
+        if (mustSignIn) return openAccount();
         readButton.disabled = true;
         try {
           progress = await confirmStudyReading(chapterId, progress);
@@ -259,6 +325,9 @@ async function initialize() {
   if (previousStudyLink === '' && study.enabled && !location.hash) {
     const next = progress?.chapters.find(chapter => chapter.cycle === progress.activeCycle && !chapter.read);
     if (next) history.replaceState(history.state, '', '#' + next.id);
+  }
+  if (!location.hash && progress?.lastVisitedEventId) {
+    history.replaceState(history.state, '', '#' + progress.lastVisitedEventId);
   }
   render();
 }

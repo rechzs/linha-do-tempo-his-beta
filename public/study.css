@@ -95,3 +95,33 @@
 
 .study-privacy { margin: .35rem 0 0; padding: 0; border: 0; font: .8rem system-ui, sans-serif }
 .study-privacy button { margin: .35rem 0; width: 100%; box-shadow: none }
+
+.timeline-account {
+  position: absolute;
+  top: max(.55rem, env(safe-area-inset-top));
+  right: calc(max(.65rem, env(safe-area-inset-right)) + 3.2rem);
+}
+.study-account-form { display: grid; gap: .85rem; max-width: 28rem }
+.study-account-form button { justify-self: start }
+.study-inline .study-destructive { background: #8c2922; color: #fff; box-shadow: none }
+
+.timeline-icon { display: inline-flex; align-items: center; justify-content: center; vertical-align: middle }
+#rail .event-icon-label { display: flex; align-items: center; gap: .3rem }
+.event-icon-label .timeline-icon svg { width: 1em; height: 1em }
+.study-sound-label { display: flex; align-items: center; gap: .5rem; min-height: 44px; padding-inline: .5rem }
+.study-sound-label #sound {
+  margin-left: auto;
+  min-height: 0;
+  padding: 0;
+  box-shadow: none;
+  background: var(--input);
+}
+.study-sound-label #sound[data-checked] { background: var(--primary) }
+button.study-ui-button { background: var(--primary); color: var(--primary-foreground); box-shadow: none; border-color: transparent }
+button.study-ui-button:hover:enabled { background: color-mix(in srgb, var(--primary) 84%, white) }
+.study-ui-button.study-secondary, .timeline-account button.study-ui-button {
+  background: var(--background);
+  color: var(--foreground);
+  border-color: var(--border);
+}
+.study-inline button.study-destructive { background: var(--destructive); color: white }

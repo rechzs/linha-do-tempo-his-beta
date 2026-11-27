@@ -201,3 +201,15 @@ export function timelineEvents(baseEntries) {
   }
   return entries.filter(entry => entry.date).sort((a, b) => a.date.year - b.date.year || a.sourceLine - b.sourceLine);
 }
+
+export function studyChapterByEvent(entries, dated) {
+  const byId = new Map([...entries, ...dated].map(entry => [entry.id, entry]));
+  const chapters = new Set(entries.filter(entry => entry.level === 1 && /^\d+\./.test(entry.title)).map(entry => entry.id));
+  const result = new Map();
+  for (const entry of byId.values()) {
+    let ancestor = entry;
+    while (ancestor && !chapters.has(ancestor.id)) ancestor = byId.get(ancestor.parent);
+    if (ancestor) result.set(entry.id, ancestor.id);
+  }
+  return result;
+}

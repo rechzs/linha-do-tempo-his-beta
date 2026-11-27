@@ -6,18 +6,15 @@
 <title>História em linha</title>
 <link rel="stylesheet" href="/timeline.css">
 <script type="module" src="/timeline.js"></script>
+<link rel="stylesheet" href="/study-ui.css">
 <link rel="stylesheet" href="/study.css">
 <audio id="game-audio" preload="none" hidden></audio>
 <div id="game-stage" aria-hidden="true"></div>
 <main>
   <details class="settings">
-    <summary aria-label="Configurações"><span aria-hidden="true">⚙</span></summary>
-    <div class="settings-panel">
-      <button id="sound" type="button" role="switch" aria-checked="false">
-        <span class="microphone" aria-hidden="true">🎙︎</span>
-        <span>Som</span>
-        <span class="switch-track" aria-hidden="true"></span>
-      </button>
+    <summary aria-label="Configurações"></summary>
+    <div class="settings-panel shadcn-surface">
+      <div id="sound-control"></div>
     </div>
   </details>
   <p id="status" role="status" hidden></p>

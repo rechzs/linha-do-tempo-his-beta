@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import { brotliCompressSync, gzipSync } from 'node:zlib';
 import pg from 'pg';
+import { studyChapterByEvent, timelineEvents } from './public/catalog-events.js';
 import { createStudyApi } from './study-api.mjs';
 import { createRealtime, rawSql } from '@neon/realtime/server';
 
@@ -12,6 +13,7 @@ const catalogQuery = `SELECT id, parent_id, title, level, source_line, lines
 const mediaTypes = { avif: 'image/avif', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg' };
 const routes = new Map();
 let catalogEntries = [];
+let studyEventChapters = new Map();
 const mediaByEntry = JSON.parse(await readFile(new URL('./public/media.json', import.meta.url), 'utf8').catch(error => {
   if (error.code === 'ENOENT') return '{}';
   throw error;
@@ -23,6 +25,7 @@ function setCatalog(entries) {
   catalogEntries = catalog;
   const bytes = Buffer.from(JSON.stringify(catalog));
   if (!routes.get('/events.json')?.variants.get(null).bytes.equals(bytes)) {
+    studyEventChapters = studyChapterByEvent(catalog, timelineEvents(catalog));
     setRoute('/events.json', bytes, 'application/json; charset=utf-8');
   }
 }
@@ -105,6 +108,8 @@ const audioFiles = ['button1', 'button2', 'error', 'missioncomplete', 'sf6', 'st
 await Promise.all([
   ...audioFiles.map(name => addRoute('/audio/' + name + '.m4a', './public/audio/' + name + '.m4a', 'audio/mp4', false)),
   addRoute('/', './public/index.html', 'text/html; charset=utf-8'),
+  addRoute('/study-ui.js', './dist/study-ui.js', 'text/javascript; charset=utf-8'),
+  addRoute('/study-ui.css', './dist/study-ui.css', 'text/css; charset=utf-8'),
   addRoute('/study.css', './public/study.css', 'text/css; charset=utf-8'),
   addRoute('/study.js', './public/study.js', 'text/javascript; charset=utf-8'),
   addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
@@ -134,6 +139,11 @@ const studyApi = process.env.STUDY_ENABLED === 'true' && process.env.STUDY_DATAB
   ? await createStudyApi({
       connectionString: process.env.STUDY_DATABASE_URL,
       desiredRetention: process.env.STUDY_RETENTION === undefined ? undefined : Number(process.env.STUDY_RETENTION),
+      identity: process.env.STUDY_AUTH_ORIGIN ? {
+        origin: process.env.STUDY_AUTH_ORIGIN,
+        secret: process.env.STUDY_AUTH_SECRET,
+      } : undefined,
+      chapterForEvent: id => studyEventChapters.get(id),
       readChapter(id) {
         const start = catalogEntries.findIndex(entry => entry.id === id && entry.level === 1);
         if (start === -1) return null;

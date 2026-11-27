@@ -1,4 +1,4 @@
-import { timelineEvents } from './catalog-events.js';
+import { studyChapterByEvent, timelineEvents } from './catalog-events.js';
 
 export const make = (tag, value) => {
   const node = document.createElement(tag);
@@ -101,12 +101,9 @@ export async function loadHistory() {
   const entries = await response.json();
   const dated = timelineEvents(entries);
   const numbered = entries.filter(entry => entry.level === 1 && /^\d+\./.test(entry.title));
-  const studyIds = new Set(numbered.map(entry => entry.id));
-  const byId = new Map([...entries, ...dated].map(entry => [entry.id, entry]));
+  const chapterIds = studyChapterByEvent(entries, dated);
   for (const entry of dated) {
-    let ancestor = byId.get(entry.parent);
-    while (ancestor && !studyIds.has(ancestor.id)) ancestor = byId.get(ancestor.parent);
-    entry.studyChapterId = ancestor?.id;
+    entry.studyChapterId = chapterIds.get(entry.id);
     entry.lines = explanations[entry.id] ?? entry.lines;
     entry.media = illustrations[entry.id] ?? entry.media?.filter(media => !media.milestone || entry.inline);
   }

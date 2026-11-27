@@ -673,7 +673,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 A conclusão do texto registra resistências de chefias locais à convocação da Guarda Nacional e de proprietários à alforria para recrutamento, inclusive com indenização imperial.
 
-### Exercícios complementares, pp. 100–105, questões 1–22
+### Exercícios complementares, pp. 100–106, questões 1–26
 
 1. **Fuvest-SP, p. 100.** A antecipação da maioridade em 1840 encerrou a Regência e favoreceu a volta dos liberais ao governo. A primeira quadrinha celebra a união em torno de D. Pedro II. A segunda desconfia da continuidade dos mesmos dirigentes.
 2. **UFJF/Pism-MG 2022, p. 100.** Um fator da crise monárquica foi o atrito entre oficiais e governo durante a Questão Militar. Como atributo republicano, a chefia do Estado deixou de ser hereditária.
@@ -697,3 +697,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 20. **UEM-PR 2023, p. 105.** Corretos 01, 08 e 16. O café inicialmente se expandiu com grandes propriedades e escravidão. Cacau e borracha ganharam importância nas exportações, e o algodão brasileiro enfrentou concorrência dos Estados Unidos. Soma 25.
 21. **Unesp, p. 105.** Pecuária e comércio de gado e couros são exemplos de práticas comuns no Prata colonial. A Guerra da Cisplatina é um conflito oitocentista da região. O Mercosul institucionalizou parte da integração comercial, com exceções nacionais à tarifa externa comum. [Mercosul, listas de exceções](https://polcom.mercosur.int/to/a_3/52)
 22. **Unesp 2018, p. 105.** Brasil, Argentina e Uruguai formaram a Tríplice Aliança contra o Paraguai. Disputas sobre fronteiras, navegação e influência no Uruguai estavam ligadas à consolidação dos Estados da região.
+23. **Fuvest-SP, pp. 105–106.** Meirelles destaca a vitória e a ação militar brasileira. Blanes põe em primeiro plano o custo humano da devastação. A Guerra da Cisplatina exemplifica um conflito anterior ligado à disputa de soberania na região platina, cujo desfecho abriu caminho para o Uruguai independente.
+24. **UFJF/Pism-MG 2023, p. 106.** O gráfico sinaliza o peso das perdas civis paraguaias. Os números são estimativas, e a comparação entre mortes totais e combatentes mobilizados não estabelece sozinha a causa das mortes.
+25. **UPF-RS 2020, p. 106.** A guerra onerou as finanças brasileiras, ampliou a projeção do Exército e deixou o Paraguai ocupado e sujeito a perdas territoriais e obrigações de guerra. López morreu em Cerro Corá em 1870. Corretas I, III e IV.
+26. **Unesp 2017, p. 106.** A cláusula de livre navegação do Alto Paraná e do rio Paraguai mostra o interesse imperial em preservar o trânsito fluvial até Mato Grosso.

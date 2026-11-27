@@ -438,3 +438,15 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 28. **Unicamp-SP, p. 236.** Órbitas elípticas e velocidades variáveis aprimoraram o modelo heliocêntrico ao substituir a hipótese de movimento circular uniforme. [NASA, leis de Kepler](https://science.nasa.gov/solar-system/orbits-and-keplers-laws/)
 29. **UFPR 2020, pp. 236–237.** Após a publicação do Diálogo, Galileu foi condenado em 1633 e obrigado a abjurar. [Sentença e abjuração de Galileu](https://sourcebooks.fordham.edu/mod/1630galileo.asp)
 30. **Fuvest-SP 2018, p. 237.** Corretas III e IV. Benjamin Franklin atuou em estudos sobre eletricidade e na independência americana. Os trabalhos de Lavoisier sobre oxigênio e conservação da matéria exemplificam a valorização iluminista da investigação racional. A questão atribui motivações confessionais ou antirreligiosas indevidas às teorias de Copérnico e Newton.
+
+### Texto complementar, p. 237
+
+**Guia Medieval.** A reportagem apresenta o indexador de pesquisas e recursos didáticos do Laboratório de Estudos Medievais e define neomedievalismo pela recriação contemporânea do passado medieval. [Jornal da USP](https://jornal.usp.br/universidade/o-que-voce-quer-saber-sobre-a-idade-media-guia-da-usp-ajuda-a-encontrar/)
+
+### Exercícios complementares, pp. 238–239, questões 1–5
+
+1. **PUC-PR 2022, p. 238.** Corretos 2, 3 e 4 na leitura proposta. O avanço huno pressionou outros grupos e contribuiu para migrações. Os deslocamentos tiveram causas variadas, e os romanos classificavam povos diversos sob o rótulo de bárbaros. Houve negociação entre hunos e romanos.
+2. **Unesp 2018, p. 238.** É a investidura de um cavaleiro. A bênção papal da espada e a invocação divina na fala do rei são os elementos religiosos. Rolando é sobrinho do rei e recebe dele a espada. A cena associa hierarquia, fidelidade e serviço guerreiro.
+3. **UEM-PR 2018, p. 239.** Identificar o predomínio agrário, a dependência servil, a reciprocidade entre suserano e vassalo e a influência eclesiástica. A autossuficiência era uma tendência, e a circulação monetária e a mobilidade camponesa variaram.
+4. **Enem 2021, p. 239.** A reconstrução depois dos incêndios mudou espaços ocupados e relações comunitárias. O artigo investiga também como as medidas de reconstrução se relacionaram à ascensão do poder dos bispos. [Leandro Duarte Rust, Revista Brasileira de História](https://www.scielo.br/j/rbh/a/MHS9g48Pqys3ngV88pdxcPx/?lang=pt)
+5. **UEL-PR 2018, p. 239.** A Igreja ajudava a legitimar a ordem estamental por meio do discurso das três funções. Instituições eclesiásticas também possuíam terras e exerciam poder senhorial.

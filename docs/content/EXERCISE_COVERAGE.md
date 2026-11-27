@@ -722,7 +722,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 
 ## L2, Frente 2, capítulo 6
 
-### Exercícios propostos, pp. 126–129, questões 1–12
+### Exercícios propostos, pp. 126–131, questões 1–17
 
 1. **Unesp 2022, p. 126.** A justificação pela fé é central no luteranismo. A expansão missionária e educativa, com a atuação dos jesuítas, integra a Reforma Católica.
 2. **Fuvest-SP 2025, pp. 126–127.** Weber investiga afinidades entre trabalho disciplinado, austeridade religiosa e condutas adequadas ao capitalismo. A relação estudada é específica e admite influências recíprocas entre religião e economia.
@@ -736,3 +736,8 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 10. **UFU-MG 2020, p. 129.** A versão impressa tem duas alternativas historicamente incorretas. Trento não definiu a infalibilidade papal, formalizada no Vaticano I em 1870, nem adotou línguas vernáculas como línguas oficiais da Igreja.
 11. **FGV-SP 2017, p. 129.** Segundo Pirenne, a burguesia buscava liberdades comerciais e jurídicas e autonomia administrativa urbana para atuar na ordem medieval vigente.
 12. **UECE 2022, p. 129.** Hobbes explica a instituição de um poder comum como resposta à insegurança do estado de natureza. A passagem de Maquiavel discute as escolhas do governante para conservar o poder.
+13. **Enem PPL 2020, p. 130.** A. A restrição parlamentar à exportação de moedas e metais preciosos exigia licença real e ligava protecionismo a autoridade monárquica.
+14. **UEA-AM 2020, p. 130.** C. O contraste entre tributos sobre a população pobre e a isenção senhorial de impostos diretos exemplifica os privilégios do Antigo Regime.
+15. **FGV-SP 2020, p. 130.** C. As mudanças nos castelos e no lazer aristocrático sugerem a passagem da descentralização política à centralização monárquica.
+16. **UEMG 2023, p. 130.** D. A origem divina da autoridade régia legitima, em Bossuet, a monarquia hereditária.
+17. **Enem 2020, pp. 130–131.** A. O trânsito excepcional de Mozart pelas cortes contrasta com a rigidez das estruturas sociais do Antigo Regime.

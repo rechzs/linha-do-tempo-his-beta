@@ -824,7 +824,7 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 9. **UFRGS 2025, p. 155.** A. A divisão entre Legislativo, Executivo e Judiciário remete à formulação de Montesquieu sobre a limitação do poder.
 10. **Unicentro-PR, p. 155.** E. As críticas iluministas atingiram o absolutismo e os privilégios jurídicos do Antigo Regime.
 
-### Exercícios propostos, pp. 156–160, questões 1–19
+### Exercícios propostos, pp. 156–161, questões 1–20
 
 1. **Uece 2024.** B. A autonomia intelectual é a capacidade de pensar sem tutela. O movimento abrangeu correntes diferentes, e a fisiocracia localizava na agricultura a criação do excedente.
 2. **Famerp-SP 2020.** B. Para Thompson, a fábrica impôs nova disciplina do trabalho e transformou hábitos sociais e ritmos cotidianos.
@@ -845,3 +845,15 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 17. **Enem PPL 2017, p. 160.** D. Igualdade jurídica e liberdade de expressão são direitos civis. Voto e candidatura são direitos políticos, enquanto saúde e previdência são direitos sociais.
 18. **PUC-PR 2023, p. 160.** II e III correspondem à crítica social e à reflexão educacional de Rousseau. A assertiva I reduz indevidamente as diferenças naturais à força física. A IV descreve temas recorrentes, mas a influência revolucionária foi especialmente forte na França e sua extensão ao caso norte-americano pede cautela. Gabarito oficial por confirmar.
 19. **Uece 2023, p. 160.** V–F–F–V. Autonomia e universalidade pertencem ao vocabulário das Luzes. O abolicionismo não foi consenso. A crítica à corrupção do ser humano pela civilização remete a Rousseau, e a máxima laissez faire se opõe a entraves mercantilistas.
+20. **UEM/PAS-PR 2023, pp. 160–161.** 01 + 02 + 04 + 08 = 15. Contrato político, direitos individuais, tolerância, propriedade e governo limitado são traços do liberalismo clássico. A expansão liberal influenciou regimes constitucionais sem introduzir automaticamente sufrágio amplo. A assertiva 16 atribui ao liberalismo uma conciliação econômica liderada pela nobreza que não o caracteriza.
+
+### Texto complementar, p. 161
+
+Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico Negro*, Anais do XII Encontro Estadual de História ANPUH/RS, 2014, pp. 2–6. A trajetória marítima de Equiano conecta escravidão atlântica, Guerra dos Sete Anos, alforria e abolicionismo britânico. O texto reproduzido indica 1765 como ano da alforria. A autobiografia situa a compra em 1766, cronologia adotada pelo London Museum. [Autobiografia, excerto do capítulo V](https://d1lexza0zk46za.cloudfront.net/history/american-documents/documents/oequiano-autobiography-1789.pdf) · [London Museum](https://www.londonmuseum.org.uk/collections/london-stories/olaudah-equiano-writer-abolitionist/).
+
+### Exercícios complementares, p. 162, questões 1–4
+
+1. **UFPR 2020.** Engels escreve no contexto da industrialização e urbanização britânicas. Concentração dos meios de produção e precariedade dos salários e da habitação caracterizam o quadro. A oposição é entre burguesia proprietária e proletariado.
+2. **UFU-MG 2018.** Expansão do trabalho fabril assalariado e urbanização reuniram trabalhadores em condições comuns. A identificação coletiva expressou-se em sindicatos, greves e mobilizações políticas. Exemplos de avanços na primeira metade do século XIX são a revogação da proibição geral de coalizões em 1824, os limites ao trabalho infantil da lei fabril de 1833 e os limites à jornada de mulheres e jovens de 1847 no setor abrangido.
+3. **Unicentro-PR 2023.** A. O relógio traduz a mudança cultural no controle e na percepção do tempo durante o trabalho fabril.
+4. **UEM/PAS-PR 2024.** 01 + 08 = 09. O taylorismo sistematiza tarefas especializadas. A indústria consolida a separação entre proprietários de meios de produção e assalariados. O toyotismo é japonês e posterior, e a mecanização têxtil pioneira ocorreu no século XVIII.

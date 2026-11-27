@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": ">=24"
   },
   "scripts": {
     "build": "node --check server.mjs && node --check public/timeline.js && node --check public/historical-content.js && node --check public/campaign.js && node --check public/sw.js && node db/check-catalog.mjs && tsc",
@@ -18,10 +18,12 @@
     "@neon/realtime": "^0.2.1",
     "pg": "^8.23.1",
     "phaser": "^3.90.0",
+    "ts-fsrs": "6.0.1",
     "ws": "^8.23.0"
   },
   "devDependencies": {
     "railway": "^3.17.0",
+    "temporal-polyfill": "1.0.8",
     "typescript": "^5.9.3"
   }
 }

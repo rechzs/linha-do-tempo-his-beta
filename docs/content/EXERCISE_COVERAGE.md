@@ -107,9 +107,13 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes condições de dependência e cativeiro. Ver **Fim do tráfico atlântico**.
 
-### Exercícios complementares, pp. 68–69
+### Exercícios complementares, pp. 68–70
 
 1. **Unicamp-SP 2020, p. 68.** Os autores criticam cobiça, pilhagem e violência, assim como os efeitos da expansão sobre a sociedade portuguesa. A diplomacia de Nzinga diante do avanço português oferece um exemplo de resistência. Ver **Grandes navegações** e **Fim do tráfico atlântico**.
 2. **Unicamp-SP 2019, p. 68.** A passagem de viajantes do Japão ao México e o interesse do cronista pelas roupas e armas exemplificam contatos culturais. O diário registra uma perspectiva indígena sobre as conexões que atravessavam a sociedade colonial. Ver **Conquista da América e encontro de mundos**.
 3. **Unicamp-SP 2023, pp. 68–69.** A imagem personifica a América e combina convenções europeias com informações difundidas por relatos de viagem. Ver **Conquista da América e encontro de mundos**.
 4. **Unesp 2023, p. 69.** A figura do diabo decorre da interpretação cristã introduzida pela colonização. O texto distingue essa categoria das cosmologias indígenas. Ver **Conquista da América e encontro de mundos**.
+5. **Fuvest-SP 2018, p. 69.** A agricultura intensiva, as cidades e as redes de abastecimento ajudam a explicar as altas densidades no México central e nos Andes. O tributo mexica e as obrigações de trabalho incas mobilizavam recursos de povos submetidos por mecanismos diferentes. A tabela reproduzida repete 10,2% nos Andes, embora 11,5 milhões de um total de 57,3 milhões correspondam a cerca de 20,1%. Ver **Conquista da América e encontro de mundos**.
+6. **Fuvest-SP 2025, pp. 69–70.** As amêndoas de cacau serviam de meio de troca e, torradas e moídas, compunham uma bebida de prestígio. O controle de áreas produtoras foi um dos interesses da expansão mexica. Ver **Conquista da América e encontro de mundos**.
+7. **FGV-SP 2016, p. 70.** A conquista articulou força militar e imposição de novas relações de trabalho. A alternativa correspondente cita também presságios e mitos, cuja circulação e interpretação exigem crítica das fontes. Ver **Conquista da América e encontro de mundos**.
+8. **Unicamp-SP 2025, p. 70.** Juana Antonia Gomiciaga procurou a justiça para reivindicar o reconhecimento da liberdade. A ação judicial constitui uma forma de resistência à escravidão. Ver **Conquista da América e encontro de mundos**.

@@ -759,7 +759,7 @@ A conclusão do texto registra resistências de chefias locais à convocação d
 
 Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira, 2001, pp. 21–23. O exemplo de Benjamin Franklin introduz a noção de ganho lícito e disciplinado como dever. O texto distingue a formação social de uma ética econômica da busca de lucro por si só.
 
-### Exercícios complementares, pp. 136–139, questões 1–23
+### Exercícios complementares, pp. 136–141, questões 1–30
 
 1. **Fuvest-SP.** No campo político-religioso, ruptura da unidade cristã ocidental e reorganização da autoridade eclesiástica, com novas igrejas e ampliação do controle de governantes sobre o culto em certos territórios. No campo socioeconômico, secularização de bens eclesiásticos em determinados territórios e, segundo Weber, afinidade entre práticas ascéticas protestantes e disciplina econômica.
 2. **FGV-SP 2018.** Erasmo critica a comercialização de indulgências. As reformas protestantes levaram a rupturas com Roma, enquanto a Reforma Católica reafirmou doutrinas e reformou a disciplina. A crítica a abusos e o incentivo à instrução religiosa apareceram nos dois campos. A disputa entre Francisco I e Carlos V, inclusive pelo domínio na península Itálica, mostra como a rivalidade dinástica atravessava as divisões religiosas.
@@ -784,3 +784,16 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 21. **Uefs-BA, p. 139.** E. A intervenção econômica mercantilista servia ao fortalecimento do Estado por meio da arrecadação e do controle comercial.
 22. **Unicamp-SP 2025, p. 139.** O massacre atingiu huguenotes identificados por sua confissão. O casamento dinástico pretendia pacificar facções, e a disputa pelo poder na corte explica a dimensão política do ataque. Reformadores defenderam acesso direto à Bíblia em línguas vernáculas e muitas igrejas protestantes conservaram batismo e ceia, diante dos sete sacramentos católicos.
 23. **UEG-GO, p. 139.** Monarquia absolutista. O excerto legitima a obediência ao soberano pela origem divina de sua autoridade.
+24. **PUC-RS 2018, p. 140.** A (V–F–V–F). Projetos urbanos aliaram beleza geométrica e utilidade. Editoras, academias e bibliotecas ampliaram a cultura letrada. A laicização cultural conviveu com práticas religiosas, e a expansão administrativa não impôs à nobreza, como estamento, a adoção de novas profissões.
+25. **Mackenzie-SP 2016, p. 140.** A (apenas I). Hobbes justifica a autoridade soberana pelo pacto voltado à autopreservação, e não pelo direito divino ou por um acordo de isenções e privilégios estamentais.
+26. **UFJF/Pism-MG, p. 140.** E. Stone destaca a ruptura institucional que incluiu a execução do rei, a abolição da monarquia e da Câmara dos Lordes. A limitação da Coroa se consolidou após a Restauração, sobretudo em 1688–1689.
+27. **UPF-RS 2023, p. 141.** I e IV são historicamente defensáveis. A assertiva II traz 1888 em vez de 1688 e exagera a subordinação de Carlos II ao Parlamento em 1660. Se a alternativa D for lida como I, II e IV, a versão impressa fica sem alternativa plenamente correta.
+28. **UFPR, p. 141.** Liberal pelas garantias contra o arbítrio, como o direito de petição. Parlamentar pela limitação da Coroa e pela convocação frequente do Parlamento. Burguesa pela ampliação da influência política de interesses proprietários e mercantis, interpretação que convive com a permanência da aristocracia.
+29. **UEG-GO, p. 141.** A. Richard Cromwell deixou o governo em 1659, e Carlos II voltou em 1660.
+30. **UFRN, p. 141.** O excerto situa a ascensão no início do século XVIII, embora o item a mencione o XVII. A proteção à navegação mercante e a expansão naval e colonial favoreceram a projeção inglesa. Na política, o reforço do Parlamento e das garantias legais forneceu referências para experiências constitucionais posteriores.
+
+### Atividades finais, p. 142, questões 1–3
+
+1. **Uerj 2018.** A imprensa difundiu traduções bíblicas, sermões e panfletos. A ação missionária católica, como a dos jesuítas nas possessões ibéricas, contribui para explicar a predominância institucional católica ali. O monumento de Genebra é uma comemoração seletiva.
+2. **UFG-GO.** A. A relação direta com a Bíblia, favorecida por traduções e impressos, é o exemplo de cultura escrita do século XVI cobrado na questão.
+3. **Unicamp-SP.** Concentração de autoridade na Coroa e legitimação divina são características expressas no trecho de Bossuet. O absolutismo marcou monarquias europeias durante a Idade Moderna, com cronologias diferentes. Nas democracias constitucionais, eleições e mecanismos institucionais de controle e responsabilização limitam os governantes.

@@ -800,7 +800,7 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 
 ## L2 · Frente 2 · Capítulo 7 · O século XVIII: a Revolução Industrial e o Iluminismo
 
-### Revisão da exposição, pp. 143–151
+### Revisão da exposição, pp. 143–153
 
 - **Páginas 144–145.** Artesanato, manufatura e maquinofatura, fontes de energia, fábrica e produtividade. O relato de Tocqueville põe em relação riqueza industrial e deterioração das condições urbanas.
 - **Páginas 144–145.** Pioneirismo britânico e setor algodoeiro. Mercados, crédito, medidas protecionistas, império colonial, escravidão e incentivo econômico à mecanização. Cercamentos e acumulação primitiva foram revistos sem pressupor migração imediata e uniforme às fábricas.
@@ -809,3 +809,11 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 - **Páginas 147–148.** Kant e o uso público da razão, Enciclopédia, espaços de sociabilidade, Revolução Científica e crença no progresso. As posições de Du Châtelet e Condorcet ajudam a identificar divergências sobre o alcance dos direitos. Buffon exemplifica a historicização da natureza.
 - **Página 149.** Simpatia, senso comum, romances e leitura coletiva. Equiano e abolicionismo atlântico. Direitos naturais, consentimento e resistência em Locke, com distinção entre poder federativo e Judiciário.
 - **Páginas 150–151.** Leis positivas e governo moderado em Montesquieu. Crítica aristocrática em Catharine Macaulay, igualdade educacional em Wollstonecraft, republicanismo em Paine e tolerância em Bayle e Voltaire. Rousseau sobre perfectibilidade, desigualdade social, soberania popular e vontade geral.
+- **Páginas 152–153.** Fisiocracia, liberdade econômica e reformismo ilustrado. Exemplos comparados da Prússia, Rússia, Toscana, Áustria, Portugal e monarquia espanhola ilustram o alcance e os limites das reformas por iniciativa régia.
+
+### Revisando, p. 154, questões 1–4
+
+1. **UEPG-PR 2023.** 01 + 02 + 16 = 19. A mecanização atingiu ramos como o da lã, com destaque para o algodão. A divisão das tarefas ampliou a especialização, e as relações atlânticas forneceram insumos e mercados. A referência a Germinal pertence à França industrial do século XIX. [Prova original da UEPG, questão 31](https://cps.uepg.br/vestibular/documentos/2022/provas/Grupo_3.pdf).
+2. **UEPG-PR 2018.** 02 + 08 = 10. Ludistas atacavam máquinas em reação aos efeitos da mecanização. A baixa remuneração e as condições de trabalho estimularam a organização sindical. As proteções legais a mulheres e crianças foram conquistadas de forma gradual.
+3. **UEMG 2017.** D. Ludismo e cartismo exemplificam, respectivamente, destruição seletiva de máquinas e mobilização por reivindicações escritas.
+4. **UFSM/PSS-RS 2025.** I e III. Expandiram-se a mineração e a queima do carvão e a concentração da população urbana. A mecanização continuou dependente de matéria-prima e energia, e a oferta de trabalho fabril conviveu com condições precárias.

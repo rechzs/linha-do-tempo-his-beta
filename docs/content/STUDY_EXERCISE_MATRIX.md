@@ -2,6 +2,40 @@
 
 As páginas indicam a numeração impressa do PV História. Cada vínculo identifica o conteúdo compartilhado entre o exercício e a prática. As questões do aplicativo têm enunciados próprios.
 
+## Revisão das questões ativas no primeiro bloco
+
+As referências desta seção cobrem os 15 objetivos e as 19 versões de questões do piloto. Os verbetes são a leitura disponível na Home. As páginas indicam a evidência consultada na apostila, inclusive quando a questão do aplicativo exige uma inferência própria.
+
+### 1. Das origens humanas às primeiras sociedades urbanas
+
+- **`origem-africana`.** As três variantes pedem África. O exercício 6 (L1, Frente 2, pp. 122–123) menciona fósseis marroquinos de cerca de 300 mil anos. A data de 120 mil anos apresentada na p. 110 diverge desse dado. A questão do aplicativo usa a origem africana e a ordem de grandeza da datação de Jebel Irhoud, sem atribuir uma data exata ao aparecimento da espécie. [Hominização e origem africana](https://linha-do-tempo-production.up.railway.app/#1-c-7-milhoes-300-mil-a-c-hominizacao-e-origem-africana) · [Descrição dos fósseis](https://www.nature.com/articles/nature22336) · [Estudo da datação](https://www.nature.com/articles/nature22335)
+- **`neolitico-excedente`.** A p. 112 (L1, Frente 2) associa o aumento dos excedentes às trocas e à possibilidade de atividades além da produção agrícola. Isso sustenta o gabarito que relaciona produzir e armazenar excedentes à especialização. [Revolução Neolítica](https://linha-do-tempo-production.up.railway.app/#1-c-10-000-4-000-a-c-revolucao-neolitica)
+- **`neolitico-poder`.** A p. 112 (L1, Frente 2) usa a agricultura e os excedentes para contextualizar o aumento da complexidade social. A questão apresenta duas aldeias hipotéticas e pede uma hipótese sobre a concentração de recursos. O gabarito é a formação de hierarquias pelo controle da terra e do estoque, como mecanismo possível e dependente do contexto. [Revolução Neolítica](https://linha-do-tempo-production.up.railway.app/#1-c-10-000-4-000-a-c-revolucao-neolitica)
+
+### 2. Antiguidade no Oriente Médio e no norte da África
+
+- **`mesopotamia-rios`.** As pp. 126–127 (L1, Frente 2) localizam o núcleo da região na planície entre Tigre e Eufrates. [Mesopotâmia](https://linha-do-tempo-production.up.railway.app/#2-c-3-500-a-c-em-diante-mesopotamia)
+- **`fenicios-comercio`.** A p. 133 (L1, Frente 2) descreve redes marítimas que ligavam cidades e núcleos comerciais pelo Mediterrâneo e dá Cartago como exemplo. Isso sustenta a escolha de entrepostos e colônias marítimas como estratégia comercial. [Fenícios](https://linha-do-tempo-production.up.railway.app/#2-c-1-500-300-a-c-fenicios)
+- **`persia-governo`.** As duas variantes combinam satrapias supervisionadas, comunicações e relativa tolerância religiosa. A p. 131 (L1, Frente 2) sustenta a divisão em províncias, a autoridade central e o respeito a cultos locais. A edição das tabuinhas de Persépolis documenta viagens oficiais pelas estradas e o abastecimento de viajantes autorizados, incluindo mensageiros. [Império Persa Aquemênida](https://linha-do-tempo-production.up.railway.app/#2-c-550-330-a-c-imperio-persa-aquemenida) · [Edição das tabuinhas de Persépolis](https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip92.pdf)
+
+### 3. Antiguidade Clássica
+
+- **`cesar-data`.** As duas variantes associam o assassinato de Júlio César a 44 a.C., depois de sua concentração de poderes como ditador. (L1, Frente 2, p. 160.) [República Romana](https://linha-do-tempo-production.up.railway.app/#3-509-27-a-c-republica-romana)
+- **`roma-cronologia`.** A p. 158 (L1, Frente 2) situa o início das Guerras Púnicas em 264 a.C. A p. 160 situa o assassinato de César em 44 a.C. e o começo do Principado em 27 a.C. Essa é a ordem esperada. [República Romana](https://linha-do-tempo-production.up.railway.app/#3-509-27-a-c-republica-romana) · [Império Romano do Ocidente](https://linha-do-tempo-production.up.railway.app/#3-27-a-c-476-d-c-imperio-romano-do-ocidente)
+- **`roma-formas-e-poder`.** A p. 160 (L1, Frente 2) registra a continuidade do Senado e das magistraturas e a concentração de atribuições sob Augusto, inclusive o comando militar. O gabarito explica como as antigas instituições coexistiram com a mudança de regime. [Império Romano do Ocidente](https://linha-do-tempo-production.up.railway.app/#3-27-a-c-476-d-c-imperio-romano-do-ocidente)
+
+### 4. Idades Médias
+
+- **`hegira-data`.** As pp. 188–189 (L1, Frente 2) identificam a migração de Maomé e seus seguidores para Medina em 622 como marco inicial do calendário islâmico. [Origem e expansão do islã](https://linha-do-tempo-production.up.railway.app/#4-610-750-origem-e-expansao-do-isla)
+- **`dois-cismas`.** A p. 199 (L1, Frente 2, exercício 8) aborda a ruptura entre Roma e a Igreja Ortodoxa, com marco em 1054. A p. 219 apresenta papas rivais no Ocidente entre 1378 e 1417 e situa a resolução durante o Concílio de Constança, encerrado em 1418. [Império Bizantino](https://linha-do-tempo-production.up.railway.app/#4-330-1453-imperio-bizantino) · [Crise do feudalismo e transição](https://linha-do-tempo-production.up.railway.app/#4-seculos-xiv-xv-crise-do-feudalismo-e-transicao)
+- **`peste-negociacao`.** A p. 219 e a afirmação I do exercício 21 (L1, Frente 2, p. 243) ligam mortalidade, escassez de mão de obra e reivindicações por condições melhores. O gabarito preserva a variação regional dos resultados. [Crise do feudalismo e transição](https://linha-do-tempo-production.up.railway.app/#4-seculos-xiv-xv-crise-do-feudalismo-e-transicao)
+
+### 5. Península Ibérica, Renascimento e expansão marítima
+
+- **`tordesilhas-data`.** A p. 30 (L1, Frente 1) data o tratado em 1494 e explica seu ajuste em relação à demarcação anterior. [Grandes Navegações](https://linha-do-tempo-production.up.railway.app/#5-1415-1522-grandes-navegacoes)
+- **`navegacoes-sequencia`.** As pp. 30–31 (L1, Frente 1) situam Bartolomeu Dias no cabo em 1488, Vasco da Gama na Índia em 1498 e Cabral na América em 1500. O evento intermediário é o de 1498. [Grandes Navegações](https://linha-do-tempo-production.up.railway.app/#5-1415-1522-grandes-navegacoes)
+- **`expansao-interesses`.** A p. 9 (L1, Frente 1) descreve o apoio da baixa nobreza e de setores mercantis a Avis e relaciona a centralização ao projeto ultramarino. As pp. 13 e 30 contextualizam as rotas e os interesses econômicos. O gabarito apresenta a reorganização política como um dos fatores da expansão. [Revolução de Avis](https://linha-do-tempo-production.up.railway.app/#5-1383-1385-revolucao-de-avis) · [Grandes Navegações](https://linha-do-tempo-production.up.railway.app/#5-1415-1522-grandes-navegacoes)
+
 ## L1, Frente 1
 
 - **Página 14, exercício 4, Revolução de Avis.** O exercício cobra a centralização do poder em Portugal. O objetivo `expansao-interesses`, com a questão `expansao-coroa-mercadores`, aborda o fortalecimento da Coroa e seus vínculos com os interesses mercantis. Consultar os verbetes [Revolução de Avis](https://linha-do-tempo-production.up.railway.app/#5-1383-1385-revolucao-de-avis) e [Grandes Navegações](https://linha-do-tempo-production.up.railway.app/#5-1415-1522-grandes-navegacoes). A identificação direta da centralização ainda precisa de uma questão própria.

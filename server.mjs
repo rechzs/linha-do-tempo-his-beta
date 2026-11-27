@@ -105,6 +105,8 @@ const audioFiles = ['button1', 'button2', 'error', 'missioncomplete', 'sf6', 'st
 await Promise.all([
   ...audioFiles.map(name => addRoute('/audio/' + name + '.m4a', './public/audio/' + name + '.m4a', 'audio/mp4', false)),
   addRoute('/', './public/index.html', 'text/html; charset=utf-8'),
+  addRoute('/study.css', './public/study.css', 'text/css; charset=utf-8'),
+  addRoute('/study.js', './public/study.js', 'text/javascript; charset=utf-8'),
   addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
   addRoute('/historical-core.js', './dist/historical-core.js', 'text/javascript; charset=utf-8'),
   addRoute('/historical-content.js', './public/historical-content.js', 'text/javascript; charset=utf-8'),
@@ -127,6 +129,7 @@ for (const name of media) {
   if (match) await addRoute('/media/' + name, './public/media/' + name, mediaTypes[match[1]], false);
 }
 
+const studyExplanations = JSON.parse(routes.get('/explanations.json').variants.get(null).bytes);
 const studyApi = process.env.STUDY_ENABLED === 'true' && process.env.STUDY_DATABASE_URL
   ? await createStudyApi({
       connectionString: process.env.STUDY_DATABASE_URL,
@@ -135,7 +138,10 @@ const studyApi = process.env.STUDY_ENABLED === 'true' && process.env.STUDY_DATAB
         const start = catalogEntries.findIndex(entry => entry.id === id && entry.level === 1);
         if (start === -1) return null;
         const end = catalogEntries.findIndex((entry, index) => index > start && entry.level === 1);
-        return catalogEntries.slice(start, end === -1 ? undefined : end);
+        return catalogEntries.slice(start, end === -1 ? undefined : end).map(entry => {
+          const supplement = studyExplanations[entry.id];
+          return Array.isArray(supplement) ? { ...entry, lines: [...entry.lines, '', ...supplement] } : entry;
+        });
       },
     })
   : null;

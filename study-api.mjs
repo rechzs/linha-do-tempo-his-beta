@@ -3,7 +3,7 @@ import pg from 'pg';
 import { gradeAttempt, publicQuestion } from './dist/study-attempt.js';
 import { studyProgress } from './dist/study-progress.js';
 import { createStudyScheduler } from './dist/study-scheduler.js';
-import { lessonLimit, planLesson } from './study-queue.mjs';
+import { eligibleProbes, lessonLimit, planLesson } from './study-queue.mjs';
 
 const uuidPattern = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
 const day = 86_400_000;
@@ -82,6 +82,16 @@ async function objectivesFor(db, learnerId) {
   return rows;
 }
 
+async function probeAllowed(db, learnerId, now) {
+  const { rows: [window] } = await db.query(`
+    SELECT NOT EXISTS (
+      SELECT 1 FROM study.attempt a JOIN study.session_item i ON i.id = a.item_id
+      WHERE a.learner_id = $1 AND a.submitted_at > $2 AND i.reason = 'probe'
+    ) AS available
+  `, [learnerId, new Date(+now - day)]);
+  return window.available;
+}
+
 async function appendItem(db, sessionId, learnerId, objectiveId, reason, excluded = null) {
   await db.query(`
     INSERT INTO study.session_item (id, session_id, learner_id, position, objective_id, question_id, question_version, reason)
@@ -118,7 +128,9 @@ async function startLesson(db, learnerId, progress) {
   const resumed = await nextItem(db, learnerId);
   if (resumed) return resumed;
   const seed = randomUUID();
-  const items = planLesson(await objectivesFor(db, learnerId), progress, seed, new Date());
+  const now = new Date();
+  const items = planLesson(await objectivesFor(db, learnerId), progress, seed, now, lessonLimit,
+    await probeAllowed(db, learnerId, now));
   if (!items.length) throw new StudyError(409, 'Leia o ciclo atual ou aguarde as próximas revisões.');
   const id = randomUUID();
   const cycle = progress.canStartLesson ? progress.activeCycle : null;
@@ -242,9 +254,13 @@ async function overview(db, learnerId, scheduler) {
     SELECT EXISTS (SELECT 1 FROM study.session WHERE learner_id=$1 AND finished_at IS NULL) AS open
   `, [learnerId]);
   const now = new Date();
+  const progress = await progressFor(db, learnerId);
+  const probeAvailable = await probeAllowed(db, learnerId, now) &&
+    eligibleProbes(await objectivesFor(db, learnerId), progress, now).length > 0;
   return {
-    ...await progressFor(db, learnerId),
+    ...progress,
     hasOpenLesson: session.open,
+    probeAvailable,
     metrics: {
       firstAttempt: { correct: counts.first_correct, total: counts.first_total },
       delayedProbe: { correct: counts.probe_correct, total: counts.probe_total },

@@ -98,7 +98,7 @@ async function mount() {
     screen('Estudo');
     const names = await titles;
     if (!dialog.open) return;
-    const { activeCycle, chapters, canStartLesson, hasOpenLesson, metrics } = progress;
+    const { activeCycle, chapters, canStartLesson, hasOpenLesson, probeAvailable, metrics } = progress;
     const current = chapters.filter(chapter => chapter.cycle === activeCycle);
     const count = current.filter(chapter => chapter.read).length;
     const intro = make('p', current.length
@@ -110,8 +110,8 @@ async function mount() {
     meter.setAttribute('aria-label', 'Leituras do ciclo');
     const action = hasOpenLesson
       ? button('Retomar prática', event => lesson('lesson', undefined, event.currentTarget))
-      : button(canStartLesson ? 'Começar prática' : 'Revisar cartões', event => lesson('lesson', {}, event.currentTarget));
-    action.disabled = !hasOpenLesson && !canStartLesson && !metrics.reviewsDue;
+      : button(canStartLesson ? 'Começar prática' : probeAvailable && !metrics.reviewsDue ? 'Testar lembrança' : 'Revisar cartões', event => lesson('lesson', {}, event.currentTarget));
+    action.disabled = !hasOpenLesson && !canStartLesson && !metrics.reviewsDue && !probeAvailable;
     const list = make('ol');
     list.className = 'study-chapters';
     for (const chapter of chapters) {
@@ -127,7 +127,8 @@ async function mount() {
     stats.className = 'study-metrics';
     const { firstAttempt, delayedProbe, reviewsDue, cards } = metrics;
     stats.append(make('p', `Primeira tentativa · ${firstAttempt.correct}/${firstAttempt.total}`),
-      make('p', `Sondagens após 3 dias · ${delayedProbe.correct}/${delayedProbe.total}`),
+      make('p', delayedProbe.total ? `Sondagens após pelo menos 3 dias · ${delayedProbe.correct}/${delayedProbe.total}`
+        : 'Sondagens após pelo menos 3 dias · sem respostas'),
       make('p', `Revisões disponíveis · ${reviewsDue}`));
     if (cards.length) {
       const stability = cards.reduce((sum, card) => sum + card.stabilityDays, 0) / cards.length;

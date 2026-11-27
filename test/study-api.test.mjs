@@ -3,6 +3,7 @@ import { randomUUID } from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { setTimeout } from 'node:timers/promises';
 import { test } from 'node:test';
+import pg from 'pg';
 import { studyBank } from '../dist/study-bank.js';
 
 const connection = process.env.STUDY_TEST_DATABASE_URL;
@@ -106,6 +107,35 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
       row.card.dueAt !== new Date(row.due_at).toISOString());
     assert.ok(missedMemory);
     assert.ok(new Date(missedMemory.due_at) - new Date(missedMemory.last_review_at) >= 86_400_000);
+    if (process.env.STUDY_TEST_FIXTURE_DATABASE_URL) {
+      const fixture = new pg.Client({ connectionString: process.env.STUDY_TEST_FIXTURE_DATABASE_URL });
+      await fixture.connect();
+      try {
+        const sessionId = exported.session[0].id;
+        const { rowCount } = await fixture.query(`
+          UPDATE study.memory m
+          SET last_review_at = clock_timestamp() - interval '4 days',
+            card = jsonb_set(card, '{lastReviewAt}', to_jsonb(clock_timestamp() - interval '4 days'))
+          FROM study.session s
+          WHERE s.id = $1 AND s.learner_id = m.learner_id
+            AND (m.card->>'difficulty')::float < 5
+        `, [sessionId]);
+        assert.ok(rowCount > 1);
+      } finally {
+        await fixture.end();
+      }
+      assert.equal((await success('progress')).probeAvailable, true);
+      const probe = await success('lesson', {});
+      assert.equal(probe.reason, 'probe');
+      const answer = questions.get(probe.question.id).answer;
+      const payload = { itemId: probe.id, submissionId: randomUUID(), answer };
+      assert.equal((await success('answer', payload)).finished, true);
+      assert.equal((await success('answer', payload)).correct, true);
+      const afterProbe = await success('progress');
+      assert.deepEqual(afterProbe.metrics.delayedProbe, { correct: 1, total: 1 });
+      assert.equal(afterProbe.probeAvailable, false);
+      assert.equal((await request('lesson', {})).status, 409);
+    }
     assert.equal((await success('delete', {})).deleted, true);
     assert.equal((await request('progress')).status, 401);
     cookie = undefined;

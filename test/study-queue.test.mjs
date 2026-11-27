@@ -28,7 +28,7 @@ test('mixes current and overdue goals with a seeded independent probe', () => {
     { id: 'continue', reason: 'continuation' }, { id: 'probe', reason: 'probe' },
   ]);
   assert.deepEqual(planLesson(objectives, { ...progress, canStartLesson: false }, 'fixed', now, 5), [
-    { id: 'slow', reason: 'slow' },
+    { id: 'slow', reason: 'slow' }, { id: 'probe', reason: 'probe' },
   ]);
 });
 
@@ -38,4 +38,15 @@ test('uses current content when history is empty and caps each session', () => {
   assert.equal(queue.length, 12);
   assert.ok(queue.every(item => item.reason === 'new'));
   assert.equal(new Set(queue.map(item => item.id)).size, 12);
+});
+
+test('can offer a single delayed probe with no new or overdue cards', () => {
+  const objectives = [
+    { id: 'eligible', chapter_id: 'previous', last_review_at: earlier, due_at: later },
+    { id: 'slow', chapter_id: 'previous', last_review_at: earlier, due_at: later, slow_retake: true },
+    { id: 'recent', chapter_id: 'previous', last_review_at: now, due_at: later },
+  ];
+  const noLesson = { ...progress, canStartLesson: false };
+  assert.deepEqual(planLesson(objectives, noLesson, 'fixed', now), [{ id: 'eligible', reason: 'probe' }]);
+  assert.deepEqual(planLesson(objectives, noLesson, 'fixed', now, 12, false), []);
 });

@@ -50,7 +50,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 ## L1, Frente 1, capítulo 2
 
-### Exercícios propostos, pp. 53–65
+### Exercícios propostos, pp. 53–66
 
 1. **UECE 2020, p. 53.** Tordesilhas dividiu pretensões de exploração entre as coroas ibéricas, incluindo terras ainda por encontrar. O exclusivo comercial metropolitano é outro mecanismo. Ver **Tratado de Tordesilhas**.
 2. **Fuvest-SP 2020, pp. 53–54.** O portulano registra a rota com base em informações náuticas. A questão pede relacionar evidência cartográfica, relatos de viagem e representação plana da esfera terrestre. Ver **Grandes navegações**. [Atlas de Agnese, Library of Congress](https://www.loc.gov/item/2021668747/)
@@ -99,3 +99,10 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 45. **PUC-Campinas 2017, p. 65.** Nassau combinou relações comerciais com produtores locais, tolerância religiosa relativa e manutenção da escravidão. Ver **Invasões neerlandesas no Brasil**.
 46. **UECE 2018, p. 65.** A presença de franceses, neerlandeses e espanhóis mostra que Tordesilhas não determinou sozinho o controle do território. Ver **Tratado de Tordesilhas**, **União Ibérica e expansão colonial** e **Invasões neerlandesas no Brasil**.
 47. **UECE 2018, p. 65.** A união das coroas ibéricas inseriu possessões portuguesas no conflito com as Províncias Unidas. A disputa pelo complexo açucareiro ajuda a explicar a ocupação neerlandesa no Nordeste. Ver **União Ibérica e expansão colonial** e **Invasões neerlandesas no Brasil**.
+48. **ACAFE-SC 2023, pp. 65–66.** A ocupação de Pernambuco preservou a estrutura açucareira e buscou reativar a produção. Salvador teve uma ocupação anterior e breve. Ver **Invasões neerlandesas no Brasil**.
+49. **UPF-RS 2017, p. 66.** A companhia buscou controlar tanto o açúcar quanto redes de tráfico de africanos escravizados. Guararapes antecedeu a rendição final. Ver **Invasões neerlandesas no Brasil**.
+50. **FGV-RJ, p. 66.** A pintura representa um engenho de açúcar com roda hidráulica. Processava-se cana com emprego predominante de trabalho escravizado. A tomada de Luanda integrava a disputa pelo tráfico que abastecia o complexo açucareiro. Ver **Invasões neerlandesas no Brasil**.
+
+### Texto complementar, p. 67
+
+O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes condições de dependência e cativeiro. Ver **Fim do tráfico atlântico**.

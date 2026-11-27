@@ -69,6 +69,11 @@ function readableChapter(progress, id) {
 async function objectivesFor(db, learnerId) {
   const { rows } = await db.query(`
     SELECT o.id, o.chapter_id, o.difficulty, m.due_at, m.last_review_at, m.slow_retake,
+      (
+        SELECT max(a.submitted_at) FROM study.session_item i JOIN study.attempt a ON a.item_id = i.id
+        WHERE i.learner_id = $1 AND i.objective_id = o.id
+          AND m.last_review_at IS NOT NULL AND a.submitted_at > m.last_review_at
+      ) AS last_exposure_at,
       EXISTS (
         SELECT 1 FROM study.session_item i JOIN study.attempt a ON a.item_id = i.id
         JOIN study.session s ON s.id = i.session_id

@@ -15,13 +15,15 @@ export function lessonConstraints(maxQuestions, estimatedDuration) {
   }
   return { limit, seconds };
 }
-const minimumProbeAge = 3 * 86_400_000;
+export const minimumProbeDelayHours = 72;
+const minimumProbeAge = minimumProbeDelayHours * 3_600_000;
 
 export function eligibleProbes(objectives, progress, now) {
   const earlier = new Set(progress.chapters.filter(chapter => chapter.mastered && chapter.cycle !== progress.activeCycle)
     .map(chapter => chapter.id));
   return objectives.filter(item => earlier.has(item.chapter_id) && item.last_review_at &&
-    now - item.last_review_at >= minimumProbeAge && item.due_at > now && !item.slow_retake);
+    now - Math.max(+item.last_review_at, +(item.last_exposure_at ?? item.last_review_at)) >= minimumProbeAge &&
+    item.due_at > now && !item.slow_retake);
 }
 
 export function planLesson(objectives, progress, seed, now, {

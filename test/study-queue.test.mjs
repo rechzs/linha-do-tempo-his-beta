@@ -73,3 +73,11 @@ test('preserves room for current material amid overdue reviews', () => {
     { id: 'new', reason: 'new' },
   ]);
 });
+
+test('practice after the last FSRS review restarts the probe delay', () => {
+  const objective = { id: 'old', chapter_id: 'previous', last_review_at: earlier, due_at: later };
+  const boundary = new Date(+now - 72 * 3_600_000);
+  const queue = lastExposure => planLesson([{ ...objective, last_exposure_at: lastExposure }], progress, 'fixed', now);
+  assert.deepEqual(queue(new Date(+boundary + 1)), []);
+  assert.deepEqual(queue(boundary), [{ id: 'old', reason: 'probe' }]);
+});

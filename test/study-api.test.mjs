@@ -151,6 +151,11 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
             AND (m.card->>'difficulty')::float < 5
         `, [sessionId]);
         assert.ok(rowCount > 1);
+        assert.equal((await success('progress')).probeAvailable, false);
+        await fixture.query(`
+          UPDATE study.attempt a SET submitted_at = a.submitted_at - interval '4 days'
+          FROM study.session s WHERE s.id = $1 AND s.learner_id = a.learner_id
+        `, [sessionId]);
       } finally {
         await fixture.end();
       }

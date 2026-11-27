@@ -1,5 +1,6 @@
 import pg from 'pg';
 import { studyBank } from '../dist/study-bank.js';
+import { minimumProbeDelayHours } from '../study-queue.mjs';
 
 const connectionString = process.env.STUDY_REPORT_DATABASE_URL;
 if (!connectionString) throw new Error('Informe STUDY_REPORT_DATABASE_URL.');
@@ -32,7 +33,7 @@ try {
         o.difficulty, q.definition->>'format' AS format, q.definition ? 'image' AS has_image,
         q.definition ? 'excerpt' AS has_excerpt,
         i.learner_id, a.correct, a.active_millis,
-        a.grade IS NOT NULL AND i.presented_at - history.last_answer >= interval '72 hours' AS delayed
+        a.grade IS NOT NULL AND i.presented_at - history.last_answer >= make_interval(hours => $2) AS delayed
       FROM study.attempt a
       JOIN study.session_item i ON i.id = a.item_id
       JOIN study.objective o ON o.id = i.objective_id
@@ -56,7 +57,7 @@ try {
     FROM observations
     GROUP BY reason, skill, difficulty, format, has_image, has_excerpt
     ORDER BY reason, skill, difficulty, format, has_image, has_excerpt
-  `, [skills]);
+  `, [skills, minimumProbeDelayHours]);
 
   const { rows: workload } = await db.query(`
     SELECT (a.submitted_at AT TIME ZONE 'UTC')::date::text AS utc_day,
@@ -72,7 +73,7 @@ try {
   `);
 
   await db.query('COMMIT');
-  console.log(JSON.stringify({ windowDays: 14, delayedMinimumHours: 72, sessions, results, workload }, null, 2));
+  console.log(JSON.stringify({ windowDays: 14, delayedMinimumHours: minimumProbeDelayHours, sessions, results, workload }, null, 2));
 } finally {
   await db.end();
 }

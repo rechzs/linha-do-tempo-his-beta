@@ -107,7 +107,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes condições de dependência e cativeiro. Ver **Fim do tráfico atlântico**.
 
-### Exercícios complementares, pp. 68–73
+### Exercícios complementares, pp. 68–75
 
 1. **Unicamp-SP 2020, p. 68.** Os autores criticam cobiça, pilhagem e violência, assim como os efeitos da expansão sobre a sociedade portuguesa. A diplomacia de Nzinga diante do avanço português oferece um exemplo de resistência. Ver **Grandes navegações** e **Fim do tráfico atlântico**.
 2. **Unicamp-SP 2019, p. 68.** A passagem de viajantes do Japão ao México e o interesse do cronista pelas roupas e armas exemplificam contatos culturais. O diário registra uma perspectiva indígena sobre as conexões que atravessavam a sociedade colonial. Ver **Conquista da América e encontro de mundos**.
@@ -127,3 +127,6 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 16. **Unicamp-SP 2019, p. 73.** A petição de Juan Garrido documenta um homem negro livre reivindicando reconhecimento pela participação na conquista. Ver **Conquista da América e encontro de mundos**.
 17. **Unicamp-SP 2023, p. 73.** O tráfico deslocou pessoas que conheciam o cultivo e o beneficiamento do arroz africano. O milho é americano, e a transmissão de saberes sobre seu cultivo envolveu o contato entre indígenas, africanos e colonos. Ver **Fim do tráfico atlântico**. [Pesquisa de Carney e Watkins](https://www.scielo.br/j/bgoeldi/a/98kfjyqXfS97XsStHJwQg5K/)
 18. **UECE 2025, p. 73.** Fugas e formação de quilombos somaram-se a estratégias de resistência e recriação cultural. Ver **Fim do tráfico atlântico**.
+19. **FGV-SP 2018, p. 74.** A cachaça colonial concorreu com o vinho português e foi usada em trocas ligadas ao tráfico. O caso evidencia tensões em torno da exclusividade mercantil. Ver **Montagem da colonização portuguesa**.
+20. **UPE 2022, p. 74.** A representação de lideranças afro-indígenas com elementos de diferentes tradições permite discutir resistência e incorporação seletiva de práticas coloniais. Ver **Conquista da América e encontro de mundos**.
+21. **Unicamp-SP 2020, pp. 74–75.** Os alísios de sudeste favoreciam a travessia no sentido da África para a América. O circuito ligava o tráfico de pessoas escravizadas a trocas de mercadorias entre os dois lados do Atlântico. Ver **Fim do tráfico atlântico**.

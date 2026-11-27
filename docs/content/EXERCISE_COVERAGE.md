@@ -811,9 +811,22 @@ Max Weber, *A ética protestante e o espírito do capitalismo*, 2. ed., Pioneira
 - **Páginas 150–151.** Leis positivas e governo moderado em Montesquieu. Crítica aristocrática em Catharine Macaulay, igualdade educacional em Wollstonecraft, republicanismo em Paine e tolerância em Bayle e Voltaire. Rousseau sobre perfectibilidade, desigualdade social, soberania popular e vontade geral.
 - **Páginas 152–153.** Fisiocracia, liberdade econômica e reformismo ilustrado. Exemplos comparados da Prússia, Rússia, Toscana, Áustria, Portugal e monarquia espanhola ilustram o alcance e os limites das reformas por iniciativa régia.
 
-### Revisando, p. 154, questões 1–4
+### Revisando, pp. 154–155, questões 1–10
 
 1. **UEPG-PR 2023.** 01 + 02 + 16 = 19. A mecanização atingiu ramos como o da lã, com destaque para o algodão. A divisão das tarefas ampliou a especialização, e as relações atlânticas forneceram insumos e mercados. A referência a Germinal pertence à França industrial do século XIX. [Prova original da UEPG, questão 31](https://cps.uepg.br/vestibular/documentos/2022/provas/Grupo_3.pdf).
 2. **UEPG-PR 2018.** 02 + 08 = 10. Ludistas atacavam máquinas em reação aos efeitos da mecanização. A baixa remuneração e as condições de trabalho estimularam a organização sindical. As proteções legais a mulheres e crianças foram conquistadas de forma gradual.
 3. **UEMG 2017.** D. Ludismo e cartismo exemplificam, respectivamente, destruição seletiva de máquinas e mobilização por reivindicações escritas.
 4. **UFSM/PSS-RS 2025.** I e III. Expandiram-se a mineração e a queima do carvão e a concentração da população urbana. A mecanização continuou dependente de matéria-prima e energia, e a oferta de trabalho fabril conviveu com condições precárias.
+5. **UEA/SIS-AM 2025, pp. 154–155.** C. A passagem à produção fabril levou trabalhadores a vender sua força de trabalho a proprietários das máquinas, instalações e insumos.
+6. **UFRGS 2020, p. 155.** B. Wollstonecraft estende às mulheres o princípio iluminista da autonomia racional e defende sua educação.
+7. **FGV-RJ 2018, p. 155.** A. Ilustração é outra denominação do movimento intelectual europeu associado aos debates sobre direitos, igualdade jurídica e progresso no século XVIII.
+8. **Unioeste-PR, p. 155.** E. No excerto, a apropriação privada antecede a institucionalização da desigualdade, e não surge por decreto de um Estado já constituído. A redação de A também exige cuidado: no pacto legítimo de Rousseau, a entrega é à comunidade política em seu conjunto. [Prova original da Unioeste, questão 22](https://www5.unioeste.br/cogeps/arquivos/vestibular/2013geral/040.pdf).
+9. **UFRGS 2025, p. 155.** A. A divisão entre Legislativo, Executivo e Judiciário remete à formulação de Montesquieu sobre a limitação do poder.
+10. **Unicentro-PR, p. 155.** E. As críticas iluministas atingiram o absolutismo e os privilégios jurídicos do Antigo Regime.
+
+### Exercícios propostos, p. 156, questões 1–4
+
+1. **Uece 2024.** B. A autonomia intelectual é a capacidade de pensar sem tutela. O movimento abrangeu correntes diferentes, e a fisiocracia localizava na agricultura a criação do excedente.
+2. **Famerp-SP 2020.** B. Para Thompson, a fábrica impôs nova disciplina do trabalho e transformou hábitos sociais e ritmos cotidianos.
+3. **Famerp-SP 2020.** E. Ao enfatizar a imposição dos interesses patronais, Thompson caracteriza a industrialização britânica como afirmação de controle de classe.
+4. **UFJF-MG 2020.** E. A divisão de tarefas, a supervisão e os relógios permitiram sincronizar e controlar o trabalho assalariado segundo o tempo da jornada.

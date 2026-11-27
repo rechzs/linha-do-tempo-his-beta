@@ -50,7 +50,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 ## L1, Frente 1, capítulo 2
 
-### Exercícios propostos, pp. 53–56
+### Exercícios propostos, pp. 53–58
 
 1. **UECE 2020, p. 53.** Tordesilhas dividiu pretensões de exploração entre as coroas ibéricas, incluindo terras ainda por encontrar. O exclusivo comercial metropolitano é outro mecanismo. Ver **Tratado de Tordesilhas**.
 2. **Fuvest-SP 2020, pp. 53–54.** O portulano registra a rota com base em informações náuticas. A questão pede relacionar evidência cartográfica, relatos de viagem e representação plana da esfera terrestre. Ver **Grandes navegações**. [Atlas de Agnese, Library of Congress](https://www.loc.gov/item/2021668747/)
@@ -65,3 +65,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 11. **UEPG-PR 2018, p. 56.** A ocupação portuguesa ganhou estrutura a partir de 1530, com expansão açucareira e trabalho escravizado. São Vicente e o núcleo de Piratininga têm cronologia e localização distintas. A participação econômica das mulheres convivia com restrições aos cargos municipais. Ver **Montagem da colonização portuguesa**.
 12. **EsSA-MG 2023, p. 56.** A ausência inicial de grandes jazidas conhecidas limitou a expectativa de lucros imediatos comparáveis aos da mineração na América espanhola. Ver **Período pré-colonial no Brasil**.
 13. **UEPG/PSS-PR 2023, p. 56.** A expedição castelhana de 1492, a catequese e o papel das elites criollas integram a formação da América espanhola. A escravização africana coexistiu com o trabalho compulsório indígena. Ver **Conquista da América e encontro de mundos**.
+14. **PUC-Campinas 2022, p. 57.** O peso dos mercadores italianos nos circuitos mediterrâneos incentivou a procura ibérica por rotas alternativas. A expressão “tráfego saturado” da alternativa simplifica esse contexto. Ver **Grandes navegações**.
+15. **UPE/SSA 2022, p. 57.** As pinturas do Catimbau testemunham práticas culturais indígenas anteriores à colonização. Ver **Período pré-colonial no Brasil**. [Catimbau, ICMBio](https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/caatinga/lista-de-ucs/parna-do-catimbau/informacoes-sobre-visitacao-2013-parna-do-catimbau)
+16. **UFRGS 2020, p. 57.** A encomienda implicava tributo e podia envolver trabalho compulsório. A conquista foi violenta e houve escravização indígena sob justificativas como guerra e rebelião. Ver **Conquista da América e encontro de mundos**.
+17. **Unicamp-SP 2021, pp. 57–58.** Os papagaios da natureza-morta ajudam a discutir como o olhar europeu atribuía exotismo a bens e seres de outros lugares. Portugueses e neerlandeses exploraram o açúcar com trabalho escravizado. A companhia comercial neerlandesa e a administração régia portuguesa oferecem um contraste institucional. Ver **Invasões neerlandesas no Brasil**.

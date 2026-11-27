@@ -36,6 +36,7 @@ export async function loadStudyProgress() {
   };
 }
 
+export const loadStudyChapter = id => api('chapter/' + encodeURIComponent(id));
 export const saveStudyVisit = eventId => api('visit', { eventId });
 export const saveStudySound = soundEnabled => api('preferences', { soundEnabled });
 

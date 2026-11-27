@@ -43,7 +43,7 @@ test('worker clears the previous World cache and retains offline reading', async
     await work;
   }
   assert.equal(claimed, true);
-  assert.deepEqual([...cachesByName.keys()], ['historia-media-v1', 'other', 'historia-v15']);
+  assert.deepEqual([...cachesByName.keys()], ['historia-media-v1', 'other', 'historia-v16']);
 
   function request(path) {
     let response;
@@ -57,4 +57,5 @@ test('worker clears the previous World cache and retains offline reading', async
   assert.equal(await (await request('/')).text(), '/');
   assert.equal(request('/world?regiao=vale-do-nilo'), undefined);
   assert.equal(request('/world.js'), undefined);
+  assert.equal(request('/api/study/chapter/future'), undefined);
 });

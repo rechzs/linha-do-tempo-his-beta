@@ -14,6 +14,10 @@ const mediaTypes = { avif: 'image/avif', webp: 'image/webp', png: 'image/png', j
 const routes = new Map();
 let catalogEntries = [];
 let studyEventChapters = new Map();
+let datedCatalog = [];
+const studyEnabled = process.env.STUDY_ENABLED === 'true' && Boolean(process.env.STUDY_DATABASE_URL);
+const studyExplanations = JSON.parse(await readFile(new URL('./public/explanations.json', import.meta.url), 'utf8'));
+const studyIllustrations = JSON.parse(await readFile(new URL('./public/illustrations.json', import.meta.url), 'utf8'));
 const mediaByEntry = JSON.parse(await readFile(new URL('./public/media.json', import.meta.url), 'utf8').catch(error => {
   if (error.code === 'ENOENT') return '{}';
   throw error;
@@ -23,10 +27,31 @@ function setCatalog(entries) {
   const catalog = entries.map(entry => Object.hasOwn(mediaByEntry, entry.id)
     ? { ...entry, media: mediaByEntry[entry.id] } : entry);
   catalogEntries = catalog;
-  const bytes = Buffer.from(JSON.stringify(catalog));
-  if (!routes.get('/events.json')?.variants.get(null).bytes.equals(bytes)) {
-    studyEventChapters = studyChapterByEvent(catalog, timelineEvents(catalog));
-    setRoute('/events.json', bytes, 'application/json; charset=utf-8');
+  datedCatalog = timelineEvents(catalog);
+  studyEventChapters = studyChapterByEvent(catalog, datedCatalog);
+  const previewChapters = new Set(catalog.filter(entry => entry.level === 1 && /^\d+\./.test(entry.title))
+    .slice(0, 5).map(entry => entry.id));
+  const isPreview = id => previewChapters.has(studyEventChapters.get(id));
+  const metadata = ({ id, parent, title, level, sourceLine, lines, inline }) => ({
+    id, parent, title, level, sourceLine, inline, lines: [], restricted: true,
+    ...(lines.some(line => line.trim()) ? { hasReading: true } : {}),
+  });
+  let publicEntries = catalog;
+  if (studyEnabled) {
+    const known = new Set(catalog.map(entry => entry.id));
+    publicEntries = catalog.map(entry => isPreview(entry.id) ? entry : metadata(entry));
+    publicEntries.push(...datedCatalog.filter(entry => !isPreview(entry.id) && !known.has(entry.id)).map(metadata));
+  }
+  const entriesBytes = Buffer.from(JSON.stringify(publicEntries));
+  if (!routes.get('/events.json')?.variants.get(null).bytes.equals(entriesBytes)) {
+    setRoute('/events.json', entriesBytes, 'application/json; charset=utf-8');
+  }
+  if (studyEnabled) {
+    for (const [path, records] of [['/explanations.json', studyExplanations], ['/illustrations.json', studyIllustrations]]) {
+      const visible = Object.fromEntries(Object.entries(records).filter(([id]) => isPreview(id)));
+      const bytes = Buffer.from(JSON.stringify(visible));
+      if (!routes.get(path)?.variants.get(null).bytes.equals(bytes)) setRoute(path, bytes, 'application/json; charset=utf-8');
+    }
   }
 }
 
@@ -116,8 +141,10 @@ await Promise.all([
   addRoute('/historical-core.js', './dist/historical-core.js', 'text/javascript; charset=utf-8'),
   addRoute('/historical-content.js', './public/historical-content.js', 'text/javascript; charset=utf-8'),
   addRoute('/catalog-events.js', './public/catalog-events.js', 'text/javascript; charset=utf-8'),
-  addRoute('/explanations.json', './public/explanations.json', 'application/json; charset=utf-8'),
-  addRoute('/illustrations.json', './public/illustrations.json', 'application/json; charset=utf-8'),
+  ...(!studyEnabled ? [
+    addRoute('/explanations.json', './public/explanations.json', 'application/json; charset=utf-8'),
+    addRoute('/illustrations.json', './public/illustrations.json', 'application/json; charset=utf-8'),
+  ] : []),
   addRoute('/timeline.js', './public/timeline.js', 'text/javascript; charset=utf-8'),
   addRoute('/campaign.js', './public/campaign.js', 'text/javascript; charset=utf-8'),
   addRoute('/phaser.js', './node_modules/phaser/dist/phaser.min.js', 'text/javascript; charset=utf-8'),
@@ -134,8 +161,7 @@ for (const name of media) {
   if (match) await addRoute('/media/' + name, './public/media/' + name, mediaTypes[match[1]], false);
 }
 
-const studyExplanations = JSON.parse(routes.get('/explanations.json').variants.get(null).bytes);
-const studyApi = process.env.STUDY_ENABLED === 'true' && process.env.STUDY_DATABASE_URL
+const studyApi = studyEnabled
   ? await createStudyApi({
       connectionString: process.env.STUDY_DATABASE_URL,
       desiredRetention: process.env.STUDY_RETENTION === undefined ? undefined : Number(process.env.STUDY_RETENTION),
@@ -148,10 +174,14 @@ const studyApi = process.env.STUDY_ENABLED === 'true' && process.env.STUDY_DATAB
         const start = catalogEntries.findIndex(entry => entry.id === id && entry.level === 1);
         if (start === -1) return null;
         const end = catalogEntries.findIndex((entry, index) => index > start && entry.level === 1);
-        return catalogEntries.slice(start, end === -1 ? undefined : end).map(entry => {
-          const supplement = studyExplanations[entry.id];
-          return Array.isArray(supplement) ? { ...entry, lines: [...entry.lines, '', ...supplement] } : entry;
-        });
+        const originals = catalogEntries.slice(start, end === -1 ? undefined : end);
+        const ids = new Set(originals.map(entry => entry.id));
+        const generated = datedCatalog.filter(entry => !ids.has(entry.id) && studyEventChapters.get(entry.id) === id);
+        return [...originals, ...generated].map(entry => ({
+          ...entry,
+          lines: studyExplanations[entry.id] ?? entry.lines,
+          media: studyIllustrations[entry.id] ?? entry.media?.filter(item => !item.milestone || entry.inline),
+        }));
       },
     })
   : null;

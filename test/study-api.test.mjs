@@ -4,6 +4,7 @@ import { spawn } from 'node:child_process';
 import { setTimeout } from 'node:timers/promises';
 import { test } from 'node:test';
 import pg from 'pg';
+import { studyChapterByEvent, timelineEvents } from '../public/catalog-events.js';
 import { studyBank } from '../dist/study-bank.js';
 
 const connection = process.env.STUDY_TEST_DATABASE_URL;
@@ -50,6 +51,19 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     const sixth = boot.body.chapters[5].id;
     assert.equal(boot.body.chapters.filter(chapter => chapter.accessible).length, 5);
     assert.equal((await request('chapter/' + sixth)).status, 403);
+    const entries = await fetch(base + '/events.json').then(response => response.json());
+    const dated = timelineEvents(entries);
+    const chapterIds = studyChapterByEvent(entries, dated);
+    const unavailable = new Set(boot.body.chapters.filter(chapter => !chapter.accessible).map(chapter => chapter.id));
+    const protectedEntries = [...entries, ...dated].filter(entry => unavailable.has(chapterIds.get(entry.id)));
+    assert.ok(protectedEntries.length > 100);
+    assert.ok(protectedEntries.some(entry => entry.inline));
+    assert.ok(protectedEntries.every(entry => entry.restricted && !entry.lines.length && !entry.media));
+    for (const asset of ['explanations', 'illustrations']) {
+      const visible = await fetch(base + '/' + asset + '.json').then(response => response.json());
+      assert.ok(Object.keys(visible).every(id => !unavailable.has(chapterIds.get(id))));
+    }
+    assert.equal(new Set(dated.map(entry => entry.id)).size, dated.length);
     assert.equal((await request('read', { chapterId: sixth })).status, 403);
     assert.equal((await request('lesson', {})).status, 409);
     for (const chapter of boot.body.chapters.slice(0, 5)) {
@@ -102,7 +116,10 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     assert.equal(progress.metrics.firstAttempt.correct, 14);
     assert.equal(progress.metrics.firstAttempt.total, 15);
     assert.equal(progress.metrics.cards.length, 15);
-    assert.equal((await request('chapter/' + sixth)).status, 200);
+    const released = await request('chapter/' + sixth);
+    assert.equal(released.status, 200);
+    assert.match(released.response.headers.get('Cache-Control'), /private, no-store/);
+    assert.ok(released.body.some(entry => entry.lines.some(line => line.includes('Iluminismo'))));
     const exported = await success('export');
     assert.equal(exported.attempt.length, 16);
     assert.equal(exported.attempt.filter(row => row.grade === null).length, 1);

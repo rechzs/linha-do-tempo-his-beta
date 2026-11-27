@@ -1,6 +1,6 @@
 import { createHistoricalCatalog } from './historical-core.js';
 import { drawBody, loadHistory, make } from './historical-content.js';
-import { confirmStudyReading, createInlineStudy, loadStudyProgress, saveStudySound, saveStudyVisit, showStudyAccount, studyPrivacy } from './study.js';
+import { confirmStudyReading, createInlineStudy, loadStudyChapter, loadStudyProgress, saveStudySound, saveStudyVisit, showStudyAccount, studyPrivacy } from './study.js';
 import { icon, mountAccountButton, styleStudyButton } from './study-ui.js';
 import { startGame } from './campaign.js';
 
@@ -246,7 +246,20 @@ async function initialize() {
     }
     const title = make('h2', entry.date ? entry.title.slice(entry.date.label.length + 3) : entry.title);
     title.tabIndex = -1;
-    selectedMilestone.append(title, drawBody(entry));
+    const reading = make('div');
+    selectedMilestone.append(title, reading);
+    if (!entry.restricted) reading.append(drawBody(entry));
+    else {
+      reading.setAttribute('aria-live', 'polite');
+      reading.textContent = 'Carregando leitura…';
+      void loadStudyChapter(current.id).then(records => {
+        if (!reading.isConnected) return;
+        const record = records.find(record => record.id === entry.id);
+        reading.replaceChildren();
+        if (record) reading.append(drawBody(record));
+        else reading.textContent = 'Leitura indisponível.';
+      }).catch(error => { reading.textContent = error.message; });
+    }
     explored.add(entry.id);
     if (user && lastViewed !== entry.id) {
       lastViewed = entry.id;

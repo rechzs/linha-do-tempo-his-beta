@@ -169,7 +169,8 @@ export function timelineEvents(baseEntries) {
       }
     }
   }
-  entries.push(...inline);
+  const existing = new Set(entries.map(entry => entry.id));
+  entries.push(...inline.filter(entry => !existing.has(entry.id)));
   const supplements = [
     {
       id: 'nascimento-getulio-vargas', parent: '12-1951-1954-segundo-governo-vargas',
@@ -192,7 +193,7 @@ export function timelineEvents(baseEntries) {
   ];
   for (const supplement of supplements) {
     const parent = entries.find(entry => entry.id === supplement.parent);
-    if (!parent) continue;
+    if (!parent || existing.has(supplement.id)) continue;
     const title = supplement.title.split(' - ')[1];
     entries.push({ ...supplement, inline: true, media: parent.media?.filter(item => item.milestone === title) });
   }

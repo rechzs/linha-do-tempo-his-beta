@@ -114,7 +114,7 @@ export async function loadHistory() {
     const start = entries.findIndex(entry => entry.id === chapter.id);
     const end = entries.findIndex((entry, index) => index > start && entry.level === 1);
     chapter.events = entries.slice(start, end < 0 ? undefined : end)
-      .filter(entry => entry.lines.some(line => line.trim()))
+      .filter(entry => entry.hasReading || entry.lines.some(line => line.trim()))
       .map(entry => ({ ...entry, title: entry.title.replace(/^\d+\.\s*/, '') }));
   }
   return { dated, studyChapters: [...grouped.values()] };

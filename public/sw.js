@@ -1,4 +1,4 @@
-const cacheName = 'historia-v15';
+const cacheName = 'historia-v16';
 const mediaCacheName = 'historia-media-v1';
 const audioPaths = ['button1', 'button2', 'error', 'missioncomplete', 'sf6', 'start'].map(name => '/audio/' + name + '.m4a');
 const paths = ['/', '/timeline.js', '/study.js', '/study.css', '/study-ui.js', '/study-ui.css', '/historical-content.js', '/historical-core.js', '/catalog-events.js', '/illustrations.json', '/explanations.json', '/campaign.js', '/timeline.css', '/events.json'];
@@ -15,6 +15,7 @@ self.addEventListener('activate', event => {
 });
 self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
+  if (url.pathname.startsWith('/api/study/')) return;
   if (event.request.method !== 'GET' || url.origin !== self.location.origin) return;
   if (/^\/media\/[a-f0-9]{64}\.(avif|webp|png|jpe?g)$/.test(url.pathname)) {
     event.respondWith((async () => {

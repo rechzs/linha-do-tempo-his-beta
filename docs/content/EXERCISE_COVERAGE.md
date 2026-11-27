@@ -443,7 +443,7 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 
 **Guia Medieval.** A reportagem apresenta o indexador de pesquisas e recursos didáticos do Laboratório de Estudos Medievais e define neomedievalismo pela recriação contemporânea do passado medieval. [Jornal da USP](https://jornal.usp.br/universidade/o-que-voce-quer-saber-sobre-a-idade-media-guia-da-usp-ajuda-a-encontrar/)
 
-### Exercícios complementares, pp. 238–243, questões 1–20
+### Exercícios complementares, pp. 238–244
 
 1. **PUC-PR 2022, p. 238.** Corretos 2, 3 e 4 na leitura proposta. O avanço huno pressionou outros grupos e contribuiu para migrações. Os deslocamentos tiveram causas variadas, e os romanos classificavam povos diversos sob o rótulo de bárbaros. Houve negociação entre hunos e romanos.
 2. **Unesp 2018, p. 238.** É a investidura de um cavaleiro. A bênção papal da espada e a invocação divina na fala do rei são os elementos religiosos. Rolando é sobrinho do rei e recebe dele a espada. A cena associa hierarquia, fidelidade e serviço guerreiro.
@@ -465,3 +465,13 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 18. **Unesp 2017, p. 243.** A Igreja cristã se institucionalizou no Império Romano e continuou a atuar após a desagregação ocidental, transmitindo e reelaborando elementos da cultura clássica. Ver **Reinos germânicos e formação do feudalismo**.
 19. **UFPR 2020, p. 243.** A crítica retrospectiva podia tomar como alvos o fracionamento do poder, as restrições econômicas da ordem senhorial e a suposta inferioridade cultural em relação aos clássicos. Exemplos da economia medieval incluem agricultura, obrigações servis e redes comerciais urbanas.
 20. **Unioeste-PR 2023, p. 243.** A alternativa sobre a chegada da peste a partir de 1347 é a compatível com a cronologia. Estimativas de mortalidade variam. A Grande Fome, a Guerra dos Cem Anos e o Cisma do Ocidente foram processos distintos. Ver **Crise do feudalismo e transição**.
+21. **UECE 2022, pp. 243–244.** A escassez de trabalhadores favoreceu reivindicações em alguns lugares. Levantes e conflitos dinásticos integraram a crise, enquanto a expansão marítima abriu novas possibilidades comerciais. Corretas I, II e IV no enquadramento didático.
+22. **FGV-SP 2022, p. 244.** Burke identifica continuidades com a cultura medieval que a autoimagem dos renascentistas tendia a subestimar.
+23. **Fuvest-SP 2016, p. 244.** Um exemplo de lei é a relação quadrática entre distância e tempo na queda a partir do repouso. O processo envolveu a defesa do heliocentrismo e a alegação de desobediência à determinação de 1616. [Sentença e abjuração de Galileu](https://sourcebooks.fordham.edu/mod/1630galileo.asp)
+24. **PUC-RS 2022, p. 244.** A alternativa identifica o Renascimento pela valorização do legado clássico. O mecenato mercantil foi relevante para o movimento, e o afresco específico foi executado para os aposentos de Júlio II. [Museus Vaticanos, Sala da Assinatura](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html)
+
+### BNCC em foco, p. 245
+
+1. **UFRGS 2022.** Corretas I, II e III. Humanistas descreveram uma época intermediária entre a Antiguidade e seu presente. Românticos buscaram no medievo origens culturais e nacionais. A palavra “medieval” também é usada de forma depreciativa no presente.
+2. **UPF-RS.** A divisão em três ordens atribui aos trabalhadores a função econômica produtiva. É a afirmação de que a produção cabia indistintamente às três ordens que contraria o modelo do enunciado.
+3. **Unesp.** A carta de Fulberto de Chartres descreve deveres de fidelidade na vassalagem. A Igreja legitimava hierarquias, possuía terras, exercia poder local e participava de negociações entre autoridades.

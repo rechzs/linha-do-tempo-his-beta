@@ -107,7 +107,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes condições de dependência e cativeiro. Ver **Fim do tráfico atlântico**.
 
-### Exercícios complementares, pp. 68–75
+### Exercícios complementares, pp. 68–76
 
 1. **Unicamp-SP 2020, p. 68.** Os autores criticam cobiça, pilhagem e violência, assim como os efeitos da expansão sobre a sociedade portuguesa. A diplomacia de Nzinga diante do avanço português oferece um exemplo de resistência. Ver **Grandes navegações** e **Fim do tráfico atlântico**.
 2. **Unicamp-SP 2019, p. 68.** A passagem de viajantes do Japão ao México e o interesse do cronista pelas roupas e armas exemplificam contatos culturais. O diário registra uma perspectiva indígena sobre as conexões que atravessavam a sociedade colonial. Ver **Conquista da América e encontro de mundos**.
@@ -130,3 +130,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 19. **FGV-SP 2018, p. 74.** A cachaça colonial concorreu com o vinho português e foi usada em trocas ligadas ao tráfico. O caso evidencia tensões em torno da exclusividade mercantil. Ver **Montagem da colonização portuguesa**.
 20. **UPE 2022, p. 74.** A representação de lideranças afro-indígenas com elementos de diferentes tradições permite discutir resistência e incorporação seletiva de práticas coloniais. Ver **Conquista da América e encontro de mundos**.
 21. **Unicamp-SP 2020, pp. 74–75.** Os alísios de sudeste favoreciam a travessia no sentido da África para a América. O circuito ligava o tráfico de pessoas escravizadas a trocas de mercadorias entre os dois lados do Atlântico. Ver **Fim do tráfico atlântico**.
+22. **UERJ 2018, p. 75.** Rugendas valoriza a diversidade de fisionomias e identifica, no texto, a variedade de povos e origens no continente africano. Ver **Fim do tráfico atlântico**. [Prova da UERJ](https://sistema.vestibular.uerj.br/portal_vestibular_uerj/arquivos/arquivos2018/provas_e_gabaritos/ed/provas/2018_ED_Historia.pdf)
+23. **UFGD-MS 2024, p. 75.** O escravismo moldou relações sociais e fez de raça e cor marcadores de desigualdade para além da produção econômica. Ver **Montagem da colonização portuguesa**.
+24. **Unesp 2017, p. 76.** As capitanias delegavam poderes a donatários por concessões hereditárias e organizavam a administração por circunscrição. O Governo-Geral acrescentou coordenação supracapitanias exercida por um governador nomeado pela Coroa. Ver **Capitanias hereditárias** e **Governo-Geral**.
+25. **UFJF/Pism-MG 2020, p. 76.** A sequência capitanias e Governo-Geral identifica a alternativa esperada. A redação simplifica a trajetória das capitanias, que tiveram resultados variados e coexistiram com a nova administração. Ver **Capitanias hereditárias** e **Governo-Geral**.

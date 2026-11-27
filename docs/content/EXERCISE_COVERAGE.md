@@ -380,3 +380,26 @@ O **toque dos sinos** articula comunicação comunitária, liturgia e saberes tr
 8. **IFSul-RS 2017, p. 199.** O Cisma do Oriente é associado à separação entre a Igreja Católica Romana e a Igreja Ortodoxa. O ano de 1054 marca um episódio de um afastamento gradual. Ver **Império Bizantino**.
 9. **UFPR 2023, p. 199.** O pedido bizantino de ajuda diante do avanço seljúcida antecedeu a Primeira Cruzada. A queda de Constantinopla diante dos otomanos pertence a outro momento. Ver **Império Bizantino** e **Cruzadas**.
 10. **Unesp, p. 199.** A alternativa recupera a oposição cristã à idolatria como antecedente da controvérsia. Para o conflito bizantino em particular, importavam o sentido da veneração e o papel do poder imperial. [Metropolitan Museum of Art, Icons and Iconoclasm in Byzantium](https://www.metmuseum.org/essays/icons-and-iconoclasm-in-byzantium)
+
+### Texto complementar, p. 200
+
+**A Idade Média imaginada, Nilton Mullet Pereira e Marcello Paniz Giacomoni.** O artigo examina seleções do passado medieval usadas para justificar exclusões no presente. Universidades, debates religiosos e filosóficos, literatura e escritoras medievais exemplificam a diversidade que essas seleções apagam. [Artigo original](https://www.cafehistoria.com.br/usos-do-passado-medieval-idade-media/)
+
+### Exercícios complementares, pp. 201–202
+
+1. **Unicamp-SP 2016, p. 201.** A Arábia pré-islâmica reunia comunidades com organizações políticas diversas. Em Meca havia cultos politeístas. Na Alta Idade Média, estudiosos em sociedades islâmicas traduziram obras e produziram conhecimento em áreas como astronomia e matemática. Ver **Origem e expansão do islã**.
+2. **UFPR 2017, p. 201.** A periodização humanista situou uma época intermediária entre a Antiguidade e o Renascimento. A expressão “Idade das Trevas” generaliza e obscurece a diversidade do período. Os anos 476 e 1453 são marcos convencionais.
+3. **UECE 2025, p. 201.** O monoteísmo de Maomé encontrou resistência em Meca. O sunismo, e não o xiismo, é a maior corrente. A sharia reúne normas interpretadas na tradição islâmica. A questão apresenta como falsa a afirmação sobre poliginia sem tratamento equitativo e a generalização sobre uso obrigatório da burca. Sequência V, F, V, F, F.
+4. **UFRGS 2025, p. 201.** As divergências posteriores entre sunitas e xiitas remontam às disputas pela sucessão de Maomé. Ver **Origem e expansão do islã**.
+5. **UFJF-MG 2017, p. 201.** A questão associa antecedentes históricos da hostilidade a relações entre sociedades cristãs e muçulmanas desde a expansão árabe. Essas relações incluíram conflitos, cooperação e intercâmbio. A islamofobia contemporânea tem contextos próprios.
+6. **UFPR, p. 202.** O Império Romano do Oriente preservou instituições e direito romanos, com capital em Constantinopla, crescente predominância do grego e identidade cristã. O poder imperial no Ocidente se fragmentou no século V.
+7. **UFPel-RS, p. 202.** Santa Sofia e os mosaicos apresentados remetem às realizações do Império Bizantino.
+8. **UECE 2025, p. 202.** A questão destaca o dinamismo econômico bizantino e a valorização da cultura letrada. Corretas I e IV.
+9. **Famema-SP 2021, p. 202.** A diversidade religiosa influenciava fortemente as relações sociais. O excerto indica a presença de diferentes tradições no Mediterrâneo e na Europa medieval.
+10. **UEM-PR 2016, p. 202.** Corretos os itens 04 e 08. A controvérsia dos ícones envolvia o receio de idolatria, e a técnica do mosaico também foi empregada por outras sociedades. As diferenças estilísticas refletem escolhas simbólicas. Soma 12.
+
+### BNCC em foco, p. 203
+
+1. **UFSC.** Judaísmo, cristianismo e islamismo compartilham figuras como Abraão, e Jerusalém é sagrada para as três tradições. O Alcorão é o livro sagrado do islã. A convivência histórica teve períodos de tolerância e de conflito. Corretos 01, 04 e 08. Soma 13.
+2. **Unisc-RS 2016.** Meca resistiu à pregação monoteísta. A Hégira foi o deslocamento de Maomé e seus seguidores a Medina em 622. Os desdobramentos da sucessão dizem respeito a sunitas e xiitas. Corretas I e III.
+3. **UFPel-RS 2019.** A Península Ibérica foi uma via de circulação de saberes do mundo islâmico para o Ocidente latino. Ver **Presença islâmica e Reconquista ibérica**.

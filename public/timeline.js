@@ -34,6 +34,11 @@ async function initialize() {
   let user = study.user;
   let lastViewed;
   let pending = Promise.resolve();
+  let accountScreen = false;
+  let reviewTimer;
+  let reviewingSchedule = false;
+  let lastScheduleCheck = performance.now();
+  const reviewDateFormat = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
   for (const id of progress?.visitedEventIds ?? []) explored.add(id);
   if (user) game.setSound(progress?.soundEnabled ?? false);
 
@@ -100,6 +105,7 @@ async function initialize() {
     document.querySelector('.settings').open = false;
     practice.close();
     chapterIndex.hidden = true;
+    accountScreen = true;
     showStudyAccount(selectedMilestone, user, result => {
       user = result.user ?? null;
       progress = result.progress ?? null;
@@ -120,6 +126,44 @@ async function initialize() {
     if (location.hash.slice(1) !== id) history.pushState(null, '', '#' + id);
     render();
   }
+
+  function refreshSchedule() {
+    if (!progress || reviewingSchedule || accountScreen || practice.active || document.hidden) return;
+    const previous = progress;
+    const owner = user;
+    reviewingSchedule = true;
+    lastScheduleCheck = performance.now();
+    void loadStudyProgress().then(next => {
+      if (progress !== previous || user !== owner || accountScreen || practice.active) return;
+      if (owner && next.accounts && next.user?.email !== owner.email) {
+        location.reload();
+        return;
+      }
+      if (!next.progress || (owner && !next.accounts)) return;
+      const { reviewsDue, nextReview } = next.progress.metrics;
+      if (reviewsDue === progress.metrics.reviewsDue && nextReview === progress.metrics.nextReview &&
+          next.progress.probeAvailable === progress.probeAvailable) return;
+      Object.assign(progress.metrics, { reviewsDue, nextReview });
+      progress.probeAvailable = next.progress.probeAvailable;
+      drawDock();
+    }).finally(() => {
+      reviewingSchedule = false;
+      scheduleReviewRefresh();
+    });
+  }
+
+  function scheduleReviewRefresh() {
+    clearTimeout(reviewTimer);
+    const next = Date.parse(progress?.metrics.nextReview);
+    if (!Number.isFinite(next)) return;
+    // Retry dropped requests gently and avoid overflowing the browser timer.
+    const wait = Math.max(500, next - Date.now(), 30_000 - (performance.now() - lastScheduleCheck));
+    reviewTimer = setTimeout(refreshSchedule, Math.min(86_400_000, wait));
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && performance.now() - lastScheduleCheck >= 30_000) refreshSchedule();
+  });
 
   function drawDock(center = false) {
     privacy.update(user, progress);
@@ -154,10 +198,10 @@ async function initialize() {
       gate.className = 'chapter-gate shadcn-surface';
       const cycle = state.cycle;
       const done = activeCycle === null || cycle < activeCycle;
-      const currentGate = cycle === activeCycle;
+      const currentGate = activeCycle === null ? index === campaign.length - 1 : cycle === activeCycle;
       const reviewReady = Boolean(progress?.metrics.reviewsDue || progress?.probeAvailable);
       const studyReady = currentGate && Boolean(progress?.canStartLesson || progress?.hasOpenLesson);
-      if (studyReady || (currentGate && reviewReady) || (done && activeCycle === null && reviewReady)) {
+      if (studyReady || (currentGate && reviewReady)) {
         const label = progress.hasOpenLesson ? 'Retomar estudo' : studyReady ? 'Estudar' : 'Revisar cartões';
         const action = make('button', label);
         action.type = 'button';
@@ -183,10 +227,17 @@ async function initialize() {
         }
         gate.append(make('small', caption));
       }
+      if (currentGate && progress?.metrics.nextReview && !reviewReady) {
+        const schedule = make('time', 'Próxima revisão · ' + reviewDateFormat.format(new Date(progress.metrics.nextReview)));
+        schedule.dateTime = progress.metrics.nextReview;
+        schedule.className = 'chapter-review-time';
+        gate.append(schedule);
+      }
       tiles.push(gate);
     }
     chapters.replaceChildren(...tiles);
     chapters.scrollLeft = savedScroll;
+    scheduleReviewRefresh();
     const selected = chapters.querySelector('[aria-current]');
     if (center && selected) chapters.scrollLeft += selected.getBoundingClientRect().left - chapters.getBoundingClientRect().left -
       (chapters.clientWidth - selected.clientWidth) / 2;
@@ -214,6 +265,7 @@ async function initialize() {
   });
 
   function render() {
+    accountScreen = false;
     practice.close();
     chapterIndex.hidden = false;
     selectedMilestone.classList.remove('study-inline');

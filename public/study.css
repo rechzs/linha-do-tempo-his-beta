@@ -125,3 +125,10 @@ button.study-ui-button:hover:enabled { background: color-mix(in srgb, var(--prim
   border-color: var(--border);
 }
 .study-inline button.study-destructive { background: var(--destructive); color: white }
+
+.chapter-review-time {
+  max-width: 11rem;
+  color: #f1d9b1;
+  font-size: .72rem;
+  font-weight: 500;
+}

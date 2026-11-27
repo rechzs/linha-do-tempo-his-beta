@@ -107,7 +107,7 @@ Referências seguem a paginação impressa. Cada registro identifica o conceito 
 
 O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes condições de dependência e cativeiro. Ver **Fim do tráfico atlântico**.
 
-### Exercícios complementares, pp. 68–78
+### Exercícios complementares, pp. 68–79
 
 1. **Unicamp-SP 2020, p. 68.** Os autores criticam cobiça, pilhagem e violência, assim como os efeitos da expansão sobre a sociedade portuguesa. A diplomacia de Nzinga diante do avanço português oferece um exemplo de resistência. Ver **Grandes navegações** e **Fim do tráfico atlântico**.
 2. **Unicamp-SP 2019, p. 68.** A passagem de viajantes do Japão ao México e o interesse do cronista pelas roupas e armas exemplificam contatos culturais. O diário registra uma perspectiva indígena sobre as conexões que atravessavam a sociedade colonial. Ver **Conquista da América e encontro de mundos**.
@@ -145,3 +145,7 @@ O texto sobre o **Ndongo** distingue soberano, autoridades locais e diferentes c
 34. **UEPG-PR 2020, p. 78.** O trabalho escravizado sustentava engenhos e mineração, onde algumas pessoas compraram a alforria. O capitão do mato perseguia fugitivos, e as tarefas domésticas e agrícolas não se dividiam de forma exclusiva por gênero. Ver **Montagem da colonização portuguesa** e **Ciclo do ouro no Brasil**.
 35. **Unesp 2017, p. 78.** Os versos mostram divisão do trabalho entre ofícios especializados de reparo naval. As rotas oceânicas desviaram parte do comércio que passava por centros italianos. Ver **Grandes navegações**.
 36. **ACAFE-SC 2016, p. 78.** A União Ibérica decorreu da crise sucessória portuguesa, seguida pela ascensão de Filipe II de Espanha ao trono português. O item que a atribui a uma tentativa de anexação francesa está incorreto. Ver **União Ibérica e expansão colonial**.
+37. **Unicamp-SP, p. 78.** A União Ibérica reuniu Portugal e Espanha sob o mesmo soberano entre 1580 e 1640. A guerra com a monarquia hispânica, a disputa pelo acesso ao comércio do açúcar e o interesse da companhia em controlar diretamente a produção ajudam a explicar a ocupação. Ver **União Ibérica e expansão colonial** e **Invasões neerlandesas no Brasil**.
+38. **Unesp 2022, p. 79.** Instrumentos náuticos e a combinação de interesses mercantis e religiosos favoreceram a expansão. Vasco da Gama chegou à Índia em 1498 e regressou em 1499. Ver **Grandes navegações**.
+39. **UEPG-PR 2020, p. 79.** A entrada por Paranaguá e o trabalho agropastoril nos Campos Gerais sustentam os itens 01 e 02. Curitiba também teve população escravizada, e o cativeiro permaneceu legal na província até 1888. Ver **Fim do tráfico atlântico**. [Pesquisa sobre terras e escravidão no Paraná](https://www.scielo.br/j/his/a/6SJbMYX6CfbGDXwmpybjZPD/?lang=pt)
+40. **Fuvest-SP 2025, p. 79.** Eckhout veio na comitiva de Nassau. O tecido e o cultivo ao fundo da primeira pintura remetem a padrões europeus. As folhas que cobrem o corpo e a alusão à antropofagia na segunda compõem a imagem de “selvageria” construída pelo pintor. Ver **Invasões neerlandesas no Brasil**. [Respostas esperadas da Fuvest](https://www.fuvest.br/wp-content/uploads/fuvest_2025_guia_respostas.pdf)

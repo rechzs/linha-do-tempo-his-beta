@@ -2462,5 +2462,29 @@
       "verifiedOn": "2026-11-26",
       "validationStatus": "validated"
     }
+  ],
+  "14-leis-e-documentos-do-brasil-marco-10-1": [
+    {
+      "path": "/media/c2323de09df791cf209a348ef8e20d62add180e651a97f5cd74f8befe30ac1b2.jpg",
+      "width": 960,
+      "height": 1273,
+      "alt": "Carta de lei com as armas do Império, dois artigos manuscritos e a assinatura da princesa regente.",
+      "caption": "Carta da Lei Áurea, sancionada em 13 de maio de 1888. O primeiro artigo declara extinta a escravidão no Brasil e o segundo revoga as disposições em contrário.",
+      "credit": "Arquivo Nacional do Brasil (reprodução)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lei_%C3%81urea_arquivo_nacional.jpg",
+      "originalFileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Lei_%C3%81urea_arquivo_nacional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalTitle": "Lei Áurea arquivo nacional.jpg",
+      "portugueseTitle": "Carta da Lei Áurea",
+      "productionDate": "13 de maio de 1888",
+      "depictedDate": "1888",
+      "representation": "Documento manuscrito",
+      "holdingInstitution": "Arquivo Nacional do Brasil",
+      "relationship": "Reprodução da carta de lei que formalizou a abolição.",
+      "commonsPageId": 63413715,
+      "verifiedOn": "2026-11-26",
+      "validationStatus": "validated"
+    }
   ]
 }

@@ -88,3 +88,7 @@ Foram conferidas visualmente as primeiras páginas do Homestead Act e da Proclam
 ## Capítulo 24
 
 Foram conferidas e incorporadas a fotografia de uma barricada da Comuna de Paris e a ilustração de Adalbert von Roessler sobre a Conferência de Berlim. Ainda faltam a data de publicação da ilustração e a confirmação dos acervos dos exemplares. Os outros seis cartões permanecem em pesquisa.
+
+## Capítulo 25
+
+O cartão da Lei Áurea recebeu a reprodução do Arquivo Nacional, disponibilizada sob CC0. Os dois artigos e a assinatura da regente aparecem na imagem. Os outros sete cartões seguem em pesquisa. [Reprodução da carta de lei](https://commons.wikimedia.org/wiki/Special:Redirect/page/63413715)

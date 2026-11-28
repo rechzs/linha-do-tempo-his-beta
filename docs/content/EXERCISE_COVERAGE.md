@@ -1320,7 +1320,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 
 - **Daniel Gomes de Carvalho, “O que é o liberalismo? O que significa ser liberal?”.** O excerto foi recuperado da codificação de glifos do PDF e integrado em paráfrase. Os exemplos sobre abolição, antifascismo, regulação ambiental e renda mínima mostram como autores liberais divergiram em questões concretas. [Texto original no Café História](https://www.cafehistoria.com.br/o-que-e-o-liberalismo-o-que-significa-ser-liberal).
 
-### Exercícios complementares, pp. 119–121, questões 1–8
+### Exercícios complementares, pp. 119–123, questões 1–17
 
 1. **UFJF-MG 2020, pp. 119–120.** Discursiva. Luta de classes e crítica à apropriação privada dos meios de produção. A persistência do trabalho infantil permite relacionar o programa de 1848 à defesa contemporânea da escolarização.
 2. **UFPR 2020, p. 120.** Discursiva. Engels escreve sobre a industrialização britânica e descreve a urbanização acelerada, o desemprego e os salários de subsistência. Contrapõe a burguesia proprietária dos meios de produção ao proletariado assalariado.
@@ -1330,3 +1330,12 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 6. **UFPR, p. 121.** Discursiva. Derrota francesa, cerco de Paris, armistício e tentativa de desarmar a Guarda Nacional antecederam a proclamação. O governo de Versalhes retomou Paris em maio na Semana Sangrenta.
 7. **Unicentro-PR, p. 121.** B. A presença de reivindicações sociais e correntes socialistas deu à onda de 1848 uma dimensão distinta da de 1830.
 8. **UFU-MG 2019, p. 121.** Discursiva. Exemplos incluem medidas sobre aluguéis, separação entre Igreja e Estado, trabalho noturno nas padarias, substituição do exército permanente e levantamento de oficinas abandonadas para reabertura cooperativa. A repressão de Versalhes resultou em mortes, execuções, prisões e deportações.
+9. **Uema 2015, p. 122.** Discursiva. A França cedeu a Alsácia e parte da Lorena ao Império Alemão pelo Tratado de Frankfurt de 1871. A perda permaneceu um ponto de tensão na relação franco-alemã até a Primeira Guerra. A anexação ocorreu no contexto da guerra de unificação, e a disputa territorial foi uma das fontes de rivalidade posterior.
+10. **FGV-SP 2015, p. 122.** E. Os excertos distinguem a criação do Estado italiano da construção de uma identidade nacional comum. O Reino da Itália foi proclamado em 1861. A incorporação de Roma em 1870 e sua transformação em capital em 1871 completaram o ciclo de unificação abordado pela questão.
+11. **Unesp 2016, p. 122.** E. Na interpretação de Marglin, parcelar as tarefas tornou a coordenação patronal central e reforçou a hierarquia no trabalho.
+12. **Udesc 2019, pp. 122–123.** B. Mais-valia é o valor produzido no tempo de trabalho excedente e apropriado pelo capitalista.
+13. **UEL-PR 2018, p. 123.** C, III e IV. A fibra óptica exemplifica tecnologias de comunicação. A obsolescência programada agrava o consumo de recursos, embora anteceda a chamada Quarta Revolução Industrial. A primeira industrialização foi movida sobretudo a carvão, e o grafeno não foi uma base da segunda.
+14. **Uece 2022, p. 123.** C. A teoria microbiana ajudou a fundamentar práticas de higiene e prevenção.
+15. **UFC-CE, p. 123.** Discursiva. A industrialização e a expansão comercial e financeira integraram mercados de modo desigual. A Europa foi o principal centro desse processo, com Reino Unido, França e Alemanha entre as potências industriais.
+16. **Fuvest-SP 2015, p. 123.** Discursiva. Harmand invoca uma suposta superioridade moral e racial para legitimar a conquista. Said analisa como representações europeias sobre o Oriente davam respaldo à pretensão de governá-lo.
+17. **UFPR, p. 123.** Discursiva. Lucros, insumos e mercados se combinaram com controle de rotas, rivalidade entre potências, prestígio e justificativas raciais e culturais.

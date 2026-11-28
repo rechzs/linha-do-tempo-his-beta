@@ -1045,10 +1045,16 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 9. **UFJF-MG 2020, p. 26.** A. O modernismo da Semana de 1922 criticava a imitação de padrões importados e buscava uma linguagem artística brasileira em diálogo com as vanguardas europeias.
 10. **UFU-MG 2020, p. 26.** D. Os levantes de 1922 e 1924 e a Coluna Miguel Costa–Prestes integram a trajetória tenentista. Os levantes comunistas ocorreram em 1935, durante o governo Vargas.
 
-### Exercícios propostos, pp. 27–28, questões 1–5
+### Exercícios propostos, pp. 27–29, questões 1–11
 
 1. **UFJF/Pism-MG 2020, p. 27.** E. A crise imperial e o movimento republicano convergiram na mudança de regime. A abolição precedeu a República, que separou Igreja e Estado e substituiu o arranjo de quatro poderes pelo de três.
 2. **Uesb-BA 2023, p. 27.** B. A mudança de regime conviveu com desigualdades sociais herdadas e crises econômicas, como o Encilhamento. A Noite das Garrafadas ocorreu em 1831.
 3. **UEPG-PR 2022, p. 27.** 01 + 04 + 08 + 16 = 29. Oligarquias controlavam eleições, a urbanização ampliou a classe operária, pesquisadores de Manguinhos realizaram expedições sanitárias e a Revolta da Chibata sofreu repressão. A imigração europeia permaneceu expressiva, embora apresentasse oscilações.
 4. **Fuvest-SP 2019, pp. 27–28.** C. A figura feminina é uma alegoria cívica da liberdade, pátria e nação. A representação contrasta com os limites da cidadania política na nova ordem.
 5. **ESPM-SP 2019, p. 28.** D. Na leitura dos autores, o jacobinismo florianista mobilizou setores urbanos em defesa de Floriano, num contexto de guerra civil marcado pela Segunda Revolta da Armada e pela Revolução Federalista.
+6. **PUC-Campinas 2022, p. 28.** B. Voto censitário exige renda ou patrimônio para votar. A Constituição de 1891 suprimiu esse requisito. Voto de cabresto designa a coerção eleitoral exercida por chefes locais e foi facilitado pelo voto aberto.
+7. **Uerr 2023, p. 28.** B. As fraudes podiam ocorrer no alistamento, na votação, na apuração e no reconhecimento de mandatos. O Contestado ocorreu na região disputada por Paraná e Santa Catarina.
+8. **UEPG-PR 2020, pp. 28–29.** 02 + 04 + 08 = 14. A Guerra do Paraguai fortaleceu o Exército. Militares, Igreja e maçonaria tiveram atuação política na transição. Canudos foi um grande conflito rural da República. O café continuou central na economia, e a imigração europeia permaneceu expressiva.
+9. **UFU-MG 2023, p. 29.** B. O Decreto 119-A estabeleceu liberdade religiosa e separação institucional. O Código Penal do mesmo ano permitiu a perseguição de práticas enquadradas como espiritismo ou magia.
+10. **UEMG 2019, p. 29.** B. Lima Barreto retrata a Segunda Revolta da Armada na Guanabara e menciona a resistência da Lapa, episódio da Revolução Federalista. Os dois conflitos ocorreram sob Floriano Peixoto.
+11. **Enem 2018, p. 29.** C. A distribuição de cédulas pelos capangas e a anotação intimidatória dos nomes representam coerção no exercício do voto.

@@ -104,10 +104,16 @@ async function initialize() {
     canReport: () => Boolean(user),
     playSound: game.playStudySound,
     onProgress(next) { progress = next; drawDock(); },
+    onLessonOpened() {
+      if (progress.hasOpenLesson) return;
+      progress = { ...progress, hasOpenLesson: true };
+      drawDock();
+    },
     onExit(nextId) {
       if (nextId) select(nextId, 'chapter');
       else render();
       selectedMilestone.querySelector('h2')?.focus({ preventScroll: true });
+      refreshProgress();
     },
   });
 
@@ -345,8 +351,10 @@ async function initialize() {
   }
 
   function render(center) {
+    const wasStudying = practice.active;
     accountScreen = false;
     practice.close();
+    if (wasStudying) refreshProgress();
     chapterIndex.hidden = false;
     selectedMilestone.classList.remove('study-inline', 'study-lesson');
     selectedMilestone.removeAttribute('data-study-result');

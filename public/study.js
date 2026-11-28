@@ -307,7 +307,7 @@ export function studyPrivacy({ openAccount, onDelete }) {
   };
 }
 
-export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canReport, playSound }) {
+export function createInlineStudy(panel, { onProgress, onLessonOpened, onExit, eventTitles, canReport, playSound }) {
   let stopClock = () => null;
   let unmountChoices = () => {};
   let prefetchedImage;
@@ -456,7 +456,10 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
   function lesson(payload, control) {
     return run(async () => {
       const item = await api('lesson', payload);
-      if (item) return () => question(item);
+      if (item) return () => {
+        onLessonOpened();
+        question(item);
+      };
       const progress = await api('progress');
       return () => applySummary(progress);
     }, control);

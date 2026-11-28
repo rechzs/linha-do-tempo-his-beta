@@ -1718,3 +1718,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 1. **Enem 2017.** C. Os territórios indígenas sustentam atividades produtivas, vínculos comunitários e a transmissão de práticas e conhecimentos. O direito territorial se vincula à sobrevivência cultural.
 2. **Enem 2024.** D. O reconhecimento constitucional dos direitos territoriais quilombolas favoreceu políticas de inserção social voltadas a comunidades historicamente excluídas.
 3. **Famerp-SP 2024.** B. Marcos Nobre trata a redemocratização como processo já encerrado e propõe discutir os rumos da democracia diante de novos riscos e das relações do Brasil com o mundo.
+
+## L4 · Frente 2 · Capítulo 12 · O período entreguerras
+
+### Revisão da exposição
+
+- **Páginas 82–85, anos 1920, Grande Depressão e New Deal.** A cronologia relaciona consumo de massa, crédito, desigualdade e integração financeira internacional. O volume superior a 16 milhões de ações corresponde ao pregão de 29 de outubro, depois do pânico do dia 24. Na resposta à depressão, distingue as medidas agrícolas de redução da oferta, as obras públicas e a proteção social. O New Deal começou em 1933 e a Teoria Geral de Keynes foi publicada em 1936. [Quebra da Bolsa, Federal Reserve History](https://www.federalreservehistory.org/essays/stock-market-crash-of-1929).

@@ -37,7 +37,7 @@ async function initialize() {
   let pending = Promise.resolve();
   let accountScreen = false;
   let reviewTimer;
-  let reviewingSchedule = false;
+  let refreshingProgress = false;
   let lastScheduleCheck = performance.now();
   const reviewDateFormat = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
   for (const id of progress?.visitedEventIds ?? []) explored.add(id);
@@ -161,28 +161,43 @@ async function initialize() {
     render();
   }
 
-  function refreshSchedule() {
-    if (!progress || reviewingSchedule || accountScreen || practice.active || document.hidden) return;
+  function canRefreshProgress() {
+    return progress && !accountScreen && !practice.active && !document.hidden && !journey.querySelector('dialog[open]');
+  }
+
+  function refreshProgress() {
+    if (!canRefreshProgress() || refreshingProgress) return;
     const previous = progress;
     const owner = user;
-    reviewingSchedule = true;
+    refreshingProgress = true;
     lastScheduleCheck = performance.now();
     void loadStudyProgress().then(next => {
-      if (progress !== previous || user !== owner || accountScreen || practice.active) return;
+      if (progress !== previous || user !== owner || !canRefreshProgress()) return;
       if (next.unavailable) return;
       if (owner && next.accounts && next.user?.id !== owner.id) {
         location.reload();
         return;
       }
       if (!next.progress || (owner && !next.accounts)) return;
-      const { reviewsDue, nextReview } = next.progress.metrics;
-      if (reviewsDue === progress.metrics.reviewsDue && nextReview === progress.metrics.nextReview &&
-          next.progress.probeAvailable === progress.probeAvailable) return;
-      Object.assign(progress.metrics, { reviewsDue, nextReview });
-      progress.probeAvailable = next.progress.probeAvailable;
-      drawReviewSchedule();
+      const index = chapterById.get(current.id);
+      const oldChapter = stateFor(current, index);
+      const chapterChanged = next.progress.chapters.some((chapter, position) => {
+        const old = previous.chapters[position];
+        return !old || chapter.id !== old.id || chapter.accessible !== old.accessible ||
+          chapter.read !== old.read || chapter.mastered !== old.mastered ||
+          chapter.hasPractice !== old.hasPractice;
+      });
+      const gateChanged = next.progress.activeCycle !== previous.activeCycle ||
+        next.progress.canStartLesson !== previous.canStartLesson ||
+        next.progress.hasOpenLesson !== previous.hasOpenLesson;
+      // A refresh must not replace an audio preference while its save is in flight.
+      progress = { ...next.progress, soundEnabled: previous.soundEnabled };
+      const newChapter = stateFor(current, index);
+      if (newChapter.accessible !== oldChapter.accessible || newChapter.read !== oldChapter.read) render(false);
+      else if (chapterChanged || gateChanged) drawDock();
+      else drawReviewSchedule();
     }).finally(() => {
-      reviewingSchedule = false;
+      refreshingProgress = false;
       scheduleReviewRefresh();
     });
   }
@@ -193,12 +208,14 @@ async function initialize() {
     if (!Number.isFinite(next)) return;
     // Retry dropped requests gently and avoid overflowing the browser timer.
     const wait = Math.max(500, next - Date.now(), 30_000 - (performance.now() - lastScheduleCheck));
-    reviewTimer = setTimeout(refreshSchedule, Math.min(86_400_000, wait));
+    reviewTimer = setTimeout(refreshProgress, Math.min(86_400_000, wait));
   }
 
-  document.addEventListener('visibilitychange', () => {
-    if (!document.hidden && performance.now() - lastScheduleCheck >= 30_000) refreshSchedule();
-  });
+  function refreshOnReturn() {
+    if (performance.now() - lastScheduleCheck >= 1_000) refreshProgress();
+  }
+  document.addEventListener('visibilitychange', refreshOnReturn);
+  window.addEventListener('focus', refreshOnReturn);
 
   function drawDock(center = false) {
     privacy.update(user, progress);
@@ -294,7 +311,7 @@ async function initialize() {
     rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
   });
 
-  function render() {
+  function render(center) {
     accountScreen = false;
     practice.close();
     chapterIndex.hidden = false;
@@ -310,7 +327,7 @@ async function initialize() {
     status.hidden = !locked;
     caption.textContent = 'Capítulo ' + (index + 1);
     journey.hidden = false;
-    drawDock(true);
+    drawDock(center !== false);
     rail.replaceChildren();
     selectedMilestone.replaceChildren();
     if (locked) {

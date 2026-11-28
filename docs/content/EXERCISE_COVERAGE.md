@@ -1044,3 +1044,11 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 8. **IFSul-RS 2018, p. 26.** C. O Almirante Negro é João Cândido, liderança da Revolta da Chibata contra castigos corporais na Marinha em 1910.
 9. **UFJF-MG 2020, p. 26.** A. O modernismo da Semana de 1922 criticava a imitação de padrões importados e buscava uma linguagem artística brasileira em diálogo com as vanguardas europeias.
 10. **UFU-MG 2020, p. 26.** D. Os levantes de 1922 e 1924 e a Coluna Miguel Costa–Prestes integram a trajetória tenentista. Os levantes comunistas ocorreram em 1935, durante o governo Vargas.
+
+### Exercícios propostos, pp. 27–28, questões 1–5
+
+1. **UFJF/Pism-MG 2020, p. 27.** E. A crise imperial e o movimento republicano convergiram na mudança de regime. A abolição precedeu a República, que separou Igreja e Estado e substituiu o arranjo de quatro poderes pelo de três.
+2. **Uesb-BA 2023, p. 27.** B. A mudança de regime conviveu com desigualdades sociais herdadas e crises econômicas, como o Encilhamento. A Noite das Garrafadas ocorreu em 1831.
+3. **UEPG-PR 2022, p. 27.** 01 + 04 + 08 + 16 = 29. Oligarquias controlavam eleições, a urbanização ampliou a classe operária, pesquisadores de Manguinhos realizaram expedições sanitárias e a Revolta da Chibata sofreu repressão. A imigração europeia permaneceu expressiva, embora apresentasse oscilações.
+4. **Fuvest-SP 2019, pp. 27–28.** C. A figura feminina é uma alegoria cívica da liberdade, pátria e nação. A representação contrasta com os limites da cidadania política na nova ordem.
+5. **ESPM-SP 2019, p. 28.** D. Na leitura dos autores, o jacobinismo florianista mobilizou setores urbanos em defesa de Floriano, num contexto de guerra civil marcado pela Segunda Revolta da Armada e pela Revolução Federalista.

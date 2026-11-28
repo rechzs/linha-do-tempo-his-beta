@@ -1589,3 +1589,13 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 6. **UEM-PR 2016.** 01 + 02 + 04 + 08 = 15 pela leitura das assertivas. Os EUA prepararam apoio logístico por meio da Operação Brother Sam, que não precisou desembarcar recursos. O AI-2 extinguiu os partidos e a reorganização resultou em ARENA e MDB. Inquéritos policiais-militares serviram para investigar opositores e sustentar a repressão. A marcha de 19 de março de 1964 mobilizou oposição conservadora a Goulart. Lacerda, Magalhães Pinto, Ademar de Barros e Ney Braga apoiaram o golpe.
 7. **Enem 2023.** A. O regime reprimiu as Ligas Camponesas e buscou enquadrar parte do sindicalismo rural em uma orientação conservadora. Ao manter organizações sob influência de lideranças alinhadas, procurava controlar as tensões políticas no campo.
 8. **Uerj 2025.** A. O trecho do AI-5 mostra o endurecimento autoritário. A previsão do tempo publicada pelo Jornal do Brasil usa a linguagem meteorológica para sugerir a atmosfera política sufocante e a censura.
+
+### Exercícios propostos, pp. 50–51, questões 9–15
+
+9. **Enem 2023.** C. O funeral de Vladimir Herzog revela o medo provocado pela repressão institucionalizada. O jornalista morreu sob tortura no DOI-CODI. A versão de suicídio divulgada pelo Exército procurou encobrir o crime.
+10. **Uece 2023.** B. Em “Cálice”, Chico Buarque e Gilberto Gil retomam a passagem bíblica do cálice e exploram sua semelhança sonora com “cale-se” para denunciar a censura.
+11. **UFPR 2025.** C. Itaipu foi apresentada como símbolo de modernização e cooperação energética. Sua construção também causou deslocamento e violações de direitos territoriais do povo Avá-Guarani. [Reconhecimento público dos danos](https://www.itaipu.gov.br/wp-content/uploads/2025/10/pedido-de-desculpas-do-estado-brasileiro-ao-povo-ava-guarani.pdf).
+12. **Unesp 2021.** A. “Sabiá” retoma imagens da “Canção do Exílio”, de Gonçalves Dias. No contexto de 1968, a evocação de um retorno a um lugar transformado permite interpretar a canção como crítica às perseguições e ao exílio.
+13. **UEMG 2019.** B. A Lei de Segurança Nacional de 1967 enquadrou a oposição na lógica da segurança nacional, com penas severas para condutas definidas pelo regime como ameaças à ordem.
+14. **ESPM-SP 2019.** D. O AI-12 entregou o Executivo aos três ministros militares durante o afastamento de Costa e Silva, impedindo a posse constitucional do vice Pedro Aleixo. A junta governou até a posse de Médici, em 30 de outubro de 1969.
+15. **PUC-Rio 2020.** A, a incorreta. A censura da ditadura combinou critérios políticos e morais. O controle atingiu denúncias da repressão e produções julgadas ofensivas aos costumes.

@@ -1273,7 +1273,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Q9 · UEG-GO.** A. A missão civilizadora serviu de justificativa ideológica para a dominação. O contraste da questão com a expansão da fé no século XVI destaca a mudança de ênfase. A atuação de missionários cristãos também integrou a expansão imperial do século XIX.
 - **Q10 · Uece 2017.** D. O excerto associa a Segunda Revolução Industrial, a concentração de capital e a disputa por matérias-primas ao imperialismo e ao agravamento das rivalidades internacionais.
 
-### Exercícios propostos, pp. 109–113, questões 1–20
+### Exercícios propostos, pp. 109–114, questões 1–25
 
 1. **Udesc 2019, p. 109.** D, leitura da formulação da questão. O nazismo perseguiu comunistas e Goulart propôs reformas. A segunda afirmação descreve uma transição política no marxismo. A sociedade comunista projetada seria sem classes.
 2. **Unesp 2022, p. 109.** A. Proudhon critica a propriedade que sustenta a exploração e valoriza a liberdade individual e associativa.
@@ -1295,3 +1295,8 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 18. **Fuvest-SP, p. 113.** C. As frases ressaltam a condução da unificação pelas monarquias do Piemonte e da Prússia e o trabalho posterior de construção nacional.
 19. **UFPR 2016, p. 113.** D. A Prússia combinou poder militar, força econômica e apoio de setores aristocráticos e da alta burguesia.
 20. **Unicamp-SP 2023, p. 113.** D. A industrialização e a queima de combustíveis fósseis ampliaram impactos ambientais que se aceleraram com a expansão do consumo de massa no século XX. O ano de 1784 é usado simbolicamente no texto.
+21. **Uerj 2019, p. 114.** A. A organização fabril intensificou a divisão do trabalho em tarefas especializadas. O enunciado identifica a imagem como uma fábrica inglesa.
+22. **Fatec-SP 2019, p. 114.** D. A pesquisa sistemática financiada por empresas e universidades, aplicada a setores como o químico, caracteriza a Segunda Revolução Industrial.
+23. **Fuvest-SP 2023, p. 114.** Discursiva. **a)** Exploração dos mineiros e formação de uma consciência coletiva. **b)** O trecho indica que os trabalhadores começam a questionar suas condições e a imaginar uma reação organizada. **c)** A Revolução Francesa fornece a linguagem da igualdade civil e um precedente de mobilização popular contra uma ordem percebida como injusta.
+24. **Enem 2022, p. 114.** B. A data comum e a manifestação pública ajudaram a afirmar a identidade coletiva da classe operária.
+25. **FMP-RJ 2019, p. 114.** B. O crescimento das redes ferroviárias e da capacidade da navegação a vapor favoreceu o acesso a mercados e o escoamento de mercadorias. A tabela ilustra a expansão dos transportes que apoiou a integração econômica e imperial.

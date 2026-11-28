@@ -1136,3 +1136,16 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Páginas 52–53.** Polarização do entreguerras, AIB, ANL, levantes de 1935 e repressão. Plano Cohen, golpe de 1937, dissolução dos partidos e Constituição outorgada. Mussolini assumiu o governo italiano em 1922 e consolidou a ditadura a partir de 1925.
 - **Páginas 54–55 (início).** Centralização administrativa, censura, indústria de base, empresas estatais, imposto sindical, peleguismo e alcance da comparação entre CLT e Carta del Lavoro. DIP, Hora do Brasil, cartilhas escolares, religião e apropriação oficial da cultura popular.
 - **Páginas 55–56.** Barganha diplomática, Boa Vizinhança, importância do Atlântico e da borracha amazônica, financiamento da CSN, torpedeamentos, FEB e repressão interna. Abertura partidária, apoio social e partidário ao Queremismo e deposição militar de Vargas.
+
+### Revisando, pp. 57–59, questões 1–10
+
+1. **Enem PPL 2019, p. 57.** A. A crise internacional restringiu importações e favoreceu a produção industrial interna para substituir manufaturados que antes vinham de fora.
+2. **Acafe-SC 2020, p. 57.** D, a incorreta. A ANL surgiu em 1935 e teve Luís Carlos Prestes como presidente de honra. A campanha do ouro e o MMDC integraram a mobilização de 1932. A derrota paulista foi militar, e a Constituinte de 1933 seguiu um calendário cujo processo já começara antes da revolta.
+3. **Acafe-SC 2020, p. 57.** A. O Plano Cohen forjado foi usado para justificar a suspensão das eleições e o golpe de 1937.
+4. **Uece 2019, p. 57.** C. A Carta de 1937 foi outorgada e concentrou poderes. Seu apelido remete à inspiração autoritária polonesa. Constituição Cidadã é o apelido da Carta de 1988.
+5. **Acafe-SC 2019, p. 58.** B. O DIP exerceu censura. A Revolução Constitucionalista e os levantes de 1935 antecederam o Estado Novo. A Petrobras e o atentado contra Lacerda pertencem ao segundo governo de Vargas.
+6. **Enem 2015, p. 58.** C. A queima de bandeiras estaduais expressava a centralização autoritária e a redução da autonomia regional.
+7. **UEM-PR 2019, p. 58.** 02 + 04 + 08 + 16 = 30. O DIP divulgava notícias oficiais, organizava manifestações e promovia o governo perante as camadas populares. Exercia censura, o que torna o item 01 incorreto.
+8. **Famema-SP 2020, p. 58.** D. As instituições culturais difundiam a produção ligada ao projeto nacionalista enquanto o DIP cerceava a liberdade de expressão.
+9. **Uece 2018, pp. 58–59.** C. A CLT consolidou direitos e integrou uma política de controle sindical e aproximação do operariado urbano.
+10. **Mackenzie-SP 2019, p. 59.** B. A luta ao lado dos Aliados fortaleceu as pressões internas por abertura democrática durante a ditadura.

@@ -1245,3 +1245,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 1. **Fuvest-SP.** E. Weffort associa urbanização, industrialização e mediação política do Estado pela figura do líder.
 2. **UFU-MG 2016.** A. Jorge Ferreira questiona a ideia de passividade e reconhece o protagonismo popular na conquista de direitos.
 3. **UFRGS 2020.** C. Touraine discute a articulação populista de demandas diversas pela liderança em nome da nação e do povo.
+
+## L3 · Frente 2 · Capítulo 9 · O longo século XIX
+
+### Revisão da exposição
+
+- **Páginas 83–85, liberalismo.** Relação com direitos individuais e limitação constitucional do poder. Diferença entre igualdade jurídica e sufrágio amplo. Tirania da maioria, utilitarismo, princípio do dano e três argumentos de Mill para a liberdade de expressão. Concorrência, preços e funções públicas em Adam Smith.

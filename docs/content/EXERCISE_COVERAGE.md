@@ -1355,3 +1355,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 1. **Fuvest-SP.** Discursiva. O liberalismo constitucional defendia limites legais ao poder e garantias civis. Em Portugal, a Revolução do Porto de 1820 exigiu a convocação das Cortes e uma Constituição.
 2. **Uerj.** Discursiva. Desemprego e encarecimento dos alimentos agravaram a crise francesa. Em Pernambuco, a Revolução Praieira de 1848 teve entre seus fatores a disputa pelo poder provincial e o descontentamento com a concentração econômica.
 3. **Unicamp-SP.** Discursiva. O fordismo combinou padronização e linha de montagem móvel. Ford apresenta tarefas simples e renda regular como vantagens. Os críticos apontam monotonia, perda de autonomia e efeitos físicos e mentais da repetição.
+
+## L3 · Frente 2 · Capítulo 10 · A Paz Armada e a Primeira Guerra Mundial
+
+### Revisão da exposição
+
+- **Páginas 127–130, antecedentes.** Paz Armada e periodização de Hobsbawm. Diplomacia de Bismarck, Liga dos Três Imperadores e mudança sob Guilherme II. A cronologia distingue a Entente Cordiale, o acordo anglo-russo e a Tríplice Entente. A rivalidade nos Bálcãs é ligada ao recuo otomano e à anexação da Bósnia-Herzegovina.

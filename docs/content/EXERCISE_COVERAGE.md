@@ -1015,7 +1015,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 
 ## L3 · Frente 1 · Capítulo 8 · A Primeira República (1889–1930)
 
-### Revisão da exposição, pp. 6–17
+### Revisão da exposição, pp. 6–19
 
 - **Página 6.** Símbolos republicanos, memória de Tiradentes e diferenças entre correntes federalistas, positivistas e jacobinas.
 - **Páginas 6–7.** Constituição de 1891, presidencialismo, federação, restrições ao eleitorado e separação entre Igreja e Estado. A atribuição estadual do imposto de importação no texto didático diverge da Constituição. Os arts. 7º e 9º atribuíam à União as importações estrangeiras e aos estados as exportações de produção própria.
@@ -1027,3 +1027,4 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 - **Página 13.** Atentado contra Prudente de Morais, estado de sítio, funding loan e ajuste fiscal e monetário. Política dos governadores e uso da verificação de mandatos para barrar opositores.
 - **Páginas 14–15.** Demanda industrial por borracha, migração nordestina, disputa acreana e Tratado de Petrópolis. A Avenida Central foi posteriormente denominada Avenida Rio Branco. A obrigatoriedade da vacinação foi suspensa após a revolta de novembro de 1904, em divergência com o texto da apostila.
 - **Páginas 16–17.** Leitura de Nicolau Sevcenko sobre a coerção na campanha da vacina. Convênio de Taubaté, valorização do café, Madeira–Mamoré, comissões de Rondon, criação do serviço indigenista e Campanha Civilista.
+- **Páginas 18–19.** Política das salvações, Padre Cícero, Sedição de Juazeiro, Revolta da Chibata, Guerra do Contestado, segundo funding loan e Pacto de Ouro Fino. Café com leite designa uma aliança oligárquica, sem rodízio presidencial fixo.

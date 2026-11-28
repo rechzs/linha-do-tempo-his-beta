@@ -1167,3 +1167,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 13. **Unesp 2023, p. 62.** D. A derrota do Eixo evidenciou a contradição entre a participação brasileira na vitória aliada e a persistência da ditadura no Brasil.
 14. **Unicamp-SP 2023, p. 62.** Discursiva. **a)** A transmissão oficial no centenário apresentou o rádio como sinal de modernidade e ampliou simbolicamente a participação na celebração da Independência. **b)** A voz presidencial transmitida pelo rádio favorecia o vínculo pessoal entre Vargas e os ouvintes. A propaganda oficial, a programação popular e os ritos cívicos difundiam a imagem do governo e uma ideia de unidade nacional.
 15. **Unip-SP 2023, p. 62.** E. Na charge de abril de 1945, a previsão de um presidente militar e a reação de Vargas satirizam a incerteza da sucessão em meio à crise do Estado Novo.
+
+### Texto complementar, p. 63
+
+- **Rafael Nascimento Gomes, “O Plano Cohen: ficção e realidade na antessala do Estado Novo”.** O excerto associa a credibilidade pública da fraude às disputas da década de 1930 e à repressão após os levantes de 1935. A cronologia incorpora a divulgação radiofônica em setembro de 1937, exemplos das alegações do documento e a exploração política dessas alegações antes do golpe. A explicação distingue a divulgação do plano em 1937 da criação do DIP em 1939.

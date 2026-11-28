@@ -1213,3 +1213,16 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 8. **UFG-GO, p. 76.** A. A questão aponta para a combinação de mobilização de massas e práticas autoritárias como elementos da comparação com o fascismo.
 9. **UFU-MG, p. 76.** D. A propaganda projetava Perón como protetor dos trabalhadores e associava a assistência aos descamisados à imagem pública de Evita.
 10. **FMP-RJ, p. 76.** C. Cárdenas respondeu à reivindicação camponesa por ampliação da reforma agrária e conquistou apoio entre beneficiários.
+
+### Exercícios propostos, pp. 76–78, questões 1–10
+
+1. **Unifesp, p. 76.** C. A crítica ao intervencionismo econômico e ao reconhecimento político de trabalhadores urbanos é atribuída a setores agroexportadores de orientação liberal.
+2. **Cefet-MG, p. 77.** D. A industrialização e a expansão do operariado urbano ajudam a explicar as mudanças nas relações entre Estado e trabalhadores.
+3. **UEPG-PR 2023, p. 77.** 01 + 04 = 05. Urbanização e industrialização explicam parte da transição. A origem em elites locais podia coexistir com o compromisso de atender demandas de trabalhadores. Democracia representativa e rejeição ao paternalismo não foram bases comuns a todos os casos.
+4. **UEPG-PR 2019, p. 77.** 01 + 08 = 09. Urbanização, indústria e ampliação da legislação social coexistiram com censura e tutela sindical. Setores da Igreja Católica se aproximaram do governo Vargas.
+5. **UEPG-PR 2015, p. 77.** Os itens 01 e 02 tratam da liderança carismática e da propaganda. O item 04 ignora a expansão da renda do trabalho sob Perón, e o 16 generaliza a oposição católica. O item 08 exige distinguir financiamento estrangeiro negociado da abertura geral ao capital externo. Soma em conferência com o gabarito oficial. [Prova original, questão 41](https://cps.uepg.br/vestibular/provas/verao_2014/Por_Geo_His.pdf).
+6. **PUC-Campinas 2021, pp. 77–78.** A. Justicialismo é a doutrina peronista que vinculava justiça social, soberania e a defesa política dos trabalhadores conhecidos como descamisados.
+7. **Unesp, p. 78.** B. Cárdenas aprofundou a reforma agrária iniciada no ciclo revolucionário mexicano. Vargas mobilizou sobretudo trabalhadores urbanos.
+8. **UEPG-PR 2020, p. 78.** 01 + 02 + 04 + 08 = 15. Reforma agrária no México, ampliação de direitos com controle social, apoio católico a Vargas e participação de intelectuais no Estado e na imprensa. O item 16 ignora as nacionalizações peronistas.
+9. **Udesc, p. 78.** C, V–F–V–V–F. A questão trata dos casos clássicos do século XX. A reforma agrária teve papel central no México, com trajetórias distintas na Argentina e no Brasil.
+10. **Fuvest-SP, p. 78.** B. Vargas, Cárdenas e Perón buscaram apoio de setores populares com bases sociais e políticas diferentes.

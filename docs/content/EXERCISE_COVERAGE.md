@@ -1012,3 +1012,10 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 1. **PUC-SP.** A. O Terror combinou repressão a suspeitos e medidas econômicas como o tabelamento.
 2. **Famerp-SP 2017.** B. Vovelle aponta a coexistência de violência e de propósitos racionais e emancipatórios.
 3. **Unicentro-PR.** B. A Revolução Francesa derrubou instituições e privilégios associados ao Antigo Regime.
+
+## L3 · Frente 1 · Capítulo 8 · A Primeira República (1889–1930)
+
+### Revisão da exposição, pp. 6–7
+
+- **Página 6.** Símbolos republicanos, memória de Tiradentes e diferenças entre correntes federalistas, positivistas e jacobinas.
+- **Páginas 6–7.** Constituição de 1891, presidencialismo, federação, restrições ao eleitorado e separação entre Igreja e Estado. A atribuição estadual do imposto de importação no texto didático diverge da Constituição. Os arts. 7º e 9º atribuíam à União as importações estrangeiras e aos estados as exportações de produção própria.

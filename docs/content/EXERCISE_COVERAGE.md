@@ -1175,15 +1175,17 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 ### Exercícios complementares, pp. 64–67
 
 - **Q1 · Uece 2024.** B, V–F–F–F. A Carta de 1937 teve inspiração autoritária polonesa. A aproximação com Washington esteve ligada à guerra e à negociação econômica. A política industrial foi intervencionista. A base queremista incluiu trabalhadores, com apoios políticos e empresariais específicos.
+- **Q2 · FGV-SP 2017.** O bandeirante simboliza a força paulista, o soldado com a bandeira representa a mobilização constitucionalista e Vargas aparece diminuto como alvo da oposição. A revolta exigia reconstitucionalização e autonomia estadual. Foi derrotada militarmente e o processo constituinte culminou na Carta de 1934. [Litografia de 1932 no Atlas FGV](https://atlas.fgv.br/marcos/auge-e-queda-do-estado-novo/midias/cartaz-protestando-contra-ditadura-de-getulio-vargas-1932).
 - **Q3 · Unicamp-SP.** A perda de influência paulista após 1930 e a intervenção federal em São Paulo geraram tensões. A Constituinte permitiria limitar os poderes provisórios de Vargas, restabelecer a representação e redefinir a autonomia estadual.
+- **Q4 · UEL-PR 2019.** A charge de O Malho inverte papéis domésticos e públicos para satirizar o sufrágio feminino. O Código Eleitoral de 1932 reconheceu o voto feminino nacional. A participação política feminina conquistou respaldo legal e a desigualdade na representação e no cuidado doméstico continua como pauta.
+- **Q5 · Fuvest-SP 2019.** As figuras uniformizadas apontam para o observador e o convocam diretamente. Os cartazes mobilizam pela Revolução Constitucionalista e pela AIB. Ambos apelam ao dever patriótico. A defesa paulista da Constituição e da autonomia estadual diverge do projeto integralista centralizador e antiliberal. Os cartazes aparecem como áreas cinzas no PDF da apostila. [Prova oficial, questão H06](https://acervo.fuvest.br/fuvest/2019/fuv2019_2fase_dia2.pdf#page=37).
 - **Q6 · Unesp 2020.** O Estado Novo fechou o Congresso e concentrou poderes no Executivo. Depois da deposição, José Linhares assumiu interinamente e as eleições de dezembro de 1945 escolheram o presidente e os parlamentares da Constituinte. A Carta de 1946 restaurou a separação de poderes e as liberdades civis.
+- **Q7 · Enem 2024.** A. As capas projetam estereótipos da cultura nacional por meio de referências a festas, indumentárias e personagens regionais.
 - **Q8 · UEG-GO 2023.** D. O cordel descreve a outorga da Constituição de 1937 após o Governo Constitucional de Vargas.
 - **Q9 · Enem 2022.** D. O condicionamento de benefícios ligados à importação de papel permitia pressionar jornais e periódicos. A data de 1937 apresentada no enunciado diverge da criação do DIP em 1939.
 - **Q10 · FMJ-SP 2021.** C. A intervenção estatal em setores como siderurgia e energia ampliou a capacidade industrial e buscou reduzir a dependência de manufaturados importados.
 - **Q11 · UEPG-PR 2020.** 01 + 04 = 05. As guerras ampliaram a presença feminina em vários setores. Mulheres já trabalhavam em fábricas no Brasil antes de 1930. A CLT original incluía disposições sobre o trabalho feminino.
 - **Q12 · UFMS 2022.** C. O Ministério do Trabalho, Indústria e Comércio e a Carteira de Trabalho integraram a institucionalização das relações de trabalho após 1930. A CLT data de 1943.
-
-As questões 2, 4, 5 e 7 têm fontes visuais que ainda exigem conferência na página renderizada.
 
 ### BNCC em foco, pp. 67–68, questões 1–3
 

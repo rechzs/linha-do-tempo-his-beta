@@ -1231,8 +1231,17 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 
 - **Ângela de Castro Gomes, “O populismo e as ciências sociais no Brasil”.** Distinguir as hipóteses do modelo sociológico, como a suposta ausência de consciência de classe, de uma descrição factual do comportamento dos trabalhadores. O excerto relaciona a transformação econômica à participação política e situa a experiência democrática dos anos JK no debate. [Artigo na Revista Tempo](https://www.historia.uff.br/tempo/artigos_dossie/artg2-2.pdf).
 
-### Exercícios complementares, p. 80, questões 1–3
+### Exercícios complementares, pp. 80–81, questões 1–6
 
 1. **Fuvest-SP 2017.** Discursiva. Vargas, no Brasil, e Cárdenas, no México, buscaram apoio popular por meio de políticas estatais. A legislação trabalhista e a mobilização urbana foram centrais no caso brasileiro. No México, a reforma agrária fortaleceu a base camponesa.
 2. **PUC-Campinas 2019.** B. O governo Cárdenas aprofundou a reforma agrária prevista na ordem constitucional revolucionária e acolheu refugiados republicanos espanhóis. O asilo a Trotsky é outro exemplo de acolhimento.
 3. **FGV-SP 2015.** Discursiva. A assistência social, o contato com trabalhadores e a campanha pelo voto feminino deram a Evita papel próprio na construção do peronismo. A disputa por seu corpo após 1955 revela a força política de sua memória.
+4. **UFRGS 2019, p. 80.** E, I, II e III. Legislação social uruguaia, experiência socialista chilena de 1932 e proscrição do peronismo após 1955. A formulação sobre o Chile sintetiza uma sequência de juntas e governos provisórios. [Biblioteca Nacional do Chile](https://www.memoriachilena.gob.cl/602/w3-article-3538.html).
+5. **UEPG-PR 2016, p. 81.** 02 + 08 = 10. Incentivo à industrialização e ao mercado interno, ampliação de direitos e práticas de controle ou repressão. A relação com a Igreja e a proteção aos trabalhadores rurais variaram entre países.
+6. **UFJF/Pism-MG 2023, p. 81.** D. O cinema de Hollywood participou da aproximação cultural dos anos 1940. Algumas convenções de representação do Brasil reaparecem em produções posteriores.
+
+### BNCC em foco, p. 82, questões 1–3
+
+1. **Fuvest-SP.** E. Weffort associa urbanização, industrialização e mediação política do Estado pela figura do líder.
+2. **UFU-MG 2016.** A. Jorge Ferreira questiona a ideia de passividade e reconhece o protagonismo popular na conquista de direitos.
+3. **UFRGS 2020.** C. Touraine discute a articulação populista de demandas diversas pela liderança em nome da nação e do povo.

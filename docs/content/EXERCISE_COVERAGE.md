@@ -1273,7 +1273,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Q9 · UEG-GO.** A. A missão civilizadora serviu de justificativa ideológica para a dominação. O contraste da questão com a expansão da fé no século XVI destaca a mudança de ênfase. A atuação de missionários cristãos também integrou a expansão imperial do século XIX.
 - **Q10 · Uece 2017.** D. O excerto associa a Segunda Revolução Industrial, a concentração de capital e a disputa por matérias-primas ao imperialismo e ao agravamento das rivalidades internacionais.
 
-### Exercícios propostos, pp. 109–116, questões 1–32
+### Exercícios propostos, pp. 109–118, questões 1–40
 
 1. **Udesc 2019, p. 109.** D, leitura da formulação da questão. O nazismo perseguiu comunistas e Goulart propôs reformas. A segunda afirmação descreve uma transição política no marxismo. A sociedade comunista projetada seria sem classes.
 2. **Unesp 2022, p. 109.** A. Proudhon critica a propriedade que sustenta a exploração e valoriza a liberdade individual e associativa.
@@ -1307,3 +1307,11 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 30. **Unesp 2023, pp. 115–116.** E. A publicidade do sabonete Pears evidencia a dimensão mercantil da expansão britânica. A venda de manufaturados e a difusão de imagens da missão civilizadora podiam caminhar juntas.
 31. **Famerp-SP 2023, p. 116.** D. As potências dividiram áreas coloniais conforme interesses externos. A competição imperial agravou as rivalidades que antecederam a Primeira Guerra Mundial.
 32. **PUC-Rio 2023, p. 116.** B. A representação escolar combina expansão comercial e a ideologia da missão civilizadora, que atribuía superioridade aos colonizadores.
+33. **UFJF/Pism-MG 2022, pp. 116–117.** B. A expansão da economia mundial intensificou a disputa pelo controle de territórios e mercados africanos.
+34. **Famerp-SP 2017, p. 117.** C. A catequização e os discursos de supremacia racial e cultural acompanhavam interesses econômicos europeus.
+35. **FGV-SP 2015, p. 117.** A. A expansão industrial aumentou a procura por insumos estratégicos. A linguagem da missão civilizadora procurava legitimar a dominação.
+36. **FGV-SP 2018, p. 117.** B. As Guerras do Ópio forçaram a abertura comercial e ampliaram as oportunidades de ingerência estrangeira.
+37. **UEL-PR 2017, pp. 117–118.** D. O Tratado de Nanquim incluiu indenização pelo ópio confiscado e destruído pelas autoridades Qing.
+38. **Enem PPL 2015, p. 118.** D. O circuito Índia–China–Grã-Bretanha mostra como o controle colonial e a intermediação comercial sustentaram a expansão imperial.
+39. **UPE 2014, p. 118.** D. A Índia foi um mercado importante para manufaturados britânicos durante a industrialização. A formulação sobre o Panjab no enunciado simplifica a cronologia da conquista.
+40. **Enem PPL 2021, p. 118.** B. O trabalho forçado e a perda de segurança alimentar ilustram a violação de direitos nas áreas colonizadas.

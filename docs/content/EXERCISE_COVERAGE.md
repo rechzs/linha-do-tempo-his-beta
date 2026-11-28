@@ -968,7 +968,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 
 Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111–113. A carreira de Napoleão tornou-se símbolo de ascensão por mérito. O autor distingue a estabilização institucional sob Napoleão da ruptura com o programa igualitário jacobino.
 
-### Exercícios complementares, pp. 204–210, questões 1–28
+### Exercícios complementares, pp. 204–212, questões 1–36
 
 1. **UFSC 2023, p. 204.** 02 + 08 + 32 = 42. A Constituição instituiu uma república federativa e presidencial. O Destino Manifesto justificou a expansão, realizada por compras, acordos e guerra contra o México. A escravidão e sua expansão estiveram no centro da Guerra de Secessão.
 2. **UFBA, p. 205.** As declarações de 1776 e 1789 mobilizaram direitos naturais e igualdade jurídica. Ambas contestaram o poder arbitrário e fundamentaram a autoridade política nos governados ou na nação.
@@ -998,3 +998,17 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 26. **Fuvest-SP 2016, p. 210.** B. A caricatura de Jacques-Louis David ironiza a ideia do inglês nascido livre ao representar a monarquia britânica como opressora da própria população.
 27. **Fuvest-SP 2021, p. 210.** Montesquieu exemplifica as Luzes. A crítica ao arbítrio régio e aos privilégios jurídicos atingiu o Antigo Regime. A abolição colonial francesa de 1794 exemplifica o impulso libertador. A adoção do sistema métrico em 1795 exemplifica o planejamento reformador.
 28. **Unicamp-SP, p. 210.** A expansão avançou sobre terras indígenas e incorporou territórios por acordos com França, Espanha e Grã-Bretanha e pela guerra com o México. O Destino Manifesto apresentou a expansão como missão providencial e serviu para legitimar a conquista territorial.
+29. **Uerj 2016, pp. 210–211.** Cafeicultores financiaram ferrovias para escoar a produção do interior a portos. Nos EUA, as linhas integraram mercados regionais, favoreceram a produção agrícola no Oeste e ampliaram a circulação dos manufaturados.
+30. **UFG-GO, p. 211.** A retórica de missão providencial apresentava a expansão dos EUA como difusão de liberdade e igualdade. Na década de 1840, essa autoimagem ajudou a legitimar a anexação do Texas e a expansão pela guerra contra o México. O texto de O’Sullivan de 1839 antecede a popularização da expressão Destino Manifesto em 1845.
+31. **Unicamp-SP, p. 211.** A violência supremacista e o enfraquecimento dos republicanos radicais, agravado pela depressão de 1873, favoreceram a exclusão. A guerra resultou da secessão de estados escravistas, em meio à disputa pela expansão da escravidão e à eleição de Lincoln.
+32. **Fuvest-SP, p. 211.** A ocupação agrícola envolveu expulsão, confinamento em reservas e expropriação de terras indígenas. O faroeste popularizou a figura do pioneiro e frequentemente retratou os indígenas pelo olhar dos colonizadores.
+33. **UFRGS 2016, p. 211.** A. A vitória da União e a abolição fortaleceram o trabalho assalariado e a integração do mercado nacional. Relações de dependência e coerção persistiram no Sul.
+34. **UFPR 2021, p. 211.** B. Os confederados defenderam a secessão e a manutenção da escravidão. A bandeira de batalha confederada tornou-se símbolo também da segregação e da resistência aos direitos civis.
+35. **UFG-GO, p. 211.** As elites escravistas buscavam preservar e expandir o trabalho escravizado. Republicanos defendiam limitar sua expansão nos territórios, enquanto o governo da União procurava preservar a unidade do país.
+36. **PUC-PR, p. 212.** D (I, II e III). O peso da economia açucareira escravista e o temor de uma revolta limitaram o apoio das elites à independência. Houve migração de sulistas para Cuba após a Guerra Civil. A charge encena os EUA como protetores. A intervenção militar dos EUA ocorreu em 1898, depois da publicação da charge.
+
+### Atividades finais, p. 212, questões 1–3
+
+1. **PUC-SP.** A. O Terror combinou repressão a suspeitos e medidas econômicas como o tabelamento.
+2. **Famerp-SP 2017.** B. Vovelle aponta a coexistência de violência e de propósitos racionais e emancipatórios.
+3. **Unicentro-PR.** B. A Revolução Francesa derrubou instituições e privilégios associados ao Antigo Regime.

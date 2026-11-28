@@ -1418,3 +1418,4 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 ### Revisão da exposição
 
 - **Páginas 145–148, antecedentes e 1905.** Emancipação dos servos, comunas rurais, concentração industrial e autocracia. A divisão partidária de 1903 é explicada pelos critérios de filiação e organização. A Revolução de 1905 é contextualizada pelo Domingo Sangrento, pelas derrotas militares e pela criação dos sovietes e da Duma.
+- **Páginas 148–150, revoluções de 1917.** Mobilização em Petrogrado, abdicação, Governo Provisório e sovietes. Teses de Abril, Jornadas de Julho, crise Kornilov e desgaste de Kerensky. A cronologia explica a diferença entre calendários, os primeiros decretos e a dissolução da Assembleia Constituinte.

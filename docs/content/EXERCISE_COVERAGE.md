@@ -1650,3 +1650,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 1. **Enem.** A. O primeiro texto justifica a intervenção com razões de Estado e uma alegada defesa da ordem democrática. O segundo enfatiza as liberdades individuais como condição da soberania popular.
 2. **FMP-RJ 2018.** E. O testemunho de Gabeira descreve o início da repressão após o golpe que derrubou o governo de Salvador Allende no Chile, em setembro de 1973.
 3. **Unesp 2016.** A. A publicidade oficial utilizava o nacionalismo ufanista para fomentar a identificação com o país e ampliar o apoio ao regime.
+
+## L4 · Frente 1 · Capítulo 13 · A Nova República
+
+### Revisão da exposição
+
+- **Páginas 62–64, Constituinte, direitos e economia no governo Sarney.** A cronologia esclarece a composição do Congresso e os direitos trabalhistas e indígenas. O texto original da Constituição de 1988 previa mandato presidencial de cinco anos, reduzido para quatro em 1994. O CNJ mencionado na p. 63 foi acrescentado pela reforma do Judiciário de 2004. O voto dos analfabetos foi restabelecido em 1985 e é facultativo sob a Constituição de 1988. O cartão do Plano Cruzado explica o gatilho salarial e a fiscalização dos preços. [Constituição original](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-publicacaooriginal-1-pl.html) · [Revisão do mandato em 1994](https://www2.camara.leg.br/legin/fed/emecrv/1994/emendaconstitucionalderevisao-5-7-junho-1994-363971-publicacaooriginal-1-pl.html).

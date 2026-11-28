@@ -1506,3 +1506,16 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 8. **Uerj 2024.** A. A lei de 1953 atribuiu à União o monopólio da extração, do refino e de modalidades definidas de transporte. A Petrobras executava as atividades monopolizadas sob a orientação do Conselho Nacional do Petróleo.
 9. **UEMG 2017.** C. O suicídio de Vargas, em 1954, desencadeou manifestações populares e alterou a conjuntura da oposição. Em 1955, a intervenção de Lott assegurou a posse de JK e Jango.
 10. **Famerp-SP 2019.** A. O avanço dos bens de consumo duráveis e dos bens de capital nas décadas de 1940 e 1950 esteve associado à incorporação de tecnologia e capital estrangeiros, particularmente visíveis na expansão automobilística do governo JK.
+
+### Exercícios propostos, pp. 20–23, questões 11–20
+
+11. **Mackenzie-SP 2023.** E, I, II e III. O Plano de Metas articulou investimento estatal, capital privado nacional e recursos externos. Empréstimos e investimentos estrangeiros apoiaram a expansão industrial, que o governo entendia como caminho para superar o subdesenvolvimento. A criação de empregos e a melhoria das condições de vida eram objetivos do projeto. [Prova A, questão 52](https://www1.curso-objetivo.br/vestibular/resolucao-comentada/mackenzie/2023/manha/mackenzie2023_manha.pdf).
+12. **UFRGS 2026.** C. Plano de Metas era o nome do programa de desenvolvimento. “50 anos em 5” era seu lema.
+13. **Fuvest-SP 2024.** E. JK defendia a industrialização como forma de diversificar a economia e reduzir a dependência das exportações primárias. O governo mobilizou planejamento, investimentos públicos e incentivos à entrada de capitais estrangeiros.
+14. **UFJF-MG 2021.** D. No discurso de inauguração, JK apresenta Brasília como símbolo de progresso. A fotografia de René Burri permite observar o contraste entre a arquitetura modernista e as desigualdades sociais que coexistiam com o projeto de modernização.
+15. **Uerj 2024.** Discursiva. Na política externa, Jânio condecorou Che Guevara, em consonância com a busca de autonomia diplomática. Internamente, adotou medidas de austeridade, incluindo a redução de subsídios ao trigo e aos combustíveis. Renunciou em 25 de agosto de 1961.
+16. **UEA-AM 2024.** B. A reação de setores da UDN e de ministros militares à condecoração de um representante do governo cubano mostra como a polarização da Guerra Fria repercutiu na política interna brasileira.
+17. **Enem 2023.** B. Trabalhadores rurais ganharam visibilidade política com a organização das Ligas Camponesas e dos sindicatos e com a mobilização pela reforma agrária.
+18. **Udesc 2023.** D. A reforma agrária integrava as Reformas de Base de Goulart. A exigência constitucional de indenização prévia em dinheiro dificultava a desapropriação na escala pretendida.
+19. **Unesp 2017.** B. A renúncia de Jânio abriu a crise sucessória. O parlamentarismo viabilizou a posse de Goulart e o plebiscito de janeiro de 1963 restaurou o presidencialismo, ampliando os poderes do governo que defendia as Reformas de Base.
+20. **Fuvest-SP 2023.** D. Os cartazes e a presença de organizações de trabalhadores no Comício da Central indicam apoio popular às reformas anunciadas por Goulart em 13 de março de 1964.

@@ -39,15 +39,27 @@ try {
         AND a.grade IS NOT NULL
         AND a.submitted_at >= now() - interval '14 days'
       GROUP BY a.learner_id, i.objective_id
+    ), review_windows AS (
+      SELECT first_exposure.learner_id,
+        first_answer + make_interval(hours => $1) AS first_answer_at_minimum_age,
+        last_answer + make_interval(hours => $1) AS latest_answer_at_minimum_age
+      FROM first_exposure
+      CROSS JOIN LATERAL (
+        SELECT max(a.submitted_at) AS last_answer
+        FROM study.session_item i JOIN study.attempt a ON (a.item_id, a.learner_id) = (i.id, i.learner_id)
+        WHERE i.learner_id = first_exposure.learner_id AND i.objective_id = first_exposure.objective_id
+      ) history
     )
     SELECT count(DISTINCT learner_id)::int AS learners_with_new_cards,
       count(*)::int AS new_cards,
-      count(DISTINCT learner_id) FILTER (WHERE first_answer + make_interval(hours => $1) <= now())::int
+      count(DISTINCT learner_id) FILTER (WHERE first_answer_at_minimum_age <= now())::int
         AS learners_past_minimum_age,
-      count(*) FILTER (WHERE first_answer + make_interval(hours => $1) <= now())::int AS cards_past_minimum_age,
-      min(first_answer + make_interval(hours => $1)) FILTER (WHERE first_answer + make_interval(hours => $1) > now())
-        AS next_minimum_age_at
-    FROM first_exposure
+      count(*) FILTER (WHERE first_answer_at_minimum_age <= now())::int AS cards_past_minimum_age,
+      min(first_answer_at_minimum_age) FILTER (WHERE first_answer_at_minimum_age > now()) AS next_minimum_age_at,
+      count(DISTINCT learner_id) FILTER (WHERE latest_answer_at_minimum_age <= now())::int AS learners_past_latest_answer_gap,
+      count(*) FILTER (WHERE latest_answer_at_minimum_age <= now())::int AS cards_past_latest_answer_gap,
+      min(latest_answer_at_minimum_age) FILTER (WHERE latest_answer_at_minimum_age > now()) AS next_latest_answer_gap_at
+    FROM review_windows
   `, [minimumProbeDelayHours]);
 
   const { rows: results } = await db.query(`

@@ -200,6 +200,7 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
       const before = pilotReport();
       assert.ok(before.followUp.new_cards >= 15);
       assert.ok(new Date(before.followUp.next_minimum_age_at) > new Date());
+      assert.ok(new Date(before.followUp.next_latest_answer_gap_at) >= new Date(before.followUp.next_minimum_age_at));
       const fixture = new pg.Client({ connectionString: process.env.STUDY_TEST_FIXTURE_DATABASE_URL });
       await fixture.connect();
       try {
@@ -244,6 +245,8 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
       assert.equal(report.followUp.new_cards, before.followUp.new_cards);
       assert.equal(report.followUp.learners_past_minimum_age, before.followUp.learners_past_minimum_age + 1);
       assert.equal(report.followUp.cards_past_minimum_age, before.followUp.cards_past_minimum_age + 15);
+      assert.equal(report.followUp.cards_past_latest_answer_gap, before.followUp.cards_past_latest_answer_gap + 14);
+      assert.ok(new Date(report.followUp.next_latest_answer_gap_at) > new Date());
       assert.ok(report.results.some(row => row.reason === 'probe' && row.predictions >= 1
         && row.correct_with_prediction >= 1 && row.brier_score >= 0 && row.brier_score <= 1));
       assert.equal((await request('lesson', {})).status, 409);

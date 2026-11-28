@@ -207,6 +207,7 @@ async function initialize() {
       progress = next.progress;
       if (keepSound) progress.soundEnabled = previous.soundEnabled;
       else if (owner && progress.soundEnabled !== previous.soundEnabled) game.setSound(progress.soundEnabled);
+      restoreVisited(progress);
       const newChapter = stateFor(current, index);
       if (newChapter.accessible !== oldChapter.accessible || newChapter.read !== oldChapter.read) render(false);
       else if (chapterChanged || gateChanged) drawDock();
@@ -326,6 +327,23 @@ async function initialize() {
     rail.querySelector('[aria-current]')?.focus({ preventScroll: true });
   });
 
+  function restoreVisited(saved) {
+    for (const id of saved.visitedEventIds) explored.add(id);
+    updateExploration();
+  }
+
+  function updateExploration() {
+    const visited = current.events.filter(event => explored.has(event.id)).length;
+    exploration.textContent = visited + ' de ' + current.events.length + ' marcos explorados';
+    for (const link of rail.querySelectorAll('a')) {
+      if (explored.has(link.hash.slice(1)) && !link.querySelector('[data-explored]')) {
+        const label = make('small', 'Explorado');
+        label.dataset.explored = '';
+        link.append(label);
+      }
+    }
+  }
+
   function render(center) {
     accountScreen = false;
     practice.close();
@@ -386,8 +404,6 @@ async function initialize() {
         if (lastViewed === entry.id) lastViewed = undefined;
       });
     }
-    const visited = current.events.filter(event => explored.has(event.id)).length;
-    exploration.textContent = visited + ' de ' + current.events.length + ' marcos explorados';
     rail.append(...current.events.map(event => {
       const item = make('li');
       const link = make('a');
@@ -401,7 +417,6 @@ async function initialize() {
       }
       link.append(make('span', event.date ? event.title.slice(event.date.label.length + 3) : event.title));
       if (event === entry) link.setAttribute('aria-current', 'step');
-      if (explored.has(event.id)) link.append(make('small', 'Explorado'));
       link.addEventListener('click', action => {
         if (action.button || action.metaKey || action.ctrlKey || action.shiftKey || action.altKey) return;
         action.preventDefault();
@@ -414,6 +429,7 @@ async function initialize() {
       item.append(link);
       return item;
     }));
+    updateExploration();
 
     if (study.enabled && !state.read) {
       const chapterId = current.id;
@@ -431,6 +447,7 @@ async function initialize() {
           if (user !== owner) return;
           if (progress) next.soundEnabled = progress.soundEnabled;
           progress = next;
+          restoreVisited(next);
           if (accountScreen) return;
           if (current.id !== chapterId || practice.active) drawDock();
           else {

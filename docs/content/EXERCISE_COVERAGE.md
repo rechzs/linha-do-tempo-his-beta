@@ -1315,3 +1315,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 38. **Enem PPL 2015, p. 118.** D. O circuito Índia–China–Grã-Bretanha mostra como o controle colonial e a intermediação comercial sustentaram a expansão imperial.
 39. **UPE 2014, p. 118.** D. A Índia foi um mercado importante para manufaturados britânicos durante a industrialização. A formulação sobre o Panjab no enunciado simplifica a cronologia da conquista.
 40. **Enem PPL 2021, p. 118.** B. O trabalho forçado e a perda de segurança alimentar ilustram a violação de direitos nas áreas colonizadas.
+
+### Texto complementar, pp. 118–119
+
+- **Daniel Gomes de Carvalho, “O que é o liberalismo? O que significa ser liberal?”.** O excerto foi recuperado da codificação de glifos do PDF e integrado em paráfrase. Os exemplos sobre abolição, antifascismo, regulação ambiental e renda mínima mostram como autores liberais divergiram em questões concretas. [Texto original no Café História](https://www.cafehistoria.com.br/o-que-e-o-liberalismo-o-que-significa-ser-liberal).

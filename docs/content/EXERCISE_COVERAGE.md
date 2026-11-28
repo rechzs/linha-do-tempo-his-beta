@@ -1547,3 +1547,10 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 1. **ESPM-SP 2018.** C. A inflação e o endividamento externo alimentaram a insatisfação com o desenvolvimentismo, mesmo com a expansão industrial e a melhora das condições de vida de parte da população.
 2. **Enem 2018.** D. No Comício da Central, Goulart associou a defesa da democracia à participação popular para justificar as Reformas de Base reivindicadas por setores trabalhistas.
 3. **Famerp-SP 2020.** A. A charge satiriza a indefinição político-ideológica atribuída a Goulart. A caricatura expressa uma leitura crítica do momento e deve ser interpretada como fonte situada na disputa política.
+
+## L4 · Frente 1 · Capítulo 12 · As ditaduras no Brasil e na América Latina
+
+### Revisão da exposição
+
+- **Páginas 29–31, política externa e anticomunismo.** A cronologia relaciona a Revolução Cubana à Aliança para o Progresso de 1961 e explica a coexistência entre assistência econômica, cooperação militar e ações clandestinas. A p. 30 atribui incorretamente a Joseph McCarthy a presidência do Comitê de Atividades Antiamericanas, que era da Câmara. McCarthy presidiu a Subcomissão Permanente de Investigações do Senado, na qual conduziu investigações anticomunistas. [Aliança para o Progresso, Office of the Historian](https://history.state.gov/milestones/1961-1968/alliance-for-progress) · [Audiências de McCarthy, Senado dos EUA](https://www.senate.gov/about/powers-procedures/investigations/mccarthy-and-army-mccarthy-hearings.htm).
+- **Página 31, golpe civil-militar e repressão.** A definição de golpe de Estado de Álvaro Bianchi foi integrada à cronologia, junto com a distinção entre a tomada excepcional de poder e o uso sistemático da violência pelo regime instaurado. O telegrama de Lincoln Gordon de 27 de março de 1964 documenta a disposição da embaixada dos EUA de fortalecer setores contrários a Goulart. A iniciativa da embaixada deve ser lida junto à articulação interna de militares e civis brasileiros. [Green e Jones, estudo e transcrição do telegrama](https://www.scielo.br/j/rbh/a/5vTmVyS7TNZYP4Lj3PqntyS/?format=pdf&lang=pt).

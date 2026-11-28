@@ -14,8 +14,9 @@ const sixthChapter = '6-ouro-iluminismo-revolucao-industrial-e-revolucoes-atlant
 
 function browser() {
   const cookies = new Map();
-  return async function request(path, payload, expected = 200) {
+  return async function request(path, payload, expected = 200, scope) {
     const headers = { Cookie: [...cookies].map(([key, value]) => key + '=' + value).join('; ') };
+    if (scope) headers['X-Study-Account'] = scope;
     if (payload) Object.assign(headers, { 'Content-Type': 'application/json', Origin: base });
     const response = await fetch(base + '/api/study/' + path, {
       method: payload ? 'POST' : 'GET', headers,
@@ -70,6 +71,8 @@ test('Account authentication isolates accounts and restores settings and progres
     await first('sign-up', { ...credentials, password: '1234567' }, 400);
     const signup = await first('sign-up', credentials);
     assert.equal(signup.user.name, credentials.name);
+    assert.ok(signup.user.id);
+    assert.deepEqual((await first('account')).user, signup.user);
     assert.equal(signup.progress.soundEnabled, false);
     assert.equal(signup.progress.chapters.filter(chapter => chapter.accessible).length, 5);
     await first('read', { chapterId: firstChapter });
@@ -97,8 +100,19 @@ test('Account authentication isolates accounts and restores settings and progres
     const pendingItem = await first('lesson');
     await second('export', undefined, 401);
     const other = { ...credentials, name: 'Outro estudante', email: 'history-other-' + randomUUID() + '@example.com' };
-    await second('sign-up', other);
+    const { user: otherUser } = await second('sign-up', other);
     try {
+      assert.notEqual(otherUser.id, signup.user.id);
+      const stale = signup.user.id;
+      assert.equal((await second('export', undefined, 409, stale)).code, 'study_account_changed');
+      await second('read', { chapterId: firstChapter }, 409, stale);
+      await second('visit', { eventId: firstEvent }, 409, stale);
+      await second('preferences', { soundEnabled: true }, 409, stale);
+      await second('report', chapterReport, 409, stale);
+      await second('delete-account', { password }, 409, stale);
+      await second('sign-out', {}, 409, stale);
+      await second('progress', undefined, 409, 'anonymous');
+      assert.equal((await second('progress', undefined, 200, otherUser.id)).soundEnabled, false);
       const otherExport = await second('export');
       assert.equal(otherExport.account.email, other.email);
       assert.equal(otherExport.reading.length, 0);

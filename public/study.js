@@ -4,14 +4,21 @@ import { icon, styleStudyButton } from './study-ui.js';
 const route = '/api/study/';
 const labels = { easy: 'Fácil', medium: 'Médio', hard: 'Difícil' };
 
-async function api(path, payload) {
-  const response = await fetch(route + path, payload === undefined ? undefined : {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
+let accountScope = null;
+
+async function api(path, payload, scope = accountScope) {
+  const headers = new Headers();
+  if (scope) headers.set('X-Study-Account', scope);
+  if (payload !== undefined) headers.set('Content-Type', 'application/json');
+  const response = await fetch(route + path, {
+    method: payload === undefined ? 'GET' : 'POST',
+    headers, body: payload === undefined ? undefined : JSON.stringify(payload),
   });
   const result = await response.json().catch(() => null);
   if (!response.ok) {
     const error = new Error(result?.error ?? 'Estudo indisponível. Tente novamente.');
     error.status = response.status;
+    if (result?.code === 'study_account_changed') location.reload();
     throw error;
   }
   return result;
@@ -133,14 +140,24 @@ function drawQuestionExcerpt(excerpt) {
   return figure;
 }
 
-export async function loadStudyProgress() {
-  const [account, progress] = await Promise.allSettled([api('account'), api('progress')]);
-  return {
-    enabled: progress.status !== 'rejected' || progress.reason.status !== 404,
-    accounts: account.status === 'fulfilled',
-    user: account.status === 'fulfilled' ? account.value.user : null,
-    progress: progress.status === 'fulfilled' ? progress.value : null,
-  };
+export async function loadStudyProgress(initial = false) {
+  let account;
+  try {
+    account = await api('account', undefined, null);
+  } catch (error) {
+    if (error.status !== 404) return { enabled: true, accounts: true, unavailable: true, user: null, progress: null };
+  }
+  const user = account?.user ?? null;
+  if (initial && account) accountScope = user?.id ?? 'anonymous';
+  if (account && (!user || (accountScope && user.id !== accountScope))) {
+    return { enabled: true, accounts: true, user, progress: null };
+  }
+  try {
+    const progress = await api('progress');
+    return { enabled: true, accounts: Boolean(account), user, progress };
+  } catch (error) {
+    return { enabled: error.status !== 404, accounts: Boolean(account), user, progress: null };
+  }
 }
 
 export const loadStudyChapter = id => api('chapter/' + encodeURIComponent(id));
@@ -186,7 +203,10 @@ export function showStudyAccount(panel, user, onChange, onExit, initialMode = 's
     control.disabled = true;
     notice.textContent = 'Carregando…';
     try {
-      const result = await api(route, payload);
+      const signingIn = route === 'sign-in' || route === 'sign-up';
+      const result = await api(route, payload, signingIn ? null : accountScope);
+      if (signingIn) accountScope = result.user.id;
+      if (result.signedOut || result.deleted) accountScope = 'anonymous';
       if (result.changed) {
         control.form?.reset();
         notice.textContent = 'Senha alterada.';

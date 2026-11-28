@@ -21,7 +21,7 @@ const marks = [
   [/(?:^|\s)(?:leis?\b|constitui[cç](?:[aã]o|[oõ]es)\b|[ée]ditos?\b|ato adicional\b|ai-5\b|magna carta\b|bill of rights\b|habeas corpus act\b|homestead act\b|clt\b)/i, 'law', 'Lei ou norma'],
 ];
 async function initialize() {
-  const [{ dated, studyChapters }, study] = await Promise.all([loadHistory(), loadStudyProgress()]);
+  const [{ dated, studyChapters }, study] = await Promise.all([loadHistory(), loadStudyProgress(true)]);
   for (const entry of dated) entry.markIndex = marks.findIndex(([pattern]) => pattern.test(entry.title));
 
   const campaign = study.enabled ? studyChapters : createHistoricalCatalog(dated).chapters;
@@ -169,7 +169,8 @@ async function initialize() {
     lastScheduleCheck = performance.now();
     void loadStudyProgress().then(next => {
       if (progress !== previous || user !== owner || accountScreen || practice.active) return;
-      if (owner && next.accounts && next.user?.email !== owner.email) {
+      if (next.unavailable) return;
+      if (owner && next.accounts && next.user?.id !== owner.id) {
         location.reload();
         return;
       }

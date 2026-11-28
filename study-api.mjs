@@ -384,10 +384,6 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
       if (identity) {
         const context = identify(request, response);
         auth = context.auth;
-        if (route === 'POST /api/study/sign-out') {
-          checkAuth(await auth.signOut());
-          return send(200, { signedOut: true });
-        }
         const signup = route === 'POST /api/study/sign-up';
         const signin = route === 'POST /api/study/sign-in';
         if (signup || signin) {
@@ -402,7 +398,15 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
           user = result.data?.user;
         }
         if (route === 'GET /api/study/account') {
-          return send(200, { user: user ? { name: user.name, email: user.email } : null });
+          return send(200, { user: user ? { id: user.id, name: user.name, email: user.email } : null });
+        }
+        const accountScope = request.headers['x-study-account'];
+        if (!signup && !signin && accountScope !== undefined && accountScope !== (user?.id ?? 'anonymous')) {
+          return send(409, { code: 'study_account_changed', error: 'A conta ativa mudou. Atualize a página.' });
+        }
+        if (route === 'POST /api/study/sign-out') {
+          checkAuth(await auth.signOut());
+          return send(200, { signedOut: true });
         }
         if (!user) throw new StudyError(401, 'Entre na sua conta para salvar seu estudo.');
         // Better Auth deletes its user and the Postgres trigger cascades the learner
@@ -442,7 +446,7 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
       switch (route) {
         case 'POST /api/study/sign-up':
         case 'POST /api/study/sign-in':
-          result = { user: { name: user.name, email: user.email }, progress: await overview(db, id, scheduler, user) };
+          result = { user: { id: user.id, name: user.name, email: user.email }, progress: await overview(db, id, scheduler, user) };
           break;
         case 'POST /api/study/preferences':
           if (typeof data.soundEnabled !== 'boolean') throw new StudyError(400, 'Preferência inválida.');

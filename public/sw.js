@@ -1,4 +1,4 @@
-const cacheName = 'historia-v18';
+const cacheName = 'historia-v19';
 const mediaCacheName = 'historia-media-v1';
 const audioPaths = ['button1', 'button2', 'error', 'missioncomplete', 'sf6', 'start'].map(name => '/audio/' + name + '.m4a');
 const paths = ['/', '/timeline.js', '/study.js', '/study.css', '/study-ui.js', '/study-ui.css', '/historical-content.js', '/historical-core.js', '/catalog-events.js', '/illustrations.json', '/explanations.json', '/campaign.js', '/timeline.css', '/events.json'];

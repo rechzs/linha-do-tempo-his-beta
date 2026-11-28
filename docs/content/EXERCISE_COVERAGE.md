@@ -1273,7 +1273,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Q9 · UEG-GO.** A. A missão civilizadora serviu de justificativa ideológica para a dominação. O contraste da questão com a expansão da fé no século XVI destaca a mudança de ênfase. A atuação de missionários cristãos também integrou a expansão imperial do século XIX.
 - **Q10 · Uece 2017.** D. O excerto associa a Segunda Revolução Industrial, a concentração de capital e a disputa por matérias-primas ao imperialismo e ao agravamento das rivalidades internacionais.
 
-### Exercícios propostos, pp. 109–112, questões 1–14
+### Exercícios propostos, pp. 109–113, questões 1–20
 
 1. **Udesc 2019, p. 109.** D, leitura da formulação da questão. O nazismo perseguiu comunistas e Goulart propôs reformas. A segunda afirmação descreve uma transição política no marxismo. A sociedade comunista projetada seria sem classes.
 2. **Unesp 2022, p. 109.** A. Proudhon critica a propriedade que sustenta a exploração e valoriza a liberdade individual e associativa.
@@ -1289,3 +1289,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 12. **UFJF-MG 2020, p. 111.** A. O Zollverein integrou mercados e fortaleceu a posição econômica da Prússia. A unificação política também dependeu da diplomacia e das guerras.
 13. **Fatec-SP, pp. 111–112.** B. As avenidas de Haussmann e a valorização monumental do espaço urbano expressaram prioridades de modernização do Segundo Império. Demolições e valorização imobiliária deslocaram moradores pobres.
 14. **UFV-MG, p. 112.** D. O projeto monárquico constitucional do Piemonte-Sardenha prevaleceu sobre as alternativas republicana e neoguelfa do Risorgimento.
+15. **Fuvest-SP 2023, p. 112.** A. O romance escolar retrata a unificação como renascimento da pátria e difunde o culto à nação.
+16. **UFSC 2023, p. 112.** 04 + 16 + 64 = 84. A formação dos Estados modernos envolveu centralização. Nacionalismos se associaram às unificações oitocentistas e, em outro contexto, a rivalidades coloniais. Anderson analisa a força do pertencimento, inclusive na guerra.
+17. **UPE 2016, p. 113.** E. A recepção das composições de Verdi associou sua obra ao patriotismo do Risorgimento.
+18. **Fuvest-SP, p. 113.** C. As frases ressaltam a condução da unificação pelas monarquias do Piemonte e da Prússia e o trabalho posterior de construção nacional.
+19. **UFPR 2016, p. 113.** D. A Prússia combinou poder militar, força econômica e apoio de setores aristocráticos e da alta burguesia.
+20. **Unicamp-SP 2023, p. 113.** D. A industrialização e a queima de combustíveis fósseis ampliaram impactos ambientais que se aceleraram com a expansão do consumo de massa no século XX. O ano de 1784 é usado simbolicamente no texto.

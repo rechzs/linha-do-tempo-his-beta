@@ -921,7 +921,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 9. **UFPR 2023, p. 191.** C. A ideia de uma missão providencial e civilizadora legitimou a expansão territorial dos Estados Unidos. A Doutrina Monroe dizia respeito à política perante potências europeias nas Américas.
 10. **UFRGS 2018, p. 192.** A. A Ku Klux Klan defendeu a supremacia branca e empregou violência para impedir a participação política negra e preservar a hierarquia racial.
 
-### Exercícios propostos, pp. 192–199, questões 1–27
+### Exercícios propostos, pp. 192–200, questões 1–32
 
 1. **PUC-Campinas 2022, p. 192.** B. A Lei do Açúcar reforçou a fiscalização aduaneira, e a Lei do Selo tributou documentos e impressos. Ambas integraram a política de ampliação da arrecadação britânica após a Guerra dos Sete Anos.
 2. **Fuvest-SP 2022, p. 192.** Vida, liberdade e busca da felicidade são direitos enumerados. Darnton interpreta a busca da felicidade em relação à fórmula que mencionava a propriedade. A declaração admite substituir um governo quando ele atenta contra os direitos que deveria proteger.
@@ -950,3 +950,8 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 25. **UnB-DF, p. 198.** B. A emancipação religiosa de protestantes e judeus abriu acesso à cidadania segundo as condições políticas da época. A primeira abolição colonial francesa foi decretada em 1794, e o Código Civil napoleônico não concedeu voto às mulheres.
 26. **Enem, p. 198.** E. Robespierre e os montanheses sustentaram seu programa republicano em parte da pequena e média burguesia e na aliança com setores populares, incluindo os sans-culottes.
 27. **UFU-MG 2016, pp. 198–199.** B. A independência norte-americana ofereceu a franceses um exemplo de resistência bem-sucedida a poderes instituídos. A aliança militar e a atuação diplomática de Franklin aproximaram os dois processos.
+28. **Unicamp-SP 2025, p. 199.** D. A pose da figura de camisa branca evoca Cristo crucificado e dirige a atenção ao sofrimento das vítimas da repressão francesa. A pintura é de 1814 e representa um episódio de 1808.
+29. **UPF-RS 2023, p. 199.** C. A invasão de Portugal levou à transferência da corte para o Brasil. Na monarquia espanhola, as abdicações de Bayona e o cativeiro de Fernando VII desencadearam uma crise de autoridade na qual surgiram juntas e movimentos de independência.
+30. **Uerj 2019, p. 200.** D. A expansão territorial francesa alterou o equilíbrio europeu, e as potências vencedoras redesenharam fronteiras no Congresso de Viena. A caricatura representa criticamente a ambição imperial.
+31. **Mackenzie-SP, p. 200.** A é a alternativa esperada. O texto distingue a pretensão de tutela anunciada no século XIX da intervenção mais direta associada ao Big Stick quando os Estados Unidos já eram uma potência.
+32. **Fuvest-SP, p. 200.** A. O Destino Manifesto mobilizou a ideia de eleição providencial do povo estadunidense para legitimar a expansão até o Pacífico.

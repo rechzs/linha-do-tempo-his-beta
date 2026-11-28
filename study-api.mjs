@@ -127,9 +127,11 @@ async function nextItem(db, learnerId, present = true) {
   if (firstPresentation) {
     await db.query('UPDATE study.session_item SET presented_at = clock_timestamp() WHERE id = $1', [item.id]);
   }
+  const { answer, explanation, alternatives, equivalentGroups } = item.definition;
   return {
     id: item.id, sessionId: item.session_id, reason: item.reason, position: item.position + 1,
     total: item.total, timingEligible: firstPresentation, difficulty: item.difficulty, question: publicQuestion(item.definition),
+    reveal: { answer, explanation, alternatives, equivalentGroups },
   };
 }
 

@@ -28,7 +28,7 @@ function normalizeShort(value: string) {
     .replace(/^[ao]\s+/, '').replace(/[.!?]+$/, '').trim().replace(/\s+/g, ' ');
 }
 
-function correctAnswer(question: Question, submitted: unknown): boolean | null {
+export function correctAnswer(question: Question, submitted: unknown): boolean | null {
   if (question.format === 'choice') {
     if (typeof submitted !== 'number' || !Number.isInteger(submitted) ||
       submitted < 0 || submitted >= question.options.length) return null;

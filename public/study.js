@@ -1,4 +1,5 @@
 import { drawFigure, make } from './historical-content.js';
+import { correctAnswer } from './study-attempt.js';
 import { icon, mountStudyChoices, mountStudyProgress, styleStudyButton } from './study-ui.js';
 
 const route = '/api/study/';
@@ -165,9 +166,10 @@ export const saveStudyVisit = eventId => api('visit', { eventId });
 export const saveStudySound = soundEnabled => api('preferences', { soundEnabled });
 
 export async function confirmStudyReading(id, progress) {
+  const scope = accountScope;
   const save = async () => {
-    if (!progress) await api('bootstrap', {});
-    return api('read', { chapterId: id });
+    if (!progress) await api('bootstrap', {}, scope);
+    return api('read', { chapterId: id }, scope);
   };
   return navigator.locks ? navigator.locks.request('history-timeline-reading', save) : save();
 }
@@ -643,6 +645,7 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
     }
 
     const submissionId = crypto.randomUUID();
+    const scope = accountScope;
     let submitting = false;
     let presenting;
     let eligible = item.timingEligible;
@@ -655,11 +658,12 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
 
     function present() {
       if (!preview) return Promise.resolve(true);
-      presenting ??= api('lesson').then(current => {
-        if (!form.isConnected) return false;
+      presenting ??= api('lesson', undefined, scope).then(current => {
         if (current?.id !== item.id) {
-          if (current) question(current);
-          else lesson(undefined);
+          if (form.isConnected) {
+            if (current) question(current);
+            else lesson(undefined);
+          }
           return false;
         }
         eligible = current.timingEligible;
@@ -674,27 +678,33 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
 
     async function submitAnswer() {
       if (submitting || answer === null) return;
+      const local = item.reveal;
+      const correct = local ? correctAnswer({ ...quiz, ...local }, answer) : null;
+      if (local && correct === null) {
+        notice.textContent = 'Confira a resposta e tente novamente.';
+        return;
+      }
       submitting = true;
       form.inert = true;
-      form.setAttribute('aria-busy', 'true');
       notice.textContent = '';
-      const pendingNotice = setTimeout(() => {
-        if (form.isConnected) notice.textContent = 'Corrigindo…';
-      }, 160);
       if (activeMillis === undefined) activeMillis = stopClock();
+      const save = async () => {
+        if (!await present()) return null;
+        return api('answer', { itemId: item.id, submissionId, answer, activeMillis, prefetch: true }, scope);
+      };
+      if (local) {
+        feedback({ ...local, correct, chronologyGroups: local.equivalentGroups }, item, form, answer, save);
+        return;
+      }
       try {
-        if (!await present() || !form.isConnected) return;
-        const outcome = await api('answer', { itemId: item.id, submissionId, answer, activeMillis, prefetch: true });
-        if (form.isConnected) feedback(outcome, item, form, answer);
+        const outcome = await save();
+        if (outcome && form.isConnected) feedback(outcome, item, form, answer);
       } catch (error) {
         if (form.isConnected) {
           notice.textContent = error.message;
           submitting = false;
           form.inert = false;
         }
-      } finally {
-        clearTimeout(pendingNotice);
-        form.removeAttribute('aria-busy');
       }
     }
 
@@ -748,18 +758,12 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
     else startClock();
   }
 
-  function feedback(result, item, form, picked) {
+  function feedback(result, item, form, picked, save) {
     const { question: quiz, id } = item;
     notice.textContent = '';
     panel.dataset.studyResult = result.correct ? 'correct' : 'incorrect';
     playSound(result.correct ? 'victory' : 'miss');
-    const total = result.next?.total ?? lessonTotal;
-    showProgress(item.position, total);
-    if (result.next?.question.image) {
-      prefetchedImage = new Image();
-      prefetchedImage.src = result.next.question.image.path;
-    } else prefetchedImage = null;
-
+    showProgress(item.position, lessonTotal);
     const correct = new Set(Array.isArray(result.answer) ? result.answer : [result.answer]);
     const selected = new Set(Array.isArray(picked) ? picked : [picked]);
     for (const option of form.querySelectorAll('[data-option]')) {
@@ -781,32 +785,73 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
     }
     block.append(title, make('strong', answer), make('p', result.explanation));
     if (canReport()) block.append(studyReportButton({ itemId: id }));
-    if (result.retryQueued) block.append(make('p', 'Você vai retomar este tema no fim da lição.'));
-    if (result.spaced) block.append(make('p', 'Este cartão volta numa sessão futura.'));
-
+    const followUp = make('p');
+    followUp.hidden = true;
+    block.append(followUp);
+    let confirmed;
     let completedProgress;
-    if (result.finished) {
-      void api('progress').then(progress => { completedProgress = progress; }).catch(() => {});
-    }
-    const action = button(result.finished ? 'Ver progresso' : 'Próxima questão', event => {
-      if (result.next) question(result.next, true);
-      else if (result.finished) {
+    let saving = false;
+    let advanceRequested = false;
+    function advance() {
+      if (confirmed.next) question(confirmed.next, true);
+      else if (confirmed.finished) {
         playSound('seal');
-        if (completedProgress) applySummary(completedProgress, result.experience);
+        if (completedProgress) applySummary(completedProgress, confirmed.experience);
         else run(async () => {
           const progress = await api('progress');
-          return () => applySummary(progress, result.experience);
-        }, event.currentTarget);
-      } else lesson(undefined, event.currentTarget);
+          return () => applySummary(progress, confirmed.experience);
+        }, action);
+      } else lesson(undefined, action);
+    }
+    function confirm(outcome) {
+      confirmed = outcome;
+      notice.textContent = outcome.correct === result.correct ? '' : 'Outra aba já registrou uma resposta para esta questão.';
+      showProgress(item.position, outcome.next?.total ?? lessonTotal);
+      const image = outcome.next?.question.image;
+      prefetchedImage = image ? new Image() : null;
+      if (image) prefetchedImage.src = image.path;
+      followUp.textContent = outcome.retryQueued ? 'Você vai retomar este tema no fim da lição.'
+        : outcome.spaced ? 'Este cartão volta numa sessão futura.' : '';
+      followUp.hidden = !followUp.textContent;
+      linkEvents(outcome.eventIds);
+      action.textContent = outcome.finished ? 'Ver progresso' : 'Próxima questão';
+      if (outcome.finished) void api('progress').then(progress => { completedProgress = progress; }).catch(() => {});
+      if (advanceRequested) advance();
+    }
+    async function persist() {
+      saving = true;
+      try {
+        const outcome = await save();
+        if (outcome && block.isConnected) confirm(outcome);
+      } catch (error) {
+        if (block.isConnected) {
+          advanceRequested = false;
+          notice.textContent = 'Sua resposta ainda não foi salva. ' + error.message;
+          action.textContent = 'Tentar salvar novamente';
+        }
+      } finally {
+        saving = false;
+      }
+    }
+    const action = button(result.finished ? 'Ver progresso' : 'Próxima questão', () => {
+      if (confirmed) return advance();
+      if (!saving) {
+        notice.textContent = '';
+        void persist();
+        return;
+      }
+      advanceRequested = true;
+      notice.textContent = 'Salvando tentativa…';
     });
     action.classList.add('study-next');
     block.append(action);
     frame.append(block);
     title.focus({ preventScroll: true });
     block.scrollIntoView({ block: 'nearest' });
-    if (result.eventIds.length) {
-      const references = make('ul');
-      for (const eventId of result.eventIds) {
+    const references = make('ul');
+    references.hidden = true;
+    function linkEvents(eventIds) {
+      for (const eventId of eventIds) {
         const name = eventTitles.get(eventId);
         if (!name) continue;
         const link = make('a', 'Rever na linha do tempo · ' + name);
@@ -816,8 +861,11 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
         row.append(link);
         references.append(row);
       }
-      if (references.childElementCount) block.append(references);
+      references.hidden = !references.childElementCount;
     }
+    block.append(references);
+    if (save) void persist();
+    else confirm(result);
   }
 
   return { start, close, get active() { return active; } };

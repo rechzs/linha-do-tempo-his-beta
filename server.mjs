@@ -138,6 +138,7 @@ await Promise.all([
   addRoute('/study-ui.css', './dist/study-ui.css', 'text/css; charset=utf-8'),
   addRoute('/study.css', './public/study.css', 'text/css; charset=utf-8'),
   addRoute('/study.js', './public/study.js', 'text/javascript; charset=utf-8'),
+  addRoute('/study-attempt.js', './dist/study-attempt.js', 'text/javascript; charset=utf-8'),
   addRoute('/timeline.css', './public/timeline.css', 'text/css; charset=utf-8'),
   addRoute('/historical-core.js', './dist/historical-core.js', 'text/javascript; charset=utf-8'),
   addRoute('/historical-content.js', './public/historical-content.js', 'text/javascript; charset=utf-8'),

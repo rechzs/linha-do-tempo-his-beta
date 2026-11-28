@@ -43,7 +43,7 @@ test('worker clears the previous World cache and retains offline reading', async
     await work;
   }
   assert.equal(claimed, true);
-  assert.deepEqual([...cachesByName.keys()], ['historia-media-v1', 'other', 'historia-v22']);
+  assert.deepEqual([...cachesByName.keys()], ['historia-media-v1', 'other', 'historia-v23']);
 
   function request(path) {
     let response;

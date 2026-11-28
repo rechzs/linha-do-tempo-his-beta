@@ -102,6 +102,7 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     assert.equal(resumed.timingEligible, false);
     const first = questions.get(item.question.id);
     assert.equal(first.format, 'choice');
+    assert.deepEqual(item.reveal, { answer: first.answer, explanation: first.explanation });
     const wrong = (first.answer + 1) % first.options.length;
     const { cookie: other } = await authenticate();
     try {
@@ -125,6 +126,8 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     assert.equal(Object.hasOwn(prefetched.next.question, 'explanation'), false);
     assert.equal(prefetched.next.total, item.total + 1);
     const premature = questions.get(prefetched.next.question.id);
+    assert.equal(prefetched.next.reveal.explanation, premature.explanation);
+    assert.deepEqual(prefetched.next.reveal.answer, premature.answer);
     assert.equal((await request('answer', {
       itemId: prefetched.next.id, submissionId: randomUUID(), answer: premature.answer,
     })).status, 409);

@@ -1376,3 +1376,14 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 8. **Famema-SP 2018.** A. A charge coloca uma figura identificada com o partido de Hitler sobre uma estrutura identificada como Tratado de Versalhes. A metáfora visual liga a ascensão nazista ao ressentimento explorado pelo partido. A Grande Depressão e as decisões das elites alemãs também contribuíram para a chegada de Hitler ao poder. [Reprodução da questão 29 e da charge](https://www.curso-objetivo.br/vestibular/resolucao-comentada/famema/2018/famema2018.pdf).
 9. **ESPM-RJ 2019.** B. Wilson propôs a associação de nações em 1918. A Liga teve sede em Genebra e os EUA ficaram de fora.
 10. **UnB-DF 2018.** D. A guerra, a reação à expansão do socialismo e as crises econômicas contribuíram para a ascensão da direita autoritária no entreguerras.
+
+### Exercícios propostos, pp. 138–140, questões 1–8
+
+1. **Uece 2023.** D. A conquista imperial alimentou identificação nacional e apoio político em setores das classes médias metropolitanas.
+2. **Unesp 2021.** D. A disputa por colônias na África agravou as tensões entre potências europeias.
+3. **Unicentro-PR 2018.** C. O otimismo da Belle Époque coexistiu com crises econômicas e mobilizações operárias no período anterior à Primeira Guerra.
+4. **Ufam/PSC.** B. A Paz Armada combinou corrida armamentista e política de alianças.
+5. **UEMG 2023.** D, a alternativa pedida. O fragmento destaca militarização, rivalidades nacionalistas e disputas imperiais. A crise do liberalismo e a expansão de regimes autoritários são tratadas sobretudo no contexto do entreguerras.
+6. **UEA-AM.** B. A dificuldade de romper as defesas adversárias levou ao impasse de posições e ao desgaste.
+7. **FGV-SP 2018.** B. O primeiro mapa mostra os quatro impérios antes da guerra. O segundo mostra fronteiras do pós-guerra, com Estados como Polônia e Tchecoslováquia.
+8. **UFPR 2019.** C, F–V–F–V. A propaganda teve amplo alcance, o trabalho feminino existia antes da guerra e aumentou em vários países durante a mobilização. No pós-guerra, muitas mulheres foram pressionadas a deixar os postos.

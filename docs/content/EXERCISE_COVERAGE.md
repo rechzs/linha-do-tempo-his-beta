@@ -1393,3 +1393,22 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 ### Texto complementar, p. 141
 
 - **Arno J. Mayer, “Em perspectiva: a força das tradições”.** O excerto recuperado da codificação do PDF interpreta a sobrevivência das hierarquias pré-industriais e a relação entre conflito externo e objetivos internos dos governos. A interpretação está atribuída ao autor na cronologia.
+
+### Exercícios complementares, pp. 142–143
+
+1. **Unicentro-PR 2017.** B. A transferência da Corte portuguesa para o Brasil ocorreu em 1808, no contexto napoleônico. A referência a Bismarck no enunciado deve ser lida à luz das guerras de unificação e das alianças que ele articulou. A Weltpolitik expansionista é associada a Guilherme II.
+2. **PUC-Rio 2018.** C, pela leitura usual da questão. O Império Russo não adquiriu colônias na partilha africana. A presença colonial neerlandesa no Cabo também antecedeu a partilha oitocentista, o que torna a formulação ambígua. Gabarito oficial pendente de conferência.
+3. **Fuvest-SP.** Discursiva. A disputa imperial por mercados, territórios e rotas agravou rivalidades. Na Rússia, derrotas, desabastecimento e desgaste político contribuíram para a queda do czarismo em 1917.
+4. **FGV-SP 2015.** Discursiva. A concorrência por insumos, mercados e investimentos alimentou tensões. A guerra dividiu socialistas entre apoio aos governos nacionais e oposição internacionalista. Entre as transformações diretas, ruíram a monarquia alemã e o Império Austro-Húngaro.
+5. **PUC-Campinas 2022.** C. Versalhes impôs reparações, perdas territoriais e restrições militares à Alemanha.
+6. **Acafe-SC 2022.** D. A Alemanha perdeu as colônias, sofreu restrições e ficou sujeita a reparações e à ocupação de áreas como a Renânia.
+7. **UEG-GO 2022.** E. Brest-Litovsk foi imposto pelas Potências Centrais à Rússia bolchevique em março de 1918. A Rússia já havia firmado um armistício separado em dezembro de 1917.
+8. **Uerr 2015.** C. O Reino dos Sérvios, Croatas e Eslovenos, constituído em 1918, passou a chamar-se Iugoslávia em 1929.
+9. **UFSC 2015.** Discursiva. A reorganização europeia incluiu a Tchecoslováquia, o Reino dos Sérvios, Croatas e Eslovenos e a restauração da Polônia. No Brasil, a dificuldade de importar manufaturas favoreceu a substituição de importações em alguns setores.
+10. **UEL-PR 2018.** Discursiva. O dadaísmo empregou o absurdo, o acaso e a experimentação para contestar convenções artísticas e os valores associados à sociedade que produzira a guerra.
+
+### BNCC em foco, pp. 143–144
+
+1. **UEG-GO.** C, a incorreta. O epitáfio expressa desilusão com a guerra e com a mobilização patriótica. Os EUA intervieram militarmente em 1917.
+2. **Mackenzie-SP 2018.** A, a incorreta. A Alemanha recorreu à diplomacia e a alianças mesmo enquanto ampliava seu poder militar.
+3. **UFG-GO.** A. O uso em larga escala de tecnologias industriais ampliou a capacidade de destruição.

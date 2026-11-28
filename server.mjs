@@ -132,6 +132,7 @@ async function watchCatalog() {
 const audioFiles = ['button1', 'button2', 'error', 'missioncomplete', 'sf6', 'start'];
 await Promise.all([
   ...audioFiles.map(name => addRoute('/audio/' + name + '.m4a', './public/audio/' + name + '.m4a', 'audio/mp4', false)),
+  ...['xp', 'acerto', 'errou'].map(name => addRoute('/audio/' + name + '.wav', './public/audio/' + name + '.wav', 'audio/wav', false)),
   addRoute('/', './public/index.html', 'text/html; charset=utf-8'),
   addRoute('/study-ui.js', './dist/study-ui.js', 'text/javascript; charset=utf-8'),
   addRoute('/study-ui.css', './dist/study-ui.css', 'text/css; charset=utf-8'),

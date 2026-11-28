@@ -5,7 +5,7 @@ export type Retake = 'lesson-end' | 'spaced' | null;
 
 export const gradingPolicyVersion = 5;
 
-const slowAfter: Record<Question['format'], number> = {
+export const responseTimeBudget: Record<Question['format'], number> = {
   choice: 45_000,
   chronology: 75_000,
   multiple: 60_000,
@@ -79,7 +79,7 @@ export function gradeAttempt(
   const activeMillis = typeof reported === 'number' && Number.isSafeInteger(reported) &&
     reported > 0 && reported <= maximumActiveMillis && reported <= elapsedMillis ? reported : null;
   const slow = !question.image && !question.excerpt && activeMillis !== null && validObservations >= latencyHistoryRequired &&
-    activeMillis > slowAfter[question.format];
+    activeMillis > responseTimeBudget[question.format];
 
   return {
     correct,

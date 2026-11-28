@@ -1,8 +1,9 @@
 import { icon, mountSound } from './study-ui.js';
 
 const tracks = {
-  turn: 'button1', chapter: 'button2', start: 'start',
-  victory: 'sf6', miss: 'error', seal: 'missioncomplete',
+  turn: 'button1.m4a', chapter: 'button2.m4a', start: 'start.m4a',
+  victory: 'sf6.m4a', miss: 'error.m4a', seal: 'missioncomplete.m4a',
+  acerto: 'acerto.wav', errou: 'errou.wav', xp: 'xp.wav',
 };
 
 export function startGame() {
@@ -27,20 +28,20 @@ export function startGame() {
   let muted = true;
   let soundChanged = () => {};
   let audioContext;
-  let activeEffect;
-  let effectTurn = 0;
+  const feedbackChannel = { turn: 0, source: null };
+  const xpChannel = { turn: 0, source: null };
   const studyEffects = new Map();
 
-  function stopStudyEffect() {
-    effectTurn++;
-    activeEffect?.stop();
-    activeEffect = null;
+  function stopStudyEffect(channel) {
+    channel.turn++;
+    channel.source?.stop();
+    channel.source = null;
   }
 
   function prefetchStudyEffects() {
-    for (const name of ['start', 'victory', 'miss', 'seal']) {
+    for (const name of ['start', 'victory', 'miss', 'seal', 'acerto', 'errou', 'xp']) {
       if (studyEffects.has(name)) continue;
-      const url = '/audio/' + tracks[name] + '.m4a';
+      const url = '/audio/' + tracks[name];
       const bytes = fetch(url).then(response => {
         if (!response.ok) throw new Error('Áudio indisponível');
         return response.arrayBuffer();
@@ -54,7 +55,8 @@ export function startGame() {
     renderSound(enabled);
     if (muted) {
       audio.pause();
-      stopStudyEffect();
+      stopStudyEffect(feedbackChannel);
+      stopStudyEffect(xpChannel);
     } else prefetchStudyEffects();
   }
   let localSound = false;
@@ -65,50 +67,55 @@ export function startGame() {
 
   function play(action) {
     if (muted) return;
-    const path = '/audio/' + tracks[action] + '.m4a';
+    const path = '/audio/' + tracks[action];
     if (audio.getAttribute('src') !== path) audio.src = path;
     else audio.currentTime = 0;
     audio.play().catch(() => {});
   }
 
+  function decodeEffect(effect) {
+    effect.decoded ??= effect.bytes.then(bytes => bytes && audioContext.decodeAudioData(bytes.slice(0))).catch(() => null);
+    return effect.decoded;
+  }
+
   function playStudySound(action) {
     if (muted) return;
-    stopStudyEffect();
-    const turn = effectTurn;
+    if (action === 'start') stopStudyEffect(xpChannel);
+    const alternative = action === 'victory' ? 'acerto' : action === 'miss' ? 'errou' : null;
+    const effectName = alternative && Math.random() < .5 ? alternative : action;
+    const channel = action === 'xp' ? xpChannel : feedbackChannel;
+    stopStudyEffect(channel);
+    const turn = channel.turn;
     const AudioContext = window.AudioContext ?? window.webkitAudioContext;
-    if (!AudioContext) return play(action);
+    if (!AudioContext) return play(effectName);
     try {
       audioContext ??= new AudioContext();
       const ready = audioContext.state === 'running' ? Promise.resolve() : audioContext.resume();
       prefetchStudyEffects();
-      const effect = studyEffects.get(action);
-      effect.decoded ??= effect.bytes.then(bytes => bytes && audioContext.decodeAudioData(bytes.slice(0))).catch(() => null);
-      // Decode the remaining tracks while the first prompt is on screen.
       if (action === 'start') {
-        for (const preload of studyEffects.values()) {
-          preload.decoded ??= preload.bytes.then(bytes => bytes && audioContext.decodeAudioData(bytes.slice(0))).catch(() => null);
-        }
+        for (const effect of studyEffects.values()) decodeEffect(effect);
       }
-      void Promise.all([ready, effect.decoded]).then(([, buffer]) => {
-        if (muted || turn !== effectTurn) return;
-        if (!buffer) return play(action);
+      const decoded = decodeEffect(studyEffects.get(effectName));
+      void Promise.all([ready, decoded]).then(([, buffer]) => {
+        if (muted || turn !== channel.turn) return;
+        if (!buffer) return play(effectName);
         const source = audioContext.createBufferSource();
         const gain = audioContext.createGain();
         source.buffer = buffer;
-        gain.gain.value = .45;
+        gain.gain.value = action === 'xp' ? .3 : .45;
         source.connect(gain).connect(audioContext.destination);
         source.onended = () => {
           source.disconnect();
           gain.disconnect();
-          if (activeEffect === source) activeEffect = null;
+          if (channel.source === source) channel.source = null;
         };
-        activeEffect = source;
         source.start();
+        channel.source = source;
       }).catch(() => {
-        if (!muted && turn === effectTurn) play(action);
+        if (!muted && turn === channel.turn) play(effectName);
       });
     } catch {
-      play(action);
+      play(effectName);
     }
   }
 

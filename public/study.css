@@ -446,3 +446,52 @@ button.study-ui-button:hover:enabled { background: color-mix(in srgb, var(--prim
   .study-lesson #study-prompt, .study-lesson form, .study-lesson .study-result,
   .study-lesson .study-choice, .study-progress-indicator { animation: none; transition: none }
 }
+
+.study-experience {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .7rem 1rem;
+  padding: .9rem clamp(.8rem, 3vw, 1.2rem);
+  border: 1px solid #e8cda5;
+  border-radius: .82rem;
+  background: #fff5e4;
+}
+.study-lesson .study-experience h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 720;
+}
+.study-experience-total {
+  display: inline-flex;
+  align-items: center;
+  justify-self: end;
+  gap: .35rem;
+  color: #884216;
+  font-size: clamp(1.34rem, 5vw, 1.9rem);
+  font-weight: 760;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.study-experience-total svg { width: 1.22em; height: 1.22em }
+.study-experience dl {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .5rem;
+  padding-top: .6rem;
+  border-top: 1px solid #eed8b8;
+}
+.study-experience dt {
+  color: #654a35;
+  font-size: .76rem;
+}
+.study-experience dd {
+  margin: 0;
+  font-size: .88rem;
+  font-weight: 680;
+}
+@media (max-width: 30rem) {
+  .study-experience dl { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}

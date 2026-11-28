@@ -376,8 +376,51 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
     }
   }
 
-  function summary(progress, unlocked) {
+  function showExperience(experience) {
+    if (!experience) return;
+    const reward = make('section');
+    reward.className = 'study-experience';
+    const heading = make('h3', 'XP da lição');
+    const total = make('strong');
+    total.className = 'study-experience-total';
+    const value = make('span', '0 XP');
+    value.dataset.slot = 'experience-counter';
+    value.setAttribute('aria-hidden', 'true');
+    const finalValue = make('span', `${experience.total} XP ganhos`);
+    finalValue.className = 'sr-only';
+    total.append(icon('bolt'), value, finalValue);
+    const breakdown = make('dl');
+    for (const [label, points] of [
+      ['Dificuldade', experience.difficulty], ['Acertos', experience.accuracy],
+      ['Velocidade', experience.speed], ['Estabilidade', experience.stability],
+    ]) {
+      const line = make('div');
+      line.append(make('dt', label), make('dd', '+' + points));
+      breakdown.append(line);
+    }
+    reward.append(heading, total, breakdown);
+    frame.append(reward);
+
+    const update = points => { value.textContent = points + ' XP'; };
+    if (experience.total > 0) playSound('xp');
+    if (experience.total === 0 || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      update(experience.total);
+      return;
+    }
+    const start = performance.now();
+    function tick(now) {
+      if (!reward.isConnected) return;
+      const fraction = Math.min(1, (now - start) / 650);
+      const eased = 1 - (1 - fraction) ** 2;
+      update(Math.floor(experience.total * eased));
+      if (fraction < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  function summary(progress, unlocked, experience) {
     screen(unlocked ? 'Próximo bloco liberado' : 'Prática concluída');
+    showExperience(experience);
     if (unlocked) frame.append(make('p', 'Os próximos capítulos já estão disponíveis na linha do tempo.'));
     const { firstAttempt, delayedProbe, reviewsDue, cards } = progress.metrics;
     const stats = make('div');
@@ -417,11 +460,11 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
     }, control);
   }
 
-  function applySummary(progress) {
+  function applySummary(progress, experience) {
     onProgress(progress);
     const unlocked = progress.activeCycle !== null && progress.activeCycle !== startedCycle;
     startedCycle = progress.activeCycle;
-    summary(progress, unlocked);
+    summary(progress, unlocked, experience);
   }
 
   function start(progress) {
@@ -749,8 +792,11 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
       if (result.next) question(result.next, true);
       else if (result.finished) {
         playSound('seal');
-        if (completedProgress) applySummary(completedProgress);
-        else lesson(undefined, event.currentTarget);
+        if (completedProgress) applySummary(completedProgress, result.experience);
+        else run(async () => {
+          const progress = await api('progress');
+          return () => applySummary(progress, result.experience);
+        }, event.currentTarget);
       } else lesson(undefined, event.currentTarget);
     });
     action.classList.add('study-next');

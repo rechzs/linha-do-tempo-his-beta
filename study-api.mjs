@@ -2,6 +2,7 @@ import { createHash, randomBytes, randomUUID } from 'node:crypto';
 import pg from 'pg';
 import { accountFields, authError, createStudyIdentity, validPassword } from './study-auth.mjs';
 import { gradeAttempt, publicQuestion } from './dist/study-attempt.js';
+import { lessonExperience } from './dist/study-experience.js';
 import { studyProgress } from './dist/study-progress.js';
 import { createStudyScheduler } from './dist/study-scheduler.js';
 import { lessonConstraints, planLesson, probeSchedule, reviewableObjectives } from './study-queue.mjs';
@@ -162,7 +163,7 @@ async function submitAnswer(db, learnerId, data, scheduler) {
     return previous.rows[0].result;
   }
   const { rows: [item] } = await db.query(`
-    SELECT i.*, q.definition, o.event_ids, m.card, m.last_review_at,
+    SELECT i.*, q.definition, o.event_ids, o.difficulty, m.card, m.last_review_at,
       clock_timestamp() AS now,
       (SELECT count(*)::int FROM (
         SELECT 1 FROM study.attempt a JOIN study.session_item old ON old.id = a.item_id
@@ -200,8 +201,10 @@ async function submitAnswer(db, learnerId, data, scheduler) {
     ? scheduler.memory(stored, item.presented_at)?.recallProbability ?? null
     : null;
 
+  let reviewedStability = null;
   if (score.grade) {
     const { card } = scheduler.review(stored, score.grade, item.now, item.objective_id);
+    reviewedStability = card.stability;
     // FSRS-7 can schedule Again in seconds. The in-lesson drill handles that
     // exposure; only offer an independent graded recovery on the next day.
     const due = score.grade === 'again' ? new Date(Math.max(+card.dueAt, +item.now + day)) : card.dueAt;
@@ -239,6 +242,27 @@ async function submitAnswer(db, learnerId, data, scheduler) {
       ? { chronologyGroups: item.definition.equivalentGroups } : {}),
     eventIds: item.event_ids, retryQueued, spaced: score.grade === 'hard', finished: !remaining.pending,
   };
+  if (result.finished) {
+    // Store the award with the final attempt so replays return the same amount.
+    const { rows: scored } = await db.query(`
+      SELECT o.difficulty, q.definition->>'format' AS format, a.correct,
+        a.active_millis AS "activeMillis", (q.definition ?| ARRAY['image', 'excerpt']) AS "usesSource",
+        (m.card->>'stability')::double precision AS stability
+      FROM study.session_item i JOIN study.attempt a ON a.item_id=i.id AND a.learner_id=i.learner_id
+      JOIN study.question q ON (q.id, q.version) = (i.question_id, i.question_version)
+      JOIN study.objective o ON o.id=i.objective_id
+      LEFT JOIN study.memory m ON (m.learner_id, m.objective_id)=(i.learner_id, i.objective_id)
+      WHERE i.session_id=$1 AND i.learner_id=$2 AND a.grade IS NOT NULL
+    `, [item.session_id, learnerId]);
+    if (score.grade) {
+      scored.push({
+        difficulty: item.difficulty, format: item.definition.format, correct: score.correct,
+        activeMillis: score.activeMillis, usesSource: Boolean(item.definition.image || item.definition.excerpt),
+        stability: reviewedStability,
+      });
+    }
+    result.experience = lessonExperience(scored);
+  }
   await db.query(`
     INSERT INTO study.attempt
       (learner_id, submission_id, item_id, submitted_at, answer, correct, active_millis, grade,

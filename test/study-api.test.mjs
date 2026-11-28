@@ -163,6 +163,20 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     assert.ok(released.body.some(entry => entry.lines.some(line => line.includes('Iluminismo'))));
     const exported = await success('export');
     assert.equal(exported.attempt.length, 16);
+    const awards = exported.attempt.filter(row => row.result.experience);
+    assert.equal(awards.length, exported.session.length);
+    assert.equal(awards.reduce((count, row) => count + row.result.experience.scored, 0), 15);
+    assert.equal(awards.reduce((count, row) => count + row.result.experience.correct, 0), 14);
+    for (const award of awards) {
+      const { experience } = award.result;
+      assert.equal(experience.total, experience.difficulty + experience.accuracy + experience.speed + experience.stability);
+      const replay = await success('answer', {
+        itemId: award.item_id, submissionId: award.submission_id, answer: award.answer, prefetch: true,
+      });
+      assert.deepEqual(replay.experience, experience);
+      assert.equal(replay.next, null);
+    }
+    assert.equal((await success('export')).attempt.length, 16);
     const { limit } = lessonConstraints(process.env.STUDY_LESSON_LIMIT, process.env.STUDY_LESSON_SECONDS);
     for (const session of exported.session) {
       const items = exported.session_item.filter(entry => entry.session_id === session.id);

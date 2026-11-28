@@ -2,11 +2,12 @@ import { writeFile } from 'node:fs/promises';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import {
-  IconCheck, IconX, IconChevronDown, IconChevronUp, IconCircle, IconFileCertificate, IconFlag, IconGavel, IconGripVertical, IconLock,
+  IconBolt, IconCheck, IconX, IconChevronDown, IconChevronUp, IconCircle, IconFileCertificate, IconFlag, IconGavel, IconGripVertical, IconLock,
   IconSettings, IconSkull, IconSparkles, IconSwords,
 } from '@tabler/icons-react';
 
 const icons = {
+  bolt: IconBolt,
   check: IconCheck,
   close: IconX,
   grip: IconGripVertical,

@@ -1,6 +1,9 @@
-const cacheName = 'historia-v21';
+const cacheName = 'historia-v22';
 const mediaCacheName = 'historia-media-v1';
-const audioPaths = ['button1', 'button2', 'error', 'missioncomplete', 'sf6', 'start'].map(name => '/audio/' + name + '.m4a');
+const audioPaths = [
+  ...['button1', 'button2', 'error', 'missioncomplete', 'sf6', 'start'].map(name => '/audio/' + name + '.m4a'),
+  '/audio/xp.wav', '/audio/acerto.wav', '/audio/errou.wav',
+];
 const paths = ['/', '/timeline.js', '/study.js', '/study.css', '/study-ui.js', '/study-ui.css', '/historical-content.js', '/historical-core.js', '/catalog-events.js', '/illustrations.json', '/explanations.json', '/campaign.js', '/timeline.css', '/events.json'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll([...paths, ...audioPaths])));

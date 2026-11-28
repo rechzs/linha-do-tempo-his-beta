@@ -271,6 +271,65 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
       assert.ok(new Date(complete.metrics.nextReview) > Date.now());
       console.log('Full curriculum:', complete.chapters.length, 'chapters completed,', covered, 'personal cards and a future review.');
     }
+    if (process.env.STUDY_TEST_FIXTURE_DATABASE_URL) {
+      const saved = await success('export');
+      const candidate = saved.session_item.find(item => {
+        const question = questions.get(item.question_id);
+        return item.reason === 'new' && question.format === 'choice' && !question.excerpt && !question.image &&
+          saved.attempt.some(attempt => attempt.item_id === item.id && attempt.grade === 'good') &&
+          saved.memory.some(card => card.objective_id === item.objective_id && !card.slow_retake);
+      });
+      assert.ok(candidate);
+      const fixture = new pg.Client({ connectionString: process.env.STUDY_TEST_FIXTURE_DATABASE_URL });
+      await fixture.connect();
+      try {
+        const { rows: [student] } = await fixture.query('SELECT learner_id FROM study.session_item WHERE id = $1', [candidate.id]);
+        const { rowCount } = await fixture.query(`
+          UPDATE study.attempt a SET active_millis = 1000
+          FROM study.session_item i JOIN study.question q
+            ON (q.id, q.version) = (i.question_id, i.question_version)
+          WHERE a.learner_id = $1 AND i.id = a.item_id AND a.grade IS NOT NULL
+            AND q.definition->>'format' = 'choice' AND NOT (q.definition ?| ARRAY['image', 'excerpt'])
+        `, [student.learner_id]);
+        assert.ok(rowCount >= 5);
+        const makeDue = () => fixture.query(`
+          UPDATE study.memory SET due_at = clock_timestamp()
+          WHERE learner_id = $1 AND objective_id = $2
+        `, [student.learner_id, candidate.objective_id]);
+        const before = await success('progress');
+        await makeDue();
+        const review = await success('lesson', {});
+        assert.equal(review.reason, 'due');
+        await fixture.query("UPDATE study.session_item SET presented_at = clock_timestamp() - interval '60 seconds' WHERE id = $1", [review.id]);
+        const slow = await success('answer', {
+          itemId: review.id, submissionId: randomUUID(), answer: questions.get(review.question.id).answer, activeMillis: 46_000,
+        });
+        assert.equal(slow.correct, true);
+        assert.equal(slow.spaced, true);
+        assert.equal(slow.retryQueued, false);
+        const after = await success('export');
+        assert.equal(after.session_item.find(item => item.id === review.id).objective_id, candidate.objective_id);
+        const memory = after.memory.find(card => card.objective_id === candidate.objective_id);
+        assert.equal(after.attempt.find(attempt => attempt.item_id === review.id).grade, 'hard');
+        assert.equal(memory.slow_retake, true);
+        assert.ok(new Date(memory.due_at) > new Date());
+        const afterSlow = await success('progress');
+        assert.equal(afterSlow.activeCycle, before.activeCycle);
+        assert.equal(afterSlow.chapters.filter(chapter => chapter.mastered).length,
+          before.chapters.filter(chapter => chapter.mastered).length);
+        assert.equal((await request('lesson', {})).status, 409);
+        await makeDue();
+        const retake = await success('lesson', {});
+        assert.equal(retake.reason, 'slow');
+        await success('answer', {
+          itemId: retake.id, submissionId: randomUUID(), answer: questions.get(retake.question.id).answer,
+        });
+        assert.equal((await success('export')).memory.find(card => card.objective_id === candidate.objective_id).slow_retake, false);
+        console.log('Slow correct answer: Hard, future review, no immediate retry or mastery rollback.');
+      } finally {
+        await fixture.end();
+      }
+    }
     const removed = await deleteAccount();
     assert.equal(removed.status, 200, JSON.stringify(removed.body));
     assert.equal(removed.body.deleted, true);

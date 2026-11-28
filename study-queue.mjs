@@ -43,14 +43,24 @@ export function probeSchedule(objectives, progress, now, availableAfter) {
   return { available: next === +now, next: next > +now && Number.isFinite(next) ? new Date(next) : null };
 }
 
+export function reviewableObjectives(objectives, progress) {
+  const chapters = new Map(progress.chapters.map(chapter => [chapter.id, chapter]));
+  return objectives.filter(item => {
+    if (!item.due_at) return false;
+    const chapter = chapters.get(item.chapter_id);
+    if (!chapter) return false;
+    return chapter.cycle === progress.activeCycle
+      ? progress.canStartLesson || item.covered
+      : chapter.mastered;
+  });
+}
+
 export function planLesson(objectives, progress, seed, now, {
   limit = defaultLessonLimit, seconds = defaultLessonSeconds, allowProbe = true,
 } = {}) {
   const active = new Set(progress.chapters.filter(chapter => chapter.cycle === progress.activeCycle).map(chapter => chapter.id));
-  const earlier = new Set(progress.chapters.filter(chapter => chapter.mastered && !active.has(chapter.id)).map(chapter => chapter.id));
   const current = objectives.filter(item => progress.canStartLesson && active.has(item.chapter_id) && !item.covered);
-  const due = objectives.filter(item => item.due_at && item.due_at <= now &&
-    (earlier.has(item.chapter_id) || active.has(item.chapter_id) && (progress.canStartLesson || item.covered)))
+  const due = reviewableObjectives(objectives, progress).filter(item => item.due_at <= now)
     .sort((a, b) => a.due_at - b.due_at || a.id.localeCompare(b.id));
   const probes = allowProbe ? eligibleProbes(objectives, progress, now) : [];
   const draw = id => createHash('sha256').update(seed + ':' + id).digest('hex');

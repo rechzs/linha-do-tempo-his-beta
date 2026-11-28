@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { lessonConstraints, planLesson, probeSchedule } from '../study-queue.mjs';
+import { lessonConstraints, planLesson, probeSchedule, reviewableObjectives } from '../study-queue.mjs';
 
 const now = new Date('2026-02-06T12:00:00Z');
 const earlier = new Date('2026-02-01T12:00:00Z');
@@ -30,6 +30,20 @@ test('mixes current and overdue goals with a seeded independent probe', () => {
   assert.deepEqual(planLesson(objectives, { ...progress, canStartLesson: false }, 'fixed', now, { limit: 5 }), [
     { id: 'slow', reason: 'slow' }, { id: 'probe', reason: 'probe' },
   ]);
+});
+
+test('a review is available only when its chapter and objective can enter the queue', () => {
+  const objectives = [
+    { id: 'prior', chapter_id: 'previous', due_at: earlier },
+    { id: 'covered', chapter_id: 'present', covered: true, due_at: earlier },
+    { id: 'uncovered', chapter_id: 'present', covered: false, due_at: earlier },
+    { id: 'locked', chapter_id: 'future', due_at: earlier },
+    { id: 'not-studied', chapter_id: 'previous' },
+  ];
+  const withoutReadings = { ...progress, canStartLesson: false };
+  assert.deepEqual(reviewableObjectives(objectives, withoutReadings).map(item => item.id), ['prior', 'covered']);
+  assert.deepEqual(planLesson(objectives, withoutReadings, 'fixed', now).map(item => item.id).sort(), ['covered', 'prior']);
+  assert.deepEqual(reviewableObjectives(objectives, progress).map(item => item.id), ['prior', 'covered', 'uncovered']);
 });
 
 test('uses current content when history is empty and caps each session', () => {

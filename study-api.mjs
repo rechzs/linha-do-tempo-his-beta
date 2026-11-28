@@ -4,7 +4,7 @@ import { accountFields, authError, createStudyIdentity, validPassword } from './
 import { gradeAttempt, publicQuestion } from './dist/study-attempt.js';
 import { studyProgress } from './dist/study-progress.js';
 import { createStudyScheduler } from './dist/study-scheduler.js';
-import { lessonConstraints, planLesson, probeSchedule } from './study-queue.mjs';
+import { lessonConstraints, planLesson, probeSchedule, reviewableObjectives } from './study-queue.mjs';
 
 const uuidPattern = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
 const day = 86_400_000;
@@ -268,14 +268,19 @@ async function overview(db, learnerId, scheduler, user) {
     FROM study.attempt a JOIN study.session_item i ON a.item_id = i.id
     WHERE a.learner_id = $1
   `, [learnerId]);
-  const { rows: memories } = await db.query('SELECT card, due_at FROM study.memory WHERE learner_id = $1 ORDER BY due_at', [learnerId]);
+  const { rows: memories } = await db.query('SELECT card FROM study.memory WHERE learner_id = $1 ORDER BY due_at', [learnerId]);
   const { rows: [session] } = await db.query(`
     SELECT EXISTS (SELECT 1 FROM study.session WHERE learner_id=$1 AND finished_at IS NULL) AS open
   `, [learnerId]);
   const now = new Date();
   const progress = await progressFor(db, learnerId);
-  const probe = probeSchedule(await objectivesFor(db, learnerId), progress, now, await nextProbeWindow(db, learnerId));
-  const scheduledReview = memories.find(row => row.due_at > now)?.due_at ?? null;
+  const objectives = await objectivesFor(db, learnerId);
+  const probe = probeSchedule(objectives, progress, now, await nextProbeWindow(db, learnerId));
+  const reviews = reviewableObjectives(objectives, progress);
+  const scheduledReview = reviews.reduce((next, item) => {
+    const due = item.due_at;
+    return due > now && (!next || due < next) ? due : next;
+  }, null);
   const nextReview = probe.next && (!scheduledReview || probe.next < scheduledReview) ? probe.next : scheduledReview;
   const visits = user ? (await db.query(`
     SELECT event_id FROM study.visit WHERE learner_id=$1 ORDER BY last_viewed_at DESC, event_id
@@ -291,7 +296,7 @@ async function overview(db, learnerId, scheduler, user) {
     metrics: {
       firstAttempt: { correct: counts.first_correct, total: counts.first_total },
       delayedProbe: { correct: counts.probe_correct, total: counts.probe_total },
-      reviewsDue: memories.filter(row => row.due_at <= now).length,
+      reviewsDue: reviews.filter(item => item.due_at <= now).length,
       nextReview,
       cards: memories.map(({ card }) => ({ objectiveId: card.cardId, ...scheduler.memory({
         ...card, lastReviewAt: new Date(card.lastReviewAt),

@@ -1087,7 +1087,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 
 Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosac Naify, 2010. O autor relaciona a pressão habitacional à migração e interpreta a influência de Haussmann sobre a reforma carioca como parte de uma política de controle do centro e deslocamento de moradores pobres.
 
-### Exercícios complementares, pp. 37–41, questões 1–18
+### Exercícios complementares, pp. 37–43, questões 1–24
 
 1. **UPF-RS 2020.** A. A Constituição de 1891 consolidou a separação entre Igreja e Estado, reconheceu o casamento civil e determinou o caráter secular dos cemitérios, administrados pela autoridade municipal.
 2. **Unicamp-SP 2021 (adapt.).** A liberdade de culto separou a cidadania civil da adesão ao catolicismo. O reconhecimento estatal do casamento civil permitiu que casais de diferentes crenças tivessem suas uniões reconhecidas independentemente de rito religioso.
@@ -1107,3 +1107,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 16. **Fuvest-SP 2015, p. 41.** Ruas estreitas dificultavam a circulação e o saneamento era insuficiente para uma cidade em expansão. A modernização portuária facilitou o comércio, e as demolições deslocaram moradores pobres do centro.
 17. **Acafe-SC, p. 41.** A é a exceção. O Convênio de Taubaté foi firmado em 1906 para sustentar o preço do café com estoques reguladores. Cana e café foram produtos de exportação associados à concentração fundiária e, em diferentes momentos, ao trabalho escravizado.
 18. **Uece 2020, p. 41.** B. Canudos, Contestado, Vacina e Chibata tiveram reivindicações distintas, e a repressão estatal foi comum aos quatro casos.
+19. **Uece 2019, p. 42.** C (II, I, IV, III). A quarta expedição destruiu Canudos. Bandos armados caracterizaram o cangaço. A Chibata contestou castigos e condições de serviço. A disputa de limites e as concessões empresariais compõem o contexto do Contestado.
+20. **Acafe-SC 2019, p. 42.** C. Em Canudos e Contestado, a religiosidade popular orientou a organização comunitária e as expectativas de mudança.
+21. **Unesp 2018, p. 42.** C. A liderança religiosa de Padre Cícero se articulava ao poder local. Canudos combinou fé e contestação social. O Contestado ocorreu no Sul.
+22. **Uece 2019, p. 42.** B. A mobilização ultrapassou o Cariri e avançou até Fortaleza, levando à queda de Franco Rabelo e à recomposição do poder oligárquico.
+23. **UEPG-PR 2019, pp. 42–43.** 01 + 04 + 08 + 16 = 29. As condições sociais e a religiosidade ajudam a explicar os dois movimentos. No Contestado, somaram-se disputa territorial e interesses ferroviários e madeireiros. Conselheiro morreu durante o cerco final, sem evidência de que tenha tombado em combate como afirma o item 02.
+24. **Uece 2016, p. 43.** A. O excerto trata do Contestado. Autoridades e imprensa recorreram à comparação com Canudos para apresentar a organização sertaneja como ameaça à ordem.

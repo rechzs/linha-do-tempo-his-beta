@@ -1412,3 +1412,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 1. **UEG-GO.** C, a incorreta. O epitáfio expressa desilusão com a guerra e com a mobilização patriótica. Os EUA intervieram militarmente em 1917.
 2. **Mackenzie-SP 2018.** A, a incorreta. A Alemanha recorreu à diplomacia e a alianças mesmo enquanto ampliava seu poder militar.
 3. **UFG-GO.** A. O uso em larga escala de tecnologias industriais ampliou a capacidade de destruição.
+
+## L3 · Frente 2 · Capítulo 11 · A Revolução Russa e a União Soviética até 1945
+
+### Revisão da exposição
+
+- **Páginas 145–148, antecedentes e 1905.** Emancipação dos servos, comunas rurais, concentração industrial e autocracia. A divisão partidária de 1903 é explicada pelos critérios de filiação e organização. A Revolução de 1905 é contextualizada pelo Domingo Sangrento, pelas derrotas militares e pela criação dos sovietes e da Duma.

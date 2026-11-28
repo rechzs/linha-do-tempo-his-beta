@@ -1087,7 +1087,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 
 Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosac Naify, 2010. O autor relaciona a pressão habitacional à migração e interpreta a influência de Haussmann sobre a reforma carioca como parte de uma política de controle do centro e deslocamento de moradores pobres.
 
-### Exercícios complementares, pp. 37–39, questões 1–9
+### Exercícios complementares, pp. 37–40, questões 1–14
 
 1. **UPF-RS 2020.** A. A Constituição de 1891 consolidou a separação entre Igreja e Estado, reconheceu o casamento civil e determinou o caráter secular dos cemitérios, administrados pela autoridade municipal.
 2. **Unicamp-SP 2021 (adapt.).** A liberdade de culto separou a cidadania civil da adesão ao catolicismo. O reconhecimento estatal do casamento civil permitiu que casais de diferentes crenças tivessem suas uniões reconhecidas independentemente de rito religioso.
@@ -1098,3 +1098,8 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 7. **Uern 2015, p. 39.** B. A Guerra do Paraguai fortaleceu o Exército como instituição e ampliou suas reivindicações por melhores soldos e participação política.
 8. **Uerj 2020, p. 39.** A expansão da emissão bancária e do crédito e a especulação financeira no Encilhamento contextualizam a justificativa do decreto, que também citava a confiança dos credores externos. Em 1937, a divulgação do Plano Cohen, documento falso apresentado como ameaça comunista, ajudou a justificar o golpe que instaurou o Estado Novo.
 9. **Enem PPL 2020, p. 39.** B. As restrições ao eleitorado favoreciam a concentração de poder nas oligarquias regionais, que também se apoiavam no controle local dos votos.
+10. **Fuvest-SP, p. 40.** A Segunda Revolta da Armada contestou o governo Floriano em 1893 e se ligou à Revolução Federalista. As Forças Armadas passaram a atuar na chefia do Executivo e na definição e defesa da nova ordem republicana, com dissensões entre oficiais.
+11. **Uece 2022, p. 40.** C. A Sedição de Juazeiro reuniu forças ligadas a Padre Cícero, Floro Bartolomeu e à oligarquia aciolina contra Franco Rabelo.
+12. **UFBA, p. 40.** A agricultura de subsistência e a distribuição comunitária de alimentos sustentavam o arraial. Orações coletivas e pregações de Conselheiro são exemplos de práticas espirituais.
+13. **Fuvest-SP, p. 40.** Concentração fundiária, pobreza e vulnerabilidade às secas favoreceram a adesão a Belo Monte. A fé organizou a comunidade e deu sentido à resistência, enquanto a autonomia do arraial contrariava interesses locais e a repressão republicana.
+14. **Fuvest-SP 2021, p. 40.** D. Calasans destaca a fé e o acolhimento de sertanejos pobres. A imagem de uma conspiração restauradora expressava a leitura de adversários da comunidade.

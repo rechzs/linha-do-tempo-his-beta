@@ -52,6 +52,9 @@ As referências desta seção cobrem os 15 objetivos e as 19 versões de questõ
 ## L2, Frente 1
 
 - **Página 26, exercício 6, PUC-Campinas 2018.** Explicar o fracasso da conspiração pela fragilidade da organização e pela falta de coesão. A denúncia e a heterogeneidade do projeto constam no verbete [Inconfidência Mineira](https://linha-do-tempo-production.up.railway.app/#6-1789-inconfidencia-mineira). O verbete explicita a baixa coesão. A prévia pratica essa relação com `inconfidencia-fracasso` no segundo bloco.
+- **Páginas 65–66, exercício 4, Fuvest 2021.** Relacionar a Cabanagem à participação popular, às disputas pelo governo provincial e à repressão na formação do Estado. Objetivo da prévia `cabanagem-participacao-e-estado`. [Período Regencial](https://linha-do-tempo-production.up.railway.app/#7-1831-1840-periodo-regencial) · [Análise da Fuvest](https://acervo.fuvest.br/fuvest/2021/fuvest_2021_analise_1_fase_grupos.pdf)
+- **Página 70, exercício 6, Acafe 2018.** Relacionar charque, tributação e concorrência platina à Guerra dos Farrapos. Objetivo da prévia `farroupilha-charque-revolta`. [Período Regencial](https://linha-do-tempo-production.up.railway.app/#7-1831-1840-periodo-regencial)
+- **Página 70, exercício 8, Uerj 2025.** Interpretar o argumento de Marco Morel sobre o uso político da ideia de desordem. A leitura fornece contexto para a resposta discursiva com exemplos de projetos e revoltas. Objetivo da prévia `regencia-discurso-e-ordem`. [Período Regencial](https://linha-do-tempo-production.up.railway.app/#7-1831-1840-periodo-regencial)
 
 ## L2, Frente 2
 

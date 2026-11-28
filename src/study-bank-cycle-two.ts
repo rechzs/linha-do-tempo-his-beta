@@ -112,6 +112,51 @@ export const cycleTwoBank = {
   ],
   '7-independencias-americanas-e-brasil-monarquico': [
     {
+      id: 'farroupilha-charque-revolta', eventIds: ['7-1831-1840-periodo-regencial'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'farroupilha-charque-revolta-01', version: 1, format: 'choice',
+        prompt: 'Em qual revolta iniciada na Regência os produtores locais de charque estiveram entre os grupos em conflito com o governo imperial?',
+        options: ['Cabanagem.', 'Sabinada.', 'Farroupilha.'],
+        answer: 2,
+        explanation: 'A disputa por tributos e proteção diante da concorrência do charque platino foi um dos fatores da Farroupilha. A revolta começou no Rio Grande do Sul em 1835 e terminou em 1845, já no Segundo Reinado.',
+      }],
+    },
+    {
+      id: 'cabanagem-participacao-e-estado', eventIds: ['7-1831-1840-periodo-regencial'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'cabanagem-participacao-e-estado-01', version: 1, format: 'choice',
+        prompt: 'O que a tomada do governo do Grão-Pará pelos cabanos e a repressão imperial revelam sobre a formação do Estado brasileiro?',
+        options: [
+          'O conflito expôs disputas sobre o poder provincial e os limites da participação política de grupos populares.',
+          'O conflito foi resolvido com a incorporação estável dos cabanos ao governo imperial.',
+          'A revolta transformou o Grão-Pará em uma república reconhecida pelo Parlamento imperial.',
+        ],
+        answer: 0,
+        explanation: 'A Cabanagem mobilizou indígenas, negros e outros grupos populares, ao lado de lideranças locais. A tomada de Belém e a repressão imperial mostram que a consolidação do Estado envolveu disputa política, exclusão e violência.',
+      }],
+    },
+    {
+      id: 'regencia-discurso-e-ordem', eventIds: ['7-1831-1840-periodo-regencial'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'regencia-discurso-e-ordem-01', version: 1, format: 'choice',
+        prompt: 'Que uso da palavra “desordem” o argumento do historiador ajuda a identificar?',
+        options: [
+          'Um termo usado pelos revoltosos para defender a manutenção do controle político das elites.',
+          'Uma maneira de desqualificar contestações e justificar o reforço da autoridade e da repressão.',
+          'Um nome jurídico para os poderes concedidos às assembleias pelo Ato Adicional.',
+        ],
+        answer: 1,
+        explanation: 'A descrição das revoltas como desordem expressava a perspectiva de setores dirigentes interessados em legitimar o exercício do poder. Estudar os grupos rebelados permite reconhecer seus interesses e sua ação política.',
+        excerpt: {
+          paragraphs: ['Na interpretação de Marco Morel, setores dirigentes descreveram as Regências como um tempo de desordem enquanto disputavam como organizar o poder. Outra leitura toma as rebeliões como evidência de conflitos, resistências e opressões.'],
+          attribution: 'Adaptação de Marco Morel · PV História L2, Frente 1, p. 70, exercício 8',
+        },
+      }],
+    },
+    {
       id: 'joanino-portos-medida', eventIds: ['7-1808-1821-governo-joanino-no-brasil'],
       difficulty: 'easy', skill: 'identification',
       questions: [{

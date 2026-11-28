@@ -188,6 +188,51 @@ export const cycleThreeBank = {
   ],
   '13-nova-republica-fim-da-guerra-fria-e-mundo-contemporaneo': [
     {
+      id: 'plano-cruzado-medida', eventIds: ['13-1985-1990-governo-jose-sarney'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'plano-cruzado-medida-01', version: 1, format: 'choice',
+        prompt: 'Que medida o Plano Cruzado aplicou em 1986 para conter a inflação?',
+        options: [
+          'Bloqueio de parte dos depósitos de poupança.',
+          'Criação da Unidade Real de Valor.',
+          'Congelamento de preços.',
+        ],
+        answer: 2,
+        explanation: 'O Plano Cruzado congelou preços e substituiu o cruzeiro pelo cruzado. O bloqueio de depósitos pertence ao Plano Collor, e a Unidade Real de Valor ao Plano Real.',
+      }],
+    },
+    {
+      id: 'sus-constituicao-universalidade', eventIds: ['13-1985-1990-governo-jose-sarney'],
+      difficulty: 'medium', skill: 'comparison',
+      questions: [{
+        id: 'sus-constituicao-universalidade-01', version: 1, format: 'choice',
+        prompt: 'Que mudança a Constituição de 1988 promoveu na relação entre acesso à assistência pública de saúde e contribuição previdenciária?',
+        options: [
+          'O acesso passou a depender do pagamento prévio de contribuições.',
+          'O acesso universal e igualitário passou a ser um direito de toda a população.',
+          'A assistência foi transformada em benefício exclusivo de pessoas sem vínculo de emprego.',
+        ],
+        answer: 1,
+        explanation: 'A saúde foi reconhecida como direito de todos e dever do Estado. A assistência médico-previdenciária anterior atendia sobretudo segurados e dependentes. A Lei nº 8.080, de 1990, organizou o SUS.',
+      }],
+    },
+    {
+      id: 'constituicao-terras-indigenas-quilombolas', eventIds: ['13-1985-1990-governo-jose-sarney'],
+      difficulty: 'hard', skill: 'comparison',
+      questions: [{
+        id: 'constituicao-terras-indigenas-quilombolas-01', version: 1, format: 'choice',
+        prompt: 'Qual alternativa distingue o tratamento constitucional dos territórios indígenas e quilombolas?',
+        options: [
+          'A União demarca terras tradicionalmente ocupadas por povos indígenas, e o Estado emite títulos de propriedade para as comunidades remanescentes de quilombos que ocupam suas terras.',
+          'O Estado emite títulos de propriedade privada para as terras indígenas, e as comunidades quilombolas recebem apenas direito de uso.',
+          'Os dois dispositivos equiparam a demarcação de terras indígenas à emissão de títulos de propriedade para comunidades quilombolas.',
+        ],
+        answer: 0,
+        explanation: 'O art. 231 reconhece direitos indígenas originários sobre terras tradicionalmente ocupadas. O art. 68 do ADCT reconhece a propriedade definitiva das terras ocupadas por remanescentes das comunidades dos quilombos.',
+      }],
+    },
+    {
       id: 'urss-perestroika-termo', eventIds: ['13-1985-1991-reformas-sovieticas-e-fim-da-guerra-fria'],
       difficulty: 'easy', skill: 'identification',
       questions: [{

@@ -110,7 +110,7 @@ async function appendItem(db, sessionId, learnerId, objectiveId, reason, exclude
   `, [randomUUID(), sessionId, learnerId, objectiveId, reason, excluded]);
 }
 
-async function nextItem(db, learnerId) {
+async function nextItem(db, learnerId, present = true) {
   const { rows: [item] } = await db.query(`
     SELECT i.id, i.session_id, i.reason, i.position, i.presented_at, o.difficulty, q.definition,
       (SELECT count(*)::int FROM study.session_item WHERE session_id = i.session_id) AS total
@@ -122,7 +122,7 @@ async function nextItem(db, learnerId) {
     ORDER BY i.position LIMIT 1
   `, [learnerId]);
   if (!item) return null;
-  const firstPresentation = !item.presented_at;
+  const firstPresentation = present && !item.presented_at;
   if (firstPresentation) {
     await db.query('UPDATE study.session_item SET presented_at = clock_timestamp() WHERE id = $1', [item.id]);
   }
@@ -161,8 +161,6 @@ async function submitAnswer(db, learnerId, data, scheduler) {
     if (previous.rows[0].item_id !== data.itemId.toLowerCase()) throw new StudyError(409, 'Identificador já utilizado.');
     return previous.rows[0].result;
   }
-  const pending = await nextItem(db, learnerId);
-  if (pending?.id !== data.itemId.toLowerCase()) throw new StudyError(409, 'Esta questão não está em andamento.');
   const { rows: [item] } = await db.query(`
     SELECT i.*, q.definition, o.event_ids, m.card, m.last_review_at,
       clock_timestamp() AS now,
@@ -177,8 +175,16 @@ async function submitAnswer(db, learnerId, data, scheduler) {
     FROM study.session_item i JOIN study.question q ON (q.id, q.version) = (i.question_id, i.question_version)
     JOIN study.objective o ON o.id = i.objective_id
     LEFT JOIN study.memory m ON m.objective_id = o.id AND m.learner_id = $1
-    WHERE i.id = $2 AND i.learner_id = $1
-  `, [learnerId, pending.id]);
+    WHERE i.id = $2 AND i.learner_id = $1 AND i.presented_at IS NOT NULL
+      AND i.id = (
+        SELECT pending.id FROM study.session active
+        JOIN study.session_item pending ON pending.session_id = active.id
+        LEFT JOIN study.attempt answered ON answered.item_id = pending.id
+        WHERE active.learner_id = $1 AND active.finished_at IS NULL AND answered.item_id IS NULL
+        ORDER BY pending.position LIMIT 1
+      )
+  `, [learnerId, data.itemId]);
+  if (!item) throw new StudyError(409, 'Esta questão não está em andamento.');
   const exposed = item.reason === 'retry' || item.reason === 'continuation' && item.now - item.last_review_at < day;
   const score = gradeAttempt(item.definition, data.answer, {
     activeMillis: data.activeMillis,
@@ -487,6 +493,9 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
           break;
         case 'POST /api/study/answer':
           result = await submitAnswer(db, id, data, scheduler);
+          if (data.prefetch === true) {
+            result = { ...result, next: result.finished ? null : await nextItem(db, id, false) };
+          }
           break;
         case 'POST /api/study/report': {
           if (!user) throw new StudyError(401, 'Entre na sua conta para enviar um relato.');

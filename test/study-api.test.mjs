@@ -118,6 +118,20 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     assert.equal(tabOne.correct, false);
     assert.equal(tabOne.retryQueued, true);
 
+    const prefetched = await success('answer', { itemId: firstId, submissionId: randomUUID(), answer: wrong, prefetch: true });
+    assert.ok(prefetched.next);
+    assert.equal(prefetched.next.timingEligible, false);
+    assert.equal(Object.hasOwn(prefetched.next.question, 'answer'), false);
+    assert.equal(Object.hasOwn(prefetched.next.question, 'explanation'), false);
+    assert.equal(prefetched.next.total, item.total + 1);
+    const premature = questions.get(prefetched.next.question.id);
+    assert.equal((await request('answer', {
+      itemId: prefetched.next.id, submissionId: randomUUID(), answer: premature.answer,
+    })).status, 409);
+    const presented = await success('lesson');
+    assert.equal(presented.id, prefetched.next.id);
+    assert.equal(presented.timingEligible, true);
+
     let retrySeen = false;
     const formatsSeen = new Set();
     let answered = 0;

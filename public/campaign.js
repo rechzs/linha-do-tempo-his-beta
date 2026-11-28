@@ -26,10 +26,36 @@ export function startGame() {
   audio.volume = .45;
   let muted = true;
   let soundChanged = () => {};
+  let audioContext;
+  let activeEffect;
+  let effectTurn = 0;
+  const studyEffects = new Map();
+
+  function stopStudyEffect() {
+    effectTurn++;
+    activeEffect?.stop();
+    activeEffect = null;
+  }
+
+  function prefetchStudyEffects() {
+    for (const name of ['start', 'victory', 'miss', 'seal']) {
+      if (studyEffects.has(name)) continue;
+      const url = '/audio/' + tracks[name] + '.m4a';
+      const bytes = fetch(url).then(response => {
+        if (!response.ok) throw new Error('Áudio indisponível');
+        return response.arrayBuffer();
+      }).catch(() => null);
+      studyEffects.set(name, { bytes });
+    }
+  }
+
   function setSound(enabled) {
     muted = !enabled;
     renderSound(enabled);
-    if (muted) audio.pause();
+    if (muted) {
+      audio.pause();
+      stopStudyEffect();
+    } else prefetchStudyEffects();
   }
   let localSound = false;
   try { localSound = localStorage.getItem('history-timeline-sound') === 'on'; } catch {}
@@ -43,6 +69,47 @@ export function startGame() {
     if (audio.getAttribute('src') !== path) audio.src = path;
     else audio.currentTime = 0;
     audio.play().catch(() => {});
+  }
+
+  function playStudySound(action) {
+    if (muted) return;
+    stopStudyEffect();
+    const turn = effectTurn;
+    const AudioContext = window.AudioContext ?? window.webkitAudioContext;
+    if (!AudioContext) return play(action);
+    try {
+      audioContext ??= new AudioContext();
+      const ready = audioContext.state === 'running' ? Promise.resolve() : audioContext.resume();
+      prefetchStudyEffects();
+      const effect = studyEffects.get(action);
+      effect.decoded ??= effect.bytes.then(bytes => bytes && audioContext.decodeAudioData(bytes.slice(0))).catch(() => null);
+      // Decode the remaining tracks while the first prompt is on screen.
+      if (action === 'start') {
+        for (const preload of studyEffects.values()) {
+          preload.decoded ??= preload.bytes.then(bytes => bytes && audioContext.decodeAudioData(bytes.slice(0))).catch(() => null);
+        }
+      }
+      void Promise.all([ready, effect.decoded]).then(([, buffer]) => {
+        if (muted || turn !== effectTurn) return;
+        if (!buffer) return play(action);
+        const source = audioContext.createBufferSource();
+        const gain = audioContext.createGain();
+        source.buffer = buffer;
+        gain.gain.value = .45;
+        source.connect(gain).connect(audioContext.destination);
+        source.onended = () => {
+          source.disconnect();
+          gain.disconnect();
+          if (activeEffect === source) activeEffect = null;
+        };
+        activeEffect = source;
+        source.start();
+      }).catch(() => {
+        if (!muted && turn === effectTurn) play(action);
+      });
+    } catch {
+      play(action);
+    }
   }
 
   function animate(action) {
@@ -89,6 +156,7 @@ export function startGame() {
       localSound = enabled;
       try { localStorage.setItem('history-timeline-sound', enabled ? 'on' : 'off'); } catch {}
     },
+    playStudySound,
     onSoundChange(callback) { soundChanged = callback; },
     signal(action) {
       play(action);

@@ -1,3 +1,5 @@
+import { flushSync } from 'react-dom'
+import { Progress as ProgressPrimitive } from '@base-ui/react/progress'
 import { createRoot } from 'react-dom/client'
 import { IconMicrophone, IconUser } from '@tabler/icons-react'
 import icons from '../dist/study-icons.js'
@@ -36,4 +38,47 @@ export function mountAccountButton(host: HTMLElement, open: () => void) {
       {signedIn ? 'Conta' : 'Entrar'}
     </Button>)
   }
+}
+
+export function mountStudyProgress(host: HTMLElement) {
+  const root = createRoot(host)
+  return (answered: number, total: number) => {
+    root.render(<ProgressPrimitive.Root
+      data-slot="progress"
+      className="study-progress"
+      value={answered}
+      max={total}
+      aria-label="Progresso da lição"
+      getAriaValueText={() => `${answered} de ${total} respondidas`}
+    >
+      <ProgressPrimitive.Track data-slot="progress-track" className="study-progress-track">
+        <ProgressPrimitive.Indicator data-slot="progress-indicator" className="study-progress-indicator" />
+      </ProgressPrimitive.Track>
+      <span aria-hidden="true" className="study-progress-count">{answered}/{total}</span>
+    </ProgressPrimitive.Root>)
+  }
+}
+
+export function mountStudyChoices(
+  host: HTMLElement,
+  options: string[],
+  multiple: boolean,
+  onSelect: (index: number, control: HTMLButtonElement) => void,
+) {
+  const root = createRoot(host)
+  flushSync(() => root.render(options.map((option, index) => (
+    <Button
+      key={index}
+      type="button"
+      variant="outline"
+      className="study-ui-button study-choice"
+      data-option={index}
+      aria-pressed={multiple ? false : undefined}
+      onClick={event => onSelect(index, event.currentTarget)}
+    >
+      <span className="study-choice-key" aria-hidden="true">{String.fromCharCode(65 + index)}</span>
+      <span>{option}</span>
+    </Button>
+  ))))
+  return () => root.unmount()
 }

@@ -248,3 +248,201 @@ button.study-ui-button:hover:enabled { background: color-mix(in srgb, var(--prim
 .study-report-dialog textarea[aria-invalid] { border-color: var(--destructive) }
 .study-report-dialog p:empty { display: none }
 .study-report-actions { display: flex; justify-content: end; gap: .5rem }
+
+#selected-milestone.study-lesson:not(:empty) {
+  --study-accent: #9a4725;
+  --study-surface: #fffdf9;
+  --study-border: #e7dcd2;
+  padding: 0;
+  border: 1px solid var(--study-border);
+  border-radius: 1.1rem;
+  background: var(--study-surface);
+  color: #2b241f;
+  box-shadow: 0 14px 38px #3922111a;
+  font-family: "Inter Variable", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  animation: none;
+  transition: background-color 110ms ease-out, border-color 110ms ease-out;
+}
+#selected-milestone.study-lesson[data-study-result="correct"] {
+  --study-surface: #f1faf4;
+  --study-border: #a7d7b4;
+  --study-accent: #15603b;
+}
+#selected-milestone.study-lesson[data-study-result="incorrect"] {
+  --study-surface: #fff4f1;
+  --study-border: #edb6ae;
+  --study-accent: #9c3027;
+}
+.study-lesson .study-header {
+  flex-wrap: nowrap;
+  gap: .6rem;
+  background: transparent;
+  border-bottom: 0;
+  padding-top: 1.2rem;
+  padding-bottom: .6rem;
+}
+#selected-milestone.study-lesson .study-header h2 {
+  margin: 0;
+  font-size: clamp(1.25rem, 3vw, 1.7rem);
+  font-weight: 760;
+  letter-spacing: -.035em;
+}
+.study-lesson .study-header .study-secondary {
+  border-color: var(--study-border);
+  color: #493b33;
+  font-size: .8rem;
+  padding-inline: .7rem;
+}
+.study-progress {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem;
+  margin-inline: clamp(.85rem, 3vw, 2rem);
+  padding-block: .15rem .55rem;
+}
+.study-progress-track {
+  overflow: hidden;
+  height: .55rem;
+  border-radius: 100vmax;
+  background: color-mix(in srgb, var(--study-accent) 14%, white);
+}
+.study-progress-indicator {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--study-accent);
+  transition: width 145ms ease-out, background-color 110ms ease-out;
+}
+.study-progress-count {
+  min-width: 2.65rem;
+  text-align: end;
+  font-size: .78rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  color: #54463d;
+}
+.study-lesson #study-prompt, .study-lesson form {
+  animation: study-enter 120ms ease-out both;
+}
+@keyframes study-enter {
+  from { opacity: .65; transform: translateY(4px) }
+}
+.study-lesson .study-report-heading { align-items: center }
+.study-lesson .study-report-heading > p {
+  font-size: .8rem;
+  font-weight: 650;
+  color: #665449;
+}
+.study-lesson #study-prompt {
+  max-width: 37ch;
+  line-height: 1.23;
+  letter-spacing: -.025em;
+  font-size: clamp(1.28rem, 4vw, 1.86rem);
+  font-weight: 690;
+}
+.study-lesson #study-prompt:focus { outline: none }
+.study-lesson form { display: grid; gap: .7rem }
+.study-lesson form > button { justify-self: start }
+.study-choices { display: grid; gap: .55rem }
+.study-choices > button + button { margin-left: 0 }
+.study-lesson .study-choice {
+  justify-content: flex-start;
+  min-width: 0;
+  min-height: 52px;
+  width: 100%;
+  height: auto;
+  gap: .7rem;
+  padding: .6rem .75rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: start;
+  border: 1px solid var(--study-border);
+  border-radius: .68rem;
+  background: #ffffffc9;
+  color: #2b241f;
+  font: 570 clamp(.93rem, 2.5vw, 1.04rem)/1.4 "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  transition: border-color 90ms ease-out, background-color 90ms ease-out, transform 90ms ease-out;
+}
+.study-lesson .study-choice:hover:enabled { background: #fbf2e8; border-color: #cdac98 }
+.study-lesson .study-choice:active:enabled { transform: scale(.993) }
+.study-choice-key {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: .42rem;
+  background: #f2ebe4;
+  color: #624836;
+  font-size: .82rem;
+  font-weight: 720;
+}
+.study-lesson .study-choice[data-selected="true"] {
+  background: #fbefe8;
+  border-color: #a55f3d;
+}
+.study-lesson .study-choice[data-feedback="correct"] {
+  background: #dff4e5;
+  border-color: #69a87b;
+  color: #174d32;
+}
+.study-lesson .study-choice[data-feedback="incorrect"] {
+  background: #fce3de;
+  border-color: #d58579;
+  color: #7b2721;
+}
+.study-instructions { font-size: .86rem; color: #56473e }
+.study-lesson .study-order { display: grid; gap: .45rem }
+.study-lesson .study-order li {
+  padding: .2rem .4rem;
+  border: 1px solid var(--study-border);
+  border-radius: .62rem;
+  background: #ffffffc9;
+}
+.study-lesson .study-short-answer input {
+  border-color: var(--study-border);
+  border-radius: .65rem;
+  background: white;
+}
+.study-lesson .study-result {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .38rem .7rem;
+  align-items: center;
+  padding: .9rem;
+  border: 1px solid var(--study-border);
+  border-inline-start: .24rem solid var(--study-accent);
+  border-radius: .74rem;
+  background: #ffffff87;
+  animation: study-enter 120ms ease-out both;
+}
+.study-lesson .study-result h4 {
+  display: flex;
+  align-items: center;
+  gap: .38rem;
+  color: var(--study-accent);
+  font-size: 1rem;
+  font-weight: 760;
+}
+.study-lesson .study-result > :not(.study-report) { grid-column: 1 / -1 }
+.study-lesson .study-result > .study-report { grid-column: 2; grid-row: 1; justify-self: end }
+.study-lesson .study-result > h4 { grid-column: 1; grid-row: 1 }
+.study-lesson .study-result p { margin: 0; font-size: .93rem }
+.study-lesson .study-result .study-next {
+  justify-self: start;
+  margin-top: .25rem;
+  background: var(--study-accent);
+  color: white;
+}
+.study-lesson .study-result .study-next:hover:enabled {
+  background: color-mix(in srgb, var(--study-accent) 88%, black);
+}
+.study-lesson .study-result ul { padding-left: 1.1rem; font-size: .86rem }
+@media (max-width: 30rem) {
+  .study-lesson .study-result .study-next { width: 100% }
+}
+@media (prefers-reduced-motion: reduce) {
+  #selected-milestone.study-lesson:not(:empty),
+  .study-lesson #study-prompt, .study-lesson form, .study-lesson .study-result,
+  .study-lesson .study-choice, .study-progress-indicator { animation: none; transition: none }
+}

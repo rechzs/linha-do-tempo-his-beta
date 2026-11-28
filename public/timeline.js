@@ -94,6 +94,7 @@ async function initialize() {
   const practice = createInlineStudy(selectedMilestone, {
     eventTitles: new Map([...events].map(([id, { entry }]) => [id, entry.title])),
     canReport: () => Boolean(user),
+    playSound: game.playStudySound,
     onProgress(next) { progress = next; drawDock(); },
     onExit(nextId) {
       if (nextId) select(nextId, 'chapter');
@@ -315,7 +316,8 @@ async function initialize() {
     accountScreen = false;
     practice.close();
     chapterIndex.hidden = false;
-    selectedMilestone.classList.remove('study-inline');
+    selectedMilestone.classList.remove('study-inline', 'study-lesson');
+    selectedMilestone.removeAttribute('data-study-result');
     const id = location.hash.slice(1);
     const requested = events.get(id);
     const index = requested?.index ?? chapterById.get(id) ?? 0;

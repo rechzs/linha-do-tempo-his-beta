@@ -14,6 +14,36 @@ export const cycleTwoBank = {
       }],
     },
     {
+      id: 'boston-protesto', eventIds: ['6-1775-1783-independencia-dos-estados-unidos'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'boston-protesto-01', version: 1, format: 'choice',
+        prompt: 'Após o protesto contra a Lei do Chá em Boston, qual reação de Londres agravou o conflito nas Treze Colônias?',
+        options: [
+          'Reconheceu de imediato a independência das Treze Colônias.',
+          'Deu às assembleias coloniais a decisão sobre os impostos britânicos.',
+          'Adotou medidas punitivas, entre elas o fechamento do porto de Boston.',
+        ],
+        answer: 2,
+        explanation: 'As autoridades britânicas responderam ao protesto com medidas coercitivas, conhecidas nas colônias como Leis Intoleráveis. Entre elas estava o fechamento do porto de Boston.',
+      }],
+    },
+    {
+      id: 'independencia-americana-aliancas', eventIds: ['6-1775-1783-independencia-dos-estados-unidos'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'independencia-americana-aliancas-01', version: 1, format: 'choice',
+        prompt: 'Como a participação francesa alterou o equilíbrio militar na guerra de independência das Treze Colônias?',
+        options: [
+          'A França colaborou com os insurgentes, e sua ajuda militar contribuiu para a vitória em Yorktown.',
+          'A França aliou-se à Grã-Bretanha para defender o monopólio colonial britânico.',
+          'A França reconheceu a independência após a guerra, sem participar do conflito.',
+        ],
+        answer: 0,
+        explanation: 'A França tornou-se aliada dos insurgentes. Tropas e navios franceses ajudaram a cercar as forças britânicas em Yorktown, em 1781.',
+      }],
+    },
+    {
       id: 'independencia-americana-cronologia', eventIds: ['6-1775-1783-independencia-dos-estados-unidos'],
       difficulty: 'medium', skill: 'chronology',
       questions: [{
@@ -94,6 +124,36 @@ export const cycleTwoBank = {
         ],
         answer: 0,
         explanation: 'O decreto de D. João encerrou a exclusividade comercial metropolitana nesse âmbito.',
+      }],
+    },
+    {
+      id: 'comuna-contexto', eventIds: ['7-1871-comuna-de-paris'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'comuna-contexto-01', version: 1, format: 'choice',
+        prompt: 'Que conjuntura favoreceu a formação da Comuna de Paris em 1871?',
+        options: [
+          'A vitória francesa na Guerra Franco-Prussiana e a pacificação da capital.',
+          'A derrota francesa na guerra e o confronto entre o governo e setores armados da capital.',
+          'A decisão do governo de Versalhes de transferir voluntariamente seus poderes à Guarda Nacional.',
+        ],
+        answer: 1,
+        explanation: 'A derrota militar e o cerco de Paris agravaram a crise. A disputa entre o governo e setores mobilizados da capital levou à insurreição e à eleição do conselho comunal.',
+      }],
+    },
+    {
+      id: 'comuna-desfecho', eventIds: ['7-1871-comuna-de-paris'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'comuna-desfecho-01', version: 1, format: 'choice',
+        prompt: 'Que episódio encerrou a experiência da Comuna de Paris?',
+        options: [
+          'A reconquista da capital pelas forças de Versalhes na Semana Sangrenta.',
+          'Um acordo que manteve o conselho comunal como governo nacional.',
+          'A proclamação do Império Alemão no Palácio de Versalhes.',
+        ],
+        answer: 0,
+        explanation: 'As forças do governo instalado em Versalhes retomaram Paris em maio de 1871. A repressão da Semana Sangrenta incluiu execuções e prisões.',
       }],
     },
     {
@@ -218,6 +278,27 @@ export const cycleTwoBank = {
           attribution: 'Adaptação de Megan Trudell · PV História L3, Frente 2, p. 158',
         },
         explanation: 'A circulação entre fábricas ampliou a greve. A reivindicação de pôr fim à guerra ligou as condições de vida a uma decisão do governo czarista.',
+      }],
+    },
+    {
+      id: 'populismo-modelo-historiografico', eventIds: ['9-1930-1960-populismo-na-america-latina'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'populismo-modelo-historiografico-01', version: 1, format: 'choice',
+        prompt: 'Que combinação de fatores caracteriza o modelo de populismo discutido no texto?',
+        options: [
+          'Elites sem crise política, sindicatos autônomos e liderança sem vínculo com as massas.',
+          'Trabalhadores organizados como classe no governo, partidos autônomos e elites sem perda de influência.',
+          'Massas trabalhadoras pouco organizadas como classe, crise de direção das elites e liderança carismática.',
+        ],
+        answer: 2,
+        excerpt: {
+          paragraphs: [
+            'Ao discutir a trajetória do conceito de populismo, Ângela de Castro Gomes apresenta um modelo em que a classe dirigente perde capacidade de condução política e busca apoio entre trabalhadores que ainda não atuam de modo organizado como classe. Um líder com apelo pessoal mobiliza esses setores.',
+          ],
+          attribution: 'Adaptação de Ângela de Castro Gomes · PV História L3, Frente 1, p. 79',
+        },
+        explanation: 'A combinação pertence a um modelo historiográfico discutido pela autora. Outras interpretações enfatizam a organização e a iniciativa próprias dos trabalhadores.',
       }],
     },
   ],

@@ -1319,3 +1319,14 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 ### Texto complementar, pp. 118–119
 
 - **Daniel Gomes de Carvalho, “O que é o liberalismo? O que significa ser liberal?”.** O excerto foi recuperado da codificação de glifos do PDF e integrado em paráfrase. Os exemplos sobre abolição, antifascismo, regulação ambiental e renda mínima mostram como autores liberais divergiram em questões concretas. [Texto original no Café História](https://www.cafehistoria.com.br/o-que-e-o-liberalismo-o-que-significa-ser-liberal).
+
+### Exercícios complementares, pp. 119–121, questões 1–8
+
+1. **UFJF-MG 2020, pp. 119–120.** Discursiva. Luta de classes e crítica à apropriação privada dos meios de produção. A persistência do trabalho infantil permite relacionar o programa de 1848 à defesa contemporânea da escolarização.
+2. **UFPR 2020, p. 120.** Discursiva. Engels escreve sobre a industrialização britânica e descreve a urbanização acelerada, o desemprego e os salários de subsistência. Contrapõe a burguesia proprietária dos meios de produção ao proletariado assalariado.
+3. **UFJF-MG 2019, p. 120.** C. A educação libertária e a organização voluntária se associam à oposição anarquista ao Estado e à autoridade coercitiva.
+4. **Unicamp-SP, p. 120.** Discursiva. Na tradição liberal clássica, vida, liberdade e propriedade são direitos naturais. Livre iniciativa, concorrência e liberdade de comércio caracterizam o liberalismo econômico. Socialismos e anarquismos contestaram aspectos da ordem liberal, e conservadores legitimistas se opuseram a reformas constitucionais.
+5. **Uerj, p. 121.** Discursiva. Viena procurou restaurar dinastias e recompor o equilíbrio entre potências. A formação do Império Alemão fortaleceu a posição da Prússia e alterou as relações de força continentais.
+6. **UFPR, p. 121.** Discursiva. Derrota francesa, cerco de Paris, armistício e tentativa de desarmar a Guarda Nacional antecederam a proclamação. O governo de Versalhes retomou Paris em maio na Semana Sangrenta.
+7. **Unicentro-PR, p. 121.** B. A presença de reivindicações sociais e correntes socialistas deu à onda de 1848 uma dimensão distinta da de 1830.
+8. **UFU-MG 2019, p. 121.** Discursiva. Exemplos incluem medidas sobre aluguéis, separação entre Igreja e Estado, trabalho noturno nas padarias, substituição do exército permanente e levantamento de oficinas abandonadas para reabertura cooperativa. A repressão de Versalhes resultou em mortes, execuções, prisões e deportações.

@@ -1363,3 +1363,16 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Páginas 127–130, antecedentes.** Paz Armada e periodização de Hobsbawm. Diplomacia de Bismarck, Liga dos Três Imperadores e mudança sob Guilherme II. A cronologia distingue a Entente Cordiale, o acordo anglo-russo e a Tríplice Entente. A rivalidade nos Bálcãs é ligada ao recuo otomano e à anexação da Bósnia-Herzegovina.
 - **Páginas 131–134, desenvolvimento da guerra.** A revisão explicita a sequência de decisões na crise de julho, a passagem das ofensivas de 1914 ao desgaste na frente ocidental e a diferença em relação à frente oriental. Separa o ingresso estadunidense e brasileiro em 1917 da saída russa formalizada em 1918 e do armistício de Compiègne.
 - **Páginas 134–135, acordos de paz.** Quatorze Pontos, Conferência de Paris, Liga das Nações e ausência estadunidense. Distinção entre Versalhes e os tratados com os demais vencidos. O acordo Sykes–Picot é situado em 1916 e distinguido do sistema de mandatos do pós-guerra.
+
+### Revisando, pp. 136–137, questões 1–10
+
+1. **Unesp 2015.** D. A concorrência industrial, comercial e naval entre Reino Unido e Alemanha agravou as rivalidades antes de 1914.
+2. **Uerj 2015.** C. Crises balcânicas envolveram reivindicações de autonomia e disputas territoriais entre Estados e impérios.
+3. **Enem.** B. A expansão imperialista acirrou a disputa pelo controle de territórios e rotas.
+4. **UFRGS 2015.** As trincheiras e o uso de armas químicas marcaram o conflito. A aviação ganhou funções de reconhecimento e combate. Conferir a alternativa oficial, pois a questão usa Tríplice Aliança para designar as Potências Centrais e qualifica como fundamental o papel da aviação.
+5. **UEPG-PR 2019.** 01 + 02 = 03, pela formulação da questão. A Itália, integrante da Tríplice Aliança antes da guerra, ficou neutra em 1914 e ingressou do lado aliado em 1915. Versalhes definiu a paz com a Alemanha após o armistício de 1918. O Brasil deixou a neutralidade em 1917. O Muro de Berlim foi erguido em 1961.
+6. **ESPM-SP 2018.** C. O testemunho descreve a lama, as crateras e as condições de vida e morte dos soldados na guerra de trincheiras.
+7. **ESPM-RJ 2019.** D, I, II e III. Wilson incluiu liberdade de navegação, redução de barreiras econômicas e devolução da Alsácia-Lorena à França. O BIRD foi concebido em Bretton Woods em 1944.
+8. **Famema-SP 2018.** A, pela leitura das alternativas. A questão associa o ressentimento com Versalhes à ascensão nazista. A conferência direta da charge segue pendente.
+9. **ESPM-RJ 2019.** B. Wilson propôs a associação de nações em 1918. A Liga teve sede em Genebra e os EUA ficaram de fora.
+10. **UnB-DF 2018.** D. A guerra, a reação à expansão do socialismo e as crises econômicas contribuíram para a ascensão da direita autoritária no entreguerras.

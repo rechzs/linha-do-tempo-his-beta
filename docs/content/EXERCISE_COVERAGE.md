@@ -1320,7 +1320,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 
 - **Daniel Gomes de Carvalho, “O que é o liberalismo? O que significa ser liberal?”.** O excerto foi recuperado da codificação de glifos do PDF e integrado em paráfrase. Os exemplos sobre abolição, antifascismo, regulação ambiental e renda mínima mostram como autores liberais divergiram em questões concretas. [Texto original no Café História](https://www.cafehistoria.com.br/o-que-e-o-liberalismo-o-que-significa-ser-liberal).
 
-### Exercícios complementares, pp. 119–125, questões 1–22
+### Exercícios complementares, pp. 119–126, questões 1–27
 
 1. **UFJF-MG 2020, pp. 119–120.** Discursiva. Luta de classes e crítica à apropriação privada dos meios de produção. A persistência do trabalho infantil permite relacionar o programa de 1848 à defesa contemporânea da escolarização.
 2. **UFPR 2020, p. 120.** Discursiva. Engels escreve sobre a industrialização britânica e descreve a urbanização acelerada, o desemprego e os salários de subsistência. Contrapõe a burguesia proprietária dos meios de produção ao proletariado assalariado.
@@ -1344,3 +1344,14 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 20. **UFJF/Pism-MG 2018, p. 124.** Discursiva. Reino Unido e França são exemplos. Mapas registravam rotas, recursos e fronteiras, facilitavam ocupação e administração e apresentavam uma visão europeia do espaço.
 21. **Unesp 2021, p. 124.** D. A apropriação gradual das rotas comerciais alterou as relações de autoridade e as estruturas sociopolíticas locais.
 22. **Uema 2022, pp. 124–125.** E, na formulação do exercício. A questão remete à necropolítica de Achille Mbembe, conceito sobre o exercício do poder que expõe populações racializadas à morte e a condições de vida destrutivas.
+23. **Fuvest-SP 2018, p. 125.** Discursiva. Ópio produzido na Índia era vendido na China, e a receita financiava a compra do chá consumido na Grã-Bretanha. O circuito rendia receitas à Companhia e vinculava a produção indiana aos interesses britânicos. O confisco de ópio pelas autoridades Qing e a pressão britânica pela continuidade do comércio antecederam a Primeira Guerra do Ópio.
+24. **Uece 2021, p. 125.** D. Fred Hampton propõe solidariedade entre trabalhadores e pessoas pobres de diferentes origens como resposta ao racismo e à exploração.
+25. **Unicamp-SP, p. 125.** Discursiva. A Primeira Guerra do Ópio levou à cessão da ilha de Hong Kong. Dois fatores foram a repressão Qing ao tráfico e a pressão britânica pela abertura comercial. A fórmula de 1997 preservava o capitalismo em Hong Kong sob a soberania da República Popular da China, cujo governo define o sistema continental como socialista.
+26. **Udesc, p. 125.** A, a incorreta. Os Estados italiano e alemão recém-unificados participaram da disputa imperialista. A expressão sobre o sol no Império Britânico alude à sua extensão geográfica.
+27. **UFSC 2019, pp. 125–126.** 08 + 32 = 40. A missão civilizadora e o darwinismo social davam respaldo à dominação. O domínio no Congo foi violento, os EUA também praticaram expansão imperial e os povos colonizados resistiram.
+
+### BNCC em foco, p. 126, questões 1–3
+
+1. **Fuvest-SP.** Discursiva. O liberalismo constitucional defendia limites legais ao poder e garantias civis. Em Portugal, a Revolução do Porto de 1820 exigiu a convocação das Cortes e uma Constituição.
+2. **Uerj.** Discursiva. Desemprego e encarecimento dos alimentos agravaram a crise francesa. Em Pernambuco, a Revolução Praieira de 1848 teve entre seus fatores a disputa pelo poder provincial e o descontentamento com a concentração econômica.
+3. **Unicamp-SP.** Discursiva. O fordismo combinou padronização e linha de montagem móvel. Ford apresenta tarefas simples e renda regular como vantagens. Os críticos apontam monotonia, perda de autonomia e efeitos físicos e mentais da repetição.

@@ -1272,3 +1272,14 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Q8 · PUC-SP.** E. A integração mundial descrita por Hobsbawm liga transportes e comunicações ao expansionismo de potências ocidentais na África, na Ásia e no Pacífico.
 - **Q9 · UEG-GO.** A. A missão civilizadora serviu de justificativa ideológica para a dominação. O contraste da questão com a expansão da fé no século XVI destaca a mudança de ênfase. A atuação de missionários cristãos também integrou a expansão imperial do século XIX.
 - **Q10 · Uece 2017.** D. O excerto associa a Segunda Revolução Industrial, a concentração de capital e a disputa por matérias-primas ao imperialismo e ao agravamento das rivalidades internacionais.
+
+### Exercícios propostos, pp. 109–110, questões 1–8
+
+1. **Udesc 2019, p. 109.** D, leitura da formulação da questão. O nazismo perseguiu comunistas e Goulart propôs reformas. A segunda afirmação descreve uma transição política no marxismo. A sociedade comunista projetada seria sem classes.
+2. **Unesp 2022, p. 109.** A. Proudhon critica a propriedade que sustenta a exploração e valoriza a liberdade individual e associativa.
+3. **Unicentro-PR 2020, p. 109.** A. Auguste Comte formulou o positivismo.
+4. **Unicamp-SP, pp. 109–110.** B. O materialismo histórico interpreta conflitos sociais a partir das relações de produção e de suas conexões com formas políticas e ideológicas.
+5. **UFJF/Pism-MG 2023, p. 110.** C. A oposição anarquista à hierarquia e ao Estado admite organização voluntária e federativa.
+6. **UEPG-PR 2023, p. 110.** 02 + 08 + 16 = 26. A greve brasileira de 1917, os conceitos marxistas e as associações operárias britânicas integram a história do trabalho. Marx e Engels escreveram o Manifesto Comunista. Os Miseráveis se passa na França.
+7. **Unicentro-PR 2020, p. 110.** A. O lema Ordem e Progresso da bandeira republicana deriva do positivismo.
+8. **UEL-PR, p. 110.** E. A alternativa combina ampliação da jornada e investimento em produtividade. Em Marx, o primeiro mecanismo corresponde à mais-valia absoluta. A mais-valia relativa depende da redução do tempo de trabalho necessário.

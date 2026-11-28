@@ -921,7 +921,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 9. **UFPR 2023, p. 191.** C. A ideia de uma missão providencial e civilizadora legitimou a expansão territorial dos Estados Unidos. A Doutrina Monroe dizia respeito à política perante potências europeias nas Américas.
 10. **UFRGS 2018, p. 192.** A. A Ku Klux Klan defendeu a supremacia branca e empregou violência para impedir a participação política negra e preservar a hierarquia racial.
 
-### Exercícios propostos, pp. 192–200, questões 1–32
+### Exercícios propostos, pp. 192–201, questões 1–36
 
 1. **PUC-Campinas 2022, p. 192.** B. A Lei do Açúcar reforçou a fiscalização aduaneira, e a Lei do Selo tributou documentos e impressos. Ambas integraram a política de ampliação da arrecadação britânica após a Guerra dos Sete Anos.
 2. **Fuvest-SP 2022, p. 192.** Vida, liberdade e busca da felicidade são direitos enumerados. Darnton interpreta a busca da felicidade em relação à fórmula que mencionava a propriedade. A declaração admite substituir um governo quando ele atenta contra os direitos que deveria proteger.
@@ -955,3 +955,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 30. **Uerj 2019, p. 200.** D. A expansão territorial francesa alterou o equilíbrio europeu, e as potências vencedoras redesenharam fronteiras no Congresso de Viena. A caricatura representa criticamente a ambição imperial.
 31. **Mackenzie-SP, p. 200.** A é a alternativa esperada. O texto distingue a pretensão de tutela anunciada no século XIX da intervenção mais direta associada ao Big Stick quando os Estados Unidos já eram uma potência.
 32. **Fuvest-SP, p. 200.** A. O Destino Manifesto mobilizou a ideia de eleição providencial do povo estadunidense para legitimar a expansão até o Pacífico.
+33. **UEM/PAS-PR, pp. 200–201.** 02 + 08 = 10. A expansão envolveu expulsão e extermínio de populações indígenas. A descoberta de ouro na Califórnia impulsionou a migração. O Texas se separou do México após uma revolta e foi anexado em 1845. A guerra subsequente foi contra o México independente.
+34. **Famema-SP 2022, p. 201.** D (V–F–F). Monroe se opôs a novas colonizações europeias em 1823, no contexto das independências americanas. ‘América para os americanos’ é uma síntese posterior. O Big Stick e a Boa Vizinhança pertencem a outros momentos.
+35. **Fuvest-SP, p. 201.** D. As ferrovias integraram a Califórnia aos mercados e centros populacionais do leste e aceleraram a circulação entre as costas dos Estados Unidos.
+36. **UFU-MG, p. 201.** A. O texto publicado em Boston em 1835 mobiliza conceitos cristãos de pecado e dignidade humana para condenar a escravidão.

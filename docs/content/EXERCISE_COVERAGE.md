@@ -1045,7 +1045,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 9. **UFJF-MG 2020, p. 26.** A. O modernismo da Semana de 1922 criticava a imitação de padrões importados e buscava uma linguagem artística brasileira em diálogo com as vanguardas europeias.
 10. **UFU-MG 2020, p. 26.** D. Os levantes de 1922 e 1924 e a Coluna Miguel Costa–Prestes integram a trajetória tenentista. Os levantes comunistas ocorreram em 1935, durante o governo Vargas.
 
-### Exercícios propostos, pp. 27–32, questões 1–21
+### Exercícios propostos, pp. 27–33, questões 1–26
 
 1. **UFJF/Pism-MG 2020, p. 27.** E. A crise imperial e o movimento republicano convergiram na mudança de regime. A abolição precedeu a República, que separou Igreja e Estado e substituiu o arranjo de quatro poderes pelo de três.
 2. **Uesb-BA 2023, p. 27.** B. A mudança de regime conviveu com desigualdades sociais herdadas e crises econômicas, como o Encilhamento. A Noite das Garrafadas ocorreu em 1831.
@@ -1068,3 +1068,8 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 19. **Mackenzie-SP 2023, p. 32.** A. O messianismo associa expectativas de uma nova ordem à esperança religiosa e à liderança de figuras investidas de autoridade espiritual. Canudos e Contestado exemplificam essa articulação em diferentes regiões.
 20. **FICSAE-SP 2020, p. 32.** A. A charge *O espeto obrigatório* ironiza a vacinação compulsória contra a varíola no contexto das reformas sanitárias e urbanas do Rio de Janeiro.
 21. **UFRGS 2023, p. 32.** E (I, II e III). Partidos estaduais sustentaram oligarquias regionais e o coronelismo ajudou a controlar eleições. O Partido Republicano Feminino reivindicou o sufrágio e os direitos das mulheres.
+22. **Fuvest/ETE-SP 2023, p. 33.** C. A compra e a estocagem de café pelo poder público intervinham no mercado para sustentar os preços.
+23. **Acafe-SC 2019, p. 33.** C. O convênio buscava beneficiar cafeicultores com estoques reguladores e restrições a novas plantações. A política de valorização teve desdobramentos posteriores ao acordo de 1906.
+24. **UEG-GO 2016, p. 33.** E. Hermes da Fonseca usou a política das salvações para tentar substituir grupos oligárquicos adversários em alguns estados.
+25. **Enem 2018, p. 33.** E. A permanência de castigos corporais na Marinha expressava a continuidade de práticas e hierarquias associadas à escravidão.
+26. **Udesc 2016, p. 33.** E. Os marinheiros exigiram o fim dos castigos físicos, melhor alimentação, uma nova tabela de serviços e anistia.

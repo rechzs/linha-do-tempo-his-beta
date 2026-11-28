@@ -921,7 +921,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 9. **UFPR 2023, p. 191.** C. A ideia de uma missão providencial e civilizadora legitimou a expansão territorial dos Estados Unidos. A Doutrina Monroe dizia respeito à política perante potências europeias nas Américas.
 10. **UFRGS 2018, p. 192.** A. A Ku Klux Klan defendeu a supremacia branca e empregou violência para impedir a participação política negra e preservar a hierarquia racial.
 
-### Exercícios propostos, pp. 192–195, questões 1–12
+### Exercícios propostos, pp. 192–196, questões 1–18
 
 1. **PUC-Campinas 2022, p. 192.** B. A Lei do Açúcar reforçou a fiscalização aduaneira, e a Lei do Selo tributou documentos e impressos. Ambas integraram a política de ampliação da arrecadação britânica após a Guerra dos Sete Anos.
 2. **Fuvest-SP 2022, p. 192.** Vida, liberdade e busca da felicidade são direitos enumerados. Darnton interpreta a busca da felicidade em relação à fórmula que mencionava a propriedade. A declaração admite substituir um governo quando ele atenta contra os direitos que deveria proteger.
@@ -935,3 +935,9 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 10. **Unioeste-PR 2017, p. 194.** C é a alternativa esperada. O Segundo Congresso Continental começou em maio de 1775 e aprovou a Declaração em 4 de julho de 1776. A Guerra dos Cem Anos teve fases entre 1337 e 1453. A Primeira Guerra Mundial ocorreu entre 1914 e 1918. A Guerra do Vietnã terminou com a vitória do Norte, e a Revolução Cubana derrubou Batista.
 11. **FICSAE-SP 2022, pp. 194–195.** C. O texto relaciona os ideais de liberdade e igualdade da Revolução Francesa à ação dos revolucionários negros em Saint-Domingue. Napoleão enviou tropas para retomar o controle da colônia. A independência haitiana foi proclamada em 1804 sob Dessalines.
 12. **Uefs-BA 2017, p. 195.** D. O haitianismo expressa o temor de elites escravistas de que a insurreição e a abolição em Saint-Domingue inspirassem revoltas em outros territórios, inclusive no Brasil.
+13. **Unicamp-SP 2022, p. 195.** As reuniões religiosas reuniam trabalhadores de diferentes plantações e favoreciam a circulação de notícias e a organização coletiva. A vitória criou um Estado independente com a abolição da escravidão e inspirou resistências, enquanto elites escravistas de outros territórios temiam revoltas semelhantes.
+14. **Unifesp, p. 195.** C. A expansão do algodão valorizou o trabalho escravizado no sul dos EUA, e a revolução em Saint-Domingue reforçou o temor de proprietários diante da mobilização antiescravista.
+15. **UFJF-MG 2021, pp. 195–196.** C. A questão propõe ler a pintura de 1845 como representação europeia posterior que contrapõe ordem militar e uma imagem racializada da insurgência. A composição expressa uma perspectiva sobre a batalha.
+16. **Unesp 2018, p. 196.** C. Mulheres participaram de jornadas como a marcha a Versalhes e de clubes políticos. A participação nas mobilizações conviveu com a exclusão do voto e limites à cidadania.
+17. **Uece 2022, p. 196.** C. A Conjura dos Iguais, associada a Graco Babeuf, defendia igualdade material e organização coletiva. O movimento é tratado como precursor de correntes socialistas posteriores.
+18. **UEA-AM 2025, p. 196.** C. A Bastilha, fortaleza e prisão real, simbolizava a autoridade e a arbitrariedade do absolutismo monárquico.

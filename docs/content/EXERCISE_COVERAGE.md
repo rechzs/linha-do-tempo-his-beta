@@ -1015,7 +1015,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 
 ## L3 · Frente 1 · Capítulo 8 · A Primeira República (1889–1930)
 
-### Revisão da exposição, pp. 6–11
+### Revisão da exposição, pp. 6–13
 
 - **Página 6.** Símbolos republicanos, memória de Tiradentes e diferenças entre correntes federalistas, positivistas e jacobinas.
 - **Páginas 6–7.** Constituição de 1891, presidencialismo, federação, restrições ao eleitorado e separação entre Igreja e Estado. A atribuição estadual do imposto de importação no texto didático diverge da Constituição. Os arts. 7º e 9º atribuíam à União as importações estrangeiras e aos estados as exportações de produção própria.
@@ -1023,3 +1023,5 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 - **Página 9.** Controvérsia constitucional sobre a sucessão, Revolução Federalista, pica-paus, maragatos e Segunda Revolta da Armada.
 - **Página 10.** Eleição de Prudente de Morais, aproximação com os Estados Unidos e mecanismos do coronelismo. A atuação de Rio Branco na Questão do Amapá culminou no laudo arbitral suíço de 1900. Hermes da Fonseca governou de 1910 a 1914.
 - **Página 11.** Governo Prudente de Morais, Antônio Conselheiro, Belo Monte e messianismo. Leitura de Os sertões como interpretação do conflito e fonte de registros recolhidos por Euclides da Cunha.
+- **Página 12.** Organização de Belo Monte, comércio regional, discurso sobre o suposto perigo monarquista e destruição de Canudos na quarta expedição.
+- **Página 13.** Atentado contra Prudente de Morais, estado de sítio, funding loan e ajuste fiscal e monetário. Política dos governadores e uso da verificação de mandatos para barrar opositores.

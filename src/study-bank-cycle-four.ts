@@ -112,6 +112,16 @@ export const cycleFourBank = {
       'Equiano comprou a liberdade e participou do movimento abolicionista. Sua trajetória mostra ação política individual e permite perguntar pelas condições particulares que a tornaram possível.',
       { paragraphs: ['Olaudah Equiano trabalhou em embarcações e conseguiu comprar a liberdade. Depois participou do movimento abolicionista na Inglaterra e publicou a narrativa de sua vida.'],
         attribution: 'Adaptado de PV História, L2, Frente 2, p. 161' }),
+    card('weber-conduta-economica', readings, 'hard', 'interpretation',
+      'Que relação Weber investiga ao usar Benjamin Franklin como exemplo?',
+      [
+        'A afinidade entre certas convicções religiosas e a valorização moral do trabalho disciplinado e do ganho regular.',
+        'A proibição de obter qualquer ganho econômico nas tradições protestantes.',
+        'A criação das primeiras práticas comerciais europeias pela Reforma.',
+      ], 0,
+      'Para Weber, a busca de riqueza antecede o capitalismo moderno. O ponto da comparação é a legitimação moral de uma conduta econômica metódica, ligada a certas ideias religiosas.',
+      { paragraphs: ['No exemplo de Benjamin Franklin, a diligência no trabalho e a obtenção regular de ganhos lícitos aparecem como virtudes. Weber distingue essa forma de conduzir a vida da procura episódica de riqueza.'],
+        attribution: 'Adaptação de Max Weber · PV História L2, Frente 2, p. 135' }),
   ],
   '20-lista-de-controle-de-cobertura-dos-quatro-livros': [
     card('sintese-localizar-contexto', synthesis, 'easy', 'identification',

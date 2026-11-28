@@ -47,6 +47,25 @@ export const cycleThreeBank = {
         explanation: 'Bandung articulou interesses de Estados afro-asiáticos e marcou a busca de autonomia internacional.',
       }],
     },
+    {
+      id: 'direitos-civis-lei-fiscalizacao', eventIds: ['11-1950-1970-direitos-civis-e-contracultura'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'direitos-civis-lei-fiscalizacao-01', version: 1, format: 'choice',
+        prompt: 'Que distinção ajuda a relacionar a notícia de 2025 às conquistas legais do movimento pelos direitos civis nos anos 1960?',
+        options: [
+          'A suspensão das investigações revogou as leis aprovadas nos anos 1960.',
+          'A proteção efetiva dos direitos previstos em lei também depende de investigação e aplicação.',
+          'A proteção legal começou com a abertura das investigações citadas na notícia.',
+        ],
+        answer: 1,
+        explanation: 'Uma lei pode proibir práticas discriminatórias, e seu cumprimento depende também de investigação e aplicação. A notícia trata de uma suspensão administrativa de investigações.',
+        excerpt: {
+          paragraphs: ['Em janeiro de 2025, uma reportagem noticiou a suspensão de investigações do Departamento de Justiça dos Estados Unidos sobre possíveis violações de direitos civis.'],
+          attribution: 'Adaptação de reportagem do Jornal Nacional de 23 de janeiro de 2025 · PV História L4, Frente 2, p. 144',
+        },
+      }],
+    },
   ],
   '12-brasil-de-1945-a-ditadura-militar': [
     {

@@ -1422,7 +1422,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Páginas 150–151, Guerra Civil, NEP e formação da URSS.** Composição das forças antibolcheviques e intervenção estrangeira. Objetivos das requisições e das restrições ao comércio, crise do abastecimento, Kronstadt e mudança de política em 1921. Distinção entre a fundação da União em 1922 e a aprovação da Constituição em 1924.
 - **Páginas 151–153, ascensão de Stálin e transformação econômica.** Disputa sucessória, socialismo em um só país, fim da NEP, planos quinquenais, distinção entre kolkhoz e sovkhoz, coletivização coercitiva, crise alimentar, expurgos e Gulag.
 
-### Revisando, pp. 153–154, questões 2–7
+### Revisando, pp. 153–155, questões 2–10
 
 - **Q2 · Uefs-BA 2018.** E. Os vencedores da Primeira Guerra buscaram limitar a influência de uma revolução que se consolidava. A expressão “cordão sanitário” descreve essa política de contenção.
 - **Q3 · UEM-PR 2017.** 02 + 04 = 06, pela leitura do enunciado. A distinção estratégica entre as correntes social-democratas e os limites da emancipação camponesa sustentam os itens. A industrialização já avançava no século XIX, e a intervenção estrangeira na Guerra Civil apoiou sobretudo forças antibolcheviques.
@@ -1430,3 +1430,6 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Q5 · UPE 2018.** E. O título da obra de Viktor Deni, de 1920, apresenta Lênin como agente de ruptura. A alternativa remete ao poder dos sovietes e ao lema “paz, terra e pão”. A interpretação visual da obra na apostila segue pendente.
 - **Q6 · UEG-GO 2019.** B. Trótski defendia a expansão internacional da revolução. Stálin priorizava a consolidação do socialismo na URSS.
 - **Q7 · Unioeste-PR 2018.** A. A guerra agravou o desabastecimento e o desgaste político e militar do czarismo, contribuindo para a mobilização que derrubou Nicolau II.
+- **Q8 · UEM-PR 2017.** 01 + 04 + 08 = 13, pela leitura do enunciado. A NEP manteve controle estatal de setores estratégicos e reabriu espaço à iniciativa privada. A coletivização acelerou no fim da década de 1920. Os Processos de Moscou foram julgamentos políticos. Perestroika e Glasnost foram reformas de Gorbatchov. A Primavera de Praga foi uma experiência reformista tchecoslovaca interrompida pela invasão de 1968.
+- **Q9 · Unimontes.** A, a alternativa pedida. A crise econômica russa do pós-guerra não explica o agravamento econômico ocidental no entreguerras. A crise mundial iniciada em 1929 teve outra dinâmica.
+- **Q10 · UFMG.** Discursiva. A combinação de propaganda, concentração de poder e censura sustentou o culto à personalidade. O testemunho de Ievtuchenko permite analisar como a imagem de Stálin foi incorporada à experiência pessoal de parte da população.

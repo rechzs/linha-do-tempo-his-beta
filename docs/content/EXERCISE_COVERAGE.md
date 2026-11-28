@@ -1128,7 +1128,8 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 
 ## L3 · Frente 1 · Capítulo 9 · A Era Vargas
 
-### Revisão da exposição, pp. 48–49
+### Revisão da exposição, pp. 48–51
 
 - **Página 48.** Interpretações historiográficas sobre 1930, composição heterogênea da aliança, concentração de atribuições no Executivo e nomeação de interventores. Novos ministérios e alcance desigual das primeiras medidas trabalhistas.
 - **Páginas 48–49.** Compra e destruição de excedentes cafeeiros, criação do Departamento Nacional do Café e tensão política entre o Governo Provisório e setores paulistas, mesmo com a preservação do apoio econômico ao café.
+- **Páginas 50–51.** Frente Única Paulista, MMDC, Revolução Constitucionalista e derrota militar paulista. O Código Eleitoral antecedeu o levante. A Constituinte eleita em 1933 promulgou a Carta de 1934 e elegeu Vargas indiretamente. O relato de Diva Nolf Nazário ilustra os obstáculos ao alistamento feminino antes de 1932.

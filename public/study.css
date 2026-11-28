@@ -137,11 +137,19 @@ button.study-ui-button:hover:enabled { background: color-mix(in srgb, var(--prim
 }
 .study-inline button.study-destructive { background: var(--destructive); color: white }
 
+.chapter-review:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: 0 .3rem .3rem;
+}
+.chapter-review [hidden] { display: none }
 .chapter-review-time {
-  max-width: 11rem;
   color: #f1d9b1;
-  font-size: .72rem;
-  font-weight: 500;
+  font: 500 .78rem system-ui, sans-serif;
+}
+.chapter-review .study-ui-button {
+  min-height: 44px;
 }
 
 #selected-milestone .study-source {

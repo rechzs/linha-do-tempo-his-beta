@@ -30,6 +30,7 @@ async function initialize() {
     chapter.events.map(entry => [entry.id, { index, entry }])));
   const selectedMilestone = document.querySelector('#selected-milestone');
   const chapterIndex = document.querySelector('.chapter-index');
+  const review = document.querySelector('#chapter-review');
   let progress = study.progress;
   let user = study.user;
   let lastViewed;
@@ -101,12 +102,44 @@ async function initialize() {
     },
   });
 
+  const reviewAction = make('button', 'Revisar cartões');
+  reviewAction.type = 'button';
+  styleStudyButton(reviewAction);
+  reviewAction.addEventListener('click', launchPractice);
+  const reviewStatus = make('div');
+  reviewStatus.setAttribute('role', 'status');
+  const reviewDate = make('time');
+  reviewDate.className = 'chapter-review-time';
+  reviewStatus.append(reviewDate);
+  review.append(reviewStatus, reviewAction);
+
+  function launchPractice() {
+    chapterIndex.hidden = true;
+    void practice.start(progress);
+    drawDock();
+  }
+
+  function drawReviewSchedule() {
+    const available = Boolean(progress?.metrics.reviewsDue || progress?.probeAvailable);
+    const canReview = available && !progress.canStartLesson && !progress.hasOpenLesson;
+    const next = progress?.metrics.nextReview;
+    const showDate = Boolean(next && !available);
+    reviewAction.hidden = !canReview;
+    reviewDate.hidden = !showDate;
+    if (showDate && reviewDate.dateTime !== next) {
+      reviewDate.dateTime = next;
+      reviewDate.textContent = 'Próxima revisão · ' + reviewDateFormat.format(new Date(next));
+    }
+    review.hidden = accountScreen || practice.active || !(canReview || showDate);
+  }
+
   async function openAccount(mode) {
     await pending;
     document.querySelector('.settings').open = false;
     practice.close();
     chapterIndex.hidden = true;
     accountScreen = true;
+    drawReviewSchedule();
     showStudyAccount(selectedMilestone, user, result => {
       user = result.user ?? null;
       progress = result.progress ?? null;
@@ -146,7 +179,7 @@ async function initialize() {
           next.progress.probeAvailable === progress.probeAvailable) return;
       Object.assign(progress.metrics, { reviewsDue, nextReview });
       progress.probeAvailable = next.progress.probeAvailable;
-      drawDock();
+      drawReviewSchedule();
     }).finally(() => {
       reviewingSchedule = false;
       scheduleReviewRefresh();
@@ -168,6 +201,7 @@ async function initialize() {
 
   function drawDock(center = false) {
     privacy.update(user, progress);
+    drawReviewSchedule();
     const tiles = [];
     const savedScroll = chapters.scrollLeft;
     const activeCycle = progress ? progress.activeCycle : 0;
@@ -204,19 +238,14 @@ async function initialize() {
       const cycle = state.cycle;
       const done = activeCycle === null || cycle < activeCycle;
       const currentGate = activeCycle === null ? index === campaign.length - 1 : cycle === activeCycle;
-      const reviewReady = Boolean(progress?.metrics.reviewsDue || progress?.probeAvailable);
       const studyReady = currentGate && Boolean(progress?.canStartLesson || progress?.hasOpenLesson);
-      if (studyReady || (currentGate && reviewReady)) {
-        const label = progress.hasOpenLesson ? 'Retomar estudo' : studyReady ? 'Estudar' : 'Revisar cartões';
+      if (studyReady) {
+        const label = progress.hasOpenLesson ? 'Retomar estudo' : 'Estudar';
         const action = make('button', label);
         action.type = 'button';
         styleStudyButton(action);
         if (practice.active) action.setAttribute('aria-current', 'step');
-        action.addEventListener('click', () => {
-          chapterIndex.hidden = true;
-          void practice.start(progress);
-          drawDock();
-        });
+        action.addEventListener('click', launchPractice);
         gate.append(action);
       } else {
         const currentStates = progress?.chapters.filter(chapter => chapter.cycle === cycle) ?? [];
@@ -231,12 +260,6 @@ async function initialize() {
           gate.append(lock);
         }
         gate.append(make('small', caption));
-      }
-      if (currentGate && progress?.metrics.nextReview && !reviewReady) {
-        const schedule = make('time', 'Próxima revisão · ' + reviewDateFormat.format(new Date(progress.metrics.nextReview)));
-        schedule.dateTime = progress.metrics.nextReview;
-        schedule.className = 'chapter-review-time';
-        gate.append(schedule);
       }
       tiles.push(gate);
     }

@@ -921,7 +921,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 9. **UFPR 2023, p. 191.** C. A ideia de uma missão providencial e civilizadora legitimou a expansão territorial dos Estados Unidos. A Doutrina Monroe dizia respeito à política perante potências europeias nas Américas.
 10. **UFRGS 2018, p. 192.** A. A Ku Klux Klan defendeu a supremacia branca e empregou violência para impedir a participação política negra e preservar a hierarquia racial.
 
-### Exercícios propostos, pp. 192–196, questões 1–18
+### Exercícios propostos, pp. 192–197, questões 1–23
 
 1. **PUC-Campinas 2022, p. 192.** B. A Lei do Açúcar reforçou a fiscalização aduaneira, e a Lei do Selo tributou documentos e impressos. Ambas integraram a política de ampliação da arrecadação britânica após a Guerra dos Sete Anos.
 2. **Fuvest-SP 2022, p. 192.** Vida, liberdade e busca da felicidade são direitos enumerados. Darnton interpreta a busca da felicidade em relação à fórmula que mencionava a propriedade. A declaração admite substituir um governo quando ele atenta contra os direitos que deveria proteger.
@@ -941,3 +941,8 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 16. **Unesp 2018, p. 196.** C. Mulheres participaram de jornadas como a marcha a Versalhes e de clubes políticos. A participação nas mobilizações conviveu com a exclusão do voto e limites à cidadania.
 17. **Uece 2022, p. 196.** C. A Conjura dos Iguais, associada a Graco Babeuf, defendia igualdade material e organização coletiva. O movimento é tratado como precursor de correntes socialistas posteriores.
 18. **UEA-AM 2025, p. 196.** C. A Bastilha, fortaleza e prisão real, simbolizava a autoridade e a arbitrariedade do absolutismo monárquico.
+19. **UEG-GO 2016, p. 196.** A. O excerto aproxima os interesses dos trabalhadores de ofício e pequenos proprietários urbanos dos da pequena burguesia pressionada pela carestia. Os sans-culottes eram socialmente heterogêneos.
+20. **Uece 2023, p. 197.** As guerras do século XVIII agravaram a crise financeira da Coroa. A tomada da Bastilha teve alcance simbólico e político amplo. A primeira fase passou pela Constituinte e pela monarquia constitucional, e Guillotin propôs a uniformização do método de execução. A atribuição da invenção a ele é incorreta.
+21. **Ufam 2025, p. 197.** D. A Revolução Francesa forneceu linguagem política e referências para lutas contra o autoritarismo e os privilégios de nascimento.
+22. **Unicamp-SP 2025, p. 197.** D. Wollstonecraft usa a capacidade racional compartilhada como fundamento dos direitos naturais e denuncia a exclusão constitucional das mulheres como injustiça.
+23. **FCMSCSP 2022, p. 197.** C. A intervenção napoleônica na Península Ibérica desestabilizou as metrópoles, levou a corte portuguesa ao Brasil e abriu uma crise de legitimidade na monarquia espanhola.

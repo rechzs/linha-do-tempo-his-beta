@@ -968,7 +968,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 
 Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111–113. A carreira de Napoleão tornou-se símbolo de ascensão por mérito. O autor distingue a estabilização institucional sob Napoleão da ruptura com o programa igualitário jacobino.
 
-### Exercícios complementares, pp. 204–209, questões 1–23
+### Exercícios complementares, pp. 204–210, questões 1–28
 
 1. **UFSC 2023, p. 204.** 02 + 08 + 32 = 42. A Constituição instituiu uma república federativa e presidencial. O Destino Manifesto justificou a expansão, realizada por compras, acordos e guerra contra o México. A escravidão e sua expansão estiveram no centro da Guerra de Secessão.
 2. **UFBA, p. 205.** As declarações de 1776 e 1789 mobilizaram direitos naturais e igualdade jurídica. Ambas contestaram o poder arbitrário e fundamentaram a autoridade política nos governados ou na nação.
@@ -993,3 +993,8 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 21. **FGV-SP 2016, p. 209.** Quatro características do período são a abolição da monarquia, o governo da Convenção, a guerra com potências europeias e a mobilização popular com intervenção no abastecimento. O calendário identificava a república como início de uma era, reorganizava o tempo cotidiano e substituía referências religiosas por nomes ligados à natureza. A regularidade decimal e a padronização das medidas remetem à valorização iluminista da razão.
 22. **Unesp, p. 209.** A Lei do Máximo Geral procurou conter a carestia por meio do tabelamento. A Convenção aboliu a escravidão nas colônias francesas em 1794, após a insurreição e a emancipação local em Saint-Domingue, com aplicação desigual no império colonial.
 23. **Uema, p. 209.** O Congresso de Viena redesenhou fronteiras e restaurou dinastias para conter novas hegemonias e restabelecer um equilíbrio entre as grandes potências após as guerras napoleônicas.
+24. **Uece 2025, pp. 209–210.** I e III são a combinação esperada. A queda da mortalidade contribuiu para o crescimento demográfico, junto a fatores como alimentação, saneamento e saúde pública. A indústria têxtil liderou a fase pioneira britânica. O Código Civil de 1804 consolidou mudanças como a igualdade civil e a proteção à propriedade. As normas de respeitabilidade vitoriana também foram difundidas por setores burgueses.
+25. **FGV-RJ 2020, p. 210.** A crise do Diretório levou ao 18 Brumário e ao Consulado. Após tornar-se cônsul vitalício, Napoleão foi proclamado imperador em 1804. Durante o Império, decretou o Bloqueio Continental (1806) e criou o Código Comercial (1807). A França enfrentou sucessivas coalizões europeias, com rivalidade marítima e comercial com a Grã-Bretanha.
+26. **Fuvest-SP 2016, p. 210.** B. A caricatura de Jacques-Louis David ironiza a ideia do inglês nascido livre ao representar a monarquia britânica como opressora da própria população.
+27. **Fuvest-SP 2021, p. 210.** Montesquieu exemplifica as Luzes. A crítica ao arbítrio régio e aos privilégios jurídicos atingiu o Antigo Regime. A abolição colonial francesa de 1794 exemplifica o impulso libertador. A adoção do sistema métrico em 1795 exemplifica o planejamento reformador.
+28. **Unicamp-SP, p. 210.** A expansão avançou sobre terras indígenas e incorporou territórios por acordos com França, Espanha e Grã-Bretanha e pela guerra com o México. O Destino Manifesto apresentou a expansão como missão providencial e serviu para legitimar a conquista territorial.

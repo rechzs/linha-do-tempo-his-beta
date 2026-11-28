@@ -1802,3 +1802,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 1. **UEL-PR.** C, II e IV. A depressão se propagou por meio do comércio e do crédito. O New Deal mobilizou recursos públicos, ampliou a regulação e promoveu reformas sociais.
 2. **Unesp 2018.** D. O documento associa a organização corporativa à ampliação do poder nacional, característica do fascismo italiano.
 3. **UEL-PR.** C, II e IV pela leitura das assertivas. A violência sustentou o regime nazista e o medo da expansão revolucionária após 1917 contribuiu para a mobilização fascista. A formulação sobre um “êxito incontestável” torna a assertiva I inadequada. Na II, o próprio texto mistura violência, cumplicidade e adesão. A perseguição deve ser atribuída ao regime e aos seus colaboradores, considerando também as diferentes reações da população.
+
+## L4 · Frente 2 · Capítulo 13 · A Segunda Guerra Mundial e o mundo contemporâneo
+
+### Revisão da exposição
+
+- **Páginas 109–110, antecedentes e primeiras campanhas.** A invasão japonesa da Manchúria começou em 1931. O Pacto Anticomintern foi firmado por Alemanha e Japão em 1936, com adesão italiana em 1937. A cronologia define apaziguamento, Anschluss e guerra-relâmpago, situa a resistência polonesa e distingue a ocupação de Paris em 14 de junho do armistício francês de 22 de junho de 1940. [Incidente de Mukden, Office of the Historian](https://history.state.gov/milestones/1921-1936/mukden-incident) · [Campanha da França, Imperial War Museums](https://www.iwm.org.uk/sites/default/files/files/2020-09/HANGAR_4_Largeprint.pdf).

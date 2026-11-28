@@ -1451,3 +1451,22 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 ### Texto complementar, p. 158
 
 - **Megan Trudell, “Revolução Russa: as mulheres de 1917”.** A cronologia situa a greve das tecelãs de Vyborg nos calendários juliano e gregoriano e liga as reivindicações por abastecimento e melhores condições de trabalho às palavras de ordem contra a guerra. A interpretação de Trudell destaca a iniciativa das operárias na articulação entre fábricas e na busca de apoio entre soldados. [Texto publicado pela Boitempo](https://blogdaboitempo.com.br/2017/06/14/as-mulheres-de-1917-especial-revolucao-russa/).
+
+### Exercícios complementares, pp. 159–160
+
+1. **Unesp.** Discursiva. As derrotas, a inflação e a escassez durante a Primeira Guerra minaram o czarismo. A continuidade da guerra desgastou o Governo Provisório. Os bolcheviques defenderam a saída e a formalizaram em Brest-Litovsk em 1918.
+2. **Unicentro-PR 2018.** B. A identificação remete aos bolcheviques, que tomaram o poder em outubro de 1917 e já usavam o nome Partido Comunista Russo (bolchevique) quando a família Romanov foi executada em 1918.
+3. **Unicentro-PR 2018.** B. O marxismo fundamentou o programa dos bolcheviques.
+4. **FGV-SP 2020.** E. Na leitura de Lênin, havia uma disputa entre os sovietes e o Governo Provisório, que manteve a Rússia na guerra.
+5. **UFJF-MG 2018.** Discursiva. A criação de um Estado socialista deu apoio e referência a movimentos comunistas em outros países. As fontes mostram memórias conflitantes, entre a retirada de monumentos em Berlim e a nostalgia soviética registrada por Svetlana Aleksiévitch. O Muro de Berlim caiu em 1989 e a reunificação alemã ocorreu em 1990.
+6. **USF-SP 2017.** Discursiva. A guerra desorganizou a produção e os transportes, elevando preços e agravando o desabastecimento. Entre as primeiras medidas bolcheviques estiveram os decretos sobre a paz e a terra.
+7. **FCMSCSP 2022.** B. O texto apresenta uma aliança entre trabalhadores, pequenos camponeses e grupos empobrecidos, com expectativas de solidariedade internacional.
+8. **Fuvest-SP.** D. O excerto contrasta três fontes de projeção internacional em momentos distintos: ideologia revolucionária, poder militar e exportação de energia.
+9. **Unicamp-SP.** Discursiva. A memória francesa do Terror jacobino como defesa da revolução permitiu a alguns comunistas justificar a repressão stalinista por analogia. No período de Stálin, o regime soviético combinou partido único, concentração do poder e repressão à oposição.
+10. **Unicamp-SP 2021.** D. O operário com a bandeira vermelha simboliza a afirmação do projeto bolchevique. Fevereiro derrubou a monarquia e Outubro levou os bolcheviques ao governo.
+
+### BNCC em foco, p. 161
+
+1. **PUC-Rio 2018.** C, I e III. A população era principalmente rural, com acesso desigual à terra. A Igreja Ortodoxa sustentava ideologicamente a monarquia.
+2. **UPE 2017.** C. Os símbolos representam a união política de trabalhadores: a foice remete aos camponeses e o martelo aos operários.
+3. **PUC-Campinas 2017.** D. Os expurgos incluíram julgamentos políticos, banimentos e execuções. A NEP, por sua vez, abriu espaço para atividades privadas limitadas.

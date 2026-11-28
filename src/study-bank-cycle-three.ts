@@ -3,6 +3,36 @@ import type { Objective } from './study-bank.js';
 export const cycleThreeBank = {
   '11-guerra-fria-descolonizacao-e-america-latina': [
     {
+      id: 'coreia-armisticio-efeito', eventIds: ['11-1950-1953-guerra-da-coreia'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'coreia-armisticio-efeito-01', version: 1, format: 'choice',
+        prompt: 'Que efeito imediato teve o armistício coreano de 1953?',
+        options: [
+          'Reuniu as duas Coreias sob um governo comum.',
+          'Suspendeu os combates e estabeleceu uma zona desmilitarizada.',
+          'Substituiu a fronteira por um tratado definitivo de paz.',
+        ],
+        answer: 1,
+        explanation: 'O armistício suspendeu os combates e criou uma zona desmilitarizada em torno da linha de demarcação militar. A divisão política da península persistiu.',
+      }],
+    },
+    {
+      id: 'soweto-educacao-apartheid', eventIds: ['11-1950-1975-descolonizacao-afro-asiatica'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'soweto-educacao-apartheid-01', version: 1, format: 'choice',
+        prompt: 'Que política desencadeou a mobilização estudantil de Soweto, em 1976?',
+        options: [
+          'A adoção obrigatória do africâner como língua de ensino de certas disciplinas em escolas negras.',
+          'A ampliação das vagas em escolas integradas para substituir o ensino segregado.',
+          'A exigência de que aulas em escolas da população branca fossem oferecidas somente em inglês.',
+        ],
+        answer: 0,
+        explanation: 'Os estudantes protestaram contra a imposição do africâner em parte do ensino. A medida fazia parte de um sistema educacional segregado, e a repressão policial transformou o protesto em marco da resistência ao apartheid.',
+      }],
+    },
+    {
       id: 'cone-sul-condor-identificar', eventIds: ['11-1960-1980-ditaduras-na-america-latina'],
       difficulty: 'easy', skill: 'identification',
       questions: [{
@@ -187,6 +217,28 @@ export const cycleThreeBank = {
     },
   ],
   '13-nova-republica-fim-da-guerra-fria-e-mundo-contemporaneo': [
+    {
+      id: 'berlim-east-side-memoria', eventIds: ['13-1985-1991-reformas-sovieticas-e-fim-da-guerra-fria'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'berlim-east-side-memoria-01', version: 1, format: 'choice',
+        prompt: 'Que papel histórico explica a mobilização para preservar esse trecho do muro?',
+        options: [
+          'Os murais transformaram a antiga fronteira numa forma de legitimar novamente a divisão política da cidade.',
+          'Os murais documentam exclusivamente práticas artísticas da época em que o muro ainda bloqueava a passagem.',
+          'O lugar preserva vestígios da divisão da cidade e a forma como artistas reagiram à abertura da fronteira.',
+        ],
+        answer: 2,
+        explanation: 'A galeria reúne a estrutura da antiga fronteira e obras feitas após a abertura de 1989. Essa combinação registra tanto a experiência da divisão quanto sua ressignificação e sustenta o valor do lugar para a memória coletiva.',
+        excerpt: {
+          paragraphs: [
+            'Em 1990, artistas de vários países pintaram um trecho remanescente do Muro de Berlim. Anos depois, moradores se mobilizaram para impedir a demolição de parte do conjunto.',
+          ],
+          attribution: 'Síntese baseada no PV História L4, Frente 2, p. 143, e na Fundação do Muro de Berlim',
+          sourceUrl: 'https://www.stiftung-berliner-mauer.de/en/east-side-gallery/historical-site/open-air-gallery',
+        },
+      }],
+    },
     {
       id: 'plano-cruzado-medida', eventIds: ['13-1985-1990-governo-jose-sarney'],
       difficulty: 'easy', skill: 'identification',

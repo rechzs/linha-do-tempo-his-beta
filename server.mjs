@@ -238,7 +238,7 @@ const server = createServer((request, response) => {
     response.writeHead(304);
     return response.end();
   }
-  if (route.type === 'audio/mp4') {
+  if (route.type.startsWith('audio/')) {
     response.setHeader('Accept-Ranges', 'bytes');
     const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.range ?? '');
     if (request.method === 'GET' && range && (!request.headers['if-range'] || request.headers['if-range'] === etag)) {

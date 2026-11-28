@@ -7,11 +7,15 @@ import pg from 'pg';
 import { studyChapterByEvent, timelineEvents } from '../public/catalog-events.js';
 import { lessonConstraints } from '../study-queue.mjs';
 import { studyBank } from '../dist/study-bank.js';
+import { cycleTwoBank } from '../dist/study-bank-cycle-two.js';
+import { cycleThreeBank } from '../dist/study-bank-cycle-three.js';
+import { cycleFourBank } from '../dist/study-bank-cycle-four.js';
 
 const connection = process.env.STUDY_TEST_DATABASE_URL;
+const fullCurriculum = process.env.STUDY_TEST_FULL_CURRICULUM === 'true';
 const port = process.env.STUDY_TEST_PORT ?? '49271';
 const base = 'http://127.0.0.1:' + port;
-const questions = new Map(Object.values(studyBank).flatMap(chapter => chapter.flatMap(
+const questions = new Map(Object.values({ ...studyBank, ...cycleTwoBank, ...cycleThreeBank, ...cycleFourBank }).flatMap(chapter => chapter.flatMap(
   objective => objective.questions.map(question => [question.id, question]),
 )));
 
@@ -20,9 +24,31 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
   timeout: 180_000,
 }, async () => {
   const server = spawn(process.execPath, ['server.mjs'], {
-    env: { ...process.env, PORT: port, STUDY_ENABLED: 'true', STUDY_DATABASE_URL: connection },
+    env: {
+      ...process.env, PORT: port, STUDY_ENABLED: 'true', STUDY_DATABASE_URL: connection,
+      STUDY_AUTH_ORIGIN: fullCurriculum ? base : '',
+      STUDY_AUTH_SECRET: fullCurriculum ? randomUUID() + randomUUID() : '',
+    },
     stdio: ['ignore', 'inherit', 'inherit'],
   });
+  const password = randomUUID().slice(0, 8);
+  const deleteAccount = (identity = cookie) => fullCurriculum
+    ? request('delete-account', { password }, identity)
+    : request('delete', {}, identity);
+  const authenticate = async (route = 'sign-up', email = 'study-curriculum-' + randomUUID() + '@example.com') => {
+    const result = fullCurriculum
+      ? await request(route, { name: 'Estudante de teste', email, password }, '')
+      : await request('bootstrap', {}, '');
+    assert.equal(result.status, 200, JSON.stringify(result.body));
+    assert.match(result.response.headers.get('Cache-Control'), /no-store/);
+    const cookies = result.response.headers.getSetCookie();
+    assert.ok(cookies.some(header => /HttpOnly/i.test(header) && /SameSite=(Strict|Lax)/i.test(header)));
+    return {
+      cookie: cookies.map(header => header.split(';', 1)[0]).join('; '),
+      progress: fullCurriculum ? result.body.progress : result.body,
+      email,
+    };
+  };
   let cookie;
   const request = async (path, data, identity = cookie) => {
     const headers = identity ? { Cookie: identity } : {};
@@ -44,18 +70,15 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
       if (!ready) await setTimeout(125);
     }
     assert.ok(ready);
-    const boot = await request('bootstrap', {});
-    assert.equal(boot.status, 200, JSON.stringify(boot.body));
-    assert.match(boot.response.headers.get('Cache-Control'), /no-store/);
-    assert.match(boot.response.headers.get('Set-Cookie'), /HttpOnly; SameSite=Strict/);
-    cookie = boot.response.headers.get('Set-Cookie').split(';', 1)[0];
-    const sixth = boot.body.chapters[5].id;
-    assert.equal(boot.body.chapters.filter(chapter => chapter.accessible).length, 5);
+    const boot = await authenticate();
+    cookie = boot.cookie;
+    const sixth = boot.progress.chapters[5].id;
+    assert.equal(boot.progress.chapters.filter(chapter => chapter.accessible).length, 5);
     assert.equal((await request('chapter/' + sixth)).status, 403);
     const entries = await fetch(base + '/events.json').then(response => response.json());
     const dated = timelineEvents(entries);
     const chapterIds = studyChapterByEvent(entries, dated);
-    const unavailable = new Set(boot.body.chapters.filter(chapter => !chapter.accessible).map(chapter => chapter.id));
+    const unavailable = new Set(boot.progress.chapters.filter(chapter => !chapter.accessible).map(chapter => chapter.id));
     const protectedEntries = [...entries, ...dated].filter(entry => unavailable.has(chapterIds.get(entry.id)));
     assert.ok(protectedEntries.length > 100);
     assert.ok(protectedEntries.some(entry => entry.inline));
@@ -67,7 +90,7 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     assert.equal(new Set(dated.map(entry => entry.id)).size, dated.length);
     assert.equal((await request('read', { chapterId: sixth })).status, 403);
     assert.equal((await request('lesson', {})).status, 409);
-    for (const chapter of boot.body.chapters.slice(0, 5)) {
+    for (const chapter of boot.progress.chapters.slice(0, 5)) {
       await success('chapter/' + chapter.id);
       await success('read', { chapterId: chapter.id });
     }
@@ -80,11 +103,11 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     const first = questions.get(item.question.id);
     assert.equal(first.format, 'choice');
     const wrong = (first.answer + 1) % first.options.length;
-    const other = (await request('bootstrap', {}, '')).response.headers.get('Set-Cookie').split(';', 1)[0];
+    const { cookie: other } = await authenticate();
     try {
       assert.equal((await request('answer', { itemId: item.id, submissionId: randomUUID(), answer: wrong }, other)).status, 409);
     } finally {
-      assert.equal((await request('delete', {}, other)).status, 200);
+      assert.equal((await deleteAccount(other)).status, 200);
     }
     const firstId = item.id;
     const [tabOne, tabTwo] = await Promise.all([
@@ -186,11 +209,68 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
         && row.correct_with_prediction >= 1 && row.brier_score >= 0 && row.brier_score <= 1));
       assert.equal((await request('lesson', {})).status, 409);
     }
-    assert.equal((await success('delete', {})).deleted, true);
+    if (fullCurriculum) {
+      const curriculum = [cycleTwoBank, cycleThreeBank, cycleFourBank];
+      let covered = Object.values(studyBank).flat().length;
+      for (const [index, bank] of curriculum.entries()) {
+        const cycle = index + 1;
+        const before = await success('progress');
+        assert.equal(before.activeCycle, cycle);
+        assert.equal(before.chapters.filter(chapter => chapter.accessible).length, (cycle + 1) * 5);
+        const current = before.chapters.filter(chapter => chapter.cycle === cycle);
+        assert.deepEqual(current.map(chapter => chapter.id), Object.keys(bank));
+        assert.ok(current.every(chapter => chapter.hasPractice && !chapter.read));
+        const following = before.chapters.find(chapter => chapter.cycle === cycle + 1);
+        if (following) assert.equal((await request('chapter/' + following.id)).status, 403);
+        for (const chapter of current) {
+          const readings = await success('chapter/' + chapter.id);
+          assert.ok(readings.some(entry => entry.lines.some(line => line.trim())), chapter.id);
+          await success('read', { chapterId: chapter.id });
+        }
+        const objectives = Object.values(bank).flat();
+        const expected = objectives.length;
+        const expectedQuestions = new Set(objectives.flatMap(objective => objective.questions.map(question => question.id)));
+        const answered = new Set();
+        let currentProgress = await success('progress');
+        while (currentProgress.activeCycle === cycle) {
+          assert.ok(answered.size < expected, 'the cycle should advance after all objectives');
+          const pending = (await success('lesson')) ?? await success('lesson', {});
+          const question = questions.get(pending.question.id);
+          assert.ok(question && expectedQuestions.has(question.id), pending.question.id);
+          assert.equal(pending.reason, 'new');
+          assert.equal(Object.hasOwn(pending.question, 'answer'), false);
+          assert.ok(!answered.has(question.id), question.id);
+          const result = await success('answer', {
+            itemId: pending.id, submissionId: randomUUID(), answer: question.answer,
+          });
+          assert.equal(result.correct, true, question.id);
+          answered.add(question.id);
+          currentProgress = await success('progress');
+        }
+        covered += expected;
+        assert.equal(answered.size, expected);
+        assert.equal(currentProgress.metrics.cards.length, covered);
+        assert.equal(currentProgress.chapters.filter(chapter => chapter.mastered).length, (cycle + 1) * 5);
+      }
+      await success('sign-out', {});
+      assert.equal((await request('progress')).status, 401);
+      const restored = await authenticate('sign-in', boot.email);
+      cookie = restored.cookie;
+      const complete = restored.progress;
+      assert.equal(complete.activeCycle, null);
+      assert.equal(complete.canStartLesson, false);
+      assert.equal(complete.hasOpenLesson, false);
+      assert.equal(complete.metrics.firstAttempt.total, covered);
+      assert.ok(new Date(complete.metrics.nextReview) > Date.now());
+      console.log('Full curriculum:', complete.chapters.length, 'chapters completed,', covered, 'personal cards and a future review.');
+    }
+    const removed = await deleteAccount();
+    assert.equal(removed.status, 200, JSON.stringify(removed.body));
+    assert.equal(removed.body.deleted, true);
     assert.equal((await request('progress')).status, 401);
     cookie = undefined;
   } finally {
-    if (cookie) await request('delete', {}).catch(() => {});
+    if (cookie) await deleteAccount().catch(() => {});
     server.kill();
   }
 });

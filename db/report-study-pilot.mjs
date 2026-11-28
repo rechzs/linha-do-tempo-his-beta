@@ -30,6 +30,26 @@ try {
     FROM recent
   `);
 
+  const { rows: [followUp] } = await db.query(`
+    WITH first_exposure AS (
+      SELECT a.learner_id, i.objective_id, min(a.submitted_at) AS first_answer
+      FROM study.attempt a
+      JOIN study.session_item i ON (i.id, i.learner_id) = (a.item_id, a.learner_id)
+      WHERE i.reason = 'new'
+        AND a.grade IS NOT NULL
+        AND a.submitted_at >= now() - interval '14 days'
+      GROUP BY a.learner_id, i.objective_id
+    )
+    SELECT count(DISTINCT learner_id)::int AS learners_with_new_cards,
+      count(*)::int AS new_cards,
+      count(DISTINCT learner_id) FILTER (WHERE first_answer + make_interval(hours => $1) <= now())::int
+        AS learners_past_minimum_age,
+      count(*) FILTER (WHERE first_answer + make_interval(hours => $1) <= now())::int AS cards_past_minimum_age,
+      min(first_answer + make_interval(hours => $1)) FILTER (WHERE first_answer + make_interval(hours => $1) > now())
+        AS next_minimum_age_at
+    FROM first_exposure
+  `, [minimumProbeDelayHours]);
+
   const { rows: results } = await db.query(`
     WITH observations AS (
       SELECT i.reason, COALESCE($1::jsonb ->> i.objective_id, 'unclassified') AS skill,
@@ -80,7 +100,7 @@ try {
   `);
 
   await db.query('COMMIT');
-  console.log(JSON.stringify({ windowDays: 14, delayedMinimumHours: minimumProbeDelayHours, sessions, results, workload }, null, 2));
+  console.log(JSON.stringify({ windowDays: 14, delayedMinimumHours: minimumProbeDelayHours, sessions, followUp, results, workload }, null, 2));
 } finally {
   await db.end();
 }

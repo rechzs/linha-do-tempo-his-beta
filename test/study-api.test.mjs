@@ -162,6 +162,13 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     assert.ok(missedMemory);
     assert.ok(new Date(missedMemory.due_at) - new Date(missedMemory.last_review_at) >= 86_400_000);
     if (process.env.STUDY_TEST_FIXTURE_DATABASE_URL) {
+      const pilotReport = () => JSON.parse(execFileSync(process.execPath, ['db/report-study-pilot.mjs'], {
+        env: { ...process.env, STUDY_REPORT_DATABASE_URL: process.env.STUDY_TEST_FIXTURE_DATABASE_URL },
+        encoding: 'utf8',
+      }));
+      const before = pilotReport();
+      assert.ok(before.followUp.new_cards >= 15);
+      assert.ok(new Date(before.followUp.next_minimum_age_at) > new Date());
       const fixture = new pg.Client({ connectionString: process.env.STUDY_TEST_FIXTURE_DATABASE_URL });
       await fixture.connect();
       try {
@@ -201,10 +208,10 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
       assert.equal(typeof loggedProbe.predicted_recall, 'number');
       assert.ok(loggedProbe.predicted_recall > 0 && loggedProbe.predicted_recall < 1);
       assert.equal(Object.hasOwn(loggedProbe.result, 'predicted_recall'), false);
-      const report = JSON.parse(execFileSync(process.execPath, ['db/report-study-pilot.mjs'], {
-        env: { ...process.env, STUDY_REPORT_DATABASE_URL: process.env.STUDY_TEST_FIXTURE_DATABASE_URL },
-        encoding: 'utf8',
-      }));
+      const report = pilotReport();
+      assert.equal(report.followUp.new_cards, before.followUp.new_cards);
+      assert.equal(report.followUp.learners_past_minimum_age, before.followUp.learners_past_minimum_age + 1);
+      assert.equal(report.followUp.cards_past_minimum_age, before.followUp.cards_past_minimum_age + 15);
       assert.ok(report.results.some(row => row.reason === 'probe' && row.predictions >= 1
         && row.correct_with_prediction >= 1 && row.brier_score >= 0 && row.brier_score <= 1));
       assert.equal((await request('lesson', {})).status, 409);

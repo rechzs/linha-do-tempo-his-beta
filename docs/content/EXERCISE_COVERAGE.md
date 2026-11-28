@@ -1273,7 +1273,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Q9 · UEG-GO.** A. A missão civilizadora serviu de justificativa ideológica para a dominação. O contraste da questão com a expansão da fé no século XVI destaca a mudança de ênfase. A atuação de missionários cristãos também integrou a expansão imperial do século XIX.
 - **Q10 · Uece 2017.** D. O excerto associa a Segunda Revolução Industrial, a concentração de capital e a disputa por matérias-primas ao imperialismo e ao agravamento das rivalidades internacionais.
 
-### Exercícios propostos, pp. 109–110, questões 1–8
+### Exercícios propostos, pp. 109–112, questões 1–14
 
 1. **Udesc 2019, p. 109.** D, leitura da formulação da questão. O nazismo perseguiu comunistas e Goulart propôs reformas. A segunda afirmação descreve uma transição política no marxismo. A sociedade comunista projetada seria sem classes.
 2. **Unesp 2022, p. 109.** A. Proudhon critica a propriedade que sustenta a exploração e valoriza a liberdade individual e associativa.
@@ -1283,3 +1283,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 6. **UEPG-PR 2023, p. 110.** 02 + 08 + 16 = 26. A greve brasileira de 1917, os conceitos marxistas e as associações operárias britânicas integram a história do trabalho. Marx e Engels escreveram o Manifesto Comunista. Os Miseráveis se passa na França.
 7. **Unicentro-PR 2020, p. 110.** A. O lema Ordem e Progresso da bandeira republicana deriva do positivismo.
 8. **UEL-PR, p. 110.** E. A alternativa combina ampliação da jornada e investimento em produtividade. Em Marx, o primeiro mecanismo corresponde à mais-valia absoluta. A mais-valia relativa depende da redução do tempo de trabalho necessário.
+9. **Fatec-SP, p. 111.** E. A alternativa retoma a expectativa de Marx e Engels de que a luta de classes conduziria a uma transformação revolucionária protagonizada pelo proletariado. Fourier idealizou os falanstérios e Owen conduziu as experiências de New Lanark, na Escócia. [Prova original, questão 3](https://vestibular.fatec.sp.gov.br/download/prova_ant/27.pdf).
+10. **Fuvest/ETE-SP 2023, p. 111.** E. O Congresso de Viena reorganizou fronteiras e buscou recompor o equilíbrio europeu após as guerras napoleônicas.
+11. **UFU-MG 2015, p. 111.** A. Durante a Monarquia de Julho, o voto censitário restringia a participação política e a crise econômica agravou o desemprego. O movimento de 1848 reuniu opositores de origens distintas e incluiu mobilização operária.
+12. **UFJF-MG 2020, p. 111.** A. O Zollverein integrou mercados e fortaleceu a posição econômica da Prússia. A unificação política também dependeu da diplomacia e das guerras.
+13. **Fatec-SP, pp. 111–112.** B. As avenidas de Haussmann e a valorização monumental do espaço urbano expressaram prioridades de modernização do Segundo Império. Demolições e valorização imobiliária deslocaram moradores pobres.
+14. **UFV-MG, p. 112.** D. O projeto monárquico constitucional do Piemonte-Sardenha prevaleceu sobre as alternativas republicana e neoguelfa do Risorgimento.

@@ -481,18 +481,25 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
           break;
         case 'POST /api/study/report': {
           if (!user) throw new StudyError(401, 'Entre na sua conta para enviar um relato.');
-          const { reportId, itemId, eventId, category } = data;
+          const { reportId, itemId, eventId, chapterId, category } = data;
           const description = typeof data.description === 'string' ? data.description.trim() : '';
           if (typeof reportId !== 'string' || !uuidPattern.test(reportId) ||
               !['platform', 'concept', 'visibility'].includes(category) ||
-              (itemId === undefined) === (eventId === undefined)) {
+              [itemId, eventId, chapterId].filter(target => target !== undefined).length !== 1) {
             throw new StudyError(400, 'Escolha uma categoria para relatar o problema.');
           }
           if ((description.match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)?.length ?? 0) < 5) {
             throw new StudyError(400, 'Escreva mais um pouco...');
           }
           if (description.length > 1000 || description.includes('\0')) throw new StudyError(400, 'Use até 1.000 caracteres.');
-          if (eventId !== undefined) {
+          if (chapterId !== undefined) {
+            if (typeof chapterId !== 'string' || chapterId.length > 220 || chapterId.includes('\0')) {
+              throw new StudyError(404, 'Capítulo indisponível.');
+            }
+            const { rowCount } = await db.query('SELECT 1 FROM study.chapter WHERE id=$1', [chapterId]);
+            if (!rowCount) throw new StudyError(404, 'Capítulo indisponível.');
+          } else if (eventId !== undefined) {
+            if (typeof eventId !== 'string') throw new StudyError(404, 'Leitura indisponível.');
             readableChapter(await progressFor(db, id), chapterForEvent(eventId));
           } else {
             if (typeof itemId !== 'string' || !uuidPattern.test(itemId)) throw new StudyError(404, 'Questão indisponível.');
@@ -502,9 +509,9 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
             if (!rowCount) throw new StudyError(404, 'Questão indisponível.');
           }
           await db.query(`
-            INSERT INTO study.report (learner_id, id, event_id, item_id, category, description)
-            VALUES ($1,$2,$3,$4,$5,$6) ON CONFLICT (learner_id,id) DO NOTHING
-          `, [id, reportId, eventId ?? null, itemId ?? null, category, description]);
+            INSERT INTO study.report (learner_id, id, event_id, item_id, category, description, chapter_id)
+            VALUES ($1,$2,$3,$4,$5,$6,$7) ON CONFLICT (learner_id,id) DO NOTHING
+          `, [id, reportId, eventId ?? null, itemId ?? null, category, description, chapterId ?? null]);
           result = { saved: true };
           break;
         }

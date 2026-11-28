@@ -168,7 +168,21 @@ button.study-ui-button:hover:enabled { background: color-mix(in srgb, var(--prim
   gap: .5rem;
 }
 .study-report { flex: none }
-#selected-milestone .study-report-trigger {
+.chapter-with-report {
+  position: relative;
+}
+.chapter-dock .chapter-with-report .chapter-tile {
+  padding-inline-end: 2.5rem;
+}
+.chapter-with-report .study-report {
+  position: absolute;
+  inset-block-start: .1rem;
+  inset-inline-end: .1rem;
+  color: #ffe3ab;
+}
+.chapter-with-report:has([aria-current]) .study-report { color: #2e190d }
+.chapter-locked .study-report { color: #f1ebe4 }
+.study-report .study-report-trigger {
   display: inline-grid;
   place-items: center;
   min-width: 36px;
@@ -180,13 +194,24 @@ button.study-ui-button:hover:enabled { background: color-mix(in srgb, var(--prim
   box-shadow: none;
   opacity: .72;
 }
-#selected-milestone .study-report-trigger:hover,
-#selected-milestone .study-report-trigger:focus-visible {
+.study-report .study-report-trigger:hover,
+.study-report .study-report-trigger:focus-visible {
   opacity: 1;
   border-color: currentColor;
 }
 .study-report-result { display: block; font-size: .8rem }
-#selected-milestone .study-report-dialog {
+.chapter-with-report .study-report-result:not(:empty) {
+  position: absolute;
+  inset-inline-end: 0;
+  inset-block-start: calc(100% - .3rem);
+  padding: .15rem .35rem;
+  border-radius: .25rem;
+  background: #2e190d;
+  color: #ffe3ab;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.study-report .study-report-dialog {
   position: fixed;
   inset: 0;
   margin: auto;
@@ -200,7 +225,7 @@ button.study-ui-button:hover:enabled { background: color-mix(in srgb, var(--prim
   color: var(--foreground);
 }
 .study-report-dialog::backdrop { background: rgb(12 9 7 / 60%) }
-#selected-milestone .study-report-dialog h2 { margin: 0 0 1rem; font-size: 1.25rem }
+.study-report .study-report-dialog h2 { margin: 0 0 1rem; font-size: 1.25rem }
 .study-report-dialog form, .study-report-dialog label { display: grid; gap: .5rem }
 .study-report-dialog form { gap: .85rem }
 .study-report-dialog select, .study-report-dialog textarea {

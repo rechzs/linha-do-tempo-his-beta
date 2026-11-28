@@ -61,7 +61,10 @@ test('Account authentication isolates accounts and restores settings and progres
     assert.deepEqual(await first('account'), { user: null });
     const report = { reportId: randomUUID(), eventId: firstEvent, category: 'visibility',
       description: 'A imagem do evento não aparece.' };
+    const chapterReport = { reportId: randomUUID(), chapterId: sixthChapter, category: 'platform',
+      description: 'O capítulo não abre na trilha.' };
     await first('report', report, 401);
+    await first('report', chapterReport, 401);
     await first('progress', undefined, 401);
     await first('bootstrap', {}, 401);
     await first('sign-up', { ...credentials, password: '1234567' }, 400);
@@ -78,6 +81,10 @@ test('Account authentication isolates accounts and restores settings and progres
     await first('report', { ...report, category: 'other' }, 400);
     await first('report', report);
     await first('report', report);
+    await first('report', { ...chapterReport, chapterId: 'unknown-chapter' }, 404);
+    await first('report', { ...chapterReport, eventId: firstEvent }, 400);
+    await first('report', chapterReport);
+    await first('report', chapterReport);
     await first('preferences', { soundEnabled: true });
     for (const chapter of signup.progress.chapters.slice(1, 5)) await first('read', { chapterId: chapter.id });
     const reviewedItem = await first('lesson', {});
@@ -119,7 +126,8 @@ test('Account authentication isolates accounts and restores settings and progres
     assert.deepEqual(data.account, { name: credentials.name, email: credentials.email });
     assert.equal(data.reading.length, 5);
     assert.equal(data.visit.length, 1);
-    assert.equal(data.report.length, 2);
+    assert.equal(data.report.length, 3);
+    assert.ok(data.report.some(row => row.chapter_id === sixthChapter && row.category === 'platform'));
     assert.ok(data.report.some(row => row.event_id === firstEvent && row.description === report.description));
     assert.ok(data.report.some(row => row.item_id === reviewedItem.id && row.category === 'concept'));
     assert.equal(data.preferences.soundEnabled, true);

@@ -192,6 +192,10 @@ async function initialize() {
       const suffix = !state.accessible ? ' · Bloqueado' : state.mastered ? ' · Concluído' : state.read ? ' · Lido' : '';
       link.append(make('small', 'Capítulo ' + (index + 1) + suffix), make('span', chapter.label));
       item.append(link);
+      if (user) {
+        item.classList.add('chapter-with-report');
+        item.append(studyReportButton({ chapterId: chapter.id }, undefined, chapter.label));
+      }
       tiles.push(item);
       if (!study.enabled || ((index + 1) % chaptersPerCycle !== 0 && index !== campaign.length - 1)) continue;
 
@@ -245,7 +249,8 @@ async function initialize() {
   }
 
   chapters.addEventListener('keydown', event => {
-    const links = [...chapters.querySelectorAll('a, button:enabled')];
+    if (event.target.closest('dialog')) return;
+    const links = [...chapters.querySelectorAll('a, button:enabled')].filter(link => !link.closest('dialog'));
     const index = links.indexOf(event.target);
     if (index < 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     const destination = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: links.length - 1 }[event.key];

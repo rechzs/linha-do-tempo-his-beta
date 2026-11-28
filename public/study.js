@@ -26,7 +26,7 @@ function button(text, action, className = '') {
   return control;
 }
 
-export function studyReportButton(target, onOpen) {
+export function studyReportButton(target, onOpen, subject) {
   const wrapper = make('div');
   wrapper.className = 'study-report';
   const dialog = make('dialog');
@@ -39,7 +39,7 @@ export function studyReportButton(target, onOpen) {
     dialog.showModal();
   }, 'study-report-trigger');
   trigger.append(icon('flag'));
-  trigger.setAttribute('aria-label', 'Relatar um problema neste cartão');
+  trigger.setAttribute('aria-label', subject ? 'Relatar um problema em ' + subject : 'Relatar um problema neste cartão');
   trigger.title = 'Relatar um problema';
 
   const form = make('form');
@@ -60,6 +60,7 @@ export function studyReportButton(target, onOpen) {
   const explanationLabel = make('label', 'Explique melhor');
   const description = make('textarea');
   description.rows = 4;
+  description.setAttribute('aria-required', 'true');
   description.maxLength = 1000;
   description.placeholder = 'Escreva pelo menos 5 palavras';
   explanationLabel.append(description);
@@ -84,6 +85,7 @@ export function studyReportButton(target, onOpen) {
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (send.disabled) return;
+    result.textContent = '';
     const value = description.value.trim();
     if ((value.match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)?.length ?? 0) < 5) {
       message.textContent = 'Escreva mais um pouco...';
@@ -92,6 +94,7 @@ export function studyReportButton(target, onOpen) {
       return;
     }
     message.textContent = '';
+    description.removeAttribute('aria-invalid');
     send.disabled = true;
     try {
       await api('report', { ...target, reportId, category: category.value, description: value });

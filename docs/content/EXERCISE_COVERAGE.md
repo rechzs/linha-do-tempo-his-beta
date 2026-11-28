@@ -1434,3 +1434,16 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Q8 · UEM-PR 2017.** 01 + 04 + 08 = 13, pela leitura do enunciado. A NEP manteve controle estatal de setores estratégicos e reabriu espaço à iniciativa privada. A coletivização acelerou no fim da década de 1920. Os Processos de Moscou foram julgamentos políticos. Perestroika e Glasnost foram reformas de Gorbatchov. A Primavera de Praga foi uma experiência reformista tchecoslovaca interrompida pela invasão de 1968.
 - **Q9 · Unimontes.** A, a alternativa pedida. A crise econômica russa do pós-guerra não explica o agravamento econômico ocidental no entreguerras. A crise mundial iniciada em 1929 teve outra dinâmica.
 - **Q10 · UFMG.** Discursiva. A combinação de propaganda, concentração de poder e censura sustentou o culto à personalidade. O testemunho de Ievtuchenko permite analisar como a imagem de Stálin foi incorporada à experiência pessoal de parte da população.
+
+### Exercícios propostos, pp. 155–158, questões 1–10
+
+1. **Acafe-SC 2023.** D. A tomada de pontos estratégicos em Petrogrado derrubou o Governo Provisório. Lênin chefiou o Conselho de Comissários do Povo.
+2. **Uece 2022.** D. Em 1917, Lênin propôs avançar para o poder dos sovietes, enquanto os mencheviques tendiam a considerar necessária uma etapa burguesa. Essa divergência estratégica é posterior à disputa organizativa de 1903.
+3. **FMP-RJ 2014.** C. O isolamento internacional somou-se à desorganização econômica, à guerra civil e à crise de abastecimento. A repressão aos kulaks associada à coletivização foi posterior.
+4. **UFPR 2015.** D. “Paz” remetia à saída imediata da guerra. “Pão” sintetizava as demandas de abastecimento e “terra”, as reivindicações camponesas.
+5. **UEM-PR 2015.** 02 + 04 + 08 = 14 pela leitura das alternativas. Brest-Litovsk retirou a Rússia da guerra e foi firmado com as Potências Centrais, incluindo a Alemanha. O governo confiscou grandes propriedades agrárias e ampliou as nacionalizações. A planificação quinquenal pertence ao período stalinista.
+6. **Unesp 2015.** B. Kropotkin critica a redução da autonomia dos sovietes diante do aumento do poder dos comitês do partido.
+7. **UEMG 2022.** D, I e IV. O operariado sofria repressão e a população, majoritariamente rural, enfrentava concentração fundiária e precariedade. A industrialização era concentrada e a Igreja Ortodoxa tinha influência política.
+8. **Uece 2023.** C, I e III. A expectativa bolchevique inicial era de expansão revolucionária. A NEP reabriu espaço para o mercado em 1921. A planificação sob Stálin priorizou a indústria pesada.
+9. **Uema 2020.** D. Lênin liderou os bolcheviques, que transferiram poder ao novo governo soviético e nacionalizaram bancos e empresas. A URSS foi fundada em 1922.
+10. **Unisc-RS 2018.** D, I, II e IV. Repressão de 1905, oposição à guerra e experiência dos sovietes favoreceram a mobilização. A NEP é de 1921 e Brest-Litovsk, de 1918.

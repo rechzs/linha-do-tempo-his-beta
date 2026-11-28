@@ -1015,7 +1015,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 
 ## L3 · Frente 1 · Capítulo 8 · A Primeira República (1889–1930)
 
-### Revisão da exposição, pp. 6–21
+### Revisão da exposição, pp. 6–24
 
 - **Página 6.** Símbolos republicanos, memória de Tiradentes e diferenças entre correntes federalistas, positivistas e jacobinas.
 - **Páginas 6–7.** Constituição de 1891, presidencialismo, federação, restrições ao eleitorado e separação entre Igreja e Estado. A atribuição estadual do imposto de importação no texto didático diverge da Constituição. Os arts. 7º e 9º atribuíam à União as importações estrangeiras e aos estados as exportações de produção própria.
@@ -1029,3 +1029,4 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 - **Páginas 16–17.** Leitura de Nicolau Sevcenko sobre a coerção na campanha da vacina. Convênio de Taubaté, valorização do café, Madeira–Mamoré, comissões de Rondon, criação do serviço indigenista e Campanha Civilista.
 - **Páginas 18–19.** Política das salvações, Padre Cícero, Sedição de Juazeiro, Revolta da Chibata, Guerra do Contestado, segundo funding loan e Pacto de Ouro Fino. Café com leite designa uma aliança oligárquica, sem rodízio presidencial fixo.
 - **Páginas 20–21.** Participação brasileira na Primeira Guerra, produção manufatureira, greve geral de 1917, pandemia de gripe e sucessão presidencial. O Congresso Operário de 1906 lançou as bases da COB. No governo Epitácio Pessoa, renovaram-se medidas de valorização do café. A Semana de Arte Moderna e a fundação do PCB marcam a diversificação cultural e política de 1922.
+- **Páginas 22–24.** Reação Republicana, 18 do Forte, levante paulista, Coluna Miguel Costa–Prestes, estado de sítio, DOPS e Lei Celerada. Cangaço, Partido Democrático, crise do café e Aliança Liberal. Washington Luís sucedeu Artur Bernardes em 1926. O levante do Forte ocorreu em julho de 1922, e a posse de Bernardes, em novembro.

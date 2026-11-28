@@ -54,11 +54,11 @@ test('Account authentication isolates accounts and restores settings and progres
   let clean = first;
   try {
     let ready;
-    for (let retry = 0; retry < 40 && !ready; retry++) {
+    for (let retry = 0; retry < 120 && !ready && server.exitCode === null; retry++) {
       ready = await fetch(base + '/healthz').then(res => res.ok).catch(() => false);
       if (!ready) await setTimeout(125);
     }
-    assert.ok(ready);
+    assert.ok(ready, 'study server did not become ready');
     assert.deepEqual(await first('account'), { user: null });
     const report = { reportId: randomUUID(), eventId: firstEvent, category: 'visibility',
       description: 'A imagem do evento não aparece.' };

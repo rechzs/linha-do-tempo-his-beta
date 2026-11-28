@@ -109,28 +109,6 @@ Estas questões têm redação própria e estão preparadas para revisão editor
 
 As duas questões ficam fora da fila do piloto até a revisão dos resultados de retenção e carga de estudo.
 
-### Marcos do mesmo ano
-
-- **Objetivo.** Ordenar por ano o saque de Constantinopla na Quarta Cruzada, a conquista otomana da cidade e o fim da Guerra dos Cem Anos.
-- **Enunciado.** Coloque os três marcos em ordem, do ano mais antigo ao mais recente. Se dois tiverem o mesmo ano, eles podem trocar de posição.
-- **Gabarito.** Saque de Constantinopla na Quarta Cruzada (1204), seguido pelo fim da Guerra dos Cem Anos e pela conquista otomana de Constantinopla (ambos em 1453, em qualquer ordem).
-- **Justificativa.** O ano é a unidade de comparação. Para distinguir acontecimentos de 1453 entre si, seria preciso uma questão que pedisse datas mais precisas.
-- **Evidência.** [Império Bizantino](https://linha-do-tempo-production.up.railway.app/#4-330-1453-imperio-bizantino) e [Crise do feudalismo e transição](https://linha-do-tempo-production.up.railway.app/#4-seculos-xiv-xv-crise-do-feudalismo-e-transicao).
-
-Esta questão foi preparada a partir dos verbetes do piloto e aguarda revisão antes de entrar na fila.
-
-### Ler uma fotografia de Santa Sofia
-
-- **Objetivo.** Distinguir a construção bizantina das intervenções otomanas em uma fotografia atual.
-- **Fonte visual.** Exterior de Santa Sofia, Istambul. A descrição acessível registra a grande cúpula central e quatro minaretes. [Fotografia de Arild Vågen](https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
-- **Enunciado.** A fotografia mostra a cúpula central e quatro minaretes. Considerando a reconstrução de Santa Sofia sob Justiniano e a conquista de Constantinopla em 1453, o que a combinação dessas estruturas ajuda a reconhecer?
-- **Opções.** A. Uma única fase de construção, inteiramente bizantina. B. Um edifício bizantino que recebeu intervenções otomanas. C. Um edifício cuja construção começou após a conquista otomana.
-- **Gabarito.** B.
-- **Justificativa.** A construção do século VI foi reaproveitada após a conquista otomana. Os minaretes fazem parte das intervenções posteriores.
-- **Evidência.** [Império Bizantino](https://linha-do-tempo-production.up.railway.app/#4-330-1453-imperio-bizantino) · [Guia institucional de Santa Sofia](https://ayasofyacamii.gov.tr/Pdf/Ayasofya_Camii_EN.pdf)
-
-Questão preparada para revisão editorial antes de entrar na fila.
-
 ### Greve das tecelãs de Vyborg
 
 - **Referência.** L3, Frente 2, p. 158, texto complementar de Megan Trudell.
@@ -234,6 +212,8 @@ O bloco pratica distinções conceituais, leitura de fontes e síntese. Os cart�
 - **16 · Conceitos.** Distinguir Estado de nação, nativismo de separatismo e abolição jurídica de igualdade material. O cartão difícil pede que o estudante identifique quais evidências permitiriam avaliar uma afirmação sobre acesso à terra após 1888. `estado-definicao`, `nativismo-separatismo-objetivos`, `abolicao-igualdade-distincao`. [Conceitos que as questões costumam confundir](https://linha-do-tempo-production.up.railway.app/#16-conceitos-que-as-questoes-costumam-confundir)
 - **17 · Método.** Identificar autoria e época de um texto, confrontar pretensões territoriais registradas num mapa e aplicar os mesmos critérios à Inconfidência Mineira e à Conjuração Baiana. `fonte-data-autoria`, `cartografia-pretensao-e-dominio`, `comparacao-revoltas-criterio`. [Texto-fonte](https://linha-do-tempo-production.up.railway.app/#17-questoes-com-texto-fonte) · [Imagem, mapa ou charge](https://linha-do-tempo-production.up.railway.app/#17-questoes-com-imagem-mapa-ou-charge) · [Questões comparativas](https://linha-do-tempo-production.up.railway.app/#17-questoes-comparativas)
 - **17 · Leitura de mapa.** O cartão `agnese-distinguir-rotas` usa o mapa oval de Battista Agnese, de cerca de 1544. O estudante deve distinguir a circum-navegação, representada pelo percurso ao sul da América e da África com travessia do Pacífico, da ligação Espanha–Peru via Panamá. A descrição textual preserva as mesmas evidências para quem usa leitor de tela. O exemplar é semelhante ao que aparece no exercício da Fuvest 2020 em L1, Frente 1, pp. 53–54. [Ficha do atlas na Library of Congress](https://www.loc.gov/resource/gmdatlases.98687206/?st=gallery) · [Leitura de mapas](https://linha-do-tempo-production.up.railway.app/#17-questoes-com-imagem-mapa-ou-charge)
+- **17 · Marcos do mesmo ano.** O cartão `marcos-medievais-mesmo-ano` pede que o estudante coloque o saque da Quarta Cruzada (1204) antes do fim da Guerra dos Cem Anos e da conquista otomana de Constantinopla (1453). Como a unidade de ordenação é o ano, o corretor aceita as duas posições relativas para os marcos de 1453. [Cronologia de Bizâncio](https://www.metmuseum.org/pt/essays/byzantium-ca-330-1453) · [França e a Guerra dos Cem Anos](https://www.metmuseum.org/essays/patronage-at-the-early-valois-courts-1328-1461)
+- **17 · Fotografia de Santa Sofia.** O cartão `santa-sofia-camadas` usa a cúpula e os quatro minaretes para reconhecer fases bizantinas e otomanas no mesmo edifício. O texto alternativo descreve os mesmos elementos visuais. [Fotografia de Arild Vågen](https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg) · [História de Santa Sofia](https://goturkiye.com/faith/the-divine-masterpieces-of-istanbul)
 - **18 · Aprofundamento.** Identificar a Duma, distinguir Cabanada e Cabanagem e explicar como a NEP combinou mercado e controle estatal. `duma-identificar`, `cabanada-cabanagem-base`, `nep-estado-e-mercado`. [Período Regencial](https://linha-do-tempo-production.up.railway.app/#18-l2-frente-1-capitulo-6-periodo-regencial) · [Revolução Russa e URSS](https://linha-do-tempo-production.up.railway.app/#18-l3-frente-2-capitulo-11-revolucao-russa-e-urss)
 - **19 · Textos complementares.** Identificar a concepção de História em Marc Bloch, interpretar os toques dos sinos no cotidiano mineiro e reconhecer a atuação abolicionista de Olaudah Equiano a partir de um trecho adaptado. Ver L1, pp. 99 e 120, e L2, Frente 2, p. 161. `bloch-tempo-objeto`, `barroco-sinos-comunicacao`, `equiano-ler-testemunho`. [Textos complementares](https://linha-do-tempo-production.up.railway.app/#19-conhecimentos-dos-textos-complementares)
 - **19 · Max Weber e Benjamin Franklin.** O cartão `weber-conduta-economica` usa o exemplo de Franklin para distinguir a procura episódica de riqueza da legitimação moral da conduta econômica metódica. **Fonte:** L2, Frente 2, p. 135, texto complementar. [Textos complementares](https://linha-do-tempo-production.up.railway.app/#19-conhecimentos-dos-textos-complementares)

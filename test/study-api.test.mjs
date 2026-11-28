@@ -65,11 +65,11 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
   };
   try {
     let ready;
-    for (let retry = 0; retry < 40 && !ready; retry++) {
+    for (let retry = 0; retry < 120 && !ready && server.exitCode === null; retry++) {
       ready = await fetch(base + '/healthz').then(res => res.ok).catch(() => false);
       if (!ready) await setTimeout(125);
     }
-    assert.ok(ready);
+    assert.ok(ready, 'study server did not become ready');
     const boot = await authenticate();
     cookie = boot.cookie;
     const sixth = boot.progress.chapters[5].id;
@@ -247,9 +247,19 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
           assert.equal(pending.reason, 'new');
           assert.equal(Object.hasOwn(pending.question, 'answer'), false);
           assert.ok(!answered.has(question.id), question.id);
-          const result = await success('answer', {
-            itemId: pending.id, submissionId: randomUUID(), answer: question.answer,
-          });
+          let answer = question.answer;
+          if (question.equivalentGroups) {
+            assert.equal(pending.question.allowsEqualRank, true);
+            answer = question.equivalentGroups.flatMap(group => [...group].reverse());
+            assert.notDeepEqual(answer, question.answer);
+          }
+          if (question.image) {
+            const media = await fetch(base + pending.question.image.path);
+            assert.equal(media.status, 200);
+            assert.match(media.headers.get('content-type'), /^image\//);
+            await media.arrayBuffer();
+          }
+          const result = await success('answer', { itemId: pending.id, submissionId: randomUUID(), answer });
           assert.equal(result.correct, true, question.id);
           answered.add(question.id);
           currentProgress = await success('progress');

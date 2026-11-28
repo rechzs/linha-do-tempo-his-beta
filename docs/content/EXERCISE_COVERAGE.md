@@ -1260,8 +1260,14 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Páginas 99–103, imperialismo e África.** Formas de controle e interpretação econômica de Hobson. A cronologia explica o alcance das regras de Berlim e distingue a conferência da posterior ocupação e demarcação territorial. Acrescenta o Estado Livre do Congo, o movimento de Urabi, as duas guerras anglo-bôeres e formas de resistência africana. Os campos e a mortalidade civil foram situados na segunda guerra anglo-bôer.
 - **Páginas 103–107, imperialismo na Ásia.** Expansão do poder da Companhia Britânica das Índias Orientais, causas da Revolta dos Sipaios e transição para o Raj. A cronologia distingue as duas Guerras do Ópio e explica concessões, extraterritorialidade e resistências. A fase de governo direto britânico termina em 1947, ano da independência e da partição.
 
-### Revisando, pp. 108–109, questões 7–10
+### Revisando, pp. 106–109, questões 1–10
 
+- **Q1 · Unicentro-PR, p. 106.** A. O Manifesto Comunista apresenta a queda da burguesia e a vitória proletária como desfecho da luta de classes. A alegação de inevitabilidade pertence ao argumento do documento.
+- **Q2 · Ulbra-RS 2018, p. 106.** A. Auguste Comte formulou o positivismo e valorizou o método científico no estudo da sociedade.
+- **Q3 · UFPel-RS, p. 107.** E. A crítica de Proudhon à propriedade e à autoridade coercitiva se relaciona ao anarquismo e ao mutualismo.
+- **Q4 · UFPR, p. 107.** B. A esquerda oitocentista abrigou correntes e organizações diversas. Suas mobilizações pressionaram pela ampliação do sufrágio e de direitos trabalhistas.
+- **Q5 · ESPM-SP, p. 107.** D. A figura I retrata Otto von Bismarck, ministro prussiano que articulou a unificação alemã. A figura II retrata Giuseppe Garibaldi, líder dos Camisas Vermelhas na campanha de unificação italiana. Retratos conferidos na página renderizada da apostila.
+- **Q6 · UEG-GO, p. 107.** D. A Guerra Franco-Prussiana favoreceu a unificação alemã. A Guerra do Paraguai fortaleceu o Exército brasileiro como ator político e integra o contexto da crise do Império que precedeu a República.
 - **Q7 · UEM-PR 2019.** 01 + 02 + 08 + 16 = 27. A fábrica reuniu proprietários e assalariados em posições desiguais, e as condições de trabalho provocaram protestos. Separação de poderes e Estado de Direito são princípios do liberalismo político. A liberdade de iniciativa é central ao liberalismo econômico. O fascismo surgiu no século XX.
 - **Q8 · PUC-SP.** E. A integração mundial descrita por Hobsbawm liga transportes e comunicações ao expansionismo de potências ocidentais na África, na Ásia e no Pacífico.
 - **Q9 · UEG-GO.** A. A missão civilizadora serviu de justificativa ideológica para a dominação. O contraste da questão com a expansão da fé no século XVI destaca a mudança de ênfase. A atuação de missionários cristãos também integrou a expansão imperial do século XIX.

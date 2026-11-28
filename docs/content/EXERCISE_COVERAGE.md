@@ -921,7 +921,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 9. **UFPR 2023, p. 191.** C. A ideia de uma missão providencial e civilizadora legitimou a expansão territorial dos Estados Unidos. A Doutrina Monroe dizia respeito à política perante potências europeias nas Américas.
 10. **UFRGS 2018, p. 192.** A. A Ku Klux Klan defendeu a supremacia branca e empregou violência para impedir a participação política negra e preservar a hierarquia racial.
 
-### Exercícios propostos, pp. 192–197, questões 1–23
+### Exercícios propostos, pp. 192–199, questões 1–27
 
 1. **PUC-Campinas 2022, p. 192.** B. A Lei do Açúcar reforçou a fiscalização aduaneira, e a Lei do Selo tributou documentos e impressos. Ambas integraram a política de ampliação da arrecadação britânica após a Guerra dos Sete Anos.
 2. **Fuvest-SP 2022, p. 192.** Vida, liberdade e busca da felicidade são direitos enumerados. Darnton interpreta a busca da felicidade em relação à fórmula que mencionava a propriedade. A declaração admite substituir um governo quando ele atenta contra os direitos que deveria proteger.
@@ -946,3 +946,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 21. **Ufam 2025, p. 197.** D. A Revolução Francesa forneceu linguagem política e referências para lutas contra o autoritarismo e os privilégios de nascimento.
 22. **Unicamp-SP 2025, p. 197.** D. Wollstonecraft usa a capacidade racional compartilhada como fundamento dos direitos naturais e denuncia a exclusão constitucional das mulheres como injustiça.
 23. **FCMSCSP 2022, p. 197.** C. A intervenção napoleônica na Península Ibérica desestabilizou as metrópoles, levou a corte portuguesa ao Brasil e abriu uma crise de legitimidade na monarquia espanhola.
+24. **UPF-RS 2022, p. 198.** E (V–V–V–F). O Grande Medo foi uma onda de pânico e mobilização rural em 1789, alimentada por boatos em meio à insegurança alimentar. Lefebvre distingue o acontecimento do temor mais amplo de bandidos. A imagem de Bridget O’Donnel, publicada em 1849, ilustra outro contexto de fome e despejo.
+25. **UnB-DF, p. 198.** B. A emancipação religiosa de protestantes e judeus abriu acesso à cidadania segundo as condições políticas da época. A primeira abolição colonial francesa foi decretada em 1794, e o Código Civil napoleônico não concedeu voto às mulheres.
+26. **Enem, p. 198.** E. Robespierre e os montanheses sustentaram seu programa republicano em parte da pequena e média burguesia e na aliança com setores populares, incluindo os sans-culottes.
+27. **UFU-MG 2016, pp. 198–199.** B. A independência norte-americana ofereceu a franceses um exemplo de resistência bem-sucedida a poderes instituídos. A aliança militar e a atuação diplomática de Franklin aproximaram os dois processos.

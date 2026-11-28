@@ -1421,3 +1421,12 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Páginas 148–150, revoluções de 1917.** Mobilização em Petrogrado, abdicação, Governo Provisório e sovietes. Teses de Abril, Jornadas de Julho, crise Kornilov e desgaste de Kerensky. A cronologia explica a diferença entre calendários, os primeiros decretos e a dissolução da Assembleia Constituinte.
 - **Páginas 150–151, Guerra Civil, NEP e formação da URSS.** Composição das forças antibolcheviques e intervenção estrangeira. Objetivos das requisições e das restrições ao comércio, crise do abastecimento, Kronstadt e mudança de política em 1921. Distinção entre a fundação da União em 1922 e a aprovação da Constituição em 1924.
 - **Páginas 151–153, ascensão de Stálin e transformação econômica.** Disputa sucessória, socialismo em um só país, fim da NEP, planos quinquenais, distinção entre kolkhoz e sovkhoz, coletivização coercitiva, crise alimentar, expurgos e Gulag.
+
+### Revisando, pp. 153–154, questões 2–7
+
+- **Q2 · Uefs-BA 2018.** E. Os vencedores da Primeira Guerra buscaram limitar a influência de uma revolução que se consolidava. A expressão “cordão sanitário” descreve essa política de contenção.
+- **Q3 · UEM-PR 2017.** 02 + 04 = 06, pela leitura do enunciado. A distinção estratégica entre as correntes social-democratas e os limites da emancipação camponesa sustentam os itens. A industrialização já avançava no século XIX, e a intervenção estrangeira na Guerra Civil apoiou sobretudo forças antibolcheviques.
+- **Q4 · Unimontes.** C. A queda do czar em fevereiro abriu a fase do Governo Provisório, que buscou instituir liberdades políticas e convocar uma Constituinte em meio ao duplo poder.
+- **Q5 · UPE 2018.** E. O título da obra de Viktor Deni, de 1920, apresenta Lênin como agente de ruptura. A alternativa remete ao poder dos sovietes e ao lema “paz, terra e pão”. A interpretação visual da obra na apostila segue pendente.
+- **Q6 · UEG-GO 2019.** B. Trótski defendia a expansão internacional da revolução. Stálin priorizava a consolidação do socialismo na URSS.
+- **Q7 · Unioeste-PR 2018.** A. A guerra agravou o desabastecimento e o desgaste político e militar do czarismo, contribuindo para a mobilização que derrubou Nicolau II.

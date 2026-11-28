@@ -1470,3 +1470,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 1. **PUC-Rio 2018.** C, I e III. A população era principalmente rural, com acesso desigual à terra. A Igreja Ortodoxa sustentava ideologicamente a monarquia.
 2. **UPE 2017.** C. Os símbolos representam a união política de trabalhadores: a foice remete aos camponeses e o martelo aos operários.
 3. **PUC-Campinas 2017.** D. Os expurgos incluíram julgamentos políticos, banimentos e execuções. A NEP, por sua vez, abriu espaço para atividades privadas limitadas.
+
+## L4 · Frente 1 · Capítulo 11 · A República Democrática (1946–1964)
+
+### Revisão da exposição
+
+- **Páginas 5–8, abertura política e governo Dutra.** Governo interino de Linhares, composição dos partidos e eleições de 1945. A sigla do partido trabalhista que apoiou Dutra era PTB, apesar da menção isolada a PDT na p. 7. A Constituição de 1946 restaurou garantias, mas manteve exclusões eleitorais. A abertura comercial, o Plano SALTE, a criação da ESG e a queda do salário real ajudam a contextualizar a eleição de 1950.

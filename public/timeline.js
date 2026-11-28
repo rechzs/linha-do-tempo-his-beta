@@ -228,16 +228,24 @@ async function initialize() {
     clearTimeout(reviewTimer);
     const next = Date.parse(progress?.metrics.nextReview);
     if (!Number.isFinite(next)) return;
-    // Retry dropped requests gently and avoid overflowing the browser timer.
-    const wait = Math.max(500, next - Date.now(), 30_000 - (performance.now() - lastScheduleCheck));
-    reviewTimer = setTimeout(refreshProgress, Math.min(86_400_000, wait));
+    const untilDue = next - Date.now();
+    const wait = untilDue > 0 ? Math.max(500, untilDue) : 30_000;
+    reviewTimer = setTimeout(() => {
+      if (canRefreshProgress()) refreshProgress();
+      else if (!document.hidden) scheduleReviewRefresh();
+    }, Math.min(86_400_000, wait));
   }
 
   function refreshOnReturn() {
-    if (performance.now() - lastScheduleCheck >= 1_000) refreshProgress();
+    if (Date.parse(progress?.metrics.nextReview) <= Date.now() || performance.now() - lastScheduleCheck >= 1_000) {
+      refreshProgress();
+    }
   }
   document.addEventListener('visibilitychange', refreshOnReturn);
   window.addEventListener('focus', refreshOnReturn);
+  journey.addEventListener('close', event => {
+    if (event.target.matches('dialog') && Date.parse(progress?.metrics.nextReview) <= Date.now()) refreshProgress();
+  }, true);
 
   function drawDock(center = false) {
     privacy.update(user, progress);
@@ -351,10 +359,10 @@ async function initialize() {
   }
 
   function render(center) {
-    const wasStudying = practice.active;
+    const wasInPanel = accountScreen || practice.active;
     accountScreen = false;
     practice.close();
-    if (wasStudying) refreshProgress();
+    if (wasInPanel) refreshProgress();
     chapterIndex.hidden = false;
     selectedMilestone.classList.remove('study-inline', 'study-lesson');
     selectedMilestone.removeAttribute('data-study-result');

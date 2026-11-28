@@ -968,7 +968,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 
 Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111–113. A carreira de Napoleão tornou-se símbolo de ascensão por mérito. O autor distingue a estabilização institucional sob Napoleão da ruptura com o programa igualitário jacobino.
 
-### Exercícios complementares, pp. 204–206, questões 1–11
+### Exercícios complementares, pp. 204–208, questões 1–18
 
 1. **UFSC 2023, p. 204.** 02 + 08 + 32 = 42. A Constituição instituiu uma república federativa e presidencial. O Destino Manifesto justificou a expansão, realizada por compras, acordos e guerra contra o México. A escravidão e sua expansão estiveram no centro da Guerra de Secessão.
 2. **UFBA, p. 205.** As declarações de 1776 e 1789 mobilizaram direitos naturais e igualdade jurídica. Ambas contestaram o poder arbitrário e fundamentaram a autoridade política nos governados ou na nação.
@@ -981,3 +981,10 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 9. **Uefs-BA, p. 206.** D. Os três processos integraram um contexto de ascensão do capitalismo, com ritmos e relações de trabalho diferentes.
 10. **Uerj, p. 206.** A Revolução Francesa ampliou a circulação da linguagem dos direitos e dividiu as elites coloniais. Pessoas escravizadas se apropriaram dessas ideias e organizaram uma insurreição que resultou em abolição e independência. No Brasil, elites escravistas temiam a difusão do exemplo haitiano.
 11. **FICSAE-SP 2022, p. 206.** C. Assim como na questão proposta 11, o excerto de Gorender relaciona a revolução negra de Saint-Domingue à luta por liberdade e igualdade na Revolução Francesa.
+12. **UEL-PR, pp. 206–207.** A (I e II). A encomienda concedia direitos sobre tributos e, conforme a época e a região, serviços de comunidades indígenas. A mita colonial impunha trabalho rotativo. Os criollos integravam elites locais, com acesso mais limitado aos altos cargos. Bolívar defendeu a cooperação entre as novas repúblicas, e a independência haitiana não preservou o domínio da minoria branca.
+13. **UEM-PR, p. 207.** 01 + 02 + 16 = 19. Saint-Domingue produzia açúcar com trabalho escravizado de origem africana. Pessoas escravizadas e libertas lideraram a revolução. A França reconheceu a independência sob Carlos X, em 1825.
+14. **Uncisal 2016, p. 207.** A. A emancipação política do Haiti esteve ligada à luta para acabar com a escravidão.
+15. **Fatec-SP 2022, p. 207.** E. Avanços civis como o divórcio coexistiram com a exclusão do voto e o fechamento dos clubes femininos.
+16. **Unesp 2020, pp. 207–208.** O primeiro texto remete à tomada da Bastilha, em contexto de crise de subsistência e contestação da autoridade régia e dos privilégios do Antigo Regime. Os dois autores registram a violência popular com ambivalência. Para Babeuf, os antigos governantes colhiam os efeitos da crueldade que suas próprias práticas punitivas haviam disseminado.
+17. **UFPR 2016, p. 208.** B. O texto de 1789 enuncia direitos universais sem explicitar a desigualdade de gênero. Em 1791, Gouges reivindicou que mulheres e homens compartilhassem direitos, deveres e acesso à vida pública.
+18. **Enem 2017, p. 208.** E. A universalização da igualdade civil é um dos princípios iluministas expressos na Declaração de 1789.

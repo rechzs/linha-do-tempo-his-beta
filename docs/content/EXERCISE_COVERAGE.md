@@ -968,7 +968,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 
 Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111–113. A carreira de Napoleão tornou-se símbolo de ascensão por mérito. O autor distingue a estabilização institucional sob Napoleão da ruptura com o programa igualitário jacobino.
 
-### Exercícios complementares, pp. 204–208, questões 1–18
+### Exercícios complementares, pp. 204–209, questões 1–23
 
 1. **UFSC 2023, p. 204.** 02 + 08 + 32 = 42. A Constituição instituiu uma república federativa e presidencial. O Destino Manifesto justificou a expansão, realizada por compras, acordos e guerra contra o México. A escravidão e sua expansão estiveram no centro da Guerra de Secessão.
 2. **UFBA, p. 205.** As declarações de 1776 e 1789 mobilizaram direitos naturais e igualdade jurídica. Ambas contestaram o poder arbitrário e fundamentaram a autoridade política nos governados ou na nação.
@@ -988,3 +988,8 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 16. **Unesp 2020, pp. 207–208.** O primeiro texto remete à tomada da Bastilha, em contexto de crise de subsistência e contestação da autoridade régia e dos privilégios do Antigo Regime. Os dois autores registram a violência popular com ambivalência. Para Babeuf, os antigos governantes colhiam os efeitos da crueldade que suas próprias práticas punitivas haviam disseminado.
 17. **UFPR 2016, p. 208.** B. O texto de 1789 enuncia direitos universais sem explicitar a desigualdade de gênero. Em 1791, Gouges reivindicou que mulheres e homens compartilhassem direitos, deveres e acesso à vida pública.
 18. **Enem 2017, p. 208.** E. A universalização da igualdade civil é um dos princípios iluministas expressos na Declaração de 1789.
+19. **UEA-AM 2023, p. 209.** C. Girondinos e montanheses disputaram os rumos da Convenção. A aproximação montanhesa com reivindicações populares, como a regulação de preços, contrariava setores ligados aos girondinos. A Planície teve posições variáveis.
+20. **Unicamp-SP 2021, p. 209.** A. A militância feminina em jornadas e clubes deu visibilidade à exclusão política das mulheres. A Convenção proibiu os clubes em 1793, e as mulheres seguiram excluídas do sufrágio.
+21. **FGV-SP 2016, p. 209.** Quatro características do período são a abolição da monarquia, o governo da Convenção, a guerra com potências europeias e a mobilização popular com intervenção no abastecimento. O calendário identificava a república como início de uma era, reorganizava o tempo cotidiano e substituía referências religiosas por nomes ligados à natureza. A regularidade decimal e a padronização das medidas remetem à valorização iluminista da razão.
+22. **Unesp, p. 209.** A Lei do Máximo Geral procurou conter a carestia por meio do tabelamento. A Convenção aboliu a escravidão nas colônias francesas em 1794, após a insurreição e a emancipação local em Saint-Domingue, com aplicação desigual no império colonial.
+23. **Uema, p. 209.** O Congresso de Viena redesenhou fronteiras e restaurou dinastias para conter novas hegemonias e restabelecer um equilíbrio entre as grandes potências após as guerras napoleônicas.

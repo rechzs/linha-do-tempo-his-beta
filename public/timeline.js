@@ -35,6 +35,8 @@ async function initialize() {
   let user = study.user;
   let lastViewed;
   let pending = Promise.resolve();
+  let savingSound = false;
+  let soundRevision = 0;
   let accountScreen = false;
   let reviewTimer;
   let refreshingProgress = false;
@@ -50,13 +52,19 @@ async function initialize() {
 
   game.onSoundChange(enabled => {
     if (!user) return game.setLocalSound(enabled);
+    const revision = ++soundRevision;
+    savingSound = true;
     persistForUser(async () => {
       await saveStudySound(enabled);
       if (progress) progress.soundEnabled = enabled;
     }, () => {
+      if (revision !== soundRevision) return;
       if (progress) game.setSound(progress.soundEnabled);
       status.textContent = 'Não foi possível salvar a preferência de som.';
       status.hidden = false;
+    });
+    void pending.then(() => {
+      if (revision === soundRevision) savingSound = false;
     });
   });
   let current = campaign[0];
@@ -163,23 +171,26 @@ async function initialize() {
   }
 
   function canRefreshProgress() {
-    return progress && !accountScreen && !practice.active && !document.hidden && !journey.querySelector('dialog[open]');
+    return (progress || study.accounts) && !accountScreen && !practice.active && !document.hidden &&
+      !journey.querySelector('dialog[open]');
   }
 
   function refreshProgress() {
     if (!canRefreshProgress() || refreshingProgress) return;
     const previous = progress;
     const owner = user;
+    const revision = soundRevision;
+    const soundWasSaving = savingSound;
     refreshingProgress = true;
     lastScheduleCheck = performance.now();
     void loadStudyProgress().then(next => {
       if (progress !== previous || user !== owner || !canRefreshProgress()) return;
       if (next.unavailable) return;
-      if (owner && next.accounts && next.user?.id !== owner.id) {
+      if (next.accounts && next.user?.id !== owner?.id) {
         location.reload();
         return;
       }
-      if (!next.progress || (owner && !next.accounts)) return;
+      if (!previous || !next.progress || (owner && !next.accounts)) return;
       const index = chapterById.get(current.id);
       const oldChapter = stateFor(current, index);
       const chapterChanged = next.progress.chapters.some((chapter, position) => {
@@ -192,7 +203,10 @@ async function initialize() {
         next.progress.canStartLesson !== previous.canStartLesson ||
         next.progress.hasOpenLesson !== previous.hasOpenLesson;
       // A refresh must not replace an audio preference while its save is in flight.
-      progress = { ...next.progress, soundEnabled: previous.soundEnabled };
+      const keepSound = soundWasSaving || savingSound || revision !== soundRevision;
+      progress = next.progress;
+      if (keepSound) progress.soundEnabled = previous.soundEnabled;
+      else if (owner && progress.soundEnabled !== previous.soundEnabled) game.setSound(progress.soundEnabled);
       const newChapter = stateFor(current, index);
       if (newChapter.accessible !== oldChapter.accessible || newChapter.read !== oldChapter.read) render(false);
       else if (chapterChanged || gateChanged) drawDock();
@@ -410,9 +424,14 @@ async function initialize() {
       styleStudyButton(readButton);
       readButton.addEventListener('click', async () => {
         if (mustSignIn) return openAccount();
+        const owner = user;
         readButton.disabled = true;
         try {
-          progress = await confirmStudyReading(chapterId, progress);
+          const next = await confirmStudyReading(chapterId, progress);
+          if (user !== owner) return;
+          if (progress) next.soundEnabled = progress.soundEnabled;
+          progress = next;
+          if (accountScreen) return;
           if (current.id !== chapterId || practice.active) drawDock();
           else {
             render();
@@ -423,7 +442,7 @@ async function initialize() {
             } else selectedMilestone.querySelector('h2')?.focus({ preventScroll: true });
           }
         } catch (error) {
-          if (current.id === chapterId && !practice.active) {
+          if (user === owner && current.id === chapterId && readButton.isConnected) {
             status.textContent = error.message;
             status.hidden = false;
             readButton.disabled = false;

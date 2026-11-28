@@ -1200,3 +1200,16 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Páginas 69–71.** Distinção entre a experiência dos populistas russos e o conceito empregado para a América Latina. Interpretações de Ianni e Weffort, crise oligárquica, substituição de importações, mediação trabalhista, vínculo carismático e limites à autonomia sindical.
 - **Página 72.** Big Stick, Boa Vizinhança, circulação cultural de Carmen Miranda e mudança de política externa dos EUA durante a Guerra Fria. Mobilização peronista de outubro de 1945, papel de Evita e sufrágio feminino. A apostila imprime 13.013 para a Lei Evita. O número correto é 13.010.
 - **Página 73.** Nacionalizações e crise do peronismo, golpe de 1955 e retorno de Perón em 1973. Reforma agrária cardenista, base camponesa e expropriação do petróleo em 1938.
+
+### Revisando, pp. 74–76, questões 1–10
+
+1. **UFU-MG, p. 74.** B. O Estado respondia a pressões de sua base urbana e procurava conduzir sua participação por meio da mediação trabalhista.
+2. **UEL-PR, p. 74.** E. Vargas, Perón e Cárdenas são exemplos estudados em realidades nacionais distintas.
+3. **UEL-PR, p. 74.** A. A ligação carismática com setores populares coexistia com limites à organização autônoma de classe.
+4. **UEPG-PR 2017, pp. 74–75.** 02 + 08 = 10. Trabalhismo, nacionalismo e centralização são pertinentes. O apoio agrário aristocrático e a liberdade de imprensa não foram características gerais. A relação com a Igreja variou entre os países.
+5. **Unicamp-SP 2016, p. 75.** D. O uso histórico do conceito para a América Latina associa industrialização, urbanização e lideranças carismáticas.
+6. **UEM-PR 2016, p. 75.** 01 + 04 + 08 = 13. Nacionalismo, centralização e reformas sociais aparecem em graus distintos, como as legislações trabalhistas brasileira e argentina e as reformas agrárias mexicana e guatemalteca.
+7. **UEPG-PR 2016, p. 75.** 04 + 16 = 20. As lideranças ganharam espaço com o desgaste das forças tradicionais. Nacionalismo, trabalhismo e tutela sindical assumiram formas distintas. O cardenismo teve importante base camponesa.
+8. **UFG-GO, p. 76.** A. A questão aponta para a combinação de mobilização de massas e práticas autoritárias como elementos da comparação com o fascismo.
+9. **UFU-MG, p. 76.** D. A propaganda projetava Perón como protetor dos trabalhadores e associava a assistência aos descamisados à imagem pública de Evita.
+10. **FMP-RJ, p. 76.** C. Cárdenas respondeu à reivindicação camponesa por ampliação da reforma agrária e conquistou apoio entre beneficiários.

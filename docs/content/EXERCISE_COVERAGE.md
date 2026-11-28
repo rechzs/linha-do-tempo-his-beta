@@ -1171,3 +1171,22 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 ### Texto complementar, p. 63
 
 - **Rafael Nascimento Gomes, “O Plano Cohen: ficção e realidade na antessala do Estado Novo”.** O excerto associa a credibilidade pública da fraude às disputas da década de 1930 e à repressão após os levantes de 1935. A cronologia incorpora a divulgação radiofônica em setembro de 1937, exemplos das alegações do documento e a exploração política dessas alegações antes do golpe. A explicação distingue a divulgação do plano em 1937 da criação do DIP em 1939.
+
+### Exercícios complementares, pp. 64–67
+
+- **Q1 · Uece 2024.** B, V–F–F–F. A Carta de 1937 teve inspiração autoritária polonesa. A aproximação com Washington esteve ligada à guerra e à negociação econômica. A política industrial foi intervencionista. A base queremista incluiu trabalhadores, com apoios políticos e empresariais específicos.
+- **Q3 · Unicamp-SP.** A perda de influência paulista após 1930 e a intervenção federal em São Paulo geraram tensões. A Constituinte permitiria limitar os poderes provisórios de Vargas, restabelecer a representação e redefinir a autonomia estadual.
+- **Q6 · Unesp 2020.** O Estado Novo fechou o Congresso e concentrou poderes no Executivo. Depois da deposição, José Linhares assumiu interinamente e as eleições de dezembro de 1945 escolheram o presidente e os parlamentares da Constituinte. A Carta de 1946 restaurou a separação de poderes e as liberdades civis.
+- **Q8 · UEG-GO 2023.** D. O cordel descreve a outorga da Constituição de 1937 após o Governo Constitucional de Vargas.
+- **Q9 · Enem 2022.** D. O condicionamento de benefícios ligados à importação de papel permitia pressionar jornais e periódicos. A data de 1937 apresentada no enunciado diverge da criação do DIP em 1939.
+- **Q10 · FMJ-SP 2021.** C. A intervenção estatal em setores como siderurgia e energia ampliou a capacidade industrial e buscou reduzir a dependência de manufaturados importados.
+- **Q11 · UEPG-PR 2020.** 01 + 04 = 05. As guerras ampliaram a presença feminina em vários setores. Mulheres já trabalhavam em fábricas no Brasil antes de 1930. A CLT original incluía disposições sobre o trabalho feminino.
+- **Q12 · UFMS 2022.** C. O Ministério do Trabalho, Indústria e Comércio e a Carteira de Trabalho integraram a institucionalização das relações de trabalho após 1930. A CLT data de 1943.
+
+As questões 2, 4, 5 e 7 têm fontes visuais que ainda exigem conferência na página renderizada.
+
+### BNCC em foco, pp. 67–68, questões 1–3
+
+1. **Enem PPL 2020.** C. A exclusão dos analfabetos restringiu o eleitorado mesmo com o reconhecimento do sufrágio feminino e o retorno das eleições.
+2. **Mackenzie-SP 2019.** E. Prestes invoca os levantes tenentistas de 1922 e 1924 e a marcha da Coluna como antecedentes da mobilização da ANL em 1935. O manifesto antecede o Estado Novo.
+3. **UFJF-MG 2017.** Discursiva. A primeira canção, de 1940, exalta o trabalho disciplinado no contexto do Estado Novo. A segunda, de 2006, destaca condições de trabalho como salário insuficiente, ameaça de demissão e dificuldade de exercer uma profissão compatível com a formação.

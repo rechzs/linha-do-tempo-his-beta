@@ -1226,3 +1226,13 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 8. **UEPG-PR 2020, p. 78.** 01 + 02 + 04 + 08 = 15. Reforma agrária no México, ampliação de direitos com controle social, apoio católico a Vargas e participação de intelectuais no Estado e na imprensa. O item 16 ignora as nacionalizações peronistas.
 9. **Udesc, p. 78.** C, V–F–V–V–F. A questão trata dos casos clássicos do século XX. A reforma agrária teve papel central no México, com trajetórias distintas na Argentina e no Brasil.
 10. **Fuvest-SP, p. 78.** B. Vargas, Cárdenas e Perón buscaram apoio de setores populares com bases sociais e políticas diferentes.
+
+### Texto complementar, p. 79
+
+- **Ângela de Castro Gomes, “O populismo e as ciências sociais no Brasil”.** Distinguir as hipóteses do modelo sociológico, como a suposta ausência de consciência de classe, de uma descrição factual do comportamento dos trabalhadores. O excerto relaciona a transformação econômica à participação política e situa a experiência democrática dos anos JK no debate. [Artigo na Revista Tempo](https://www.historia.uff.br/tempo/artigos_dossie/artg2-2.pdf).
+
+### Exercícios complementares, p. 80, questões 1–3
+
+1. **Fuvest-SP 2017.** Discursiva. Vargas, no Brasil, e Cárdenas, no México, buscaram apoio popular por meio de políticas estatais. A legislação trabalhista e a mobilização urbana foram centrais no caso brasileiro. No México, a reforma agrária fortaleceu a base camponesa.
+2. **PUC-Campinas 2019.** B. O governo Cárdenas aprofundou a reforma agrária prevista na ordem constitucional revolucionária e acolheu refugiados republicanos espanhóis. O asilo a Trotsky é outro exemplo de acolhimento.
+3. **FGV-SP 2015.** Discursiva. A assistência social, o contato com trabalhadores e a campanha pelo voto feminino deram a Evita papel próprio na construção do peronismo. A disputa por seu corpo após 1955 revela a força política de sua memória.

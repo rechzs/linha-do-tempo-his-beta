@@ -1259,3 +1259,10 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Páginas 96–98, industrialização e concentração.** Relação entre pesquisa, produção industrial e circulação. Canal de Suez, Restauração Meiji, crise de 1873, cartéis, trustes, holdings, financiamento bancário e distinção entre taylorismo e fordismo.
 - **Páginas 99–103, imperialismo e África.** Formas de controle e interpretação econômica de Hobson. A cronologia explica o alcance das regras de Berlim e distingue a conferência da posterior ocupação e demarcação territorial. Acrescenta o Estado Livre do Congo, o movimento de Urabi, as duas guerras anglo-bôeres e formas de resistência africana. Os campos e a mortalidade civil foram situados na segunda guerra anglo-bôer.
 - **Páginas 103–107, imperialismo na Ásia.** Expansão do poder da Companhia Britânica das Índias Orientais, causas da Revolta dos Sipaios e transição para o Raj. A cronologia distingue as duas Guerras do Ópio e explica concessões, extraterritorialidade e resistências. A fase de governo direto britânico termina em 1947, ano da independência e da partição.
+
+### Revisando, pp. 108–109, questões 7–10
+
+- **Q7 · UEM-PR 2019.** 01 + 02 + 08 + 16 = 27. A fábrica reuniu proprietários e assalariados em posições desiguais, e as condições de trabalho provocaram protestos. Separação de poderes e Estado de Direito são princípios do liberalismo político. A liberdade de iniciativa é central ao liberalismo econômico. O fascismo surgiu no século XX.
+- **Q8 · PUC-SP.** E. A integração mundial descrita por Hobsbawm liga transportes e comunicações ao expansionismo de potências ocidentais na África, na Ásia e no Pacífico.
+- **Q9 · UEG-GO.** A. A missão civilizadora serviu de justificativa ideológica para a dominação. O contraste da questão com a expansão da fé no século XVI destaca a mudança de ênfase. A atuação de missionários cristãos também integrou a expansão imperial do século XIX.
+- **Q10 · Uece 2017.** D. O excerto associa a Segunda Revolução Industrial, a concentração de capital e a disputa por matérias-primas ao imperialismo e ao agravamento das rivalidades internacionais.

@@ -1599,3 +1599,16 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 13. **UEMG 2019.** B. A Lei de Segurança Nacional de 1967 enquadrou a oposição na lógica da segurança nacional, com penas severas para condutas definidas pelo regime como ameaças à ordem.
 14. **ESPM-SP 2019.** D. O AI-12 entregou o Executivo aos três ministros militares durante o afastamento de Costa e Silva, impedindo a posse constitucional do vice Pedro Aleixo. A junta governou até a posse de Médici, em 30 de outubro de 1969.
 15. **PUC-Rio 2020.** A, a incorreta. A censura da ditadura combinou critérios políticos e morais. O controle atingiu denúncias da repressão e produções julgadas ofensivas aos costumes.
+
+### Exercícios propostos, pp. 51–54, questões 16–25
+
+16. **Unicamp-SP 2018.** B. Em *O Bem-Amado*, Dias Gomes satiriza o arbítrio por meio de um governante que trata a imprensa crítica como inimigo interno e invoca a democracia para justificar a repressão.
+17. **Unesp 2021.** A. Na leitura proposta, a inversão de provérbios e o chamado à ação em “Bom conselho” evocam a resistência popular sob o regime civil-militar.
+18. **Unicamp-SP 2024.** D. A Doutrina de Segurança Nacional serviu de justificativa para perseguir opositores tratados como inimigos internos. O caso Herzog documenta a violência praticada pelo aparato repressivo.
+19. **UEA-AM 2023.** D. A Transamazônica integrou um projeto estatal de ocupação territorial, com colonização dirigida e estímulo à migração de trabalhadores nordestinos para a região.
+20. **Enem 2018.** B. Ao devolver seu passaporte em solidariedade aos perseguidos, Henfil expôs a continuidade de restrições políticas durante a distensão de Geisel.
+21. **Fuvest-SP 2024.** Discursiva. O indicador é o crescimento anual do PIB real brasileiro, que superou as taxas da América Latina e do mundo em todos os anos da tabela e chegou a 14% em 1973. A inflação medida pelo IGP caiu de 25,5% para 15,5% entre 1968 e 1973, com pequenas oscilações. O arrocho salarial e a concentração de renda limitaram o ganho de poder aquisitivo das camadas mais pobres.
+22. **UFRGS 2025.** C. As mortes de Vladimir Herzog e Manuel Fiel Filho sob custódia expuseram a continuidade da violência dos órgãos de repressão durante a abertura. O excerto situa a morte de Herzog no dia 26. A documentação reunida na auditoria da p. 42 registra 25 de outubro de 1975.
+23. **Uece 2023.** C. Após a reforma de 1979, a ARENA deu lugar ao PDS. O campo oposicionista passou a contar com PMDB, PDT, PTB e PT, entre outras legendas. O PT se formou com base no novo sindicalismo e em movimentos sociais.
+24. **FGV-SP 2023.** D. A década de 1980 marcou a transição ao governo civil, a Constituição de 1988 e a volta da eleição direta para presidente em 1989.
+25. **UFJF/Pism-MG 2023.** D. As Diretas Já reuniram partidos, movimentos sociais e outros setores em torno do restabelecimento do voto direto para presidente. A campanha ganhou força em 1984, e a emenda ficou abaixo do quórum exigido.

@@ -968,10 +968,16 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 
 Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111–113. A carreira de Napoleão tornou-se símbolo de ascensão por mérito. O autor distingue a estabilização institucional sob Napoleão da ruptura com o programa igualitário jacobino.
 
-### Exercícios complementares, pp. 204–205, questões 1–5
+### Exercícios complementares, pp. 204–206, questões 1–11
 
 1. **UFSC 2023, p. 204.** 02 + 08 + 32 = 42. A Constituição instituiu uma república federativa e presidencial. O Destino Manifesto justificou a expansão, realizada por compras, acordos e guerra contra o México. A escravidão e sua expansão estiveram no centro da Guerra de Secessão.
 2. **UFBA, p. 205.** As declarações de 1776 e 1789 mobilizaram direitos naturais e igualdade jurídica. Ambas contestaram o poder arbitrário e fundamentaram a autoridade política nos governados ou na nação.
 3. **Unicamp-SP 2025, p. 205.** Para Arendt, liberdade política e novo começo convergem na fundação de outra ordem. Ideias de direitos e autogoverno circularam pelo Atlântico, e a ruptura colonial levou à criação de uma república constitucional. A linguagem da liberdade coexistiu com a escravidão. A 13ª Emenda, em 1865, aboliu a escravidão nacionalmente, exceto como punição por crime. A fundação ocorreu no fim do século XVIII.
 4. **Fuvest-SP 2023, p. 205.** O trecho tematiza a exploração dos mineiros. A consciência de interesses comuns e a disposição para a organização coletiva mostram mudanças em curso. A Revolução Francesa fornece a referência da igualdade jurídica e ajuda a denunciar sua distância em relação à experiência social dos operários.
 5. **UFRJ, p. 205.** A Lei do Selo de 1765 exigiu selos tributados em documentos e impressos. A Declaração defende o direito de resistência: o povo pode substituir um governo que, por abusos sistemáticos, deixe de respeitar os direitos que deveria garantir.
+6. **Uerj, p. 206.** Raynal defende liberdade de consciência e leis que protejam os governados contra o arbítrio. A cobrança de tributos decididos em Londres sem representantes eleitos pelos colonos agravou a ruptura.
+7. **Unicamp-SP, p. 206.** A cunhagem própria expressava soberania e identidade republicana. A tributação sem representação e o endurecimento do controle comercial britânico contribuíram para a ruptura. Sob Bretton Woods, outras moedas mantinham paridades em relação ao dólar, conversível oficialmente em ouro.
+8. **FCL-SP, p. 206.** D. Guerra Civil dos EUA (1861–1865), Guerra da Tríplice Aliança (1864–1870) e Guerra do Pacífico (1879–1884) foram conflitos americanos do século XIX que influenciaram a consolidação de Estados e fronteiras.
+9. **Uefs-BA, p. 206.** D. Os três processos integraram um contexto de ascensão do capitalismo, com ritmos e relações de trabalho diferentes.
+10. **Uerj, p. 206.** A Revolução Francesa ampliou a circulação da linguagem dos direitos e dividiu as elites coloniais. Pessoas escravizadas se apropriaram dessas ideias e organizaram uma insurreição que resultou em abolição e independência. No Brasil, elites escravistas temiam a difusão do exemplo haitiano.
+11. **FICSAE-SP 2022, p. 206.** C. Assim como na questão proposta 11, o excerto de Gorender relaciona a revolução negra de Saint-Domingue à luta por liberdade e igualdade na Revolução Francesa.

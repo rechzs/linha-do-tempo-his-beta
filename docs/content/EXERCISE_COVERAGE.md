@@ -1273,7 +1273,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Q9 · UEG-GO.** A. A missão civilizadora serviu de justificativa ideológica para a dominação. O contraste da questão com a expansão da fé no século XVI destaca a mudança de ênfase. A atuação de missionários cristãos também integrou a expansão imperial do século XIX.
 - **Q10 · Uece 2017.** D. O excerto associa a Segunda Revolução Industrial, a concentração de capital e a disputa por matérias-primas ao imperialismo e ao agravamento das rivalidades internacionais.
 
-### Exercícios propostos, pp. 109–114, questões 1–25
+### Exercícios propostos, pp. 109–116, questões 1–32
 
 1. **Udesc 2019, p. 109.** D, leitura da formulação da questão. O nazismo perseguiu comunistas e Goulart propôs reformas. A segunda afirmação descreve uma transição política no marxismo. A sociedade comunista projetada seria sem classes.
 2. **Unesp 2022, p. 109.** A. Proudhon critica a propriedade que sustenta a exploração e valoriza a liberdade individual e associativa.
@@ -1300,3 +1300,10 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 23. **Fuvest-SP 2023, p. 114.** Discursiva. **a)** Exploração dos mineiros e formação de uma consciência coletiva. **b)** O trecho indica que os trabalhadores começam a questionar suas condições e a imaginar uma reação organizada. **c)** A Revolução Francesa fornece a linguagem da igualdade civil e um precedente de mobilização popular contra uma ordem percebida como injusta.
 24. **Enem 2022, p. 114.** B. A data comum e a manifestação pública ajudaram a afirmar a identidade coletiva da classe operária.
 25. **FMP-RJ 2019, p. 114.** B. O crescimento das redes ferroviárias e da capacidade da navegação a vapor favoreceu o acesso a mercados e o escoamento de mercadorias. A tabela ilustra a expansão dos transportes que apoiou a integração econômica e imperial.
+26. **Enem PPL 2016, p. 115.** D. A aplicação da eugenia legitimou políticas coercitivas, incluindo confinamento e esterilização compulsória.
+27. **UPE 2018, p. 115.** C. O darwinismo social foi empregado para justificar a dominação imperial na África e na Ásia.
+28. **UFPR 2023, p. 115.** B. O imperialismo britânico utilizou hierarquias raciais para legitimar a dominação.
+29. **Unesp 2021, p. 115.** B. As classificações raciais funcionaram como justificativas ideológicas para a exploração e o controle colonial.
+30. **Unesp 2023, pp. 115–116.** E. A publicidade do sabonete Pears evidencia a dimensão mercantil da expansão britânica. A venda de manufaturados e a difusão de imagens da missão civilizadora podiam caminhar juntas.
+31. **Famerp-SP 2023, p. 116.** D. As potências dividiram áreas coloniais conforme interesses externos. A competição imperial agravou as rivalidades que antecederam a Primeira Guerra Mundial.
+32. **PUC-Rio 2023, p. 116.** B. A representação escolar combina expansão comercial e a ideologia da missão civilizadora, que atribuía superioridade aos colonizadores.

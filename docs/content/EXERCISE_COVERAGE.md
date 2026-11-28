@@ -921,7 +921,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 9. **UFPR 2023, p. 191.** C. A ideia de uma missão providencial e civilizadora legitimou a expansão territorial dos Estados Unidos. A Doutrina Monroe dizia respeito à política perante potências europeias nas Américas.
 10. **UFRGS 2018, p. 192.** A. A Ku Klux Klan defendeu a supremacia branca e empregou violência para impedir a participação política negra e preservar a hierarquia racial.
 
-### Exercícios propostos, pp. 192–193, questões 1–7
+### Exercícios propostos, pp. 192–195, questões 1–12
 
 1. **PUC-Campinas 2022, p. 192.** B. A Lei do Açúcar reforçou a fiscalização aduaneira, e a Lei do Selo tributou documentos e impressos. Ambas integraram a política de ampliação da arrecadação britânica após a Guerra dos Sete Anos.
 2. **Fuvest-SP 2022, p. 192.** Vida, liberdade e busca da felicidade são direitos enumerados. Darnton interpreta a busca da felicidade em relação à fórmula que mencionava a propriedade. A declaração admite substituir um governo quando ele atenta contra os direitos que deveria proteger.
@@ -930,3 +930,8 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 5. **Uece 2023, p. 193.** B (I e II). As medidas coercitivas agravaram a crise. A Festa do Chá contestou a política britânica. A França combateu ao lado dos colonos, e a escravidão persistiu de forma desigual entre os estados.
 6. **Mackenzie-SP, p. 193.** A. A ruptura com a metrópole serviu de referência a outros movimentos emancipatórios americanos. Direitos e participação política permaneceram desiguais.
 7. **Unemat-MT, p. 193.** E. França e Espanha combateram a Grã-Bretanha, com papéis diplomáticos e militares distintos. As regras de sufrágio ficavam a cargo dos estados, e a Lei do Chá favorecia a Companhia das Índias Orientais.
+8. **Enem 2020, p. 194.** B. A partilha da herança favoreceu a dispersão das propriedades e do poder. No vocabulário das alternativas, essa transformação criou ambiente propício à consolidação de valores burgueses.
+9. **Enem, p. 194.** C. Direitos naturais e legitimidade política derivada dos governados aproximam os dois processos das ideias iluministas. A independência dos EUA em 1776 antecede a Revolução Francesa de 1789.
+10. **Unioeste-PR 2017, p. 194.** C é a alternativa esperada. O Segundo Congresso Continental começou em maio de 1775 e aprovou a Declaração em 4 de julho de 1776. A Guerra dos Cem Anos teve fases entre 1337 e 1453. A Primeira Guerra Mundial ocorreu entre 1914 e 1918. A Guerra do Vietnã terminou com a vitória do Norte, e a Revolução Cubana derrubou Batista.
+11. **FICSAE-SP 2022, pp. 194–195.** C. O texto relaciona os ideais de liberdade e igualdade da Revolução Francesa à ação dos revolucionários negros em Saint-Domingue. Napoleão enviou tropas para retomar o controle da colônia. A independência haitiana foi proclamada em 1804 sob Dessalines.
+12. **Uefs-BA 2017, p. 195.** D. O haitianismo expressa o temor de elites escravistas de que a insurreição e a abolição em Saint-Domingue inspirassem revoltas em outros territórios, inclusive no Brasil.

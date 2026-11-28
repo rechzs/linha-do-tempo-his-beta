@@ -1251,3 +1251,4 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 ### Revisão da exposição
 
 - **Páginas 83–85, liberalismo.** Relação com direitos individuais e limitação constitucional do poder. Diferença entre igualdade jurídica e sufrágio amplo. Tirania da maioria, utilitarismo, princípio do dano e três argumentos de Mill para a liberdade de expressão. Concorrência, preços e funções públicas em Adam Smith.
+- **Páginas 86–88, socialismos e anarquismo.** Saint-Simon, Fourier e Owen apresentam propostas distintas. O rótulo “utópico” é contextualizado como categoria retrospectiva. Materialismo histórico, forças produtivas, relações de produção, força de trabalho e mais-valia foram vinculados à análise marxista do capitalismo. A comparação inclui o mutualismo de Proudhon, o federalismo anarquista de Bakunin e a disputa política na Primeira Internacional.

@@ -908,7 +908,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 - **Página 188.** Guerra Hispano-Americana, Tratado de Paris, ocupação de Cuba e Emenda Platt. Filipinas, Canal do Panamá e ocupações de Haiti e República Dominicana. Para o Havaí, a revisão distingue deposição (1893), anexação (1898), organização como território (1900) e admissão como estado (1959). [Tratado de Paris, documentação diplomática](https://history.state.gov/historicaldocuments/frus1898/d863) · [National Archives, anexação do Havaí](https://www.archives.gov/milestone-documents/joint-resolution-for-annexing-the-hawaiian-islands) · [National Archives, admissão do Havaí](https://www.archives.gov/legislative/features/hawaii).
 - **Página 189.** Rivalidade por rotas de canal na Nicarágua, governo de William Walker, Tratado Bryan–Chamorro, resistência de Sandino e ascensão da Guarda Nacional. O assassinato de Sandino ocorreu em 1934, antes de Somoza assumir a presidência.
 
-### Revisando, pp. 190–191, questões 1–9
+### Revisando, pp. 190–192, questões 1–10
 
 1. **UFRGS, p. 190.** D (1 e 2). A Declaração de 1776 afirma a igualdade natural, os direitos inalienáveis e o consentimento dos governados. A escravidão e a expropriação indígena persistiram.
 2. **PUC-PR, p. 190.** B é a alternativa esperada, com ressalva cronológica. A Lei do Chá de 1773 manteve o imposto preexistente sobre o chá e favoreceu a Companhia das Índias Orientais. O protesto de Boston levou a medidas punitivas. O reconhecimento da independência veio em 1783, após a guerra.
@@ -919,3 +919,14 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 7. **ESPM-SP 2019, p. 191.** E. Em 9 de novembro de 1799 (18 Brumário), a articulação civil e militar em torno de Napoleão derrubou o Diretório e abriu caminho ao Consulado.
 8. **UEM-PR 2018, p. 191.** 01 e 02 descrevem efeitos da guerra sobre as exportações brasileiras e a migração de famílias confederadas. A assertiva 08 usa um lema posterior e extrapola o alcance da mensagem de Monroe, voltada a novas colonizações e intervenções europeias no contexto das independências americanas. A importação de algodão brasileiro não motivou a guerra. A Reconstrução promoveu medidas de apoio a libertos, e a desigualdade racial persistiu.
 9. **UFPR 2023, p. 191.** C. A ideia de uma missão providencial e civilizadora legitimou a expansão territorial dos Estados Unidos. A Doutrina Monroe dizia respeito à política perante potências europeias nas Américas.
+10. **UFRGS 2018, p. 192.** A. A Ku Klux Klan defendeu a supremacia branca e empregou violência para impedir a participação política negra e preservar a hierarquia racial.
+
+### Exercícios propostos, pp. 192–193, questões 1–7
+
+1. **PUC-Campinas 2022, p. 192.** B. A Lei do Açúcar reforçou a fiscalização aduaneira, e a Lei do Selo tributou documentos e impressos. Ambas integraram a política de ampliação da arrecadação britânica após a Guerra dos Sete Anos.
+2. **Fuvest-SP 2022, p. 192.** Vida, liberdade e busca da felicidade são direitos enumerados. Darnton interpreta a busca da felicidade em relação à fórmula que mencionava a propriedade. A declaração admite substituir um governo quando ele atenta contra os direitos que deveria proteger.
+3. **Uece 2017, pp. 192–193.** D. Os textos relacionam a distribuição fundiária a diferenças regionais entre produção familiar diversificada e grandes propriedades exportadoras. As duas regiões estavam conectadas por circuitos comerciais.
+4. **Unicamp-SP 2022, p. 193.** B. Paine distingue sociedade de governo, critica a monarquia hereditária e oferece argumentos para o movimento de independência. O trecho é de *Senso comum* (1776), obra distinta de *Os direitos do homem* (1791–1792).
+5. **Uece 2023, p. 193.** B (I e II). As medidas coercitivas agravaram a crise. A Festa do Chá contestou a política britânica. A França combateu ao lado dos colonos, e a escravidão persistiu de forma desigual entre os estados.
+6. **Mackenzie-SP, p. 193.** A. A ruptura com a metrópole serviu de referência a outros movimentos emancipatórios americanos. Direitos e participação política permaneceram desiguais.
+7. **Unemat-MT, p. 193.** E. França e Espanha combateram a Grã-Bretanha, com papéis diplomáticos e militares distintos. As regras de sufrágio ficavam a cargo dos estados, e a Lei do Chá favorecia a Companhia das Índias Orientais.

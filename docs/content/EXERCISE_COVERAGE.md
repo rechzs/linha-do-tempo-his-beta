@@ -1447,3 +1447,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 8. **Uece 2023.** C, I e III. A expectativa bolchevique inicial era de expansão revolucionária. A NEP reabriu espaço para o mercado em 1921. A planificação sob Stálin priorizou a indústria pesada.
 9. **Uema 2020.** D. Lênin liderou os bolcheviques, que transferiram poder ao novo governo soviético e nacionalizaram bancos e empresas. A URSS foi fundada em 1922.
 10. **Unisc-RS 2018.** D, I, II e IV. Repressão de 1905, oposição à guerra e experiência dos sovietes favoreceram a mobilização. A NEP é de 1921 e Brest-Litovsk, de 1918.
+
+### Texto complementar, p. 158
+
+- **Megan Trudell, “Revolução Russa: as mulheres de 1917”.** A cronologia situa a greve das tecelãs de Vyborg nos calendários juliano e gregoriano e liga as reivindicações por abastecimento e melhores condições de trabalho às palavras de ordem contra a guerra. A interpretação de Trudell destaca a iniciativa das operárias na articulação entre fábricas e na busca de apoio entre soldados. [Texto publicado pela Boitempo](https://blogdaboitempo.com.br/2017/06/14/as-mulheres-de-1917-especial-revolucao-russa/).

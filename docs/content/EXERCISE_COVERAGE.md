@@ -1150,7 +1150,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 9. **Uece 2018, pp. 58–59.** C. A CLT consolidou direitos e integrou uma política de controle sindical e aproximação do operariado urbano.
 10. **Mackenzie-SP 2019, p. 59.** B. A luta ao lado dos Aliados fortaleceu as pressões internas por abertura democrática durante a ditadura.
 
-### Exercícios propostos, pp. 59–61, questões 1–12
+### Exercícios propostos, pp. 59–62, questões 1–15
 
 1. **ESPM-SP 2023, p. 59.** D. A Justiça Eleitoral, seu Tribunal Superior e o primeiro Código Eleitoral surgiram em 1932, após a ruptura de 1930, em resposta às fraudes da Primeira República.
 2. **FMP-RJ 2023, p. 59.** A. A trajetória de Bertha Lutz e da federação sufragista mostra a mobilização que antecedeu o reconhecimento do voto feminino.
@@ -1164,3 +1164,6 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 10. **Enem Digital 2020, p. 61.** B. O regime instrumentalizou o rádio e sua programação popular para ampliar o alcance da propaganda política.
 11. **UFPR 2024, p. 61.** B. A Constituição de 1988 reconheceu a diversidade das organizações sociais indígenas e direitos sobre as terras tradicionalmente ocupadas.
 12. **Unesp 2024, p. 61.** E. A retração do mercado internacional gerou excedentes. A destruição do café ajudou a sustentar os preços e socorrer o setor exportador.
+13. **Unesp 2023, p. 62.** D. A derrota do Eixo evidenciou a contradição entre a participação brasileira na vitória aliada e a persistência da ditadura no Brasil.
+14. **Unicamp-SP 2023, p. 62.** Discursiva. **a)** A transmissão oficial no centenário apresentou o rádio como sinal de modernidade e ampliou simbolicamente a participação na celebração da Independência. **b)** A voz presidencial transmitida pelo rádio favorecia o vínculo pessoal entre Vargas e os ouvintes. A propaganda oficial, a programação popular e os ritos cívicos difundiam a imagem do governo e uma ideia de unidade nacional.
+15. **Unip-SP 2023, p. 62.** E. Na charge de abril de 1945, a previsão de um presidente militar e a reação de Vargas satirizam a incerteza da sucessão em meio à crise do Estado Novo.

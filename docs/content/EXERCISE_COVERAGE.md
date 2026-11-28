@@ -1740,3 +1740,13 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 8. **FGV-RJ 2020.** A. A propaganda de 1930 combinou promessas de emprego, financiamento rural e incentivos à indústria com apelos à família, à religião e à propriedade.
 9. **UEPG-PR 2019.** 01 + 02 + 04 = 07 pela leitura das assertivas. Nacionalismo radical, militarismo e antissemitismo integravam a ideologia nazista. O partido atuou com grupos paramilitares nos anos 1920, mas seu salto eleitoral veio a partir de 1930. Hitler escreveu *Mein Kampf* e o nazismo era anticomunista.
 10. **UEL-PR.** A. Mussolini e Hitler chegaram à chefia de governo por nomeação de autoridades do regime anterior. Uma vez no cargo, seus movimentos suprimiram a oposição e usaram o partido único para mobilizar e controlar a sociedade.
+
+### Exercícios propostos, pp. 96–97, questões 1–7
+
+1. **UEM-PR 2019.** 02 + 08 + 16 = 26 pela leitura das assertivas, com gabarito oficial pendente. O New Deal buscou a recuperação econômica, a depressão contraiu o comércio mundial e a instabilidade favoreceu movimentos radicais. O item 04 requer atenção à base de cálculo do desemprego alemão e à data do Plano Dawes, de 1924. A industrialização soviética prosseguiu sob os planos quinquenais.
+2. **Enem 2017.** E. Pela regulação da produção e dos preços e pela recuperação do poder de compra, o New Deal buscou reativar o mercado interno e recompor a acumulação capitalista.
+3. **Unichristus-CE 2022.** D. Investimentos públicos geraram trabalho e renda. A renda adicional estimulava o consumo e favorecia a recuperação da produção.
+4. **EsPCEx-SP 2022.** C, II, III e V. A resposta federal incluiu apoio ao sistema bancário, o seguro-desemprego previsto no Social Security Act de 1935 e programas de obras públicas e emprego.
+5. **PUC-Campinas 2021.** B. O governo ampliou a regulação do crédito, da atividade bancária e dos mercados financeiros para reduzir a instabilidade. Keynes formulou a teoria que leva seu nome.
+6. **Fuvest-SP 2024.** B. Os relatos sobre Wall Street e a crise do café mostram como o colapso atravessou fronteiras e pressionou governos a intervir com regulação e investimentos.
+7. **Mackenzie-SP 2023.** C, a incorreta. O New Deal obteve resultados parciais e sofreu oposição política e judicial. A legenda do enunciado também erra a data: Dorothea Lange fotografou Florence Owens Thompson e seus filhos em Nipomo, Califórnia, em março de 1936. [Acervo da Biblioteca do Congresso dos EUA](https://guides.loc.gov/migrant-mother).

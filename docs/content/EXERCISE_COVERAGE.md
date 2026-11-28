@@ -1119,3 +1119,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 28. **Fuvest-SP 2021, p. 44.** A. Rui Barbosa desqualifica uma dança popular ao compará-la com Wagner, revelando critérios de prestígio cultural de setores da elite republicana.
 29. **UFPR 2023, p. 44.** D. Domínio das oligarquias rurais, coronelismo e fraudes eleitorais alimentaram o descontentamento tenentista.
 30. **Acafe-SC 2019, p. 44.** D. O levante dos 18 do Forte ocorreu em 1922, na Primeira República. Os tenentistas contestavam a ordem oligárquica e defendiam reformas políticas e eleitorais.
+
+### BNCC em foco, pp. 45–46, questões 1–3
+
+1. **Uerj 2017, p. 45.** D. A homenagem a João Cândido reconhece a contribuição de uma liderança negra. Mauá representa iniciativas de modernização econômica no Império.
+2. **Uerj 2018, pp. 45–46.** C. As duas reportagens destacam reivindicações coletivas e repressão policial. Os textos aproximam episódios de 1917 e 2017 em contextos trabalhistas distintos.
+3. **Famerp-SP 2018, p. 46.** B. O cartaz do Partido Democrático critica o controle sobre eleitores favorecido pelo voto a descoberto.

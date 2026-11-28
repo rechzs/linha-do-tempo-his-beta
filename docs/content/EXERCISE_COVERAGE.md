@@ -1087,7 +1087,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 
 Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosac Naify, 2010. O autor relaciona a pressão habitacional à migração e interpreta a influência de Haussmann sobre a reforma carioca como parte de uma política de controle do centro e deslocamento de moradores pobres.
 
-### Exercícios complementares, pp. 37–43, questões 1–24
+### Exercícios complementares, pp. 37–44, questões 1–30
 
 1. **UPF-RS 2020.** A. A Constituição de 1891 consolidou a separação entre Igreja e Estado, reconheceu o casamento civil e determinou o caráter secular dos cemitérios, administrados pela autoridade municipal.
 2. **Unicamp-SP 2021 (adapt.).** A liberdade de culto separou a cidadania civil da adesão ao catolicismo. O reconhecimento estatal do casamento civil permitiu que casais de diferentes crenças tivessem suas uniões reconhecidas independentemente de rito religioso.
@@ -1113,3 +1113,9 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 22. **Uece 2019, p. 42.** B. A mobilização ultrapassou o Cariri e avançou até Fortaleza, levando à queda de Franco Rabelo e à recomposição do poder oligárquico.
 23. **UEPG-PR 2019, pp. 42–43.** 01 + 04 + 08 + 16 = 29. As condições sociais e a religiosidade ajudam a explicar os dois movimentos. No Contestado, somaram-se disputa territorial e interesses ferroviários e madeireiros. Conselheiro morreu durante o cerco final, sem evidência de que tenha tombado em combate como afirma o item 02.
 24. **Uece 2016, p. 43.** A. O excerto trata do Contestado. Autoridades e imprensa recorreram à comparação com Canudos para apresentar a organização sertaneja como ameaça à ordem.
+25. **Fatec-SP 2019, p. 43.** D. Salários baixos favoreciam o emprego de mulheres e crianças para complementar a renda familiar, com remuneração inferior e jornadas extensas.
+26. **Mackenzie-SP, p. 43.** B. A redução das importações durante a Primeira Guerra abriu espaço à produção interna de manufaturados.
+27. **UFPR 2023, p. 44.** A. A antropofagia inspirou o Tropicalismo. O verde-amarelismo foi uma das matrizes intelectuais do integralismo de Plínio Salgado.
+28. **Fuvest-SP 2021, p. 44.** A. Rui Barbosa desqualifica uma dança popular ao compará-la com Wagner, revelando critérios de prestígio cultural de setores da elite republicana.
+29. **UFPR 2023, p. 44.** D. Domínio das oligarquias rurais, coronelismo e fraudes eleitorais alimentaram o descontentamento tenentista.
+30. **Acafe-SC 2019, p. 44.** D. O levante dos 18 do Forte ocorreu em 1922, na Primeira República. Os tenentistas contestavam a ordem oligárquica e defendiam reformas políticas e eleitorais.

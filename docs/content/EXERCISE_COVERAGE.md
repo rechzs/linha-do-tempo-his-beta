@@ -921,7 +921,7 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 9. **UFPR 2023, p. 191.** C. A ideia de uma missão providencial e civilizadora legitimou a expansão territorial dos Estados Unidos. A Doutrina Monroe dizia respeito à política perante potências europeias nas Américas.
 10. **UFRGS 2018, p. 192.** A. A Ku Klux Klan defendeu a supremacia branca e empregou violência para impedir a participação política negra e preservar a hierarquia racial.
 
-### Exercícios propostos, pp. 192–201, questões 1–36
+### Exercícios propostos, pp. 192–203, questões 1–40
 
 1. **PUC-Campinas 2022, p. 192.** B. A Lei do Açúcar reforçou a fiscalização aduaneira, e a Lei do Selo tributou documentos e impressos. Ambas integraram a política de ampliação da arrecadação britânica após a Guerra dos Sete Anos.
 2. **Fuvest-SP 2022, p. 192.** Vida, liberdade e busca da felicidade são direitos enumerados. Darnton interpreta a busca da felicidade em relação à fórmula que mencionava a propriedade. A declaração admite substituir um governo quando ele atenta contra os direitos que deveria proteger.
@@ -959,3 +959,11 @@ Rafael Antunes do Canto, *Olaudah Equiano e a dupla consciência no Atlântico N
 34. **Famema-SP 2022, p. 201.** D (V–F–F). Monroe se opôs a novas colonizações europeias em 1823, no contexto das independências americanas. ‘América para os americanos’ é uma síntese posterior. O Big Stick e a Boa Vizinhança pertencem a outros momentos.
 35. **Fuvest-SP, p. 201.** D. As ferrovias integraram a Califórnia aos mercados e centros populacionais do leste e aceleraram a circulação entre as costas dos Estados Unidos.
 36. **UFU-MG, p. 201.** A. O texto publicado em Boston em 1835 mobiliza conceitos cristãos de pecado e dignidade humana para condenar a escravidão.
+37. **UEM-PR 2016, pp. 201–202.** A soma esperada é 19 (01 + 02 + 16). Jefferson favorecia maior autonomia estadual, enquanto Hamilton defendia fortalecer o governo federal. O desenvolvimento econômico atraiu imigração, com fortes fluxos europeus a partir do século XIX. A expansão continental ocorreu no século XIX, e a guerra com o México começou em 1846. Os danos da Guerra Civil foram desiguais, com destruição mais intensa no Sul. A anexação do Havaí e a Guerra Hispano-Americana ocorreram em 1898.
+38. **UFJF/Pism-MG 2023, p. 202.** A. A pintura *Progresso Americano* associa a expansão ao avanço técnico. A Marcha para o Oeste envolveu expulsão, expropriação e violência contra povos indígenas.
+39. **FGV-SP 2018, p. 202.** A. A carta da Associação Internacional dos Trabalhadores a Lincoln foi escrita durante a Guerra de Secessão e relacionava a luta contra a escravidão aos interesses da classe trabalhadora.
+40. **UFRRJ, pp. 202–203.** E. A disputa sobre a escravidão e sua expansão dividia a União. A capacidade industrial, ferroviária e naval do Norte facilitou o abastecimento de tropas e o bloqueio dos portos confederados.
+
+### Texto complementar, p. 203
+
+Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111–113. A carreira de Napoleão tornou-se símbolo de ascensão por mérito. O autor distingue a estabilização institucional sob Napoleão da ruptura com o programa igualitário jacobino.

@@ -1480,3 +1480,16 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 - **Páginas 10–13, posse de JK e Plano de Metas.** Eleição separada de presidente e vice, intervenção de Lott e governo interino de Nereu Ramos. A Instrução 113 da Sumoc é relacionada aos investimentos estrangeiros. Brasília e Sudene são situadas como respostas distintas à integração territorial e às desigualdades regionais.
 - **Páginas 13–15, Jânio e a crise sucessória de 1961.** Política Externa Independente, condecoração de Che Guevara e interpretação da renúncia. O veto militar, a posse interina de Mazzilli e a campanha radiofônica de Brizola foram ligados ao compromisso parlamentarista e ao retorno do presidencialismo em 1963.
 - **Páginas 15–17, presidencialismo e golpe de 1964.** O Plano Trienal é distinguido das Reformas de Base. A cronologia explica o obstáculo constitucional à reforma agrária, situa o Comício da Central, a Marcha da Família e a crise dos marinheiros, e distingue o início do movimento militar da declaração de vacância da Presidência.
+
+### Revisando, pp. 16–18, questões 1–10
+
+1. **Acafe-SC 2018.** C, a exceção. O BNDE e a Petrobras foram criados no segundo governo Vargas. Dutra está associado à Constituição de 1946, ao alinhamento com os EUA, à ruptura com a URSS e ao Plano SALTE.
+2. **Enem 2021.** A. A divulgação da Carta-Testamento e a notícia da morte de Vargas provocaram manifestações populares imediatas.
+3. **Acafe-SC 2021.** A. Vargas restringiu remessas de lucros ao exterior e criou o BNDE para financiar o desenvolvimento. Carlos Lacerda foi o alvo do atentado da Rua Tonelero.
+4. **Acafe-SC 2021.** C, a exceção. A Petrobras foi criada em 1953, antes da posse de JK. Brasília, o Plano de Metas e a expansão industrial com inflação são características dos anos JK.
+5. **FMP-RJ 2019.** E. A bossa nova e a inauguração de Brasília em 1960 expressaram o otimismo cultural e o projeto de modernização do período.
+6. **Uece 2020.** C. A condecoração de Che Guevara exemplificou a Política Externa Independente e agravou a oposição conservadora a Jânio. A motivação da renúncia segue debatida.
+7. **Uece 2018.** C. Jânio entregou ao Congresso a carta de renúncia em agosto de 1961.
+8. **Acafe-SC 2021.** D, a exceção. Ministros militares tentaram impedir a posse de Jango. A Campanha da Legalidade e o compromisso parlamentarista permitiram a sucessão.
+9. **UEPG-PR 2020.** 01 + 02 + 04 = 07. JK transferiu a capital, Jânio renunciou e Vargas voltou por eleição direta. Jango foi deposto no golpe de 1964.
+10. **Uece 2023.** D, sequência 4–1–3–2. Reformas de Base e deposição identificam Jango. Alinhamento aos EUA identifica Dutra. Condecoração de Che e renúncia identificam Jânio. Plano de Metas e Brasília identificam JK.

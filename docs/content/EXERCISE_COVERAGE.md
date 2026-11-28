@@ -1493,3 +1493,16 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 8. **Acafe-SC 2021.** D, a exceção. Ministros militares tentaram impedir a posse de Jango. A Campanha da Legalidade e o compromisso parlamentarista permitiram a sucessão.
 9. **UEPG-PR 2020.** 01 + 02 + 04 = 07. JK transferiu a capital, Jânio renunciou e Vargas voltou por eleição direta. Jango foi deposto no golpe de 1964.
 10. **Uece 2023.** D, sequência 4–1–3–2. Reformas de Base e deposição identificam Jango. Alinhamento aos EUA identifica Dutra. Condecoração de Che e renúncia identificam Jânio. Plano de Metas e Brasília identificam JK.
+
+### Exercícios propostos, pp. 18–20, questões 1–10
+
+1. **FGV-SP 2019.** B. As intervenções militares de 1945 e 1964 depuseram, respectivamente, Getúlio Vargas e João Goulart. A primeira abriu a transição eleitoral após o Estado Novo e a segunda instaurou uma ditadura. Em 1955, a intervenção de Lott garantiu a posse dos eleitos, o que evidencia a existência de posições distintas nas Forças Armadas.
+2. **UEM-PR 2017.** 01 + 08 = 09 pela leitura das assertivas. A Constituição de 1946 garantiu a liberdade de manifestação e previu o voto a partir dos 18 anos com exclusões, entre elas a dos analfabetos. A campanha pelo monopólio estatal do petróleo reuniu grupos diversos. A legislação trabalhista continuou a excluir, em regra, os trabalhadores rurais da proteção da CLT. Dutra alinhou-se aos EUA e Lacerda fez oposição a Vargas.
+3. **FGV-SP.** D. O Plano SALTE reuniu iniciativas de saúde, alimentação, transporte e energia. O voto feminino já tinha reconhecimento legal e a estrutura sindical corporativa persistiu.
+4. **Cefet-MG 2018.** A, a incorreta. Automóveis, publicidade e eletrodomésticos simbolizaram a modernização, cujo alcance variou por classe social e região.
+5. **FICSAE-SP 2016.** D. A comparação dos gráficos evidencia a força eleitoral do varguismo. Ela aparece no apoio a Dutra em 1945, na eleição de Vargas em 1950 e na aliança PSD–PTB que apoiou JK em 1955.
+6. **Fatec-SP 2023.** E. Rádio, televisão, cinema e imprensa ampliaram a circulação de informações e formaram públicos para a cultura de massa. O rádio já tinha grande alcance antes da inauguração da TV Tupi, em 1950.
+7. **FGV-RJ 2016.** D. Lacerda expressou a oposição de setores conservadores ao trabalhismo, defendendo impedir Vargas de governar mesmo se eleito e empossado.
+8. **Uerj 2024.** A. A lei de 1953 atribuiu à União o monopólio da extração, do refino e de modalidades definidas de transporte. A Petrobras executava as atividades monopolizadas sob a orientação do Conselho Nacional do Petróleo.
+9. **UEMG 2017.** C. O suicídio de Vargas, em 1954, desencadeou manifestações populares e alterou a conjuntura da oposição. Em 1955, a intervenção de Lott assegurou a posse de JK e Jango.
+10. **Famerp-SP 2019.** A. O avanço dos bens de consumo duráveis e dos bens de capital nas décadas de 1940 e 1950 esteve associado à incorporação de tecnologia e capital estrangeiros, particularmente visíveis na expansão automobilística do governo JK.

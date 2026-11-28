@@ -3,6 +3,32 @@ import type { Objective } from './study-bank.js';
 export const cycleThreeBank = {
   '11-guerra-fria-descolonizacao-e-america-latina': [
     {
+      id: 'cone-sul-condor-identificar', eventIds: ['11-1960-1980-ditaduras-na-america-latina'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'cone-sul-condor-identificar-01', version: 1, format: 'short',
+        prompt: 'Como se chamou a articulação entre ditaduras sul-americanas para perseguir opositores além das fronteiras?',
+        answer: 'Operação Condor',
+        alternatives: ['Condor', 'Plano Condor'],
+        explanation: 'Formalizada em 1975, a Operação Condor articulou serviços de diferentes ditaduras do Cone Sul na vigilância e na perseguição transnacional de opositores.',
+      }],
+    },
+    {
+      id: 'cone-sul-seguranca-inimigo-interno', eventIds: ['11-1960-1980-ditaduras-na-america-latina'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'cone-sul-seguranca-inimigo-interno-01', version: 1, format: 'choice',
+        prompt: 'Na Guerra Fria, como a Doutrina de Segurança Nacional foi usada para justificar a repressão nas ditaduras do Cone Sul?',
+        options: [
+          'Ao reservar às Forças Armadas a defesa contra invasões de outros países.',
+          'Ao apresentar movimentos e opositores no próprio país como ameaças à segurança do Estado.',
+          'Ao transferir a aplicação das leis nacionais para tribunais de outros países.',
+        ],
+        answer: 1,
+        explanation: 'A lógica do “inimigo interno” enquadrava a contestação política e social como ameaça à segurança nacional. O anticomunismo da Guerra Fria ajudou esses regimes a justificar a vigilância e a repressão.',
+      }],
+    },
+    {
       id: 'guerra-fria-marshall-identificar', eventIds: ['11-1945-1991-guerra-fria'],
       difficulty: 'easy', skill: 'identification',
       questions: [{
@@ -68,6 +94,37 @@ export const cycleThreeBank = {
     },
   ],
   '12-brasil-de-1945-a-ditadura-militar': [
+    {
+      id: 'ai5-poderes-e-garantias', eventIds: ['12-1968-1974-anos-de-chumbo'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'ai5-poderes-e-garantias-01', version: 1, format: 'multiple',
+        prompt: 'Quais medidas do AI-5 ampliaram o poder do Executivo ou reduziram as garantias contra seus atos?',
+        options: [
+          'Permitir que o presidente decretasse o recesso do Legislativo.',
+          'Exigir autorização prévia do Congresso para intervir em estados e municípios.',
+          'Suspender o habeas corpus em crimes políticos e nas outras categorias previstas pelo ato.',
+          'Impedir a revisão judicial dos atos praticados com base no AI-5.',
+        ],
+        answer: [0, 2, 3],
+        explanation: 'Os artigos 2º, 10 e 11 tratavam do recesso legislativo, da suspensão do habeas corpus em casos especificados e da exclusão do controle judicial. O artigo 3º permitia intervenções sem as limitações previstas na Constituição.',
+      }],
+    },
+    {
+      id: 'anos-chumbo-doi-codi-dops', eventIds: ['12-1968-1974-anos-de-chumbo'],
+      difficulty: 'medium', skill: 'comparison',
+      questions: [{
+        id: 'anos-chumbo-doi-codi-dops-01', version: 1, format: 'choice',
+        prompt: 'Qual alternativa distingue o DOI-CODI do DOPS nos Anos de Chumbo?',
+        options: [
+          'O DOI-CODI era a polícia política estadual e o DOPS respondia aos comandos do Exército.',
+          'Os dois nomes designavam o mesmo órgão estadual de polícia política.',
+          'O DOI-CODI integrava uma estrutura repressiva sob comando do Exército e o DOPS atuava como polícia política estadual.',
+        ],
+        answer: 2,
+        explanation: 'O CODI coordenava a repressão na área militar e o DOI atuava em campo. Os DOPS pertenciam às estruturas estaduais de polícia política. Havia colaboração, circulação de informações e sobreposição de tarefas entre esses órgãos.',
+      }],
+    },
     {
       id: 'legalidade-posse-jango', eventIds: ['12-1961-1964-joao-goulart'],
       difficulty: 'easy', skill: 'identification',

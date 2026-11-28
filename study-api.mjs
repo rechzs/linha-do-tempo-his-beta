@@ -5,7 +5,7 @@ import { gradeAttempt, publicQuestion } from './dist/study-attempt.js';
 import { lessonExperience } from './dist/study-experience.js';
 import { studyProgress } from './dist/study-progress.js';
 import { createStudyScheduler } from './dist/study-scheduler.js';
-import { lessonConstraints, planLesson, probeSchedule, reviewableObjectives } from './study-queue.mjs';
+import { lessonConstraints, minimumProbeDelayHours, planLesson, probeSchedule, reviewableObjectives } from './study-queue.mjs';
 
 const uuidPattern = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
 const day = 86_400_000;
@@ -296,10 +296,18 @@ async function overview(db, learnerId, scheduler, user) {
     SELECT count(*) FILTER (WHERE reason = 'new')::int AS first_total,
       count(*) FILTER (WHERE reason = 'new' AND a.correct)::int AS first_correct,
       count(*) FILTER (WHERE reason = 'probe')::int AS probe_total,
-      count(*) FILTER (WHERE reason = 'probe' AND a.correct)::int AS probe_correct
+      count(*) FILTER (WHERE reason = 'probe' AND a.correct)::int AS probe_correct,
+      count(*) FILTER (WHERE delayed)::int AS delayed_total,
+      count(*) FILTER (WHERE delayed AND a.correct)::int AS delayed_correct
     FROM study.attempt a JOIN study.session_item i ON a.item_id = i.id
+    LEFT JOIN LATERAL (
+      SELECT i.presented_at - max(past.submitted_at) >= make_interval(hours => $2) AS delayed
+      FROM study.session_item old JOIN study.attempt past ON past.item_id = old.id
+      WHERE old.learner_id = i.learner_id AND old.objective_id = i.objective_id
+        AND past.submitted_at < i.presented_at
+    ) history ON i.reason IN ('probe', 'due', 'slow') AND a.grade IS NOT NULL
     WHERE a.learner_id = $1
-  `, [learnerId]);
+  `, [learnerId, minimumProbeDelayHours]);
   const { rows: memories } = await db.query('SELECT card FROM study.memory WHERE learner_id = $1 ORDER BY due_at', [learnerId]);
   const { rows: [session] } = await db.query(`
     SELECT EXISTS (SELECT 1 FROM study.session WHERE learner_id=$1 AND finished_at IS NULL) AS open
@@ -328,6 +336,7 @@ async function overview(db, learnerId, scheduler, user) {
     metrics: {
       firstAttempt: { correct: counts.first_correct, total: counts.first_total },
       delayedProbe: { correct: counts.probe_correct, total: counts.probe_total },
+      delayedReview: { correct: counts.delayed_correct, total: counts.delayed_total },
       reviewsDue: reviews.filter(item => item.due_at <= now).length,
       nextReview,
       cards: memories.map(({ card }) => ({ objectiveId: card.cardId, ...scheduler.memory({

@@ -424,12 +424,12 @@ export function createInlineStudy(panel, { onProgress, onExit, eventTitles, canR
     screen(unlocked ? 'Próximo bloco liberado' : 'Prática concluída');
     showExperience(experience);
     if (unlocked) frame.append(make('p', 'Os próximos capítulos já estão disponíveis na linha do tempo.'));
-    const { firstAttempt, delayedProbe, reviewsDue, cards } = progress.metrics;
+    const { firstAttempt, delayedProbe, delayedReview = delayedProbe, reviewsDue, cards } = progress.metrics;
     const stats = make('div');
     stats.className = 'study-metrics';
     stats.append(make('p', `Primeira tentativa · ${firstAttempt.correct}/${firstAttempt.total}`),
-      make('p', delayedProbe.total ? `Sondagens após pelo menos 3 dias · ${delayedProbe.correct}/${delayedProbe.total}`
-        : 'Sondagens após pelo menos 3 dias · sem respostas'),
+      make('p', delayedReview.total ? `Revisões após pelo menos 3 dias · ${delayedReview.correct}/${delayedReview.total}`
+        : 'Revisões após pelo menos 3 dias · sem respostas'),
       make('p', `Revisões disponíveis · ${reviewsDue}`));
     if (cards.length) {
       const stability = cards.reduce((sum, card) => sum + card.stabilityDays, 0) / cards.length;

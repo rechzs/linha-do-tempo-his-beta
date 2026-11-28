@@ -234,6 +234,7 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
       assert.equal((await success('answer', payload)).correct, true);
       const afterProbe = await success('progress');
       assert.deepEqual(afterProbe.metrics.delayedProbe, { correct: 1, total: 1 });
+      assert.deepEqual(afterProbe.metrics.delayedReview, { correct: 1, total: 1 });
       assert.equal(afterProbe.probeAvailable, false);
       const loggedProbe = (await success('export')).attempt.find(row => row.item_id === probe.id);
       assert.equal(typeof loggedProbe.predicted_recall, 'number');
@@ -314,9 +315,11 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
     }
     if (process.env.STUDY_TEST_FIXTURE_DATABASE_URL) {
       const saved = await success('export');
+      const testedByProbe = new Set(saved.session_item.filter(item => item.reason === 'probe').map(item => item.objective_id));
       const candidate = saved.session_item.find(item => {
         const question = questions.get(item.question_id);
-        return item.reason === 'new' && question.format === 'choice' && !question.excerpt && !question.image &&
+        return item.reason === 'new' && !testedByProbe.has(item.objective_id) &&
+          question.format === 'choice' && !question.excerpt && !question.image &&
           saved.attempt.some(attempt => attempt.item_id === item.id && attempt.grade === 'good') &&
           saved.memory.some(card => card.objective_id === item.objective_id && !card.slow_retake);
       });
@@ -355,6 +358,8 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
         assert.equal(memory.slow_retake, true);
         assert.ok(new Date(memory.due_at) > new Date());
         const afterSlow = await success('progress');
+        assert.equal(afterSlow.metrics.delayedReview.total, before.metrics.delayedReview.total + 1);
+        assert.equal(afterSlow.metrics.delayedReview.correct, before.metrics.delayedReview.correct + 1);
         assert.equal(afterSlow.activeCycle, before.activeCycle);
         assert.equal(afterSlow.chapters.filter(chapter => chapter.mastered).length,
           before.chapters.filter(chapter => chapter.mastered).length);
@@ -365,6 +370,7 @@ test('study API gates reading, resumes a lesson, deduplicates tabs and unlocks t
         await success('answer', {
           itemId: retake.id, submissionId: randomUUID(), answer: questions.get(retake.question.id).answer,
         });
+        assert.deepEqual((await success('progress')).metrics.delayedReview, afterSlow.metrics.delayedReview);
         assert.equal((await success('export')).memory.find(card => card.objective_id === candidate.objective_id).slow_retake, false);
         console.log('Slow correct answer: Hard, future review, no immediate retry or mastery rollback.');
       } finally {

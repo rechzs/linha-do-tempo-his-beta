@@ -1045,7 +1045,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 9. **UFJF-MG 2020, p. 26.** A. O modernismo da Semana de 1922 criticava a imitação de padrões importados e buscava uma linguagem artística brasileira em diálogo com as vanguardas europeias.
 10. **UFU-MG 2020, p. 26.** D. Os levantes de 1922 e 1924 e a Coluna Miguel Costa–Prestes integram a trajetória tenentista. Os levantes comunistas ocorreram em 1935, durante o governo Vargas.
 
-### Exercícios propostos, pp. 27–32, questões 1–18
+### Exercícios propostos, pp. 27–32, questões 1–21
 
 1. **UFJF/Pism-MG 2020, p. 27.** E. A crise imperial e o movimento republicano convergiram na mudança de regime. A abolição precedeu a República, que separou Igreja e Estado e substituiu o arranjo de quatro poderes pelo de três.
 2. **Uesb-BA 2023, p. 27.** B. A mudança de regime conviveu com desigualdades sociais herdadas e crises econômicas, como o Encilhamento. A Noite das Garrafadas ocorreu em 1831.
@@ -1065,3 +1065,6 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 16. **UPF-RS 2022, p. 31.** E é a incorreta. A Revolta da Vacina não levou à adoção do voto secreto. A questão também mistura a lei com exigências discutidas na regulamentação, como a apresentação de certificados.
 17. **UEL-PR 2023, p. 31.** A. A reação à vacinação mostra como epidemias e campanhas sanitárias podem ser estudadas historicamente pelas práticas estatais, pela percepção da intimidade doméstica e pela resistência popular.
 18. **Famerp-SP 2023, pp. 31–32.** C. A Avenida Central facilitou a circulação de pessoas e mercadorias e se tornou espaço de sociabilidade burguesa. A reforma deslocou moradores de cortiços demolidos.
+19. **Mackenzie-SP 2023, p. 32.** A. O messianismo associa expectativas de uma nova ordem à esperança religiosa e à liderança de figuras investidas de autoridade espiritual. Canudos e Contestado exemplificam essa articulação em diferentes regiões.
+20. **FICSAE-SP 2020, p. 32.** A. A charge *O espeto obrigatório* ironiza a vacinação compulsória contra a varíola no contexto das reformas sanitárias e urbanas do Rio de Janeiro.
+21. **UFRGS 2023, p. 32.** E (I, II e III). Partidos estaduais sustentaram oligarquias regionais e o coronelismo ajudou a controlar eleições. O Partido Republicano Feminino reivindicou o sufrágio e os direitos das mulheres.

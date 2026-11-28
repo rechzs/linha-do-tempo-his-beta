@@ -30,6 +30,37 @@ export const cycleTwoBank = {
       }],
     },
     {
+      id: 'inconfidencia-fracasso', eventIds: ['6-1789-inconfidencia-mineira'],
+      difficulty: 'medium', skill: 'causality',
+      questions: [{
+        id: 'inconfidencia-fracasso-01', version: 1, format: 'choice',
+        prompt: 'Antes de o levante acontecer, as autoridades receberam denúncias. Que dificuldade interna já limitava a capacidade de ação dos inconfidentes mineiros?',
+        options: [
+          'A perda do apoio das tropas que já haviam derrotado as autoridades coloniais.',
+          'A falta de coesão entre os conspiradores e a fragilidade da organização.',
+          'O isolamento da revolta após anos de governo republicano em Minas Gerais.',
+        ],
+        answer: 1,
+        explanation: 'A coordenação precária e as divergências entre os conspiradores dificultaram a ação conjunta. As denúncias permitiram que as autoridades agissem antes do levante.',
+      }],
+    },
+    {
+      id: 'bahia-haiti-ruptura-abolicao',
+      eventIds: ['6-1798-conjuracao-baiana-revolta-dos-alfaiates', '6-1791-1804-1825-revolucao-haitiana'],
+      difficulty: 'medium', skill: 'comparison',
+      questions: [{
+        id: 'bahia-haiti-ruptura-abolicao-01', version: 1, format: 'choice',
+        prompt: 'Ao comparar a Conjuração Baiana e a Revolução Haitiana, como se distinguem os resultados das mobilizações?',
+        options: [
+          'A conspiração foi reprimida na Bahia. Em Saint-Domingue, a revolução derrubou o domínio colonial e levou à independência do Haiti.',
+          'A conspiração formou um governo independente na Bahia. Em Saint-Domingue, a França manteve seu domínio após a revolução.',
+          'A Bahia e Saint-Domingue conquistaram independência por meio de acordos dirigidos pelos grandes proprietários.',
+        ],
+        answer: 0,
+        explanation: 'Os dois movimentos colocaram em questão hierarquias de sociedades escravistas. Na Bahia, houve repressão e execução de participantes em 1799. Em Saint-Domingue, a ação de pessoas escravizadas e libertas foi central na revolução que resultou na independência do Haiti em 1804.',
+      }],
+    },
+    {
       id: 'haiti-organizacao-entre-plantacoes', eventIds: ['6-1791-1804-1825-revolucao-haitiana'],
       difficulty: 'hard', skill: 'interpretation',
       questions: [{

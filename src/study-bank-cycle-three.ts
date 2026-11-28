@@ -61,6 +61,21 @@ export const cycleThreeBank = {
       }],
     },
     {
+      id: 'diretas-ja-pauta', eventIds: ['12-1974-1985-abertura'],
+      difficulty: 'easy', skill: 'identification',
+      questions: [{
+        id: 'diretas-ja-pauta-01', version: 1, format: 'short',
+        prompt: 'Qual mudança a campanha Diretas Já reivindicava para a escolha do presidente da República?',
+        answer: 'Eleições diretas para presidente',
+        alternatives: [
+          'Eleição direta para presidente', 'Voto direto para presidente', 'Eleições presidenciais diretas',
+          'Eleição presidencial direta', 'Retorno das eleições presidenciais diretas', 'Eleições diretas',
+          'Eleição direta', 'Voto direto',
+        ],
+        explanation: 'A campanha pressionou o Congresso para permitir a eleição direta para a Presidência. A Emenda Dante de Oliveira ficou abaixo do quórum e a eleição de 1985 foi indireta.',
+      }],
+    },
+    {
       id: 'diretas-ja-emenda-efeito', eventIds: ['12-1974-1985-abertura'],
       difficulty: 'medium', skill: 'causality',
       questions: [{
@@ -152,6 +167,21 @@ export const cycleThreeBank = {
         answer: 'Paz de Vestfália',
         alternatives: ['Tratados de Vestfália'],
         explanation: 'Os acordos encerraram a guerra e reorganizaram o equilíbrio político do Sacro Império e da Europa.',
+      }],
+    },
+    {
+      id: 'vestfalia-soberania', eventIds: ['14-tratados-e-acordos-territoriais'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'vestfalia-soberania-01', version: 1, format: 'choice',
+        prompt: 'Um resumo afirma que a Paz de Vestfália criou de uma vez um sistema de Estados plenamente soberanos. Qual correção deixa a explicação mais precisa?',
+        options: [
+          'Os tratados unificaram politicamente o Sacro Império e extinguiram a autonomia dos principados.',
+          'Os acordos instituíram uma autoridade europeia única, com poder de revogar tratados entre países.',
+          'Os acordos ampliaram a autonomia de unidades políticas do Sacro Império, que continuou existindo. A afirmação da soberania foi um processo gradual.',
+        ],
+        answer: 2,
+        explanation: 'Os acordos de 1648 ampliaram a margem de ação de unidades políticas do Sacro Império. A soberania ganhou importância nas relações europeias ao longo do tempo.',
       }],
     },
     {

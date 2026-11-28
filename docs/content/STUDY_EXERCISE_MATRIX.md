@@ -49,11 +49,11 @@ As referências desta seção cobrem os 15 objetivos e as 19 versões de questõ
 
 ## L2, Frente 1
 
-- **Página 26, exercício 6, PUC-Campinas 2018.** Explicar o fracasso da conspiração pela fragilidade da organização e pela falta de coesão. A denúncia e a heterogeneidade do projeto constam no verbete [Inconfidência Mineira](https://linha-do-tempo-production.up.railway.app/#6-1789-inconfidencia-mineira). O Markdown de estudo explicita a baixa coesão. Objetivo proposto `inconfidencia-fracasso`, de causalidade. A prática fica para a próxima revisão do banco.
+- **Página 26, exercício 6, PUC-Campinas 2018.** Explicar o fracasso da conspiração pela fragilidade da organização e pela falta de coesão. A denúncia e a heterogeneidade do projeto constam no verbete [Inconfidência Mineira](https://linha-do-tempo-production.up.railway.app/#6-1789-inconfidencia-mineira). O verbete explicita a baixa coesão. A prévia pratica essa relação com `inconfidencia-fracasso` no segundo bloco.
 
 ## L2, Frente 2
 
-- **Página 126, exercício 8, UFRGS.** Relacionar a Paz de Vestfália à afirmação da soberania nas relações entre os Estados europeus. O verbete [Guerra dos Trinta Anos](https://linha-do-tempo-production.up.railway.app/#5-1618-1648-guerra-dos-trinta-anos) registra o vínculo, o aumento da autonomia dos Estados imperiais e a transição gradual. Objetivo proposto `vestfalia-soberania`, de consequência.
+- **Página 126, exercício 8, UFRGS.** Relacionar a Paz de Vestfália à afirmação da soberania nas relações entre os Estados europeus. O verbete [Guerra dos Trinta Anos](https://linha-do-tempo-production.up.railway.app/#5-1618-1648-guerra-dos-trinta-anos) registra o vínculo, o aumento da autonomia dos Estados imperiais e a transição gradual. A prévia pratica essa distinção com `vestfalia-soberania` no terceiro bloco.
 - **Páginas 126 e 135, exercício proposto 2, Fuvest 2025, e texto complementar de Max Weber.** Identificar a afinidade entre certos valores protestantes e a legitimação do trabalho metódico sem recorrer a explicações monocausais. O verbete [Outras reformas](https://linha-do-tempo-production.up.railway.app/#5-1520-1560-outras-reformas) situa o calvinismo. A cronologia desenvolve o argumento e o exemplo de Benjamin Franklin. Objetivo proposto `weber-conduta-economica`, de interpretação.
 - **Página 161, texto complementar sobre Olaudah Equiano.** Relacionar trabalho marítimo, obtenção da liberdade e ação abolicionista. O verbete [Montagem da colonização portuguesa](https://linha-do-tempo-production.up.railway.app/#5-1530-1580-montagem-da-colonizacao-portuguesa) apresenta a estrutura da escravidão atlântica. A cronologia acrescenta a trajetória de Equiano e distingue sua autobiografia da análise histórica feita por Rafael Antunes do Canto. Objetivo proposto `equiano-escravidao-acao`, de leitura de fontes.
 - **Página 193, exercícios 5 e 7, Uece 2023 e Unemat-MT.** Identificar o protesto do chá e a escalada da coerção britânica. Distinguir o apoio externo aos insurgentes e as datas da declaração, do tratado e da Constituição. O verbete [Independência dos Estados Unidos](https://linha-do-tempo-production.up.railway.app/#6-1775-1783-independencia-dos-estados-unidos) cobre a sequência. O Markdown detalha o protesto e a posição de França e Espanha. Objetivos propostos `boston-protesto`, `independencia-americana-aliancas` e `independencia-americana-cronologia`.
@@ -72,7 +72,7 @@ As referências desta seção cobrem os 15 objetivos e as 19 versões de questõ
 
 ## L4, Frente 1
 
-- **Página 54, exercício 25, UFJF/Pism-MG 2023.** Identificar a reivindicação central da campanha suprapartidária. A [Abertura](https://linha-do-tempo-production.up.railway.app/#12-1974-1985-abertura) distingue a reivindicação por eleição presidencial direta, a derrota da emenda e a eleição indireta de 1985. Objetivo proposto `diretas-ja-pauta`, de identificação.
+- **Página 54, exercício 25, UFJF/Pism-MG 2023.** Identificar a reivindicação central da campanha suprapartidária. A [Abertura](https://linha-do-tempo-production.up.railway.app/#12-1974-1985-abertura) distingue a reivindicação por eleição presidencial direta, a derrota da emenda e a eleição indireta de 1985. Objetivo da prévia `diretas-ja-pauta`, de identificação.
 - **Páginas 78–79, texto complementar sobre democracia.** Distinguir preferência pelo regime de satisfação com seu funcionamento. Explicar a proposta de exercer direitos políticos para reivindicar direitos civis e sociais. O verbete [Governo José Sarney](https://linha-do-tempo-production.up.railway.app/#13-1985-1990-governo-jose-sarney) fornece o contexto da redemocratização e da Constituição. O Markdown acrescenta o argumento e data o relatório citado. Objetivo proposto `democracia-apoio-satisfacao`, de interpretação.
 
 ## L4, Frente 2
@@ -140,35 +140,18 @@ Questão preparada para revisão editorial antes de entrar na fila.
 - **Justificativa.** A circulação entre fábricas ampliou a greve. A reivindicação de pôr fim à guerra ligou as condições de vida a uma decisão do governo czarista.
 - **Dificuldade editorial.** Difícil, pela inferência a partir da fonte.
 
-### A campanha Diretas Já
-
-- **Referência.** L4, Frente 1, p. 54, exercício 25.
-- **Objetivo.** `diretas-ja-pauta`. Recuperar a reivindicação central da campanha.
-- **Enunciado.** Qual mudança a campanha Diretas Já reivindicava para a escolha do presidente da República?
-- **Gabarito de resposta curta.** Retorno das eleições presidenciais diretas. Aceitar variantes como “voto direto para presidente” e “eleição direta para presidente”.
-- **Justificativa.** A campanha pressionou o Congresso a aprovar a Emenda Dante de Oliveira. A proposta ficou abaixo do quórum exigido e a eleição presidencial de 1985 foi indireta.
-- **Dificuldade editorial.** Fácil, por cobrar a identificação da reivindicação.
-
-### Conjuração Baiana e Revolução Haitiana
-
-- **Referência.** L2, Frente 1, p. 10, e Frente 2, pp. 171–173 e 195, exercício 13.
-- **Objetivo.** `bahia-haiti-ruptura-abolicao`. Comparar a circulação de reivindicações abolicionistas e os resultados políticos dos dois movimentos.
-- **Enunciado.** Qual comparação explica por que a Conjuração Baiana e a Revolução Haitiana pertencem à história das lutas atlânticas contra a escravidão?
-- **Opções.** A. Em Salvador, setores populares articularam reivindicações de igualdade e abolição numa conspiração reprimida. Em Saint-Domingue, a mobilização de pessoas escravizadas derrubou a ordem colonial e levou à independência. B. Em Salvador, a conspiração consolidou uma república independente. Em Saint-Domingue, a insurreição deixou intacto o domínio colonial francês. C. Nos dois casos, a ruptura com a metrópole foi liderada pelos grandes proprietários para preservar a escravidão.
-- **Gabarito.** A.
-- **Justificativa.** A comparação exige reconhecer a presença de pautas antiescravistas e distinguir os desfechos. A Conjuração Baiana foi reprimida em 1798–1799. A revolução iniciada em 1791 em Saint-Domingue resultou na independência do Haiti em 1804.
-- **Dificuldade editorial.** Média, pela comparação entre processos e desfechos.
-- **Evidência.** [Conjuração Baiana](https://linha-do-tempo-production.up.railway.app/#6-1798-conjuracao-baiana-revolta-dos-alfaiates) · [Revolução Haitiana](https://linha-do-tempo-production.up.railway.app/#6-1791-1804-1825-revolucao-haitiana)
-
 ## Segundo bloco — capítulos 6 a 10
 
-As 15 propostas abaixo cobrem cinco capítulos da Home com um objetivo por nível em cada capítulo. O nível descreve o que a pergunta exige. Os objetivos ficam em revisão editorial até a avaliação do piloto. A carga padrão mantém o banco atual. Para validar os cartões deste bloco em um banco de teste, use `npm run db:study -- --include-cycle-two` com a conexão direta do ambiente de teste.
+Os 17 objetivos abaixo cobrem cinco capítulos da Home. Cada capítulo tem questões nos três níveis. Os objetivos ficam em revisão editorial até a avaliação do piloto. A carga padrão mantém o banco atual. Para validar os cartões deste bloco em um banco de teste, use `npm run db:study -- --include-cycle-two` com a conexão direta do ambiente de teste.
 
 ### Capítulo 6 — Ouro, Iluminismo, Revolução Industrial e Revoluções Atlânticas
 
 - **Fácil · `ouro-derrama-termo` · Resposta curta.** Que nome se dava à cobrança forçada destinada a completar a meta de arrecadação de ouro em Minas Gerais? **Aceitar:** derrama. **Justificativa:** a derrama servia para completar a arrecadação quando a meta não era atingida. A ameaça da cobrança ajudou a mobilizar os inconfidentes. **Fonte:** L2, Frente 1, pp. 9–10. [Ciclo do ouro](https://linha-do-tempo-production.up.railway.app/#6-1693-c-1760-ciclo-do-ouro-no-brasil)
 - **Média · `independencia-americana-cronologia` · Ordenação.** Ordene o protesto contra a política britânica do chá, a Declaração de Independência, o Tratado de Paris e a Constituição federal. **Ordem:** Festa do Chá de Boston (1773), Declaração de Independência (1776), Tratado de Paris (1783), Constituição (1787). **Justificativa:** a ruptura foi declarada durante a guerra e o reconhecimento britânico precedeu a Constituição federal. **Fonte:** L2, Frente 2, p. 193, exercícios 5 e 7. [Independência dos Estados Unidos](https://linha-do-tempo-production.up.railway.app/#6-1775-1783-independencia-dos-estados-unidos)
 - **Difícil · `haiti-organizacao-entre-plantacoes` · Interpretação de trecho.** **Trecho adaptado de C. L. R. James:** durante a escravidão em Saint-Domingue, reuniões noturnas e encontros religiosos ajudavam a circular notícias entre plantações. **Pergunta:** que mecanismo ajuda a explicar a passagem de iniciativas locais à ação organizada? **Opções:** A. Autoridades coloniais organizavam as reuniões em nome dos proprietários. B. Os encontros criavam redes de comunicação capazes de coordenar ações. C. A insurreição só pôde começar depois do reconhecimento francês da independência. **Gabarito:** B. **Justificativa:** a circulação de informação criou oportunidades de organização entre pessoas separadas pelo sistema de plantações. **Fonte:** L2, Frente 2, p. 195, exercício 13. [Revolução Haitiana](https://linha-do-tempo-production.up.railway.app/#6-1791-1804-1825-revolucao-haitiana)
+
+- **Média · `inconfidencia-fracasso`.** Identificar a organização precária e a baixa coesão como dificuldades internas que precederam as denúncias. **Fonte:** L2, Frente 1, p. 26, exercício 6. [Inconfidência Mineira](https://linha-do-tempo-production.up.railway.app/#6-1789-inconfidencia-mineira)
+- **Média · `bahia-haiti-ruptura-abolicao`.** Comparar o desfecho da Conjuração Baiana, reprimida em 1798–1799, com o da Revolução Haitiana, que levou à independência em 1804. **Fontes:** L2, Frente 1, pp. 10–11, e Frente 2, pp. 171–173. [Conjuração Baiana](https://linha-do-tempo-production.up.railway.app/#6-1798-conjuracao-baiana-revolta-dos-alfaiates) · [Revolução Haitiana](https://linha-do-tempo-production.up.railway.app/#6-1791-1804-1825-revolucao-haitiana)
 
 ### Capítulo 7 — Independências americanas e Brasil monárquico
 
@@ -210,6 +193,8 @@ O bloco reúne três capítulos cronológicos e duas seções de síntese da Hom
 - **Média · `diretas-ja-emenda-efeito` · Múltipla escolha.** Que efeito a derrota da Emenda Dante de Oliveira teve sobre a eleição presidencial seguinte? **Opções:** A. Manteve a eleição de 1985 indireta, pelo Colégio Eleitoral. B. Aboliu o Colégio Eleitoral antes da escolha de Tancredo. C. Adiou a escolha de um presidente até 1989. **Gabarito:** A. **Justificativa:** a campanha defendia o voto direto, mas a emenda ficou abaixo do quórum. Tancredo foi eleito indiretamente em 1985. **Fonte:** L4, Frente 1, pp. 44 e 60, exercício 20. [Abertura política](https://linha-do-tempo-production.up.railway.app/#12-1974-1985-abertura)
 - **Difícil · `transicao-1985-comparar-vias` · Interpretação de trecho.** **Adaptação da apostila:** a mobilização de rua pressionou o Congresso pelo voto direto, e o fracasso da emenda foi seguido por negociações políticas no Colégio Eleitoral. **Pergunta:** o que essa sequência revela sobre a transição brasileira? **Opções:** A. A campanha popular substituiu todas as regras eleitorais ainda em 1984. B. A pressão popular e a negociação institucional coexistiram, com a sucessão ainda indireta em 1985. C. A eleição indireta impediu qualquer participação de opositores na sucessão. **Gabarito:** B. **Justificativa:** a campanha ampliou a mobilização pela democracia, e o desfecho imediato passou por uma instituição do regime. **Fonte:** L4, Frente 1, pp. 44, 54 e 60. [Abertura política](https://linha-do-tempo-production.up.railway.app/#12-1974-1985-abertura)
 
+- **Fácil · `diretas-ja-pauta`.** Identificar a reivindicação pelo retorno da eleição direta para presidente. A pergunta aceita formulações equivalentes em resposta curta. **Fonte:** L4, Frente 1, p. 54, exercício 25. [Abertura](https://linha-do-tempo-production.up.railway.app/#12-1974-1985-abertura)
+
 ### Capítulo 13 — Nova República, fim da Guerra Fria e mundo contemporâneo
 
 - **Fácil · `urss-perestroika-termo` · Resposta curta.** Como se chamou a reestruturação econômica iniciada sob Mikhail Gorbachev na União Soviética? **Aceitar:** perestroika, perestróica. **Justificativa:** a perestroika se referia à reestruturação econômica. A glasnost tinha como eixo a abertura e a transparência. **Fonte:** L4, Frente 2, pp. 128–129 e 132, exercício 8. [Reformas soviéticas](https://linha-do-tempo-production.up.railway.app/#13-1985-1991-reformas-sovieticas-e-fim-da-guerra-fria)
@@ -221,6 +206,8 @@ O bloco reúne três capítulos cronológicos e duas seções de síntese da Hom
 - **Fácil · `vestfalia-tratados-encerramento` · Resposta curta.** Que conjunto de tratados de 1648 encerrou a Guerra dos Trinta Anos? **Aceitar:** Paz de Vestfália, Tratados de Vestfália. **Justificativa:** os acordos encerraram a guerra e reorganizaram o equilíbrio político do Sacro Império e da Europa. **Fonte:** L2, Frente 2, p. 126, exercício 8. [Tratados e acordos](https://linha-do-tempo-production.up.railway.app/#14-tratados-e-acordos-territoriais)
 - **Média · `leis-1850-comparar-alcance` · Associação por múltipla escolha.** Qual par indica corretamente os objetos das duas leis brasileiras de 1850? **Opções:** A. Lei de Terras: repressão ao tráfico atlântico. Lei Eusébio de Queirós: acesso a terras devolutas. B. Lei de Terras: acesso a terras devolutas. Lei Eusébio de Queirós: repressão ao tráfico atlântico. C. Lei de Terras: alforria por idade. Lei Eusébio de Queirós: regulação do voto. **Gabarito:** B. **Justificativa:** a Lei de Terras regulou o acesso às terras devolutas. A Lei Eusébio de Queirós reprimiu o tráfico transatlântico. **Fonte:** L2, Frente 1, pp. 79–80. [Leis e documentos](https://linha-do-tempo-production.up.railway.app/#14-leis-e-documentos-do-brasil)
 - **Difícil · `regencia-comparar-descentralizacao` · Múltipla escolha.** Um argumento apresenta a autonomia das províncias como crescente em todas as reformas da Regência. Que evidência histórica permite contestá-lo? **Opções:** A. O Ato Adicional de 1834 ampliou a autonomia provincial, e a Lei Interpretativa de 1840 limitou parte dessa autonomia. B. As duas medidas instituíram a Constituição de 1891. C. A Lei Interpretativa aumentou a autonomia sem rever o Ato Adicional. **Gabarito:** A. **Justificativa:** as assembleias provinciais ganharam atribuições em 1834, e o movimento de recentralização limitou o alcance da reforma em 1840. **Fonte:** L2, Frente 1, pp. 58 e 62. [Leis e documentos](https://linha-do-tempo-production.up.railway.app/#14-leis-e-documentos-do-brasil)
+
+- **Difícil · `vestfalia-soberania`.** Explicar como a maior autonomia de unidades políticas do Sacro Império se relaciona com o desenvolvimento gradual da soberania nas relações europeias. **Fonte:** L2, Frente 2, p. 126, exercício 8. [Tratados e acordos](https://linha-do-tempo-production.up.railway.app/#14-tratados-e-acordos-territoriais) · [Guerra dos Trinta Anos](https://linha-do-tempo-production.up.railway.app/#5-1618-1648-guerra-dos-trinta-anos)
 
 ### Capítulo 15 — Revoltas, guerras e movimentos do Brasil
 

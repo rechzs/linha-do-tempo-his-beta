@@ -1192,3 +1192,11 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 1. **Enem PPL 2020.** C. A exclusão dos analfabetos restringiu o eleitorado mesmo com o reconhecimento do sufrágio feminino e o retorno das eleições.
 2. **Mackenzie-SP 2019.** E. Prestes invoca os levantes tenentistas de 1922 e 1924 e a marcha da Coluna como antecedentes da mobilização da ANL em 1935. O manifesto antecede o Estado Novo.
 3. **UFJF-MG 2017.** Discursiva. A primeira canção, de 1940, exalta o trabalho disciplinado no contexto do Estado Novo. A segunda, de 2006, destaca condições de trabalho como salário insuficiente, ameaça de demissão e dificuldade de exercer uma profissão compatível com a formação.
+
+## L3 · Frente 1 · Capítulo 10 · Populismo na América Latina
+
+### Revisão da exposição, pp. 69–73
+
+- **Páginas 69–71.** Distinção entre a experiência dos populistas russos e o conceito empregado para a América Latina. Interpretações de Ianni e Weffort, crise oligárquica, substituição de importações, mediação trabalhista, vínculo carismático e limites à autonomia sindical.
+- **Página 72.** Big Stick, Boa Vizinhança, circulação cultural de Carmen Miranda e mudança de política externa dos EUA durante a Guerra Fria. Mobilização peronista de outubro de 1945, papel de Evita e sufrágio feminino. A apostila imprime 13.013 para a Lei Evita. O número correto é 13.010.
+- **Página 73.** Nacionalizações e crise do peronismo, golpe de 1955 e retorno de Perón em 1973. Reforma agrária cardenista, base camponesa e expropriação do petróleo em 1938.

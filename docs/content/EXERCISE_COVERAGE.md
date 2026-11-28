@@ -1320,7 +1320,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 
 - **Daniel Gomes de Carvalho, “O que é o liberalismo? O que significa ser liberal?”.** O excerto foi recuperado da codificação de glifos do PDF e integrado em paráfrase. Os exemplos sobre abolição, antifascismo, regulação ambiental e renda mínima mostram como autores liberais divergiram em questões concretas. [Texto original no Café História](https://www.cafehistoria.com.br/o-que-e-o-liberalismo-o-que-significa-ser-liberal).
 
-### Exercícios complementares, pp. 119–123, questões 1–17
+### Exercícios complementares, pp. 119–125, questões 1–22
 
 1. **UFJF-MG 2020, pp. 119–120.** Discursiva. Luta de classes e crítica à apropriação privada dos meios de produção. A persistência do trabalho infantil permite relacionar o programa de 1848 à defesa contemporânea da escolarização.
 2. **UFPR 2020, p. 120.** Discursiva. Engels escreve sobre a industrialização britânica e descreve a urbanização acelerada, o desemprego e os salários de subsistência. Contrapõe a burguesia proprietária dos meios de produção ao proletariado assalariado.
@@ -1339,3 +1339,8 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 15. **UFC-CE, p. 123.** Discursiva. A industrialização e a expansão comercial e financeira integraram mercados de modo desigual. A Europa foi o principal centro desse processo, com Reino Unido, França e Alemanha entre as potências industriais.
 16. **Fuvest-SP 2015, p. 123.** Discursiva. Harmand invoca uma suposta superioridade moral e racial para legitimar a conquista. Said analisa como representações europeias sobre o Oriente davam respaldo à pretensão de governá-lo.
 17. **UFPR, p. 123.** Discursiva. Lucros, insumos e mercados se combinaram com controle de rotas, rivalidade entre potências, prestígio e justificativas raciais e culturais.
+18. **Unicamp-SP, pp. 123–124.** Discursiva. Eugenistas invocaram a genética para dar aparência de legitimidade a políticas de controle reprodutivo e exclusão. Na política externa, teorias raciais e apropriações do evolucionismo foram mobilizadas para justificar a missão civilizadora e a expansão imperial.
+19. **Unicamp-SP, p. 124.** Discursiva. O argumento citado supõe uma origem comum para europeus e indianos, mas atribui à miscigenação efeito de degeneração somente quando convém justificar a dominação. Imperialismo é a imposição de controle territorial, político ou econômico sobre outras sociedades.
+20. **UFJF/Pism-MG 2018, p. 124.** Discursiva. Reino Unido e França são exemplos. Mapas registravam rotas, recursos e fronteiras, facilitavam ocupação e administração e apresentavam uma visão europeia do espaço.
+21. **Unesp 2021, p. 124.** D. A apropriação gradual das rotas comerciais alterou as relações de autoridade e as estruturas sociopolíticas locais.
+22. **Uema 2022, pp. 124–125.** E, na formulação do exercício. A questão remete à necropolítica de Achille Mbembe, conceito sobre o exercício do poder que expõe populações racializadas à morte e a condições de vida destrutivas.

@@ -1087,7 +1087,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 
 Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosac Naify, 2010. O autor relaciona a pressão habitacional à migração e interpreta a influência de Haussmann sobre a reforma carioca como parte de uma política de controle do centro e deslocamento de moradores pobres.
 
-### Exercícios complementares, pp. 37–40, questões 1–14
+### Exercícios complementares, pp. 37–41, questões 1–18
 
 1. **UPF-RS 2020.** A. A Constituição de 1891 consolidou a separação entre Igreja e Estado, reconheceu o casamento civil e determinou o caráter secular dos cemitérios, administrados pela autoridade municipal.
 2. **Unicamp-SP 2021 (adapt.).** A liberdade de culto separou a cidadania civil da adesão ao catolicismo. O reconhecimento estatal do casamento civil permitiu que casais de diferentes crenças tivessem suas uniões reconhecidas independentemente de rito religioso.
@@ -1103,3 +1103,7 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 12. **UFBA, p. 40.** A agricultura de subsistência e a distribuição comunitária de alimentos sustentavam o arraial. Orações coletivas e pregações de Conselheiro são exemplos de práticas espirituais.
 13. **Fuvest-SP, p. 40.** Concentração fundiária, pobreza e vulnerabilidade às secas favoreceram a adesão a Belo Monte. A fé organizou a comunidade e deu sentido à resistência, enquanto a autonomia do arraial contrariava interesses locais e a repressão republicana.
 14. **Fuvest-SP 2021, p. 40.** D. Calasans destaca a fé e o acolhimento de sertanejos pobres. A imagem de uma conspiração restauradora expressava a leitura de adversários da comunidade.
+15. **Uece 2021, p. 41.** B é a alternativa esperada. O excerto destaca a ação de opositores e jornais contra a obrigatoriedade. A caracterização da população como mal informada simplifica a variedade de motivações, que incluíam oposição à coerção e à intervenção no lar.
+16. **Fuvest-SP 2015, p. 41.** Ruas estreitas dificultavam a circulação e o saneamento era insuficiente para uma cidade em expansão. A modernização portuária facilitou o comércio, e as demolições deslocaram moradores pobres do centro.
+17. **Acafe-SC, p. 41.** A é a exceção. O Convênio de Taubaté foi firmado em 1906 para sustentar o preço do café com estoques reguladores. Cana e café foram produtos de exportação associados à concentração fundiária e, em diferentes momentos, ao trabalho escravizado.
+18. **Uece 2020, p. 41.** B. Canudos, Contestado, Vacina e Chibata tiveram reivindicações distintas, e a repressão estatal foi comum aos quatro casos.

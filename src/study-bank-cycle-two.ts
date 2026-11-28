@@ -301,6 +301,40 @@ export const cycleTwoBank = {
         explanation: 'A combinação pertence a um modelo historiográfico discutido pela autora. Outras interpretações enfatizam a organização e a iniciativa próprias dos trabalhadores.',
       }],
     },
+    {
+      id: 'nazismo-distinguir-dois-episodios', eventIds: ['9-1919-1933-republica-de-weimar-e-ascensao-nazista'],
+      difficulty: 'medium', skill: 'comparison',
+      questions: [{
+        id: 'nazismo-distinguir-dois-episodios-01', version: 1, format: 'choice',
+        prompt: 'Qual alternativa distingue corretamente a Noite das Facas Longas da Noite dos Cristais?',
+        options: [
+          'A Noite das Facas Longas foi o expurgo da cúpula da SA. A Noite dos Cristais foi um pogrom contra judeus.',
+          'A Noite das Facas Longas foi o pogrom contra judeus. A Noite dos Cristais foi o expurgo da cúpula da SA.',
+          'Os dois nomes se referem ao mesmo episódio de violência contra o Parlamento alemão.',
+        ],
+        answer: 0,
+        explanation: 'O expurgo de 1934 reduziu o poder da SA. Em 1938, a Noite dos Cristais marcou uma escalada da perseguição antissemita.',
+      }],
+    },
+    {
+      id: 'melilla-memoria-franquista', eventIds: ['9-1936-1939-guerra-civil-espanhola'],
+      difficulty: 'hard', skill: 'interpretation',
+      questions: [{
+        id: 'melilla-memoria-franquista-01', version: 1, format: 'choice',
+        prompt: 'Por que o tema original da estátua e o debate sobre sua retirada se referem a momentos distintos?',
+        options: [
+          'A estátua foi erguida pela Segunda República para celebrar sua vitória na Guerra Civil.',
+          'A homenagem remetia à carreira militar de Franco no Rife, e sua exposição pública foi discutida depois da ditadura que ele governou.',
+          'A retirada foi parte da Guerra do Rife e marcou o início do governo de Franco.',
+        ],
+        answer: 1,
+        excerpt: {
+          paragraphs: ['A estátua retirada de Melilla em fevereiro de 2021 homenageava a atuação de Franco na Guerra do Rife, na década de 1920.'],
+          attribution: 'Adaptação de relato sobre a remoção em Melilla · PV História L4, Frente 2, p. 106',
+        },
+        explanation: 'O episódio distingue a ação original, a homenagem posterior e a disputa sobre o que o espaço público celebra.',
+      }],
+    },
   ],
   '10-segunda-guerra-mundial-e-criacao-da-ordem-do-pos-guerra': [
     {
@@ -316,6 +350,25 @@ export const cycleTwoBank = {
         ],
         answer: 2,
         explanation: 'O ataque de dezembro de 1941 foi seguido pela declaração de guerra americana ao Japão.',
+      }],
+    },
+    {
+      id: 'hiroshima-e-pompeia-causa', eventIds: ['10-1939-1945-segunda-guerra-mundial'],
+      difficulty: 'medium', skill: 'comparison',
+      questions: [{
+        id: 'hiroshima-e-pompeia-causa-01', version: 1, format: 'choice',
+        prompt: 'Que diferença sustenta a comparação feita no texto?',
+        options: [
+          'As duas cidades foram destruídas por decisões militares tomadas em guerras distintas.',
+          'A destruição em Hiroshima ocorreu antes da Segunda Guerra e foi provocada por uma erupção.',
+          'Pompeia foi devastada por um fenômeno natural. A destruição de Hiroshima resultou de uma ação militar deliberada.',
+        ],
+        answer: 2,
+        excerpt: {
+          paragraphs: ['Ao comentar o diário do médico Michihiko Hachiya, Elias Canetti retoma a imagem de Pompeia soterrada pelo Vesúvio. O ensaísta destaca que o que ocorreu em Hiroshima foi decidido e executado por pessoas.'],
+          attribution: 'Adaptação de Elias Canetti · PV História L4, Frente 2, p. 145, Fuvest 2024',
+        },
+        explanation: 'A erupção do Vesúvio foi um fenômeno natural. Hiroshima foi devastada pelo uso de uma arma nuclear pelos EUA na etapa final da Segunda Guerra.',
       }],
     },
     {

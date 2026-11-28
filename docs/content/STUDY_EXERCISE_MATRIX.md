@@ -122,7 +122,7 @@ As duas questões ficam fora da fila do piloto até a revisão dos resultados de
 
 ## Segundo bloco — capítulos 6 a 10
 
-Os 22 objetivos abaixo cobrem cinco capítulos da Home. Cada capítulo tem questões nos três níveis. Os objetivos ficam em revisão editorial até a avaliação do piloto. A carga padrão mantém o banco atual. Para validar os cartões deste bloco em um banco de teste, use `npm run db:study -- --include-cycle-two` com a conexão direta do ambiente de teste.
+Os 25 objetivos abaixo cobrem cinco capítulos da Home. Cada capítulo tem questões nos três níveis. Os objetivos ficam em revisão editorial até a avaliação do piloto. A carga padrão mantém o banco atual. Para validar os cartões deste bloco em um banco de teste, use `npm run db:study -- --include-cycle-two` com a conexão direta do ambiente de teste.
 
 ### Capítulo 6 — Ouro, Iluminismo, Revolução Industrial e Revoluções Atlânticas
 
@@ -159,11 +159,16 @@ Os 22 objetivos abaixo cobrem cinco capítulos da Home. Cada capítulo tem quest
 
 - **Difícil · `populismo-modelo-historiografico`.** Identificar a combinação de massas trabalhadoras pouco organizadas como classe, crise de direção das elites e liderança carismática no modelo discutido por Ângela de Castro Gomes. **Fonte:** L3, Frente 1, p. 79, texto complementar. [Populismo na América Latina](https://linha-do-tempo-production.up.railway.app/#9-1930-1960-populismo-na-america-latina)
 
+- **Média · `nazismo-distinguir-dois-episodios`.** Distinguir o expurgo da direção da SA em 1934 do pogrom contra judeus em novembro de 1938. **Fonte:** L4, Frente 2, p. 98. [Ascensão nazista](https://linha-do-tempo-production.up.railway.app/#9-1919-1933-republica-de-weimar-e-ascensao-nazista) · [Expurgo de Röhm](https://encyclopedia.ushmm.org/content/en/article/roehm-purge) · [Noite dos Cristais](https://encyclopedia.ushmm.org/content/en/article/kristallnacht)
+- **Difícil · `melilla-memoria-franquista`.** Separar a atuação militar de Franco no Rife, a homenagem posterior e a disputa sobre a permanência da estátua no espaço público em 2021. **Fonte:** L4, Frente 2, p. 106. [Guerra Civil Espanhola](https://linha-do-tempo-production.up.railway.app/#9-1936-1939-guerra-civil-espanhola)
+
 ### Capítulo 10 — Segunda Guerra Mundial e criação da ordem do pós-guerra
 
 - **Fácil · `pearl-harbor-entrada-evento` · Múltipla escolha.** Que acontecimento precipitou a entrada dos Estados Unidos na Segunda Guerra? **Opções:** A. O desembarque aliado na Normandia. B. A criação da ONU. C. O ataque japonês a Pearl Harbor. **Gabarito:** C. **Justificativa:** o ataque de dezembro de 1941 foi seguido pela declaração de guerra americana ao Japão. **Fonte:** L4, Frente 2, pp. 111 e 133–134. [Segunda Guerra Mundial](https://linha-do-tempo-production.up.railway.app/#10-1939-1945-segunda-guerra-mundial)
 - **Média · `guerra-conselho-seguranca-veto` · Múltipla escolha.** Como o Conselho de Segurança da ONU conciliou uma instituição multilateral com a posição privilegiada das principais potências aliadas? **Opções:** A. Concedeu poder de veto aos cinco membros permanentes. B. Deu o poder de veto a todos os membros da Assembleia Geral. C. Impediu as potências vencedoras de integrar o Conselho. **Gabarito:** A. **Justificativa:** a estrutura deu a cinco países assento permanente e poder de veto sobre decisões substantivas. **Fonte:** L4, Frente 2, p. 112. [Nova ordem internacional](https://linha-do-tempo-production.up.railway.app/#10-1944-1948-nova-ordem-internacional)
 - **Difícil · `guerra-direitos-universalidade` · Interpretação de trecho.** **Trecho adaptado da apostila:** em 1948, Estados com tradições, sistemas políticos e religiões diferentes concordaram em aprovar um documento comum de direitos humanos. **Pergunta:** que inferência pode ser feita sobre o alcance da declaração? **Opções:** A. O texto só se aplicava a países com regimes idênticos. B. O acordo formulou um padrão comum de direitos que se pretendia aplicável mesmo com diferenças entre os países. C. O texto tornou dispensável a aplicação dos direitos pelos Estados. **Gabarito:** B. **Justificativa:** a formulação universal buscava afirmar direitos para todas as pessoas. A aprovação de um texto comum não garantia, por si só, seu cumprimento. **Fonte:** L4, Frente 2, pp. 112 e 134, exercício 5. [Nova ordem internacional](https://linha-do-tempo-production.up.railway.app/#10-1944-1948-nova-ordem-internacional)
+
+- **Média · `hiroshima-e-pompeia-causa`.** Comparar a erupção do Vesúvio com a ação militar deliberada em Hiroshima a partir da leitura de Canetti sobre o diário de Hachiya. **Fonte:** L4, Frente 2, p. 145, exercício 3. [Segunda Guerra Mundial](https://linha-do-tempo-production.up.railway.app/#10-1939-1945-segunda-guerra-mundial) · [Parque Arqueológico de Pompeia](https://pompeiisites.org/en/pompeii-map/analysis/pompeii-after-the-eruption/)
 
 ## Terceiro bloco — capítulos 11 a 15
 

@@ -1015,7 +1015,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 
 ## L3 · Frente 1 · Capítulo 8 · A Primeira República (1889–1930)
 
-### Revisão da exposição, pp. 6–24
+### Revisão da exposição, pp. 6–25
 
 - **Página 6.** Símbolos republicanos, memória de Tiradentes e diferenças entre correntes federalistas, positivistas e jacobinas.
 - **Páginas 6–7.** Constituição de 1891, presidencialismo, federação, restrições ao eleitorado e separação entre Igreja e Estado. A atribuição estadual do imposto de importação no texto didático diverge da Constituição. Os arts. 7º e 9º atribuíam à União as importações estrangeiras e aos estados as exportações de produção própria.
@@ -1030,3 +1030,12 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 - **Páginas 18–19.** Política das salvações, Padre Cícero, Sedição de Juazeiro, Revolta da Chibata, Guerra do Contestado, segundo funding loan e Pacto de Ouro Fino. Café com leite designa uma aliança oligárquica, sem rodízio presidencial fixo.
 - **Páginas 20–21.** Participação brasileira na Primeira Guerra, produção manufatureira, greve geral de 1917, pandemia de gripe e sucessão presidencial. O Congresso Operário de 1906 lançou as bases da COB. No governo Epitácio Pessoa, renovaram-se medidas de valorização do café. A Semana de Arte Moderna e a fundação do PCB marcam a diversificação cultural e política de 1922.
 - **Páginas 22–24.** Reação Republicana, 18 do Forte, levante paulista, Coluna Miguel Costa–Prestes, estado de sítio, DOPS e Lei Celerada. Cangaço, Partido Democrático, crise do café e Aliança Liberal. Washington Luís sucedeu Artur Bernardes em 1926. O levante do Forte ocorreu em julho de 1922, e a posse de Bernardes, em novembro.
+- **Página 25.** Deposição de Washington Luís, intervenção da junta militar e posse de Vargas no Governo Provisório.
+
+### Revisando, p. 25, questões 1–5
+
+1. **UEM-PR 2021.** 02 + 04 + 16 = 22. A Guerra do Paraguai aumentou o endividamento e fortaleceu o Exército. Na República, coronéis controlavam o voto por dependência, favores e coerção. O Governo Provisório adotou o federalismo, separou Igreja e Estado e alterou símbolos nacionais. A proclamação teve participação popular limitada, e a Lei de Terras dificultava o acesso dos pobres à propriedade.
+2. **Famema-SP 2021.** D. Lima Barreto retrata o positivismo e a adesão a Floriano entre cadetes, uma das orientações políticas presentes entre os republicanos.
+3. **Fatec-SP.** B. A política dos governadores articulava apoio federal e estadual. Coronelismo e voto de cabresto sustentavam o controle eleitoral local.
+4. **Uece 2014.** A. O voto de cabresto limitava o exercício da cidadania ao sujeitar escolhas eleitorais ao poder dos coronéis.
+5. **EsPCEx-SP 2017.** E. Canudos (1896–1897) combinou religiosidade popular e contestação social. O Contestado ocorreu no início do século XX.

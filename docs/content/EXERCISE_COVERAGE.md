@@ -1686,3 +1686,11 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 8. **Unichristus-CE 2022.** E é a resposta mais precisa, pela substituição formal do cruzado novo pelo cruzeiro. A alternativa C também exige atenção: na fase inicial, o governo impôs limites a reajustes de preços e salários, razão pela qual a expressão “congelamento de preços” aparece em sínteses do plano. [Lei nº 8.024](https://www.planalto.gov.br/ccivil_03/leis/l8024.htm) · [Lei nº 8.030](https://www.planalto.gov.br/ccivil_03/leis/l8030.htm).
 9. **Uema 2023.** E. O congelamento de preços buscava interromper a dinâmica inflacionária. Na prática, contribuiu para o aumento da demanda, com desabastecimento em vários setores.
 10. **UFJF-MG 2020.** A. Segundo a interpretação do enunciado, a estabilização e as reformas de mercado, incluindo a abertura comercial e as privatizações no governo FHC, marcaram o afastamento do modelo nacional-desenvolvimentista.
+
+### Exercícios propostos, pp. 76–78, questões 11–15
+
+11. **Unicamp-SP 2021.** B. A redemocratização e a mobilização pela reforma sanitária favoreceram o reconhecimento da saúde como direito universal. A Constituição de 1988 estabeleceu as bases do SUS, regulamentado em 1990. Sua implantação gradual conviveu com dificuldades de financiamento.
+12. **Unesp 2024.** B. As telecomunicações receberam pouco mais da metade do investimento nos três setores tanto em 1996 (6,0 de 11,6 bilhões de dólares) quanto em 1997 (7,5 de 13,8 bilhões). A participação total no PIB caiu de 3,0% em 1990 para 1,1% em 1998.
+13. **Enem 2020.** E. O autor critica a expectativa de que o mercado resolveria problemas sociais. No quadro descrito, a prioridade foi a reforma macroeconômica e o controle da inflação, exemplificado pelo Plano Real.
+14. **UPF-RS 2021.** E, I, III e IV, conforme a formulação da questão. A campanha de Lula adotou um tom moderado, e a Carta ao Povo Brasileiro defendeu a estabilidade e o respeito aos contratos. O desgaste do governo FHC favoreceu a oposição. A assertiva IV descreve as dificuldades da conjuntura de 2002, que ocorreu depois da adoção do câmbio flutuante em 1999.
+15. **Uece 2020.** C. No recorte da prova, FHC, Lula e Dilma haviam sido reeleitos consecutivamente. Collor também sofreu impeachment, e José Alencar substituiu Lula temporariamente, sem assumir o restante do mandato.

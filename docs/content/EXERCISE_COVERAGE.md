@@ -1125,3 +1125,10 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 1. **Uerj 2017, p. 45.** D. A homenagem a João Cândido reconhece a contribuição de uma liderança negra. Mauá representa iniciativas de modernização econômica no Império.
 2. **Uerj 2018, pp. 45–46.** C. As duas reportagens destacam reivindicações coletivas e repressão policial. Os textos aproximam episódios de 1917 e 2017 em contextos trabalhistas distintos.
 3. **Famerp-SP 2018, p. 46.** B. O cartaz do Partido Democrático critica o controle sobre eleitores favorecido pelo voto a descoberto.
+
+## L3 · Frente 1 · Capítulo 9 · A Era Vargas
+
+### Revisão da exposição, pp. 48–49
+
+- **Página 48.** Interpretações historiográficas sobre 1930, composição heterogênea da aliança, concentração de atribuições no Executivo e nomeação de interventores. Novos ministérios e alcance desigual das primeiras medidas trabalhistas.
+- **Páginas 48–49.** Compra e destruição de excedentes cafeeiros, criação do Departamento Nacional do Café e tensão política entre o Governo Provisório e setores paulistas, mesmo com a preservação do apoio econômico ao café.

@@ -1045,7 +1045,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 9. **UFJF-MG 2020, p. 26.** A. O modernismo da Semana de 1922 criticava a imitação de padrões importados e buscava uma linguagem artística brasileira em diálogo com as vanguardas europeias.
 10. **UFU-MG 2020, p. 26.** D. Os levantes de 1922 e 1924 e a Coluna Miguel Costa–Prestes integram a trajetória tenentista. Os levantes comunistas ocorreram em 1935, durante o governo Vargas.
 
-### Exercícios propostos, pp. 27–29, questões 1–11
+### Exercícios propostos, pp. 27–30, questões 1–15
 
 1. **UFJF/Pism-MG 2020, p. 27.** E. A crise imperial e o movimento republicano convergiram na mudança de regime. A abolição precedeu a República, que separou Igreja e Estado e substituiu o arranjo de quatro poderes pelo de três.
 2. **Uesb-BA 2023, p. 27.** B. A mudança de regime conviveu com desigualdades sociais herdadas e crises econômicas, como o Encilhamento. A Noite das Garrafadas ocorreu em 1831.
@@ -1058,3 +1058,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 9. **UFU-MG 2023, p. 29.** B. O Decreto 119-A estabeleceu liberdade religiosa e separação institucional. O Código Penal do mesmo ano permitiu a perseguição de práticas enquadradas como espiritismo ou magia.
 10. **UEMG 2019, p. 29.** B. Lima Barreto retrata a Segunda Revolta da Armada na Guanabara e menciona a resistência da Lapa, episódio da Revolução Federalista. Os dois conflitos ocorreram sob Floriano Peixoto.
 11. **Enem 2018, p. 29.** C. A distribuição de cédulas pelos capangas e a anotação intimidatória dos nomes representam coerção no exercício do voto.
+12. **Unioeste-PR 2020, pp. 29–30.** E. Canudos expõe tensões sociais e contestação ao projeto republicano. A destruição do arraial em 1897 deve ser distinguida da inundação do povoado posterior pelo açude de Cocorobó. O século XVIII mencionado no excerto não corresponde à instalação de Conselheiro em Belo Monte, em 1893.
+13. **FCMSCSP 2023, p. 30.** B. Na análise de Victor Nunes Leal, o reconhecimento seletivo dos diplomas eleitorais articulava o Executivo federal, os governos estaduais e as bancadas no Congresso.
+14. **Unesp 2021, p. 30.** E. O apoio do Executivo federal às situações estaduais e a contenção de sua intervenção em disputas locais tinham como contrapartida apoio parlamentar ao presidente.
+15. **Uece 2025, p. 30.** A identifica a Revolta da Vacina. A referência à desinformação simplifica suas causas. A coerção sanitária, a reforma urbana e a insatisfação com o governo ajudam a explicar a mobilização.

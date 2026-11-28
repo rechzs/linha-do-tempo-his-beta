@@ -1673,3 +1673,16 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 8. **FGV-RJ.** B, I e III. Collor e Lula disputaram o segundo turno de 1989. Em 1994, FHC venceu no primeiro turno após o Plano Real. Em 1998, foi reeleito no primeiro turno contra a chapa Lula–Brizola. Lula venceu José Serra no segundo turno de 2002 e Geraldo Alckmin, do PSDB, no segundo turno de 2006.
 9. **FGV-RJ.** A. Collor, FHC e Lula chegaram à Presidência por eleição direta. Tancredo foi eleito indiretamente e Sarney e Itamar assumiram como vices.
 10. **PUC-PR 2025.** A, II e IV. As privatizações e outras reformas de mercado marcaram o governo FHC. A taxação de grandes fortunas não foi implementada no período.
+
+### Exercícios propostos, pp. 74–76, questões 1–10
+
+1. **Uece 2021.** B. A inflação herdada da ditadura persistiu no governo Sarney apesar dos sucessivos planos de estabilização. A Constituição foi promulgada em 1988 e o voto direto para presidente voltou em 1989.
+2. **Uece 2025.** B. Os planos anteriores ao Real tiveram efeitos temporários. Em 1994, a introdução da URV e depois do real contribuiu para romper a inflação inercial e sustentar a estabilização.
+3. **Fatec-SP 2019.** D. A charge de Henfil e o texto associam a Constituinte à reconstrução democrática com participação da sociedade após a ditadura.
+4. **UFSC 2023.** 01 + 02 + 08 = 11 pela leitura das assertivas. O Código Eleitoral de 1932 instituiu a Justiça Eleitoral, reconheceu o voto feminino e previu segundo turno para a eleição presidencial. Antonieta de Barros foi eleita deputada estadual em 1934. A Constituição de 1824 restringia o voto por renda e condição social. A emenda das Diretas Já foi rejeitada e, em 1960, as votações para presidente e vice eram separadas.
+5. **Enem PPL 2023.** D. Na interpretação do texto, a mobilização social transformou a realidade política ao trazer à cena pública reivindicações que passaram a integrar os direitos de cidadania na Constituição de 1988.
+6. **Ufam/PSC 2023.** B. Collor fez campanha com um discurso de moralização do serviço público e combate a privilégios atribuídos aos chamados marajás.
+7. **UFPR 2021.** D. O Plano Collor bloqueou temporariamente parte dos saldos bancários e de aplicações financeiras. As restrições atingiram a liquidez das famílias e empresas.
+8. **Unichristus-CE 2022.** E é a resposta mais precisa, pela substituição formal do cruzado novo pelo cruzeiro. A alternativa C também exige atenção: na fase inicial, o governo impôs limites a reajustes de preços e salários, razão pela qual a expressão “congelamento de preços” aparece em sínteses do plano. [Lei nº 8.024](https://www.planalto.gov.br/ccivil_03/leis/l8024.htm) · [Lei nº 8.030](https://www.planalto.gov.br/ccivil_03/leis/l8030.htm).
+9. **Uema 2023.** E. O congelamento de preços buscava interromper a dinâmica inflacionária. Na prática, contribuiu para o aumento da demanda, com desabastecimento em vários setores.
+10. **UFJF-MG 2020.** A. Segundo a interpretação do enunciado, a estabilização e as reformas de mercado, incluindo a abertura comercial e as privatizações no governo FHC, marcaram o afastamento do modelo nacional-desenvolvimentista.

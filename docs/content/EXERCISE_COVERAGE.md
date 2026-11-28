@@ -1361,3 +1361,4 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 ### Revisão da exposição
 
 - **Páginas 127–130, antecedentes.** Paz Armada e periodização de Hobsbawm. Diplomacia de Bismarck, Liga dos Três Imperadores e mudança sob Guilherme II. A cronologia distingue a Entente Cordiale, o acordo anglo-russo e a Tríplice Entente. A rivalidade nos Bálcãs é ligada ao recuo otomano e à anexação da Bósnia-Herzegovina.
+- **Páginas 131–134, desenvolvimento da guerra.** A revisão explicita a sequência de decisões na crise de julho, a passagem das ofensivas de 1914 ao desgaste na frente ocidental e a diferença em relação à frente oriental. Separa o ingresso estadunidense e brasileiro em 1917 da saída russa formalizada em 1918 e do armistício de Compiègne.

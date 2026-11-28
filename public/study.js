@@ -4,18 +4,23 @@ import { icon, mountStudyChoices, mountStudyProgress, styleStudyButton } from '.
 
 const route = '/api/study/';
 const labels = { easy: 'Fácil', medium: 'Médio', hard: 'Difícil' };
+const questionRequestTimeout = 12_000;
 
 let accountScope = null;
 
-async function api(path, payload, scope = accountScope) {
+async function api(path, payload, scope = accountScope, signal) {
   const headers = new Headers();
   if (scope) headers.set('X-Study-Account', scope);
   if (payload !== undefined) headers.set('Content-Type', 'application/json');
   const response = await fetch(route + path, {
     method: payload === undefined ? 'GET' : 'POST',
-    headers, body: payload === undefined ? undefined : JSON.stringify(payload),
+    headers, body: payload === undefined ? undefined : JSON.stringify(payload), signal,
   });
-  const result = await response.json().catch(() => null);
+  const result = await response.json().catch(() => {
+    if (signal?.aborted) throw signal.reason;
+    if (response.ok) throw new Error('O servidor enviou uma resposta inesperada.');
+    return null;
+  });
   if (!response.ok) {
     const error = new Error(result?.error ?? 'Estudo indisponível. Tente novamente.');
     error.status = response.status;
@@ -661,7 +666,7 @@ export function createInlineStudy(panel, { onProgress, onLessonOpened, onExit, e
 
     function present() {
       if (!preview) return Promise.resolve(true);
-      presenting ??= api('lesson', undefined, scope).then(current => {
+      presenting ??= api('lesson', undefined, scope, AbortSignal.timeout(questionRequestTimeout)).then(current => {
         if (current?.id !== item.id) {
           if (form.isConnected) {
             if (current) question(current);
@@ -693,7 +698,8 @@ export function createInlineStudy(panel, { onProgress, onLessonOpened, onExit, e
       if (activeMillis === undefined) activeMillis = stopClock();
       const save = async () => {
         if (!await present()) return null;
-        return api('answer', { itemId: item.id, submissionId, answer, activeMillis, prefetch: true }, scope);
+        return api('answer', { itemId: item.id, submissionId, answer, activeMillis, prefetch: true },
+          scope, AbortSignal.timeout(questionRequestTimeout));
       };
       if (local) {
         feedback({ ...local, correct, chronologyGroups: local.equivalentGroups }, item, form, answer, save);
@@ -829,7 +835,9 @@ export function createInlineStudy(panel, { onProgress, onLessonOpened, onExit, e
       } catch (error) {
         if (block.isConnected) {
           advanceRequested = false;
-          notice.textContent = 'Sua resposta ainda não foi salva. ' + error.message;
+          const message = error instanceof TypeError || error.name === 'TimeoutError'
+            ? 'Confira sua conexão e tente novamente.' : error.message;
+          notice.textContent = 'O salvamento da resposta ainda não foi confirmado. ' + message;
           action.textContent = 'Tentar salvar novamente';
         }
       } finally {

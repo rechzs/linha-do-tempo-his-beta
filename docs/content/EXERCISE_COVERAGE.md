@@ -1149,3 +1149,18 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 8. **Famema-SP 2020, p. 58.** D. As instituições culturais difundiam a produção ligada ao projeto nacionalista enquanto o DIP cerceava a liberdade de expressão.
 9. **Uece 2018, pp. 58–59.** C. A CLT consolidou direitos e integrou uma política de controle sindical e aproximação do operariado urbano.
 10. **Mackenzie-SP 2019, p. 59.** B. A luta ao lado dos Aliados fortaleceu as pressões internas por abertura democrática durante a ditadura.
+
+### Exercícios propostos, pp. 59–61, questões 1–12
+
+1. **ESPM-SP 2023, p. 59.** D. A Justiça Eleitoral, seu Tribunal Superior e o primeiro Código Eleitoral surgiram em 1932, após a ruptura de 1930, em resposta às fraudes da Primeira República.
+2. **FMP-RJ 2023, p. 59.** A. A trajetória de Bertha Lutz e da federação sufragista mostra a mobilização que antecedeu o reconhecimento do voto feminino.
+3. **Enem 2021, pp. 59–60.** B. O manifesto associa acesso à escola e valorização das capacidades individuais, contrapondo-se ao privilégio de classe.
+4. **FMJ-SP 2020, p. 60.** D. A Carta de 1934 ampliou direitos, mas preservou a estrutura agrária e excluiu analfabetos do eleitorado.
+5. **UEM/PAS-PR 2023, p. 60.** 01 + 02 + 08 + 16 = 27. A AIB era nacionalista, antiliberal e anticomunista e usava ritos como a saudação “anauê”. A ANL reunia correntes diversas e foi posta na ilegalidade. O item 04 atribui uma adesão coletiva ao tenentismo, cujos integrantes seguiram rumos políticos distintos.
+6. **Uece 2023, p. 60.** C. O levante de Natal em novembro de 1935 foi um dos levantes comunistas daquele ano. O Plano Cohen foi divulgado em 1937.
+7. **UFRGS 2023, p. 60.** 01 + 02 + 16 = 19. Fechamento do Congresso e extinção dos partidos, suspensão do pagamento da dívida externa em 1937, crédito dos EUA à siderurgia e legislação trabalhista. Vargas foi deposto antes das eleições de 1945.
+8. **Enem 2021, pp. 60–61.** C. Os órgãos de geografia e estatística produziram conhecimento sobre as diversidades regionais para orientar a ação do Estado.
+9. **UFRGS 2023, p. 61.** A, apenas I. A CLT incorporou reivindicações do operariado e conviveu com controle estatal e conflitos trabalhistas.
+10. **Enem Digital 2020, p. 61.** B. O regime instrumentalizou o rádio e sua programação popular para ampliar o alcance da propaganda política.
+11. **UFPR 2024, p. 61.** B. A Constituição de 1988 reconheceu a diversidade das organizações sociais indígenas e direitos sobre as terras tradicionalmente ocupadas.
+12. **Unesp 2024, p. 61.** E. A retração do mercado internacional gerou excedentes. A destruição do café ajudou a sustentar os preços e socorrer o setor exportador.

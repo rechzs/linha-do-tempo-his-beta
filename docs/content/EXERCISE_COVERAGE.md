@@ -1086,3 +1086,9 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 ### Texto complementar, p. 36
 
 Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosac Naify, 2010. O autor relaciona a pressão habitacional à migração e interpreta a influência de Haussmann sobre a reforma carioca como parte de uma política de controle do centro e deslocamento de moradores pobres.
+
+### Exercícios complementares, p. 37, questões 1–3
+
+1. **UPF-RS 2020.** A. A Constituição de 1891 consolidou a separação entre Igreja e Estado, reconheceu o casamento civil e determinou o caráter secular dos cemitérios, administrados pela autoridade municipal.
+2. **Unicamp-SP 2021 (adapt.).** A liberdade de culto separou a cidadania civil da adesão ao catolicismo. O reconhecimento estatal do casamento civil permitiu que casais de diferentes crenças tivessem suas uniões reconhecidas independentemente de rito religioso.
+3. **Unesp 2016.** A pintura associa a pátria a figuras femininas. Três elementos são as mulheres que costuram, a bandeira republicana e a presença de crianças, que remete à continuidade da nação. [Museu da República, estudo de A Pátria](https://museudarepublica.museus.gov.br/wp-content/uploads/2019/05/republica-em-documentos_Patria_web.pdf).

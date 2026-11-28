@@ -1045,7 +1045,7 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 9. **UFJF-MG 2020, p. 26.** A. O modernismo da Semana de 1922 criticava a imitação de padrões importados e buscava uma linguagem artística brasileira em diálogo com as vanguardas europeias.
 10. **UFU-MG 2020, p. 26.** D. Os levantes de 1922 e 1924 e a Coluna Miguel Costa–Prestes integram a trajetória tenentista. Os levantes comunistas ocorreram em 1935, durante o governo Vargas.
 
-### Exercícios propostos, pp. 27–35, questões 1–31
+### Exercícios propostos, pp. 27–36, questões 1–35
 
 1. **UFJF/Pism-MG 2020, p. 27.** E. A crise imperial e o movimento republicano convergiram na mudança de regime. A abolição precedeu a República, que separou Igreja e Estado e substituiu o arranjo de quatro poderes pelo de três.
 2. **Uesb-BA 2023, p. 27.** B. A mudança de regime conviveu com desigualdades sociais herdadas e crises econômicas, como o Encilhamento. A Noite das Garrafadas ocorreu em 1831.
@@ -1078,3 +1078,11 @@ Eric Hobsbawm, *A Era das Revoluções: 1789–1848*, Paz & Terra, 2009, pp. 111
 29. **UEA/SIS-AM 2023, p. 34.** B. Aliadófilos, germanófilos e neutralistas divergiam quanto à posição do Brasil. O excerto associa a decisão à projeção internacional do país e a seus possíveis desdobramentos econômicos e culturais.
 30. **Unicamp/Indígena-SP 2023, p. 34.** B. O Decreto nº 528 restringia a entrada de africanos e asiáticos. A preferência por imigrantes europeus expressava um projeto de branqueamento.
 31. **UFMS 2020, pp. 34–35.** D. Parte dos lucros do café foi reinvestida na indústria brasileira. O complexo cafeeiro também contribuiu por meio de infraestrutura de transporte, crédito e expansão do mercado interno.
+32. **UFJF/Pism-MG 2023, p. 35.** A. O tenentismo reuniu principalmente jovens oficiais que contestavam o domínio oligárquico na década de 1920.
+33. **UEMG 2023, p. 35.** A (I e II). Greves e revoltas deram visibilidade a conflitos sociais, e o Estado recorreu à repressão policial. As restrições eleitorais limitaram a participação popular.
+34. **UEM/PAS-PR 2023, p. 35.** 02 + 04 + 08 = 14. Revistas e manifestos disseminaram novas interpretações do país. A antropofagia propôs reelaborar influências estrangeiras. Lundu, maxixe e choro exemplificam trocas culturais anteriores e contemporâneas ao modernismo. Os equipamentos culturais citados em 01 antecedem a Semana de 1922.
+35. **UEG-GO 2020, pp. 35–36.** C. As divergências entre oligarquias na sucessão de Washington Luís contribuíram para a Revolução de 1930. Viscardi ressalta a influência de outros estados nas alianças presidenciais.
+
+### Texto complementar, p. 36
+
+Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosac Naify, 2010. O autor relaciona a pressão habitacional à migração e interpreta a influência de Haussmann sobre a reforma carioca como parte de uma política de controle do centro e deslocamento de moradores pobres.

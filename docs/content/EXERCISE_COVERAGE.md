@@ -1476,3 +1476,4 @@ Nicolau Sevcenko, *A revolta da vacina: mentes insanas em corpos rebeldes*, Cosa
 ### Revisão da exposição
 
 - **Páginas 5–8, abertura política e governo Dutra.** Governo interino de Linhares, composição dos partidos e eleições de 1945. A sigla do partido trabalhista que apoiou Dutra era PTB, apesar da menção isolada a PDT na p. 7. A Constituição de 1946 restaurou garantias, mas manteve exclusões eleitorais. A abertura comercial, o Plano SALTE, a criação da ESG e a queda do salário real ajudam a contextualizar a eleição de 1950.
+- **Páginas 9–10, segundo governo Vargas.** A cronologia liga a política de investimentos ao BNDE e distingue o projeto da Eletrobras de sua instalação em 1962. O Manifesto dos Coronéis, a saída de João Goulart do Ministério e o reajuste de maio foram situados antes do atentado da Tonelero e da crise de agosto.

@@ -1,7 +1,7 @@
 import { createHistoricalCatalog } from './historical-core.js';
 import { drawBody, loadHistory, make } from './historical-content.js';
-import { confirmStudyReading, createInlineStudy, loadStudyChapter, loadStudyProgress, saveStudySound, saveStudyVisit, showStudyAccount, studyPrivacy, studyReportButton } from './study.js';
-import { icon, mountAccountButton, styleStudyButton } from './study-ui.js';
+import { confirmStudyReading, createInlineStudy, loadStudyChapter, loadStudyProgress, saveStudySound, saveStudyVisit, setStudyCardAccess, showStudyAccount, studyPrivacy, studyReportButton } from './study.js';
+import { icon, mountAccountButton, mountCardAccess, styleStudyButton } from './study-ui.js';
 import { startGame } from './campaign.js';
 
 const status = document.querySelector('#status');
@@ -89,7 +89,38 @@ async function initialize() {
     history.replaceState(history.state, '', '#' + campaign[0].id);
     render();
   } });
-  if (study.enabled) document.querySelector('.settings-panel').append(privacy.element);
+  const settingsPanel = document.querySelector('.settings-panel');
+  const cardAccessControl = make('div');
+  cardAccessControl.hidden = true;
+  let savingCardAccess = false;
+  const drawCardAccess = mountCardAccess(cardAccessControl, async enabled => {
+    if (savingCardAccess || !progress?.cardAccess) return;
+    const owner = user;
+    savingCardAccess = true;
+    renderCardAccess();
+    try {
+      await pending;
+      if (owner !== user) return;
+      const next = await setStudyCardAccess(enabled);
+      if (owner !== user) return;
+      progress = next;
+      restoreVisited(next);
+      render(false);
+    } catch (error) {
+      if (owner === user) {
+        status.textContent = error.message;
+        status.hidden = false;
+      }
+    } finally {
+      savingCardAccess = false;
+      renderCardAccess();
+    }
+  });
+  function renderCardAccess() {
+    cardAccessControl.hidden = !progress?.cardAccess;
+    if (progress?.cardAccess) drawCardAccess(progress.cardAccess.enabled, savingCardAccess);
+  }
+  if (study.enabled) settingsPanel.append(cardAccessControl, privacy.element);
   const account = make('div');
   let renderAccount = () => {};
   if (study.accounts) {
@@ -177,7 +208,7 @@ async function initialize() {
   }
 
   function canRefreshProgress() {
-    return (progress || study.accounts) && !accountScreen && !practice.active && !document.hidden &&
+    return (progress || study.accounts) && !savingCardAccess && !accountScreen && !practice.active && !document.hidden &&
       !journey.querySelector('dialog[open]');
   }
 
@@ -211,6 +242,7 @@ async function initialize() {
       // A refresh must not replace an audio preference while its save is in flight.
       const keepSound = soundWasSaving || savingSound || revision !== soundRevision;
       progress = next.progress;
+      renderCardAccess();
       if (keepSound) progress.soundEnabled = previous.soundEnabled;
       else if (owner && progress.soundEnabled !== previous.soundEnabled) game.setSound(progress.soundEnabled);
       restoreVisited(progress);
@@ -359,6 +391,7 @@ async function initialize() {
   }
 
   function render(center) {
+    renderCardAccess();
     const wasInPanel = accountScreen || practice.active;
     accountScreen = false;
     practice.close();

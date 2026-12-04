@@ -10,6 +10,8 @@ import { lessonConstraints, minimumProbeDelayHours, planLesson, probeSchedule, r
 const uuidPattern = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
 const day = 86_400_000;
 const cookieName = 'history_study';
+const unlockCookieName = 'history_study_unlock';
+const normalizeEmail = email => email?.trim().toLowerCase();
 const tokenHash = token => createHash('sha256').update(token).digest();
 
 class StudyError extends Error {
@@ -60,10 +62,10 @@ async function progressFor(db, learnerId) {
   return progress;
 }
 
-function readableChapter(progress, id) {
+function readableChapter(progress, id, unlockCards) {
   const chapter = progress.chapters.find(row => row.id === id);
   if (!chapter) throw new StudyError(404, 'Capítulo indisponível.');
-  if (!chapter.accessible) throw new StudyError(403, 'Conclua o ciclo atual para abrir este capítulo.');
+  if (!chapter.accessible && !unlockCards) throw new StudyError(403, 'Conclua o ciclo atual para abrir este capítulo.');
   return chapter;
 }
 
@@ -291,7 +293,7 @@ async function submitAnswer(db, learnerId, data, scheduler) {
   return result;
 }
 
-async function overview(db, learnerId, scheduler, user) {
+async function overview(db, learnerId, scheduler, user, cardAccess) {
   const { rows: [counts] } = await db.query(`
     SELECT count(*) FILTER (WHERE reason = 'new')::int AS first_total,
       count(*) FILTER (WHERE reason = 'new' AND a.correct)::int AS first_correct,
@@ -328,6 +330,8 @@ async function overview(db, learnerId, scheduler, user) {
   const preferences = user ? (await db.query('SELECT sound_enabled FROM study.learner WHERE id=$1', [learnerId])).rows[0] : null;
   return {
     ...progress,
+    ...(cardAccess ? { cardAccess } : {}),
+    chapters: cardAccess?.enabled ? progress.chapters.map(chapter => ({ ...chapter, accessible: true })) : progress.chapters,
     soundEnabled: preferences?.sound_enabled ?? false,
     lastVisitedEventId: visits[0]?.event_id ?? null,
     visitedEventIds: visits.map(entry => entry.event_id),
@@ -372,7 +376,7 @@ const studyRoutes = new Set([
 const accountRoutes = new Set([
   'GET /api/study/account', 'POST /api/study/sign-up', 'POST /api/study/sign-in',
   'POST /api/study/sign-out', 'POST /api/study/password', 'POST /api/study/delete-account',
-  'POST /api/study/preferences',
+  'POST /api/study/preferences', 'POST /api/study/unlock-cards',
 ]);
 
 function checkAuth(result) {
@@ -397,7 +401,8 @@ async function learnerForSubject(db, subject, guestToken) {
   return id;
 }
 
-export async function createStudyApi({ connectionString, readChapter, desiredRetention, identity, chapterForEvent, maxQuestions, estimatedDuration }) {
+export async function createStudyApi({ connectionString, readChapter, desiredRetention, identity, chapterForEvent, maxQuestions, estimatedDuration, unlockEmail }) {
+  const authorizedEmail = normalizeEmail(unlockEmail);
   const constraints = lessonConstraints(maxQuestions, estimatedDuration);
   const scheduler = await createStudyScheduler(desiredRetention);
   const pool = new pg.Pool({ connectionString, max: 5, connectionTimeoutMillis: 5_000, statement_timeout: 7_000 });
@@ -426,6 +431,7 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
       if (request.headers.origin && request.headers.origin !== origin) throw new StudyError(403, 'Origem indisponível.');
       const token = request.headers.cookie?.split(/;\s*/).find(cookie => cookie.startsWith(cookieName + '='))?.slice(cookieName.length + 1);
       let user;
+      let sessionToken;
       let auth;
       if (identity) {
         const context = identify(request, response);
@@ -435,6 +441,7 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
         if (signup || signin) {
           const fields = accountFields(data, signup);
           if (!fields) throw new StudyError(400, 'Informe nome, e-mail válido e senha de pelo menos 8 caracteres.');
+          if (signup && fields.email === authorizedEmail) throw new StudyError(403, 'Entre na conta existente.');
           const result = checkAuth(await (signup ? auth.signUp.email(fields) : auth.signIn.email(fields)));
           user = result?.user;
           if (!user || !result.token) throw new StudyError(403, 'Confirme o e-mail para entrar.');
@@ -442,6 +449,7 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
           const result = await auth.getSession();
           if (result.error?.status >= 500) checkAuth(result);
           user = result.data?.user;
+          sessionToken = result.data?.session?.token;
         }
         if (route === 'GET /api/study/account') {
           return send(200, { user: user ? { id: user.id, name: user.name, email: user.email } : null });
@@ -474,6 +482,19 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
           return send(200, { changed: true });
         }
       }
+      // Bind the switch to the authenticated session and recheck the allowlist for every request.
+      const canUnlockCards = Boolean(user && authorizedEmail && normalizeEmail(user.email) === authorizedEmail);
+      const marker = canUnlockCards && sessionToken ? tokenHash(sessionToken).toString('base64url') : null;
+      const cardAccess = canUnlockCards ? {
+        enabled: Boolean(marker && request.headers.cookie?.split(/;\s*/).includes(unlockCookieName + '=' + marker)),
+      } : undefined;
+      const unlockCards = cardAccess?.enabled ?? false;
+      const changingCardAccess = route === 'POST /api/study/unlock-cards';
+      if (changingCardAccess) {
+        if (!marker) throw new StudyError(403, 'Opção indisponível para esta conta.');
+        if (typeof data.enabled !== 'boolean') throw new StudyError(400, 'Preferência inválida.');
+        cardAccess.enabled = data.enabled;
+      }
       db = await pool.connect();
       await db.query('BEGIN');
       let id = user ? await learnerForSubject(db, user.id, token) : undefined;
@@ -492,7 +513,7 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
       switch (route) {
         case 'POST /api/study/sign-up':
         case 'POST /api/study/sign-in':
-          result = { user: { id: user.id, name: user.name, email: user.email }, progress: await overview(db, id, scheduler, user) };
+          result = { user: { id: user.id, name: user.name, email: user.email }, progress: await overview(db, id, scheduler, user, cardAccess) };
           break;
         case 'POST /api/study/preferences':
           if (typeof data.soundEnabled !== 'boolean') throw new StudyError(400, 'Preferência inválida.');
@@ -501,18 +522,19 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
           break;
         case 'POST /api/study/bootstrap':
         case 'GET /api/study/progress':
-          result = await overview(db, id, scheduler, user);
+        case 'POST /api/study/unlock-cards':
+          result = await overview(db, id, scheduler, user, cardAccess);
           break;
         case 'POST /api/study/read': {
-          readableChapter(await progressFor(db, id), data.chapterId);
+          readableChapter(await progressFor(db, id), data.chapterId, unlockCards);
           await db.query('INSERT INTO study.reading (learner_id, chapter_id) VALUES ($1,$2) ON CONFLICT DO NOTHING', [id, data.chapterId]);
-          result = await overview(db, id, scheduler, user);
+          result = await overview(db, id, scheduler, user, cardAccess);
           break;
         }
         case 'POST /api/study/visit': {
           if (!user) throw new StudyError(404, 'Visitas indisponíveis.');
           const chapterId = chapterForEvent(data.eventId);
-          readableChapter(await progressFor(db, id), chapterId);
+          readableChapter(await progressFor(db, id), chapterId, unlockCards);
           await db.query(`
             INSERT INTO study.visit (learner_id, event_id) VALUES ($1,$2)
             ON CONFLICT (learner_id,event_id) DO UPDATE SET last_viewed_at=clock_timestamp()
@@ -553,7 +575,7 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
             if (!rowCount) throw new StudyError(404, 'Capítulo indisponível.');
           } else if (eventId !== undefined) {
             if (typeof eventId !== 'string') throw new StudyError(404, 'Leitura indisponível.');
-            readableChapter(await progressFor(db, id), chapterForEvent(eventId));
+            readableChapter(await progressFor(db, id), chapterForEvent(eventId), unlockCards);
           } else {
             if (typeof itemId !== 'string' || !uuidPattern.test(itemId)) throw new StudyError(404, 'Questão indisponível.');
             const { rowCount } = await db.query(`
@@ -577,13 +599,17 @@ export async function createStudyApi({ connectionString, readChapter, desiredRet
           result = { deleted: true };
           break;
         default: {
-          const { id: chapterId } = readableChapter(await progressFor(db, id), path.slice('/api/study/chapter/'.length));
+          const { id: chapterId } = readableChapter(await progressFor(db, id), path.slice('/api/study/chapter/'.length), unlockCards);
           result = readChapter(chapterId);
           if (!result) throw new StudyError(404, 'Leitura indisponível.');
         }
       }
       await db.query('COMMIT');
       if (newToken !== undefined) response.appendHeader('Set-Cookie', sessionCookie(newToken, secure));
+      if (changingCardAccess) {
+        const value = cardAccess.enabled ? marker : '';
+        response.appendHeader('Set-Cookie', `${unlockCookieName}=${value}; Path=/api/study/; HttpOnly; SameSite=Strict${value ? '' : '; Max-Age=0'}${secure ? '; Secure' : ''}`);
+      }
       send(200, result);
     } catch (error) {
       if (db) await db.query('ROLLBACK').catch(() => {});

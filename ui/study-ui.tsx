@@ -30,6 +30,16 @@ export function mountSound(host: HTMLElement, onChange: (enabled: boolean) => vo
   }
 }
 
+export function mountCardAccess(host: HTMLElement, onChange: (enabled: boolean) => void) {
+  const root = createRoot(host)
+  return (checked: boolean, disabled: boolean) => {
+    root.render(<label className="study-sound-label">
+      <span>Liberar todos os cartões</span>
+      <Switch checked={checked} disabled={disabled} onCheckedChange={onChange} aria-label="Liberar todos os cartões" />
+    </label>)
+  }
+}
+
 export function mountAccountButton(host: HTMLElement, open: () => void) {
   const root = createRoot(host)
   return (signedIn: boolean) => {

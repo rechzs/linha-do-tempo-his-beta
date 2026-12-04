@@ -166,6 +166,7 @@ for (const name of media) {
 const studyApi = studyEnabled
   ? await createStudyApi({
       connectionString: process.env.STUDY_DATABASE_URL,
+      unlockEmail: process.env.ILLUMINATTI_USER,
       maxQuestions: process.env.STUDY_LESSON_LIMIT,
       estimatedDuration: process.env.STUDY_LESSON_SECONDS,
       desiredRetention: process.env.STUDY_RETENTION === undefined ? undefined : Number(process.env.STUDY_RETENTION),
